@@ -6,15 +6,84 @@
 
 **Nano Banana 3 の 10 のコア機能** と **6 つの商用クリエイティブワークフロー** に最適化された実践プロンプト集 — **[Banana3.live](https://banana3.live)** と **[Nano3 Studio](https://apps.open-design.ai/nano-banana-3)** を支えるオープンソースリポジトリです。
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/nexu-io/awesome-nano-banana-3-prompts?style=flat&logo=github&color=F59E0B)](https://github.com/nexu-io/awesome-nano-banana-3-prompts/stargazers) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Auto-Update README](https://github.com/nexu-io/awesome-nano-banana-3-prompts/actions/workflows/update-readme.yml/badge.svg)](https://github.com/nexu-io/awesome-nano-banana-3-prompts/actions/workflows/update-readme.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/nexu-io/awesome-nano-banana-3-prompts?style=flat&logo=github&color=F5D033)](https://github.com/nexu-io/awesome-nano-banana-3-prompts/stargazers) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Auto-Update](https://github.com/nexu-io/awesome-nano-banana-3-prompts/actions/workflows/update-readme.yml/badge.svg)](https://github.com/nexu-io/awesome-nano-banana-3-prompts/actions/workflows/update-readme.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
 
-[![English](https://img.shields.io/badge/English-334155?style=for-the-badge)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-334155?style=for-the-badge)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-334155?style=for-the-badge)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-F59E0B?style=for-the-badge)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-334155?style=for-the-badge)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-334155?style=for-the-badge)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=for-the-badge)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=for-the-badge)](README_de-DE.md)
+[![English](https://img.shields.io/badge/English-334155?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-F5D033?style=flat-square)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-334155?style=flat-square)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-334155?style=flat-square)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=flat-square)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=flat-square)](README_de-DE.md)
 
-**[🌐 Banana3.live ギャラリーで閲覧](https://banana3.live)** &nbsp;•&nbsp; **[⚡ Nano3 Studio を起動](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=readme_hero&utm_campaign=nb3_launch)**
+**[🌐 Banana3.live ギャラリーで閲覧](https://banana3.live)** &nbsp;•&nbsp; **[⚡ Nano3 Studio を起動](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_hero&utm_campaign=nb3_launch)**
+
+**80** Curated Prompts (100% Unique Visuals) · **10** Native NB3 Capabilities · **6** Commercial Scenes · **8** Languages · Updated `2026-12-05`
 
 </div>
 
 ---
+
+## 🖼️ Visual Showcase (10 Native NB3 Capabilities)
+
+Click any card to open **[Banana3.live](https://banana3.live)**, tweak live parameters, copy the prompt, or launch directly in Nano3 Studio.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="Luxury Watch Dial &amp; Bezel Swap Inside Binary Mask" width="100%" /></a><br />
+      <strong>Luxury Watch Dial &amp; Bezel Swap Inside Binary Mask</strong><br />
+      <code>PIXEL LOCK</code> · Precision Mask Editing · <a href="https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap/">Customize & Copy →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="Click-Select Jacket Fabric Swap to Waxed Canvas" width="100%" /></a><br />
+      <strong>Click-Select Jacket Fabric Swap to Waxed Canvas</strong><br />
+      <code>CLICK SELECT</code> · Local Object Selection · <a href="https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap/">Customize & Copy →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="Campaign Poster 4-Layer Decomposition With Background Inpainting" width="100%" /></a><br />
+      <strong>Campaign Poster 4-Layer Decomposition With Background Inpainting</strong><br />
+      <code>PSD LAYERS</code> · Smart Layer Decomposition · <a href="https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split/">Customize & Copy →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="Exact HEX Sneaker Colorway Swap &amp; Typography Callout" width="100%" /></a><br />
+      <strong>Exact HEX Sneaker Colorway Swap &amp; Typography Callout</strong><br />
+      <code>HEX + FONT</code> · HEX Color &amp; Font Control · <a href="https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock/">Customize & Copy →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="Clean Alpha-Channel Isometric RPG Relic &amp; Potion Icon" width="100%" /></a><br />
+      <strong>Clean Alpha-Channel Isometric RPG Relic &amp; Potion Icon</strong><br />
+      <code>ALPHA PNG</code> · Transparent PNG &amp; Cutouts · <a href="https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon/">Customize & Copy →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="Curved Craft Bottle Label Wrap &amp; Physically Linked Cast Shadow" width="100%" /></a><br />
+      <strong>Curved Craft Bottle Label Wrap &amp; Physically Linked Cast Shadow</strong><br />
+      <code>SVG + WRAP</code> · Editable SVG &amp; Surface Wrap · <a href="https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap/">Customize & Copy →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="Depth-Aware Golden Hour Rim Relighting &amp; Marble Counter Insertion" width="100%" /></a><br />
+      <strong>Depth-Aware Golden Hour Rim Relighting &amp; Marble Counter Insertion</strong><br />
+      <code>3D RELIGHT</code> · Depth Map &amp; Relighting · <a href="https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion/">Customize & Copy →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock" width="100%" /></a><br />
+      <strong>2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock</strong><br />
+      <code>NATIVE 8K</code> · Native 8K &amp; Upscaling · <a href="https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale/">Customize & Copy →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12-Reference Omnichannel Brand Campaign Hero &amp; Packaging Lock" width="100%" /></a><br />
+      <strong>12-Reference Omnichannel Brand Campaign Hero &amp; Packaging Lock</strong><br />
+      <code>14-REF LOCK</code> · 14-Ref Brand Consistency · <a href="https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite/">Customize & Copy →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="Structured GCS Batch SKU Colorway &amp; Multi-Angle Catalog Pipeline" width="100%" /></a><br />
+      <strong>Structured GCS Batch SKU Colorway &amp; Multi-Angle Catalog Pipeline</strong><br />
+      <code>GCS BATCH</code> · Batch GCS Pipeline · <a href="https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix/">Customize & Copy →</a>
+    </td>
+  </tr>
+</table>
 
 ## 🌐 Banana3.live Web ギャラリーで閲覧
 
@@ -35,42 +104,2035 @@ Nano Banana 3 は単なる画像生成を超え、ピクセルロック編集、
 
 | # | コア機能 | バッジ | できること | 件数 |
 | :---: | :--- | :---: | :--- | :---: |
-| 01 | [**Precision Mask Editing**](https://banana3.live/capabilities/precision-mask) | `PIXEL LOCK` | Edit inside the mask while locking 100% of surrounding pixels. | 3 |
-| 02 | [**Local Object Selection**](https://banana3.live/capabilities/local-selection) | `CLICK SELECT` | Isolate a jacket, logo, or component by prompt, sketch, or click. | 3 |
-| 03 | [**Smart Layer Decomposition**](https://banana3.live/capabilities/layer-decomposition) | `PSD LAYERS` | Split flat artwork into background, subject, and text layers with auto-inpainting. | 3 |
-| 04 | [**HEX Color & Font Control**](https://banana3.live/capabilities/hex-font-control) | `HEX + FONT` | Lock exact brand HEX codes and named font families without global redraws. | 3 |
-| 05 | [**Transparent PNG & Cutouts**](https://banana3.live/capabilities/transparent-cutout) | `ALPHA PNG` | Generate razor-clean alpha-channel stickers, game icons, and UI assets. | 3 |
-| 06 | [**Editable SVG & Surface Wrap**](https://banana3.live/capabilities/editable-svg-scene) | `SVG + WRAP` | Editable vector layers, dynamic cast shadows, curved wraps, and water reflections. | 3 |
-| 07 | [**Depth Map & Relighting**](https://banana3.live/capabilities/depth-relighting) | `3D RELIGHT` | Surface-normal aware relighting and physically grounded object insertion. | 3 |
-| 08 | [**Native 8K & Upscaling**](https://banana3.live/capabilities/native-8k-upscale) | `NATIVE 8K` | Native 8K generation and 2K/4K→8K lossless upscaling without hallucinations. | 3 |
-| 09 | [**14-Ref Brand Consistency**](https://banana3.live/capabilities/multi-ref-consistency) | `14-REF LOCK` | Bind 6–14 reference images to lock brand palette, mascots, and campaign suites. | 3 |
-| 10 | [**Batch GCS Pipeline**](https://banana3.live/capabilities/batch-gcs-pipeline) | `GCS BATCH` | Structured batch templates writing directly to Cloud Storage (gs://) URIs. | 3 |
-
-## 🧭 コア機能から探す
-
-**banana3.live** の機能別フィルターへ直接ジャンプ、または以下から詳細を確認できます：
-
-- **01. [Precision Mask Editing](https://banana3.live/?capability=precision-mask)** `PIXEL LOCK` (3 件) — Edit inside the mask while locking 100% of surrounding pixels.
-- **02. [Local Object Selection](https://banana3.live/?capability=local-selection)** `CLICK SELECT` (3 件) — Isolate a jacket, logo, or component by prompt, sketch, or click.
-- **03. [Smart Layer Decomposition](https://banana3.live/?capability=layer-decomposition)** `PSD LAYERS` (3 件) — Split flat artwork into background, subject, and text layers with auto-inpainting.
-- **04. [HEX Color & Font Control](https://banana3.live/?capability=hex-font-control)** `HEX + FONT` (3 件) — Lock exact brand HEX codes and named font families without global redraws.
-- **05. [Transparent PNG & Cutouts](https://banana3.live/?capability=transparent-cutout)** `ALPHA PNG` (3 件) — Generate razor-clean alpha-channel stickers, game icons, and UI assets.
-- **06. [Editable SVG & Surface Wrap](https://banana3.live/?capability=editable-svg-scene)** `SVG + WRAP` (3 件) — Editable vector layers, dynamic cast shadows, curved wraps, and water reflections.
-- **07. [Depth Map & Relighting](https://banana3.live/?capability=depth-relighting)** `3D RELIGHT` (3 件) — Surface-normal aware relighting and physically grounded object insertion.
-- **08. [Native 8K & Upscaling](https://banana3.live/?capability=native-8k-upscale)** `NATIVE 8K` (3 件) — Native 8K generation and 2K/4K→8K lossless upscaling without hallucinations.
-- **09. [14-Ref Brand Consistency](https://banana3.live/?capability=multi-ref-consistency)** `14-REF LOCK` (3 件) — Bind 6–14 reference images to lock brand palette, mascots, and campaign suites.
-- **10. [Batch GCS Pipeline](https://banana3.live/?capability=batch-gcs-pipeline)** `GCS BATCH` (3 件) — Structured batch templates writing directly to Cloud Storage (gs://) URIs.
+| 01 | [**Precision Mask Editing**](https://banana3.live/capabilities/precision-mask/) | `PIXEL LOCK` | Edit inside the mask while locking 100% of surrounding pixels. | [8](https://banana3.live/?capability=precision-mask) |
+| 02 | [**Local Object Selection**](https://banana3.live/capabilities/local-selection/) | `CLICK SELECT` | Isolate a jacket, logo, or component by prompt, sketch, or click. | [8](https://banana3.live/?capability=local-selection) |
+| 03 | [**Smart Layer Decomposition**](https://banana3.live/capabilities/layer-decomposition/) | `PSD LAYERS` | Split flat artwork into background, subject, and text layers with auto-inpainting. | [8](https://banana3.live/?capability=layer-decomposition) |
+| 04 | [**HEX Color & Font Control**](https://banana3.live/capabilities/hex-font-control/) | `HEX + FONT` | Lock exact brand HEX codes and named font families without global redraws. | [8](https://banana3.live/?capability=hex-font-control) |
+| 05 | [**Transparent PNG & Cutouts**](https://banana3.live/capabilities/transparent-cutout/) | `ALPHA PNG` | Generate razor-clean alpha-channel stickers, game icons, and UI assets. | [8](https://banana3.live/?capability=transparent-cutout) |
+| 06 | [**Editable SVG & Surface Wrap**](https://banana3.live/capabilities/editable-svg-scene/) | `SVG + WRAP` | Editable vector layers, dynamic cast shadows, curved wraps, and water reflections. | [8](https://banana3.live/?capability=editable-svg-scene) |
+| 07 | [**Depth Map & Relighting**](https://banana3.live/capabilities/depth-relighting/) | `3D RELIGHT` | Surface-normal aware relighting and physically grounded object insertion. | [8](https://banana3.live/?capability=depth-relighting) |
+| 08 | [**Native 8K & Upscaling**](https://banana3.live/capabilities/native-8k-upscale/) | `NATIVE 8K` | Native 8K generation and 2K/4K→8K lossless upscaling without hallucinations. | [8](https://banana3.live/?capability=native-8k-upscale) |
+| 09 | [**14-Ref Brand Consistency**](https://banana3.live/capabilities/multi-ref-consistency/) | `14-REF LOCK` | Bind 6–14 reference images to lock brand palette, mascots, and campaign suites. | [8](https://banana3.live/?capability=multi-ref-consistency) |
+| 10 | [**Batch GCS Pipeline**](https://banana3.live/capabilities/batch-gcs-pipeline/) | `GCS BATCH` | Structured batch templates writing directly to Cloud Storage (gs://) URIs. | [8](https://banana3.live/?capability=batch-gcs-pipeline) |
 
 ## 🎯 商用シーンから探す
 
 実務の制作フローごとに整理されたプロンプト集：
 
-- **[E-Commerce & Product](https://banana3.live/?scene=ecommerce-product)** (11 件) — High-converting product hero shots, exact-HEX SKU colorways, curved packaging mockups, and studio-to-lifestyle relighting built for Shopify, Amazon, and DTC brands. ([Open E-Commerce Studio →](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ecommerce-product))
-- **[Brand Posters & Campaigns](https://banana3.live/?scene=brand-poster)** (13 件) — Launch key visuals, print-ready 8K billboards, multi-reference campaign suites, and layered editable posters that strictly follow brand HEX codes and typography. ([Open Brand Poster Canvas →](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=brand-poster))
-- **[Explainer Slides & Podcasts](https://banana3.live/?scene=explainer-ppt)** (8 件) — Clean editable SVG diagrams, parallax-ready layered visuals, consistent chapter covers, and die-cut creator stickers for YouTube explainers, podcasts, and executive decks. ([Open Explainer Slide Maker →](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=explainer-ppt))
-- **[Game Assets & Sprites](https://banana3.live/?scene=game-assets)** (7 件) — Alpha-transparent isometric items, 10-ref character turnarounds, parallax environment splits, torchlight relighting, and batch rarity-tier weapon skins for indie and AAA pipelines. ([Open Game Asset Forge →](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=game-assets))
-- **[UI & Landing Visuals](https://banana3.live/?scene=ui-design-canvas)** (11 件) — Crisp laptop mockup injections, glassmorphic 3D transparent UI badges, editable SVG hero diagrams, and HEX-matched SaaS graphics ready for Figma and web production. ([Open UI Visual Canvas →](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ui-design-canvas))
-- **[Video Keyframes & Relighting](https://banana3.live/?scene=video-keyframe)** (10 件) — Pixel-locked start-frame prop swaps, depth-map cinematic relighting, parallax foreground splits, and consistent storyboard frames for AI video generators and commercial edits. ([Open Video Keyframe Lab →](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=video-keyframe))
+| Commercial Scene | Count | Best For & Studio Launch |
+| :--- | :---: | :--- |
+| [**E-Commerce & Product**](https://banana3.live/?scene=ecommerce-product) | **24** | High-converting product hero shots, exact-HEX SKU colorways, curved packaging mockups, and studio-to-lifestyle relighting built for Shopify, Amazon, and DTC brands. · [**Open E-Commerce Studio →**](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ecommerce-product) |
+| [**Brand Posters & Campaigns**](https://banana3.live/?scene=brand-poster) | **24** | Launch key visuals, print-ready 8K billboards, multi-reference campaign suites, and layered editable posters that strictly follow brand HEX codes and typography. · [**Open Brand Poster Canvas →**](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=brand-poster) |
+| [**Explainer Slides & Podcasts**](https://banana3.live/?scene=explainer-ppt) | **24** | Clean editable SVG diagrams, parallax-ready layered visuals, consistent chapter covers, and die-cut creator stickers for YouTube explainers, podcasts, and executive decks. · [**Open Explainer Slide Maker →**](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=explainer-ppt) |
+| [**Game Assets & Sprites**](https://banana3.live/?scene=game-assets) | **19** | Alpha-transparent isometric items, 10-ref character turnarounds, parallax environment splits, torchlight relighting, and batch rarity-tier weapon skins for indie and AAA pipelines. · [**Open Game Asset Forge →**](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=game-assets) |
+| [**UI & Landing Visuals**](https://banana3.live/?scene=ui-design-canvas) | **25** | Crisp laptop mockup injections, glassmorphic 3D transparent UI badges, editable SVG hero diagrams, and HEX-matched SaaS graphics ready for Figma and web production. · [**Open UI Visual Canvas →**](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ui-design-canvas) |
+| [**Video Keyframes & Relighting**](https://banana3.live/?scene=video-keyframe) | **20** | Pixel-locked start-frame prop swaps, depth-map cinematic relighting, parallax foreground splits, and consistent storyboard frames for AI video generators and commercial edits. · [**Open Video Keyframe Lab →**](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=video-keyframe) |
+
+## 🌟 注目プロンプト（Featured）
+
+商用制作ですぐに使える厳選 Nano Banana 3 プロンプトです。
+
+### NB3-001 · Luxury Watch Dial & Bezel Swap Inside Binary Mask
+
+[**Precision Mask Editing**](https://banana3.live/capabilities/precision-mask/) · `4:5` · `4K` · `参照画像: 1` · E-Commerce & Product / Brand Posters & Campaigns
+
+<a href="https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="Luxury Watch Dial &amp; Bezel Swap Inside Binary Mask" width="540" /></a>
+
+Replace only the masked watch face and inner bezel while locking 100% of the steel bracelet, wrist skin, and studio reflections.
+
+```text
+Apply precision mask editing strictly inside the uploaded binary mask covering the watch dial interior. Replace the dial surface with {argument name="dial_material" default="sunburst emerald guilloché"} and render razor-sharp baton hour markers and dauphine hands in {argument name="index_metal" default="brushed 18k rose gold"}, preserving exact sapphire crystal glare angle. Hard-lock 100% of pixels outside the mask: zero drift on the brushed steel case, crown knurling, bracelet links, model wrist skin pores, or softbox specular highlights.
+```
+
+**動的変数:** `dial_material` (`sunburst emerald guilloché`) · `index_metal` (`brushed 18k rose gold`)
+
+> 💡 **ワークフローのコツ:** Paint a tight circular mask over the crystal interior only. Ideal for turning one studio hero shoot into a full 5-SKU watch dial catalog.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-001&capability=precision-mask&scene=ecommerce-product&prompt=Apply+precision+mask+editing+strictly+inside+the+uploaded+binary+mask+covering+the+watch+dial+interior.+Replace+the+dial+surface+with+sunburst+emerald+guilloch%C3%A9+and+render+razor-sharp+baton+hour+markers+and+dauphine+hands+in+brushed+18k+rose+gold%2C+preserving+exact+sapphire+crystal+glare+angle.+Hard-lock+100%25+of+pixe...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+### NB3-002 · Click-Select Jacket Fabric Swap to Waxed Canvas
+
+[**Local Object Selection**](https://banana3.live/capabilities/local-selection/) · `3:4` · `4K` · `参照画像: 1` · E-Commerce & Product / Video Keyframes & Relighting
+
+<a href="https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="Click-Select Jacket Fabric Swap to Waxed Canvas" width="540" /></a>
+
+Isolate only the model's outerwear via semantic local selection and swap fabric weight, sheen, and stitching while keeping pose and inner tee intact.
+
+```text
+Use local object selection to isolate ONLY the outer workwear jacket worn by the model—exclude the inner white crewneck tee, denim trousers, hands, hair strands, and concrete backdrop. Restyle the selected jacket surface into {argument name="fabric_type" default="heavyweight olive waxed canvas"} finished with {argument name="stitch_color" default="matte antique brass snaps with tobacco contrast stitching"}, preserving exact original sleeve creases, shoulder drape, and overcast daylight falloff. Leave every unselected garment, facial feature, and background pixel completely unaltered.
+```
+
+**動的変数:** `fabric_type` (`heavyweight olive waxed canvas`) · `stitch_color` (`matte antique brass snaps with tobacco contrast stitching`)
+
+> 💡 **ワークフローのコツ:** Click once on the jacket in your editor or pass a rough stroke; Nano Banana 3 handles hair-over-collar boundaries cleanly.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-002&capability=local-selection&scene=ecommerce-product&prompt=Use+local+object+selection+to+isolate+ONLY+the+outer+workwear+jacket+worn+by+the+model%E2%80%94exclude+the+inner+white+crewneck+tee%2C+denim+trousers%2C+hands%2C+hair+strands%2C+and+concrete+backdrop.+Restyle+the+selected+jacket+surface+into+heavyweight+olive+waxed+canvas+finished+with+matte+antique+brass+snaps+with+tobacco+contras...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+### NB3-003 · Campaign Poster 4-Layer Decomposition With Background Inpainting
+
+[**Smart Layer Decomposition**](https://banana3.live/capabilities/layer-decomposition/) · `4:5` · `4K` · `参照画像: 1` · Brand Posters & Campaigns / UI & Landing Visuals
+
+<a href="https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="Campaign Poster 4-Layer Decomposition With Background Inpainting" width="540" /></a>
+
+Decompose a flattened campaign poster into clean background, hero subject, foreground props, and typography layers while reconstructing hidden background pixels.
+
+```text
+Perform smart layer decomposition on the uploaded flattened campaign poster, separating it into {argument name="layer_count" default="4 layers (clean background, hero product, foreground botanicals, headline typography)"} delivered as an {argument name="export_format" default="aligned RGBA PNG stack with alpha mattes"}. Cleanly inpaint every occluded background area behind the removed product, cast shadows, and headline letters so the background plate is 100% seamless when subjects are repositioned or animated in Figma or After Effects.
+```
+
+**動的変数:** `layer_count` (`4 layers (clean background, hero product, foreground botanicals, headline typography)`) · `export_format` (`aligned RGBA PNG stack with alpha mattes`)
+
+> 💡 **ワークフローのコツ:** Drop the decomposed PNG layers directly into Figma or CapCut to resize one 4:5 poster into 16:9, 9:16, and animated banner formats.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-003&capability=layer-decomposition&scene=brand-poster&prompt=Perform+smart+layer+decomposition+on+the+uploaded+flattened+campaign+poster%2C+separating+it+into+4+layers+%28clean+background%2C+hero+product%2C+foreground+botanicals%2C+headline+typography%29+delivered+as+an+aligned+RGBA+PNG+stack+with+alpha+mattes.+Cleanly+inpaint+every+occluded+background+area+behind+the+removed+product%2C+ca...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+### NB3-004 · Exact HEX Sneaker Colorway Swap & Typography Callout
+
+[**HEX Color & Font Control**](https://banana3.live/capabilities/hex-font-control/) · `16:9` · `4K` · `参照画像: 1` · E-Commerce & Product / Brand Posters & Campaigns
+
+<a href="https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="Exact HEX Sneaker Colorway Swap &amp; Typography Callout" width="540" /></a>
+
+Recolor only the knit upper and midsole heel clip to exact brand HEX codes while rendering razor-sharp spec typography in a named font family.
+
+```text
+Using the uploaded studio sneaker hero photo, recolor ONLY the woven knit upper to exact hex {argument name="upper_hex" default="#E63946"} and the heel stabilizer clip to exact hex {argument name="accent_hex" default="#0B2545"}, preserving every knitted yarn pore, white foam midsole texture, shoelace shadow, and studio reflection without redrawing the shoe geometry. In the clean negative space at top-left, typeset the colorway spec block "EDITION 04 / AERO KNIT" using exact font family {argument name="font_family" default="Helvetica Neue Bold"} in crisp matte black #111111 with tight editorial tracking.
+```
+
+**動的変数:** `upper_hex` (`#E63946`) · `accent_hex` (`#0B2545`) · `font_family` (`Helvetica Neue Bold`)
+
+> 💡 **ワークフローのコツ:** Paste your brand's exact Pantone-to-HEX values to produce 6 verified SKU colorways and hero banners from one base shoot.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-004&capability=hex-font-control&scene=ecommerce-product&prompt=Using+the+uploaded+studio+sneaker+hero+photo%2C+recolor+ONLY+the+woven+knit+upper+to+exact+hex+%23E63946+and+the+heel+stabilizer+clip+to+exact+hex+%230B2545%2C+preserving+every+knitted+yarn+pore%2C+white+foam+midsole+texture%2C+shoelace+shadow%2C+and+studio+reflection+without+redrawing+the+shoe+geometry.+In+the+clean+negative+spa...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+### NB3-005 · Clean Alpha-Channel Isometric RPG Relic & Potion Icon
+
+[**Transparent PNG & Cutouts**](https://banana3.live/capabilities/transparent-cutout/) · `1:1` · `4K` · `テキストのみ（参照画像不要）` · Game Assets & Sprites / UI & Landing Visuals
+
+<a href="https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="Clean Alpha-Channel Isometric RPG Relic &amp; Potion Icon" width="540" /></a>
+
+Generate a game-ready isometric inventory icon on a true transparent RGBA background with razor-sharp anti-aliased edges and zero white halo.
+
+```text
+Generate a single centered isometric RPG inventory icon of a {argument name="item_subject" default="crystal mana elixir flask wrapped in filigree gold"} rendered in {argument name="art_style" default="hand-painted stylized PBR with crisp rim highlight"}. Output directly on a native 100% transparent alpha-channel PNG background (no checkerboard pattern, no ground shadow plane, no white edge fringe). Maintain clean translucent glass alpha falloff and crisp silhouette readability down to 64x64 inventory slot scale.
+```
+
+**動的変数:** `item_subject` (`crystal mana elixir flask wrapped in filigree gold`) · `art_style` (`hand-painted stylized PBR with crisp rim highlight`)
+
+> 💡 **ワークフローのコツ:** Drag the output straight into Unity, Godot, or Figma inventory mockups—zero manual background removal needed.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-005&capability=transparent-cutout&scene=game-assets&prompt=Generate+a+single+centered+isometric+RPG+inventory+icon+of+a+crystal+mana+elixir+flask+wrapped+in+filigree+gold+rendered+in+hand-painted+stylized+PBR+with+crisp+rim+highlight.+Output+directly+on+a+native+100%25+transparent+alpha-channel+PNG+background+%28no+checkerboard+pattern%2C+no+ground+shadow+plane%2C+no+white+edge+fri...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+### NB3-006 · Curved Craft Bottle Label Wrap & Physically Linked Cast Shadow
+
+[**Editable SVG & Surface Wrap**](https://banana3.live/capabilities/editable-svg-scene/) · `4:5` · `4K` · `参照画像: 2` · E-Commerce & Product / Brand Posters & Campaigns
+
+<a href="https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="Curved Craft Bottle Label Wrap &amp; Physically Linked Cast Shadow" width="540" /></a>
+
+Wrap a flat packaging label realistically around a cylindrical glass bottle with condensation refraction and dynamically linked cast shadows.
+
+```text
+Wrap the uploaded flat label artwork seamlessly around the cylindrical curvature of a {argument name="bottle_vessel" default="frosted amber apothecary glass bottle with condensation beads"}, rendering the label as {argument name="label_finish" default="textured cotton paper stock with embossed gold foil border"} so every serif word, barcode, and gold hairline follows true cylindrical perspective and edge light falloff without text warping. Place the bottle on warm travertine stone under {argument name="light_angle" default="low 25-degree morning sun casting long amber caustic shadow to the right"}, ensuring the cast shadow and glass caustics dynamically track the bottle's exact position.
+```
+
+**動的変数:** `bottle_vessel` (`frosted amber apothecary glass bottle with condensation beads`) · `label_finish` (`textured cotton paper stock with embossed gold foil border`) · `light_angle` (`low 25-degree morning sun casting long amber caustic shadow to the right`)
+
+> 💡 **ワークフローのコツ:** Upload your flat Illustrator/Figma label PNG alongside a blank bottle shot—no 3D Cinema 4D UV-unwrapping required.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-006&capability=editable-svg-scene&scene=ecommerce-product&prompt=Wrap+the+uploaded+flat+label+artwork+seamlessly+around+the+cylindrical+curvature+of+a+frosted+amber+apothecary+glass+bottle+with+condensation+beads%2C+rendering+the+label+as+textured+cotton+paper+stock+with+embossed+gold+foil+border+so+every+serif+word%2C+barcode%2C+and+gold+hairline+follows+true+cylindrical+perspective+a...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+### NB3-007 · Depth-Aware Golden Hour Rim Relighting & Marble Counter Insertion
+
+[**Depth Map & Relighting**](https://banana3.live/capabilities/depth-relighting/) · `4:5` · `4K` · `参照画像: 2` · E-Commerce & Product / Video Keyframes & Relighting
+
+<a href="https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="Depth-Aware Golden Hour Rim Relighting &amp; Marble Counter Insertion" width="540" /></a>
+
+Insert a flat studio product cutout into a sunlit vanity scene using depth maps and surface normals for true rim light, contact AO, and marble reflection.
+
+```text
+Using depth-map and surface-normal relighting, physically ground the uploaded flat studio serum bottle onto a {argument name="surface_prop" default="wet honed travertine bathroom vanity beside a linen towel"}. Strip the original neutral softbox lighting and relight every curved bevel, dropper neck, and frosted label with {argument name="light_setup" default="3200K golden hour rim light streaming through Venetian blinds"}. Synthesize crisp contact ambient occlusion beneath the glass base, matching diagonal slat shadows across the bottle cylinder, and soft warm subsurface glow through the amber liquid.
+```
+
+**動的変数:** `light_setup` (`3200K golden hour rim light streaming through Venetian blinds`) · `surface_prop` (`wet honed travertine bathroom vanity beside a linen towel`)
+
+> 💡 **ワークフローのコツ:** Upload 1 flat white-background SKU photo + 1 lifestyle environment reference to get studio-grade commercial photography.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-007&capability=depth-relighting&scene=ecommerce-product&prompt=Using+depth-map+and+surface-normal+relighting%2C+physically+ground+the+uploaded+flat+studio+serum+bottle+onto+a+wet+honed+travertine+bathroom+vanity+beside+a+linen+towel.+Strip+the+original+neutral+softbox+lighting+and+relight+every+curved+bevel%2C+dropper+neck%2C+and+frosted+label+with+3200K+golden+hour+rim+light+streami...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+### NB3-008 · 2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock
+
+[**Native 8K & Upscaling**](https://banana3.live/capabilities/native-8k-upscale/) · `16:9` · `8K` · `参照画像: 1` · Brand Posters & Campaigns / E-Commerce & Product
+
+<a href="https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock" width="540" /></a>
+
+Upscale an approved 2K campaign visual to crisp 8K print resolution while strictly preserving tiny packaging copy and textures with zero hallucinated edits.
+
+```text
+Perform lossless 2K-to-8K super-resolution upscaling on the uploaded {argument name="source_res" default="2K approved campaign draft"} for large-format 300 DPI outdoor billboard printing. Faithfully resolve {argument name="texture_focus" default="fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain"} at native 8K sharpness (7680x4320). Strict zero-hallucination constraint: do NOT alter facial likeness, invent extra background objects, modify brand logos, or distort any letterform.
+```
+
+**動的変数:** `source_res` (`2K approved campaign draft`) · `texture_focus` (`fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain`)
+
+> 💡 **ワークフローのコツ:** Iterate cheaply at 2K until stakeholders sign off, then run this single lossless 8K pass right before sending to the print house.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-008&capability=native-8k-upscale&scene=brand-poster&prompt=Perform+lossless+2K-to-8K+super-resolution+upscaling+on+the+uploaded+2K+approved+campaign+draft+for+large-format+300+DPI+outdoor+billboard+printing.+Faithfully+resolve+fine+legal+disclaimer+micro-text%2C+brushed+aluminum+grain%2C+and+subtle+film+grain+at+native+8K+sharpness+%287680x4320%29.+Strict+zero-hallucination+constra...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+### NB3-009 · 12-Reference Omnichannel Brand Campaign Hero & Packaging Lock
+
+[**14-Ref Brand Consistency**](https://banana3.live/capabilities/multi-ref-consistency/) · `16:9` · `4K` · `参照画像: 12` · Brand Posters & Campaigns / E-Commerce & Product
+
+<a href="https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12-Reference Omnichannel Brand Campaign Hero &amp; Packaging Lock" width="540" /></a>
+
+Bind 12 reference images across product angles, palette swatches, and art direction to generate on-brand campaign photography with zero logo drift.
+
+```text
+Synthesize an editorial hero visual set inside a {argument name="campaign_scene" default="sunlit architectural pop-up flagship display table"} strictly governed by all 12 uploaded brand references: lock {argument name="brand_dna_lock" default="Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling"}. Maintain exact bottle silhouettes, embossed wordmarks, cap proportions, and lighting temperature across every SKU on the table so this banner matches the rest of the Q4 launch suite seamlessly.
+```
+
+**動的変数:** `campaign_scene` (`sunlit architectural pop-up flagship display table`) · `brand_dna_lock` (`Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling`)
+
+> 💡 **ワークフローのコツ:** Organize your 12 reference slots into 3 buckets (4 product angles + 4 palette/material refs + 4 lighting/layout refs) for rock-solid brand lock.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-009&capability=multi-ref-consistency&scene=brand-poster&prompt=Synthesize+an+editorial+hero+visual+set+inside+a+sunlit+architectural+pop-up+flagship+display+table+strictly+governed+by+all+12+uploaded+brand+references%3A+lock+Ref+1-4+packaging+geometry%2C+Ref+5-8+terracotta+%26+sage+color+board%2C+Ref+9-12+Swiss+typography+%26+prop+styling.+Maintain+exact+bottle+silhouettes%2C+embossed+word...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+### NB3-010 · Structured GCS Batch SKU Colorway & Multi-Angle Catalog Pipeline
+
+[**Batch GCS Pipeline**](https://banana3.live/capabilities/batch-gcs-pipeline/) · `1:1` · `4K` · `参照画像: 2` · E-Commerce & Product / UI & Landing Visuals
+
+<a href="https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="Structured GCS Batch SKU Colorway &amp; Multi-Angle Catalog Pipeline" width="540" /></a>
+
+Generate a deterministic 12-image SKU colorway × camera-angle matrix from base product refs and write outputs directly to a Cloud Storage (gs://) bucket.
+
+```text
+Execute a deterministic Nano Banana 3 batch generation job from the uploaded base studio product photo and lighting reference. Expand the Cartesian matrix across colorways [{argument name="sku_variants" default="SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653"}] and views [{argument name="camera_angles" default="front-hero, 45-degree-left, top-flatlay"}], locking exact product proportions, studio softbox reflections, and #F8F9FA seamless sweep across every output. Write 4K PNG deliverables directly to {argument name="gcs_output_uri" default="gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/"} using filename schema `{sku}_{angle}_4k.png` plus a JSON manifest.
+```
+
+**動的変数:** `gcs_output_uri` (`gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/`) · `sku_variants` (`SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653`) · `camera_angles` (`front-hero, 45-degree-left, top-flatlay`)
+
+> 💡 **ワークフローのコツ:** Connect the GCS output bucket to Shopify or your DAM webhook so new seasonal colorways publish straight into product pages.
+
+**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix/)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-010&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=Execute+a+deterministic+Nano+Banana+3+batch+generation+job+from+the+uploaded+base+studio+product+photo+and+lighting+reference.+Expand+the+Cartesian+matrix+across+colorways+%5BSKU-01%3A%231D3557%2C+SKU-02%3A%232A9D8F%2C+SKU-03%3A%23E76F51%2C+SKU-04%3A%23264653%5D+and+views+%5Bfront-hero%2C+45-degree-left%2C+top-flatlay%5D%2C+locking+exact+product+propo...)**
+
+*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+---
+
+## 📚 機能別プロンプト一覧
+
+各機能セクションを開いて、プロンプト本文のコピーや Nano3 Studio での即時テストを行えます。
+
+<details>
+<summary><strong>01. Precision Mask Editing</strong> — <code>PIXEL LOCK</code> (8 件)</summary>
+
+> Modify products, faces, props, or UI screens strictly inside a binary mask region while preserving every pixel, grain structure, and lighting gradient outside the boundary with zero drift.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/precision-mask/)**
+
+#### NB3-001 · [Luxury Watch Dial & Bezel Swap Inside Binary Mask](https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap/)
+
+`4:5` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="Luxury Watch Dial &amp; Bezel Swap Inside Binary Mask" width="380" /></a>
+
+Replace only the masked watch face and inner bezel while locking 100% of the steel bracelet, wrist skin, and studio reflections.
+
+```text
+Apply precision mask editing strictly inside the uploaded binary mask covering the watch dial interior. Replace the dial surface with {argument name="dial_material" default="sunburst emerald guilloché"} and render razor-sharp baton hour markers and dauphine hands in {argument name="index_metal" default="brushed 18k rose gold"}, preserving exact sapphire crystal glare angle. Hard-lock 100% of pixels outside the mask: zero drift on the brushed steel case, crown knurling, bracelet links, model wrist skin pores, or softbox specular highlights.
+```
+
+> 💡 **ワークフローのコツ:** Paint a tight circular mask over the crystal interior only. Ideal for turning one studio hero shoot into a full 5-SKU watch dial catalog.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-001&capability=precision-mask&scene=ecommerce-product&prompt=Apply+precision+mask+editing+strictly+inside+the+uploaded+binary+mask+covering+the+watch+dial+interior.+Replace+the+dial+surface+with+sunburst+emerald+guilloch%C3%A9+and+render+razor-sharp+baton+hour+markers+and+dauphine+hands+in+brushed+18k+rose+gold%2C+preserving+exact+sapphire+crystal+glare+angle.+Hard-lock+100%25+of+pixe...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-011 · [One-Pass Automatic Commercial Photo Retouch & Crop Polish](https://banana3.live/prompts/auto-photo-color-contrast-retouch/)
+
+`3:4` · `4K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/auto-photo-color-contrast-retouch/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-011.jpg" alt="One-Pass Automatic Commercial Photo Retouch &amp; Crop Polish" width="380" /></a>
+
+Elevate flat, under-lit product or lifestyle shots by boosting contrast, tonal depth, and framing while removing distracting background clutter.
+
+```text
+This photo is very boring and plain. Enhance it! Increase the contrast, boost the colors, and improve the lighting to make it richer,You can crop and delete details that affect the composition.
+```
+
+> 💡 **ワークフローのコツ:** Upload any dull phone snap or raw product photo; ideal for fast social-ready lighting and composition rescue.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/auto-photo-color-contrast-retouch/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-011&capability=precision-mask&scene=ecommerce-product&prompt=This+photo+is+very+boring+and+plain.+Enhance+it%21+Increase+the+contrast%2C+boost+the+colors%2C+and+improve+the+lighting+to+make+it+richer%2CYou+can+crop+and+delete+details+that+affect+the+composition.) · *作成者: [op7418 (@op7418)](https://x.com/op7418) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/op7418/status/1960528616573558864) · 2026-12-05*
+
+#### NB3-012 · [Studio 2-Inch Professional ID Portrait With Formal Attire Swap](https://banana3.live/prompts/studio-two-inch-id-portrait-mask/)
+
+`1:1` · `4K` · `E-Commerce & Product` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/studio-two-inch-id-portrait-mask/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-012.jpg" alt="Studio 2-Inch Professional ID Portrait With Formal Attire Swap" width="380" /></a>
+
+Preserve the uploaded person's exact facial likeness while cleanly replacing clothing with tailored business attire and a seamless studio blue backdrop.
+
+```text
+Crop the head and create a 2-inch ID photo with:
+  1. Blue background
+  2. Professional business attire
+  3. Frontal face
+  4. Slight smile
+```
+
+> 💡 **ワークフローのコツ:** Upload any casual frontal selfie to generate clean corporate headshots, team bios, or badge photos.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/studio-two-inch-id-portrait-mask/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-012&capability=precision-mask&scene=ecommerce-product&prompt=Crop+the+head+and+create+a+2-inch+ID+photo+with%3A%0A++1.+Blue+background%0A++2.+Professional+business+attire%0A++3.+Frontal+face%0A++4.+Slight+smile) · *作成者: [songguoxiansen (@songguoxiansen)](https://x.com/songguoxiansen) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/songguoxiansen/status/1963602241610551609) · 2026-12-05*
+
+#### NB3-013 · [Red-Pen Beauty & Makeup Critique Annotation Overlay](https://banana3.live/prompts/red-pen-makeup-retouch-critique-overlay/)
+
+`9:16` · `4K` · `UI & Landing Visuals` `E-Commerce & Product`
+
+<a href="https://banana3.live/prompts/red-pen-makeup-retouch-critique-overlay/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-013.jpg" alt="Red-Pen Beauty &amp; Makeup Critique Annotation Overlay" width="380" /></a>
+
+Lock the underlying portrait photograph and draw crisp red-pen editorial callouts highlighting exact facial zones for makeup or retouch refinement.
+
+```text
+Analyze the uploaded portrait photograph while locking 100% of the subject's original face, skin texture, and lighting. Overlay crisp red-pen editorial annotations, contour arrows, and concise callout notes pinpointing specific areas where makeup balance, brow symmetry, lip tone, or lighting retouching can be improved.
+```
+
+> 💡 **ワークフローのコツ:** Upload a raw portrait or beauty campaign draft to generate visual art-direction markups for retouchers.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/red-pen-makeup-retouch-critique-overlay/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-013&capability=precision-mask&scene=ui-design-canvas&prompt=Analyze+the+uploaded+portrait+photograph+while+locking+100%25+of+the+subject%27s+original+face%2C+skin+texture%2C+and+lighting.+Overlay+crisp+red-pen+editorial+annotations%2C+contour+arrows%2C+and+concise+callout+notes+pinpointing+specific+areas+where+makeup+balance%2C+brow+symmetry%2C+lip+tone%2C+or+lighting+retouching+can+be+improved.) · *作成者: [ZHO_ZHO_ZHO (@ZHO_ZHO_ZHO)](https://x.com/ZHO_ZHO_ZHO) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZHO_ZHO_ZHO/status/1962784384693739621) · 2026-12-05*
+
+#### NB3-014 · [Skyline-Masked Giant Neon Mural Creature Over Real City Photo](https://banana3.live/prompts/giant-neon-creature-city-skyline-mask/)
+
+`3:4` · `4K` · `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/giant-neon-creature-city-skyline-mask/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-014.jpg" alt="Skyline-Masked Giant Neon Mural Creature Over Real City Photo" width="380" /></a>
+
+Keep every real building, street, and pedestrian untouched while inserting a towering flat-graphic neon creature seamlessly occluded behind rooftop edges.
+
+```text
+Use the uploaded city photo as the base map. Do not change the real buildings, streets, vehicles or people in the photo. Maintain the authenticity of the photo. Add a very huge, stylized illustration creature in the sky above and behind the buildings, as if it is overlooking the entire city. The creature should be drawn in a flat graphic style, with clear outlines, and use limited neon colors (such as soft neon green, neon yellow and lime green), similar to murals or poster illustrations.
+Creature Design:
+- Fantasy whimsical world, not horror or violent
+- Composed of layered shapes, scales, hair or floral patterns
+- Long arms or hair hanging beside the buildings
+- Huge horns or other peculiar features clearly visible against the sky
+Fusion with photo:
+- Place the creature behind the edge of the building, making part of its body appear behind the edge of the building, pay attention to perspective relationship
+- Use correct overlapping methods: building edge in front, creature behind, making it blend into the scene
+- If necessary, add very soft shadows or color reflections on the surface of nearby buildings, but keep it subtle
+- Maintain the original brightness of the sky, making the illustration clearly stand out
+Optional:
+- Add some small, simple illustration figures (flat, minimalist style) on the street, such as walking a dog or crossing the road, but do not block real people.
+Overall atmosphere: Dreamy surreal city scene, a huge, friendly illustration creature appears above realistic buildings, combining real photos with simple modern illustrations.
+```
+
+> 💡 **ワークフローのコツ:** Upload any urban street photograph—great for music festival posters, streetwear campaigns, and mixed-media reels.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/giant-neon-creature-city-skyline-mask/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-014&capability=precision-mask&scene=video-keyframe&prompt=Use+the+uploaded+city+photo+as+the+base+map.+Do+not+change+the+real+buildings%2C+streets%2C+vehicles+or+people+in+the+photo.+Maintain+the+authenticity+of+the+photo.+Add+a+very+huge%2C+stylized+illustration+creature+in+the+sky+above+and+behind+the+buildings%2C+as+if+it+is+overlooking+the+entire+city.+The+creature+should+be+d...) · *作成者: [AI_GIRL_DESIGN (@AI_GIRL_DESIGN)](https://x.com/ai_girl_design) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AI_GIRL_DESIGN/status/1993244246225392089?s=20) · 2026-12-05*
+
+#### NB3-015 · [3D Laser Facial Scan & Skincare Telemetry Overlay](https://banana3.live/prompts/clinical-facial-age-scan-infographic-overlay/)
+
+`4:5` · `4K` · `UI & Landing Visuals` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/clinical-facial-age-scan-infographic-overlay/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-015.jpg" alt="3D Laser Facial Scan &amp; Skincare Telemetry Overlay" width="380" /></a>
+
+Lock the subject's real portrait and superimpose a translucent 3D facial contour mesh, laser scan line, and five clinical skincare metric callouts.
+
+```text
+Create a hyper-realistic, high-resolution portrait infographic based on (your photo). Keep the identity, hairstyle, clothing, and natural skin tone of the person in (your photo) unchanged, and use a neutral studio background. Overlay a subtle semi-transparent facial analysis grid on the entire face, similar to a 3D facial scan grid: fine, soft white lines extending along the facial contours, slightly glossy but not obscuring skin details. Add a clear vertical red laser line on one side of the face, like a futuristic scanning effect. All analysis lines must be soft, concise, and elegant, like a beauty technology advertisement. Create a concise medical beauty infographic using global data percentages to evaluate 5 aging factors: 1. Fine lines and wrinkles; 2. Skin texture and elasticity; 3. Facial volume and sagging; 4. Signs of aging around eyes; 5. Skin tone and pigmentation: For each factor, place a small label with a thin line pointing to the corresponding facial area, and write a short title and a 0-100% actual percentage score (based on global data) next to it, for example: "Fine lines and wrinkles - 18%" "Skin texture and elasticity - 72%" "Facial volume and sagging - 35%" "Signs of aging around eyes - 41%" "Skin tone and pigmentation - 63%". Use concise, modern sans-serif fonts and small technical style text, similar to scientific facial analysis user interface. In the bottom center of the image, display the estimated real age based on the analysis in bold large characters, for example: "Estimated Age: (random number based on facial analysis)". Overall style: Futuristic AI-guided skincare analysis, minimalist, high-end editorial lighting, gender-neutral, suitable for any face.
+```
+
+> 💡 **ワークフローのコツ:** Upload a studio portrait to craft med-tech UI hero visuals, skincare product diagnostics, or aesthetic clinic pitch decks.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/clinical-facial-age-scan-infographic-overlay/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-015&capability=precision-mask&scene=ui-design-canvas&prompt=Create+a+hyper-realistic%2C+high-resolution+portrait+infographic+based+on+%28your+photo%29.+Keep+the+identity%2C+hairstyle%2C+clothing%2C+and+natural+skin+tone+of+the+person+in+%28your+photo%29+unchanged%2C+and+use+a+neutral+studio+background.+Overlay+a+subtle+semi-transparent+facial+analysis+grid+on+the+entire+face%2C+similar+to+a+3D...) · *作成者: [Samann_ai (@Samann_ai)](https://x.com/Samann_ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/Samann_ai/status/1992901987805835279?s=20) · 2026-12-05*
+
+#### NB3-016 · [Cinematic Sepia Double-Exposure Editorial Fashion Portrait](https://banana3.live/prompts/double-exposure-editorial-fashion-portrait/)
+
+`3:4` · `4K` · `Brand Posters & Campaigns` `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/double-exposure-editorial-fashion-portrait/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-016.jpg" alt="Cinematic Sepia Double-Exposure Editorial Fashion Portrait" width="380" /></a>
+
+Blend a translucent close-up profile with a full-body studio stance using 100% facial reference lock, warm sepia grading, and a golden upper-right light leak.
+
+```text
+A cinematic double-exposure fashion portrait featuring a woman with the uploaded face used 100% as reference, wearing stylish metallic aviator sunglasses. The composition artfully blends a large, semi-transparent close-up profile of her face on the left with her full-body figure standing confidently on the right. She wears an open, light-grey textured corduroy shirt layered over a dark grey fitted t-shirt and dark denim jeans, posing naturally with her hands in her pockets. She has long, flowing dark hair, flawless skin, elegant feminine features, and a confident, sophisticated expression.
+
+The background is a minimalist neutral studio setting, allowing the double-exposure composition to remain the visual focus. The color grading features a sophisticated warm desaturated sepia and charcoal palette, enhanced by a soft golden-orange light-leak flare in the upper-right corner. Professional 85mm lens photography with high-contrast yet soft cinematic lighting accentuates the fabric textures, facial details, and layered portrait effect.
+
+Ultra-realistic skin texture, luxury fashion-editorial aesthetic, premium magazine-cover quality, subtle film grain, cinematic depth, elegant shadows, refined color grading, modern retro-inspired styling, masterpiece composition, ultra-sharp focus, visually striking storytelling, high-end commercial fashion campaign look.
+```
+
+> 💡 **ワークフローのコツ:** Upload 1 portrait photo to create magazine-cover key visuals or opening title frames for fashion lookbook videos.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/double-exposure-editorial-fashion-portrait/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-016&capability=precision-mask&scene=brand-poster&prompt=A+cinematic+double-exposure+fashion+portrait+featuring+a+woman+with+the+uploaded+face+used+100%25+as+reference%2C+wearing+stylish+metallic+aviator+sunglasses.+The+composition+artfully+blends+a+large%2C+semi-transparent+close-up+profile+of+her+face+on+the+left+with+her+full-body+figure+standing+confidently+on+the+right.+Sh...) · *作成者: [Anaya_Ai12 (@Anaya_Ai12)](https://x.com/Anaya_Ai12) · [freestylefly/awesome-gpt-image-2](https://x.com/Anaya_Ai12/status/2062191518975508678) · 2026-12-05*
+
+#### NB3-017 · [Apple-Refined Monochrome Facial Aesthetics Analysis Report](https://banana3.live/prompts/monochrome-luxury-facial-aesthetics-dashboard/)
+
+`3:4` · `4K` · `UI & Landing Visuals` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/monochrome-luxury-facial-aesthetics-dashboard/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-017.jpg" alt="Apple-Refined Monochrome Facial Aesthetics Analysis Report" width="380" /></a>
+
+Transform an uploaded portrait into a minimalist black-and-white cosmetic consultation dashboard complete with contour line art, proportion meters, and styling advice.
+
+```text
+Create a clean, minimal, luxury-style facial aesthetics analysis report based on the uploaded portrait photo.
+Design style:
+Ultra-modern black and white interface, premium editorial aesthetic, thin elegant divider lines, soft rounded cards, subtle shadows, spacious layout, luxury skincare / fashion magazine vibe, monochrome palette, Apple-style UI refinement.
+Include:
+– A simple contour line-art drawing of the face based on the subject
+– Facial symmetry analysis
+– Face shape identification
+– Proportional analysis (eyes, nose, jawline, lips, forehead)
+– Skin texture observations
+– Hairstyle compatibility suggestions
+– Grooming and fashion recommendations
+– Honest attractiveness evaluation with balanced critique
+– Strengths and weaker facial areas explained objectively
+– Actionable glow-up recommendations
+– Confidence score and facial harmony score shown with elegant charts or meters
+Style notes:
+Keep the report data-driven, visually refined, realistic, and not overly flattering.
+Avoid exaggerated praise.
+Use clean typography, premium spacing, modern infographics, subtle geometric accents, and professional cosmetic consultation aesthetics.
+Visual composition:
+Magazine-quality presentation, luxury beauty report dashboard, highly organized layout, cinematic monochrome feel, minimalist infographic design, realistic facial structure interpretation, modern masculine beauty analytics.
+Rendering:
+Ultra-detailed, sharp UI design, realistic portrait adaptation, sophisticated editorial presentation, high-end branding aesthetic, 4K quality.
+```
+
+> 💡 **ワークフローのコツ:** Ideal for grooming SaaS mockups, luxury skincare landing pages, and editorial beauty storytelling.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/monochrome-luxury-facial-aesthetics-dashboard/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-017&capability=precision-mask&scene=ui-design-canvas&prompt=Create+a+clean%2C+minimal%2C+luxury-style+facial+aesthetics+analysis+report+based+on+the+uploaded+portrait+photo.%0ADesign+style%3A%0AUltra-modern+black+and+white+interface%2C+premium+editorial+aesthetic%2C+thin+elegant+divider+lines%2C+soft+rounded+cards%2C+subtle+shadows%2C+spacious+layout%2C+luxury+skincare+%2F+fashion+magazine+vibe%2C+mo...) · *作成者: [saniaspeaks_ (@saniaspeaks_)](https://x.com/saniaspeaks_) · [freestylefly/awesome-gpt-image-2](https://x.com/saniaspeaks_/status/2055857787637522908) · 2026-12-05*
+
+</details>
+
+<details>
+<summary><strong>02. Local Object Selection</strong> — <code>CLICK SELECT</code> (8 件)</summary>
+
+> Target individual garments, brand patches, packaging caps, or armor trim using semantic selection or rough strokes without disturbing adjacent textures, poses, or camera framing.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/local-selection/)**
+
+#### NB3-002 · [Click-Select Jacket Fabric Swap to Waxed Canvas](https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap/)
+
+`3:4` · `4K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="Click-Select Jacket Fabric Swap to Waxed Canvas" width="380" /></a>
+
+Isolate only the model's outerwear via semantic local selection and swap fabric weight, sheen, and stitching while keeping pose and inner tee intact.
+
+```text
+Use local object selection to isolate ONLY the outer workwear jacket worn by the model—exclude the inner white crewneck tee, denim trousers, hands, hair strands, and concrete backdrop. Restyle the selected jacket surface into {argument name="fabric_type" default="heavyweight olive waxed canvas"} finished with {argument name="stitch_color" default="matte antique brass snaps with tobacco contrast stitching"}, preserving exact original sleeve creases, shoulder drape, and overcast daylight falloff. Leave every unselected garment, facial feature, and background pixel completely unaltered.
+```
+
+> 💡 **ワークフローのコツ:** Click once on the jacket in your editor or pass a rough stroke; Nano Banana 3 handles hair-over-collar boundaries cleanly.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-002&capability=local-selection&scene=ecommerce-product&prompt=Use+local+object+selection+to+isolate+ONLY+the+outer+workwear+jacket+worn+by+the+model%E2%80%94exclude+the+inner+white+crewneck+tee%2C+denim+trousers%2C+hands%2C+hair+strands%2C+and+concrete+backdrop.+Restyle+the+selected+jacket+surface+into+heavyweight+olive+waxed+canvas+finished+with+matte+antique+brass+snaps+with+tobacco+contras...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-018 · [Forest-Green Velvet Armchair Material & Upholstery Local Swap](https://banana3.live/prompts/velvet-armchair-living-room-local-restyle/)
+
+`4:3` · `4K` · `E-Commerce & Product` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/velvet-armchair-living-room-local-restyle/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-018.jpg" alt="Forest-Green Velvet Armchair Material &amp; Upholstery Local Swap" width="380" /></a>
+
+Isolate only the mid-century armchair in a sunlit plaster room to reupholster it in deep forest-green velvet with walnut legs while locking floor shadows and decor.
+
+```text
+Use local object selection to isolate ONLY the mid-century lounge armchair centered in the sunlit living room. Reupholster the cushions and armrests in rich deep forest-green cotton velvet with warm tapered walnut wood legs, capturing crisp window sunlight raking across the velvet nap and soft contact shadows on the pale oak planks. Keep the plaster wall, framed artwork, potted plant on the windowsill, woven rug corner, and stacked design books on the right completely untouched.
+```
+
+> 💡 **ワークフローのコツ:** Upload any showroom or interior room photo to preview multiple sofa and chair fabric SKUs without reshooting the room.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/velvet-armchair-living-room-local-restyle/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-018&capability=local-selection&scene=ecommerce-product&prompt=Use+local+object+selection+to+isolate+ONLY+the+mid-century+lounge+armchair+centered+in+the+sunlit+living+room.+Reupholster+the+cushions+and+armrests+in+rich+deep+forest-green+cotton+velvet+with+warm+tapered+walnut+wood+legs%2C+capturing+crisp+window+sunlight+raking+across+the+velvet+nap+and+soft+contact+shadows+on+the...) · *作成者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+
+#### NB3-019 · [Photorealistic Virtual Try-On Clothing Swap With Pose & Scene Lock](https://banana3.live/prompts/character-clothing-outfit-swap-lock/)
+
+`4:5` · `4K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/character-clothing-outfit-swap-lock/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-019.jpg" alt="Photorealistic Virtual Try-On Clothing Swap With Pose &amp; Scene Lock" width="380" /></a>
+
+Swap only the subject's outfit to match a second reference garment photo while locking identity, pose, lighting direction, and background.
+
+```text
+Replace the person's clothing in the input image with the target clothing shown in the reference image. Keep the person's pose, facial expression, background, and overall realism unchanged. Make the new outfit look natural, well-fitted, and consistent with lighting and shadows. Do not alter the person's identity or the environment — only change the clothes.
+```
+
+> 💡 **ワークフローのコツ:** Upload 1 model portrait + 1 flat-lay garment image to produce consistent e-commerce virtual try-on previews.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/character-clothing-outfit-swap-lock/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-019&capability=local-selection&scene=ecommerce-product&prompt=Replace+the+person%27s+clothing+in+the+input+image+with+the+target+clothing+shown+in+the+reference+image.+Keep+the+person%27s+pose%2C+facial+expression%2C+background%2C+and+overall+realism+unchanged.+Make+the+new+outfit+look+natural%2C+well-fitted%2C+and+consistent+with+lighting+and+shadows.+Do+not+alter+the+person%27s+identity+or...) · *作成者: [skirano (@skirano)](https://x.com/skirano) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/skirano/status/1960343968320737397) · 2026-12-05*
+
+#### NB3-020 · [Full-Body Street-Style OOTD Outfit & Accessories Transfer](https://banana3.live/prompts/street-style-ootd-full-outfit-transfer/)
+
+`9:16` · `4K` · `E-Commerce & Product`
+
+<a href="https://banana3.live/prompts/street-style-ootd-full-outfit-transfer/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-020.jpg" alt="Full-Body Street-Style OOTD Outfit &amp; Accessories Transfer" width="380" /></a>
+
+Transfer every garment and accessory from a flat-lay board onto a reference person in a cohesive natural-light street-style full-body lookbook shot.
+
+```text
+Choose the person in Image 1 and dress them in all the clothing and accessories from Image 2. Shoot a series of realistic OOTD-style photos outdoors, using natural lighting, a stylish street style, and clear full-body shots. Keep the person's identity and pose from Image 1, but show the complete outfit and accessories from Image 2 in a cohesive, stylish way.
+```
+
+> 💡 **ワークフローのコツ:** Pair 1 model photo with 1 multi-item accessory flat-lay to ship complete seasonal OOTD lookbooks.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/street-style-ootd-full-outfit-transfer/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-020&capability=local-selection&scene=ecommerce-product&prompt=Choose+the+person+in+Image+1+and+dress+them+in+all+the+clothing+and+accessories+from+Image+2.+Shoot+a+series+of+realistic+OOTD-style+photos+outdoors%2C+using+natural+lighting%2C+a+stylish+street+style%2C+and+clear+full-body+shots.+Keep+the+person%27s+identity+and+pose+from+Image+1%2C+but+show+the+complete+outfit+and+accessori...) · *作成者: [302.AI (@302.AI)](https://medium.com/@302.AI) · [PicoTrex/Awesome-Nano-Banana-images](https://medium.com/%40302.AI/google-nano-banana-vs-qwen-gpt-flux-topping-the-image-editing-leaderboard-96038b01bdcd) · 2026-12-05*
+
+#### NB3-021 · [Custom Mascot Plushies Inside a Japanese Arcade UFO Claw Machine](https://banana3.live/prompts/japanese-arcade-claw-machine-plush-swap/)
+
+`3:4` · `4K` · `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/japanese-arcade-claw-machine-plush-swap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-021.jpg" alt="Custom Mascot Plushies Inside a Japanese Arcade UFO Claw Machine" width="380" /></a>
+
+Turn any character or pet reference into soft short-pile polyester plushies stocked inside a bright Japanese game-center claw machine with zero text clutter.
+
+```text
+Generate an image showing this animal as a simplified and deformed as an anime-like plush toy (made of short-pile, soft-touch polyester knit fabric), with multiple units inside a UFO catcher machine. On either side are additional UFO Catcher machines containing multiple plush toys of different animals, distinct from the main image. The setting is a Japanese game center, with an overall very bright impression. Only the top section of the UFO catcher is painted in vibrant colors. The lower section is painted white. The background is a wall, and the area behind the UFO catcher is quite blurred.　The floor is carpeted. The shooting angle is from the front. Most importantly, absolutely no text or logos should appear in the output.
+```
+
+> 💡 **ワークフローのコツ:** Upload your brand mascot or game pet to create charming merch teasers and social giveaway visuals.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/japanese-arcade-claw-machine-plush-swap/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-021&capability=local-selection&scene=game-assets&prompt=Generate+an+image+showing+this+animal+as+a+simplified+and+deformed+as+an+anime-like+plush+toy+%28made+of+short-pile%2C+soft-touch+polyester+knit+fabric%29%2C+with+multiple+units+inside+a+UFO+catcher+machine.+On+either+side+are+additional+UFO+Catcher+machines+containing+multiple+plush+toys+of+different+animals%2C+distinct+from...) · *作成者: [googlejapan (@googlejapan)](https://x.com/googlejapan) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/googlejapan/status/1969733348852433316) · 2026-12-05*
+
+#### NB3-022 · [Custom Anime Itasha Sports Car Livery Wrap at Scenic Landmark](https://banana3.live/prompts/custom-anime-itasha-sports-car-wrap/)
+
+`16:9` · `4K` · `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/custom-anime-itasha-sports-car-wrap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-022.jpg" alt="Custom Anime Itasha Sports Car Livery Wrap at Scenic Landmark" width="380" /></a>
+
+Apply bold anime character decals across a sports car's curved body panels with realistic clear-coat reflections in natural landmark daylight.
+
+```text
+Create a professional photograph of a sporty car with anime-style character artwork as itasha (painted car) design, shot at a famous tourist destination or scenic landmark. The car features large, prominently displayed anime character illustrations with simple, clean design composition. The character artwork should be painted in vibrant anime art style with bold colors and clear details. Position the vehicle at a recognizable tourist spot or scenic location with good natural lighting that showcases both the car's sporty appearance and the character artwork. Use professional automotive photography techniques with proper depth of field to highlight the itasha design while incorporating the scenic background for tourism appeal, suitable for promotional or enthusiast marketing materials.
+```
+
+> 💡 **ワークフローのコツ:** Upload any character illustration to visualize full-body vinyl car wraps, event promo vehicles, or racing skins.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/custom-anime-itasha-sports-car-wrap/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-022&capability=local-selection&scene=game-assets&prompt=Create+a+professional+photograph+of+a+sporty+car+with+anime-style+character+artwork+as+itasha+%28painted+car%29+design%2C+shot+at+a+famous+tourist+destination+or+scenic+landmark.+The+car+features+large%2C+prominently+displayed+anime+character+illustrations+with+simple%2C+clean+design+composition.+The+character+artwork+should...) · *作成者: [riddi0908 (@riddi0908)](https://x.com/riddi0908) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/riddi0908/status/1963422536819249239) · 2026-12-05*
+
+#### NB3-023 · [Mid-Air Sliced Object With Stylized Cartoon Explosion Core](https://banana3.live/prompts/sliced-object-cartoon-explosion-cutaway/)
+
+`1:1` · `4K` · `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/sliced-object-cartoon-explosion-cutaway/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-023.jpg" alt="Mid-Air Sliced Object With Stylized Cartoon Explosion Core" width="380" /></a>
+
+Cleanly bisect any everyday product or icon in mid-air and insert a vibrant graphic cartoon shockwave cloud bursting between the floating halves.
+
+```text
+cut cleanly THE [OBJECT] in half across the middle, the top and bottom halves slightly separated and floating apart.  
+Between the halves, instead of the natural inside, there is a stylized cartoon nuclear explosion effect: a central vertical column of glowing yellow-orange bubble smoke, with a wide horizontal shockwave ring of round bubbly clouds spreading to the sides, fiery glowing highlights above and below the shockwave, creating the impression of intense heat and energy
+The outside of the [OBJECT] remains photorealistic with detailed texture and lighting, while the inner effect is highly graphic and playful, giving a striking contrast between realism and cartoon. Studio lighting, centered composition
+```
+
+> 💡 **ワークフローのコツ:** Replace [OBJECT] with a sneaker, soda can, or headphone to craft thumb-stopping paid-social ad hooks.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/sliced-object-cartoon-explosion-cutaway/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-023&capability=local-selection&scene=video-keyframe&prompt=cut+cleanly+THE+%5BOBJECT%5D+in+half+across+the+middle%2C+the+top+and+bottom+halves+slightly+separated+and+floating+apart.++%0ABetween+the+halves%2C+instead+of+the+natural+inside%2C+there+is+a+stylized+cartoon+nuclear+explosion+effect%3A+a+central+vertical+column+of+glowing+yellow-orange+bubble+smoke%2C+with+a+wide+horizontal+shock...) · *作成者: [Arminn_Ai (@Arminn_Ai)](https://x.com/Arminn_Ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/Arminn_Ai/status/1968375201739177984) · 2026-12-05*
+
+#### NB3-024 · [The Brand Envelope: Wrap Any Product Photo in a Locked Brand World](https://banana3.live/prompts/brand-envelope-world-product-wrapper/)
+
+`1:1` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/brand-envelope-world-product-wrapper/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-024.jpg" alt="The Brand Envelope: Wrap Any Product Photo in a Locked Brand World" width="380" /></a>
+
+A 4-phase commercial framework that anchors palette, texture, and signature mood first, then injects any uploaded SKU cleanly into that unified brand world.
+
+```text
+The Brand Envelope | GPT Image-2 Prompt #89
+
+This takes any product photo and wraps it in your specific brand world. Different product each time. Same brand, every time.
+
+PHASE 1 / ANCHOR: Describe [BRAND IDENTITY] in 2 lines. Palette, texture, mood.
+PHASE 2 / INJECT: Place [PRODUCT] inside that brand world, not the reverse.
+PHASE 3 / FORMAT: Set [OUTPUT FORMAT]. Hero, square ad, or story.
+PHASE 4 / SIGNATURE: Apply [BRAND ELEMENT]. Grain, shadow, or overlay.
+
+Swap: [BRAND IDENTITY] / [PRODUCT] / [FORMAT]
+```
+
+> 💡 **ワークフローのコツ:** Lock Phases 1 and 4 across your entire catalog and only swap [PRODUCT] to keep every ad looking like one agency shoot.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/brand-envelope-world-product-wrapper/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-024&capability=local-selection&scene=ecommerce-product&prompt=The+Brand+Envelope+%7C+GPT+Image-2+Prompt+%2389%0A%0AThis+takes+any+product+photo+and+wraps+it+in+your+specific+brand+world.+Different+product+each+time.+Same+brand%2C+every+time.%0A%0APHASE+1+%2F+ANCHOR%3A+Describe+%5BBRAND+IDENTITY%5D+in+2+lines.+Palette%2C+texture%2C+mood.%0APHASE+2+%2F+INJECT%3A+Place+%5BPRODUCT%5D+inside+that+brand+world%2C+not+the...) · *作成者: [SRKDAN (@SRKDAN)](https://x.com/SRKDAN) · [freestylefly/awesome-gpt-image-2](https://x.com/SRKDAN/status/2051482047248560393) · 2026-12-05*
+
+</details>
+
+<details>
+<summary><strong>03. Smart Layer Decomposition</strong> — <code>PSD LAYERS</code> (8 件)</summary>
+
+> Decompose flattened posters, slides, or game backgrounds into cleanly separated editable layers while intelligently reconstructing every occluded area behind subjects and typography.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/layer-decomposition/)**
+
+#### NB3-003 · [Campaign Poster 4-Layer Decomposition With Background Inpainting](https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split/)
+
+`4:5` · `4K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="Campaign Poster 4-Layer Decomposition With Background Inpainting" width="380" /></a>
+
+Decompose a flattened campaign poster into clean background, hero subject, foreground props, and typography layers while reconstructing hidden background pixels.
+
+```text
+Perform smart layer decomposition on the uploaded flattened campaign poster, separating it into {argument name="layer_count" default="4 layers (clean background, hero product, foreground botanicals, headline typography)"} delivered as an {argument name="export_format" default="aligned RGBA PNG stack with alpha mattes"}. Cleanly inpaint every occluded background area behind the removed product, cast shadows, and headline letters so the background plate is 100% seamless when subjects are repositioned or animated in Figma or After Effects.
+```
+
+> 💡 **ワークフローのコツ:** Drop the decomposed PNG layers directly into Figma or CapCut to resize one 4:5 poster into 16:9, 9:16, and animated banner formats.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-003&capability=layer-decomposition&scene=brand-poster&prompt=Perform+smart+layer+decomposition+on+the+uploaded+flattened+campaign+poster%2C+separating+it+into+4+layers+%28clean+background%2C+hero+product%2C+foreground+botanicals%2C+headline+typography%29+delivered+as+an+aligned+RGBA+PNG+stack+with+alpha+mattes.+Cleanly+inpaint+every+occluded+background+area+behind+the+removed+product%2C+ca...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-025 · [Clean Studio 3D Exploded Product Internal Components Slide](https://banana3.live/prompts/exploded-product-internal-components-slide/)
+
+`16:9` · `4K` · `Explainer Slides & Podcasts` `E-Commerce & Product`
+
+<a href="https://banana3.live/prompts/exploded-product-internal-components-slide/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-025.jpg" alt="Clean Studio 3D Exploded Product Internal Components Slide" width="380" /></a>
+
+Deconstruct an industrial product or vehicle into floating 3D internal layers on pure white seamless studio paper with crisp material accents.
+
+```text
+Product design, object or vehicle with material accents, exploded view diagram, white background, three-dimensional, highly detailed internal components, studio lighting, product photography, best quality
+```
+
+> 💡 **ワークフローのコツ:** Perfect for hardware launch keynotes, crowdfunding feature sections, and technical product spec sheets.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/exploded-product-internal-components-slide/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-025&capability=layer-decomposition&scene=explainer-ppt&prompt=Product+design%2C+object+or+vehicle+with+material+accents%2C+exploded+view+diagram%2C+white+background%2C+three-dimensional%2C+highly+detailed+internal+components%2C+studio+lighting%2C+product+photography%2C+best+quality) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/product-detailed-internal-components) · 2026-12-05*
+
+#### NB3-026 · [3D Impasto Micro-Landscape Ink Stroke Poster on Textured Xuan Paper](https://banana3.live/prompts/impasto-micro-landscape-pen-stroke-poster/)
+
+`16:9` · `4K` · `Brand Posters & Campaigns` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/impasto-micro-landscape-pen-stroke-poster/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-026.jpg" alt="3D Impasto Micro-Landscape Ink Stroke Poster on Textured Xuan Paper" width="380" /></a>
+
+Layer a sculpted neon-purple oil-paint micro-landscape along a single curved ink stroke over minimalist light-gray Xuan paper with calligraphic academic typography.
+
+```text
+A pen in the process of drawing, tracing a fine line of ink. The stroke is a curved path containing a microscopic landscape. Oil painting style, academic layout poster design with master-level typography. 3D micro-landscape, impasto technique with varying thickness to create a sense of three-dimensionality. Radiant neon purple tones, minimalist top-down view, extensive white space, light gray textured Xuan paper background.
+
+The main title features artistic calligraphy that is highly eye-catching. The subtitle complements the main title with professional-tier composition. Decorative copy is set in serif fonts, organized into integrated sections that harmonize with the headlines. Content-related embellishments are interspersed throughout. The visuals present a 3D relief effect, with the pen tip positioned at the end of the stroke. Everything outside the stroke is negative space. The background is a pure light gray. The overall style fuses modern and traditional elements. High detail, ultra-realistic, HDR.
+```
+
+> 💡 **ワークフローのコツ:** Great for cultural exhibition key visuals, editorial chapter openers, and high-concept magazine spreads.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/impasto-micro-landscape-pen-stroke-poster/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-026&capability=layer-decomposition&scene=brand-poster&prompt=A+pen+in+the+process+of+drawing%2C+tracing+a+fine+line+of+ink.+The+stroke+is+a+curved+path+containing+a+microscopic+landscape.+Oil+painting+style%2C+academic+layout+poster+design+with+master-level+typography.+3D+micro-landscape%2C+impasto+technique+with+varying+thickness+to+create+a+sense+of+three-dimensionality.+Radiant...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/3d-impasto-micro-landscape-poster-oil-painting-pen-stroke-on-xuan-paper) · 2026-12-05*
+
+#### NB3-027 · [Mixed-Media Polaroid & Torn-Map Travel Journal Collage Slide](https://banana3.live/prompts/mixed-media-travel-journal-collage-slide/)
+
+`16:9` · `4K` · `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/mixed-media-travel-journal-collage-slide/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-027.jpg" alt="Mixed-Media Polaroid &amp; Torn-Map Travel Journal Collage Slide" width="380" /></a>
+
+Assemble layered Polaroid snapshots, masking-tape strips, torn topographic maps, and handwritten marker annotations into an editorial scrapbook slide.
+
+```text
+Travel journal collage, mixed media design, polaroid photo frames, handwritten marker notes, masking tape strips, torn map pieces, hiking photography, adventurous road trip narrative, messy but artistic
+```
+
+> 💡 **ワークフローのコツ:** Use for travel vlog intros, lifestyle brand storytelling decks, and year-in-review community recaps.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/mixed-media-travel-journal-collage-slide/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-027&capability=layer-decomposition&scene=explainer-ppt&prompt=Travel+journal+collage%2C+mixed+media+design%2C+polaroid+photo+frames%2C+handwritten+marker+notes%2C+masking+tape+strips%2C+torn+map+pieces%2C+hiking+photography%2C+adventurous+road+trip+narrative%2C+messy+but+artistic) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/travel-journal-collage) · 2026-12-05*
+
+#### NB3-028 · [1970s Retro Pop-Art Swiss Grid High-Density Info Poster](https://banana3.live/prompts/retro-pop-swiss-grid-infographic-poster/)
+
+`16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/retro-pop-swiss-grid-infographic-poster/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-028.jpg" alt="1970s Retro Pop-Art Swiss Grid High-Density Info Poster" width="380" /></a>
+
+Pack 6–7 modular infographic cells separated by bold black Swiss grid lines on warm #F5F0E6 cream paper with salmon, sky blue, mustard, and inverted warning blocks.
+
+```text
+[OVERALL ART STYLE]
+- 1970s retro pop art and underground comic illustration style.
+- Strict Swiss international grid system layout.
+- Pure 2D flat vector aesthetic with subtle screen print texture.
+- Uniform thick black outlines for ALL illustrations, text boxes, and grid dividers.
+- ABSOLUTELY NO gradients, shading, drop shadows, or 3D effects.
+- **HIGH INFORMATION DENSITY: Pack 6-7 modules into distinct grid cells.**
+- Visually dense but rhythmic, leaving some colored cells with minimal/no info for breathing room.
+
+[COLOR PALETTE - EXACT COLORS (RETRO POP)]
+- Canvas/Background: Warm vintage cream/beige (#F5F0E6).
+- Flat Accent Colors: Salmon pink, sky blue, mustard yellow, and mint green.
+- Visual Anchors: Solid pure black (#000000) and solid pure white (#FFFFFF) blocks used strategically for extreme contrast.
+- Line art & Outlines: Solid thick black.
+
+[HEADER AREA]
+- Top grid cells dedicated to headers.
+- Bold, brutalist, or retro thick typography"main title".
+- Clean sans-serif text"sub title".
+
+[CONTENT MODULES LAYOUT (STRICT GRID)]
+- Divide the poster into multiple square and rectangular cells using thick black lines.
+- **MUST include 6-7 distinct modules per image**, each occupying its own cell or cluster of cells.
+- Modular Modality: Separate text and graphics. Some cells are pure text, some are pure illustrations.
+- Inverted Contrast: Crucial warnings or main categories MUST use white text on a solid black background cell.
+- Use smaller, clean typography to pack more data into text-heavy cells.
+
+[ILLUSTRATION REQUIREMENTS - CRITICAL]
+Draw CUSTOM flat pop-art illustrations for each concept:
+1. Product/Scenario: Quirky, simplified geometric representations of [Fill with the product and scenario].
+2. Symbols: Flat abstract symbols, warning signs, keyholes, stars, arrows.
+3. Faces: Vintage comic-style smiley/frowny faces for quality indicators (😊✓ 😐 ☹️✗).
+4. Embellishments: Fill empty spaces within cells with simple thick-lined geometric shapes (checkerboards, diagonal lines).
+
+[SPECIFIC GRID MODULES TO INCLUDE]
+[Grid 1] - Brand Selection
+- Sub-grids containing simple brand icons and names.
+
+[Grid 2] - Specification Data
+- Flat ruler or bar charts with pure pop colors and thick outlines.
+
+[Grid 3] - Scenario Comparison
+- Side-by-side cells contrasting different scenarios using colors (e.g., pink vs blue cell).
+
+[Grid 4] - Types/Models
+- Abstract flat cross-sections or profile views of products.
+
+[Grid 5] - Tips
+- List format in a light-colored cell with bold black checkmarks.
+
+[Grid 6] - Warning Zone ⚠️ CRITICAL
+- Solid BLACK background cell with pure WHITE text.
+- Red/Pink cross marks (❌) for bad practices.
+
+[Grid 7] - Summary (Optional)
+- Highly structured mini-grid table.
+
+[TYPOGRAPHY STYLE]
+- Bold, highly legible sans-serif or retro display fonts.
+- All text in CHINESE (except for stylistic decorative English like "WARNING" or "INFO").
+- No cursive or messy handwriting; stick to structured typographic alignment.
+
+[WHAT TO AVOID]
+❌ 3D rendering, realistic details, gradients, soft shadows.
+❌ Soft, thin, or sketch-like pencil lines.
+❌ Free-flowing, unorganized, or floating layouts (everything MUST be anchored in a grid).
+❌ Pure white background canvas.
+```
+
+> 💡 **ワークフローのコツ:** Ideal for viral social cheat sheets, product buying guides, and dense visual summaries in pitch decks.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/retro-pop-swiss-grid-infographic-poster/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-028&capability=layer-decomposition&scene=explainer-ppt&prompt=%5BOVERALL+ART+STYLE%5D%0A-+1970s+retro+pop+art+and+underground+comic+illustration+style.%0A-+Strict+Swiss+international+grid+system+layout.%0A-+Pure+2D+flat+vector+aesthetic+with+subtle+screen+print+texture.%0A-+Uniform+thick+black+outlines+for+ALL+illustrations%2C+text+boxes%2C+and+grid+dividers.%0A-+ABSOLUTELY+NO+gradients%2C+shadin...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/retro-pop-grid-high-density-information-poster) · 2026-12-05*
+
+#### NB3-029 · [DSLR Camera Hardware Exploded Assembly Technical Breakdown](https://banana3.live/prompts/dslr-camera-hardware-exploded-view/)
+
+`16:9` · `4K` · `E-Commerce & Product` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/dslr-camera-hardware-exploded-view/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-029.jpg" alt="DSLR Camera Hardware Exploded Assembly Technical Breakdown" width="380" /></a>
+
+Disassemble a professional DSLR camera along a crisp optical axis—exposing glass lens elements, CMOS sensor, PCB, viewfinder prism, screws, and red ring accents.
+
+```text
+Exploded view of a DSLR showing all its accessories and internal components such as lens, filter,  internal components, lens, sensor, screws, buttons, viewfinder, housing, and circuit board. Maintain red accents of the DSLR
+```
+
+> 💡 **ワークフローのコツ:** Swap DSLR for headphones, drones, or smartwatches to produce flagship engineering hero graphics.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/dslr-camera-hardware-exploded-view/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-029&capability=layer-decomposition&scene=ecommerce-product&prompt=Exploded+view+of+a+DSLR+showing+all+its+accessories+and+internal+components+such+as+lens%2C+filter%2C++internal+components%2C+lens%2C+sensor%2C+screws%2C+buttons%2C+viewfinder%2C+housing%2C+and+circuit+board.+Maintain+red+accents+of+the+DSLR) · *作成者: [AIimagined (@AIimagined)](https://x.com/AIimagined) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AIimagined/status/1961431851245211958) · 2026-12-05*
+
+#### NB3-030 · [Half-Shell Transparent Collectible Toy Anatomy Display](https://banana3.live/prompts/half-transparent-collectible-toy-disassembly/)
+
+`16:9` · `4K` · `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/half-transparent-collectible-toy-disassembly/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-030.jpg" alt="Half-Shell Transparent Collectible Toy Anatomy Display" width="380" /></a>
+
+Render a collectible desk figurine split vertically—solid painted exterior on the left and transparent cutaway mechanics with crisp white leader callouts on the right.
+
+```text
+There is only one [Astro Boy] toy on the table. The toy is displayed split in half, left and right. The left half of the toy is the normal toy image, and the right half is a transparent shell, clearly showing the internal structure inside, with white lines pointing out what each part is. On the desktop, bright background, blurred table. The left side shows this half-transparent half-solid toy, and the right side of the picture shows parameters pointed out by various lines.
+```
+
+> 💡 **ワークフローのコツ:** Replace [Astro Boy] with your own mascot or mecha figure to build collector-edition packaging visuals.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/half-transparent-collectible-toy-disassembly/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-030&capability=layer-decomposition&scene=game-assets&prompt=There+is+only+one+%5BAstro+Boy%5D+toy+on+the+table.+The+toy+is+displayed+split+in+half%2C+left+and+right.+The+left+half+of+the+toy+is+the+normal+toy+image%2C+and+the+right+half+is+a+transparent+shell%2C+clearly+showing+the+internal+structure+inside%2C+with+white+lines+pointing+out+what+each+part+is.+On+the+desktop%2C+bright+backg...) · *作成者: [ZeroZ_JQ (@ZeroZ_JQ)](https://x.com/ZeroZ_JQ) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZeroZ_JQ/status/1992881685978059235?s=20) · 2026-12-05*
+
+#### NB3-031 · [Hyper-Realistic Vertical Exploded Food Layer Infographic](https://banana3.live/prompts/hyper-realistic-exploded-taco-vertical-infographic/)
+
+`1:1` · `4K` · `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/hyper-realistic-exploded-taco-vertical-infographic/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-031.jpg" alt="Hyper-Realistic Vertical Exploded Food Layer Infographic" width="380" /></a>
+
+Float every ingredient layer—lettuce, salsa, melted cheddar, seasoned meat, and crispy shell—in crisp vertical alignment with thin typographic pointer lines.
+
+```text
+Create a hyper-realistic exploded vertical infographic composition of tacos.
+
+Top → Bottom structure:
+Fresh Lettuce (crisp green texture with natural folds)
+→ Tomato & Salsa Layer (juicy diced tomatoes and salsa mix)
+→ Melted Cheese (smooth cheddar texture)
+→ Grilled Meat Filling (juicy seasoned meat detail)
+→ Taco Shell Base (crispy golden shell texture)
+Perfect vertical alignment, rustic background, soft studio lighting, realistic shadows beneath each floating element.
+
+Add clean infographic text labels with thin pointer lines using these exact labels:
+“Lettuce”
+“Salsa”
+“Cheese”
+“Meat”
+“Shell”
+Ultra-detailed food textures, premium commercial aesthetic, 8K.
+```
+
+> 💡 **ワークフローのコツ:** Swap the 5 layers for burgers, matcha parfaits, or skincare formulas to build clean ingredient breakdowns.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/hyper-realistic-exploded-taco-vertical-infographic/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-031&capability=layer-decomposition&scene=explainer-ppt&prompt=Create+a+hyper-realistic+exploded+vertical+infographic+composition+of+tacos.%0A%0ATop+%E2%86%92+Bottom+structure%3A%0AFresh+Lettuce+%28crisp+green+texture+with+natural+folds%29%0A%E2%86%92+Tomato+%26+Salsa+Layer+%28juicy+diced+tomatoes+and+salsa+mix%29%0A%E2%86%92+Melted+Cheese+%28smooth+cheddar+texture%29%0A%E2%86%92+Grilled+Meat+Filling+%28juicy+seasoned+meat+detail%29%0A%E2%86%92+Taco...) · *作成者: [Strength04_X (@Strength04_X)](https://x.com/Strength04_X) · [freestylefly/awesome-gpt-image-2](https://x.com/Strength04_X/status/2056018963084226866) · 2026-12-05*
+
+</details>
+
+<details>
+<summary><strong>04. HEX Color &amp; Font Control</strong> — <code>HEX + FONT</code> (8 件)</summary>
+
+> Enforce strict brand guidelines by applying exact 6-digit HEX swatches and named typefaces directly onto products, campaign headlines, and data callouts while preserving layout geometry.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/hex-font-control/)**
+
+#### NB3-004 · [Exact HEX Sneaker Colorway Swap & Typography Callout](https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock/)
+
+`16:9` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="Exact HEX Sneaker Colorway Swap &amp; Typography Callout" width="380" /></a>
+
+Recolor only the knit upper and midsole heel clip to exact brand HEX codes while rendering razor-sharp spec typography in a named font family.
+
+```text
+Using the uploaded studio sneaker hero photo, recolor ONLY the woven knit upper to exact hex {argument name="upper_hex" default="#E63946"} and the heel stabilizer clip to exact hex {argument name="accent_hex" default="#0B2545"}, preserving every knitted yarn pore, white foam midsole texture, shoelace shadow, and studio reflection without redrawing the shoe geometry. In the clean negative space at top-left, typeset the colorway spec block "EDITION 04 / AERO KNIT" using exact font family {argument name="font_family" default="Helvetica Neue Bold"} in crisp matte black #111111 with tight editorial tracking.
+```
+
+> 💡 **ワークフローのコツ:** Paste your brand's exact Pantone-to-HEX values to produce 6 verified SKU colorways and hero banners from one base shoot.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-004&capability=hex-font-control&scene=ecommerce-product&prompt=Using+the+uploaded+studio+sneaker+hero+photo%2C+recolor+ONLY+the+woven+knit+upper+to+exact+hex+%23E63946+and+the+heel+stabilizer+clip+to+exact+hex+%230B2545%2C+preserving+every+knitted+yarn+pore%2C+white+foam+midsole+texture%2C+shoelace+shadow%2C+and+studio+reflection+without+redrawing+the+shoe+geometry.+In+the+clean+negative+spa...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-032 · [Two-Tone Burnt-Orange & Teal Screenprint Vinyl Market Poster](https://banana3.live/prompts/crate-diggers-vintage-screenprint-poster/)
+
+`3:4` · `4K` · `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/crate-diggers-vintage-screenprint-poster/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-032.jpg" alt="Two-Tone Burnt-Orange &amp; Teal Screenprint Vinyl Market Poster" width="380" /></a>
+
+Lock a strict 3-ink screenprint palette (#C84B1E burnt orange, #133C4B deep teal, #F2E8D5 cream paper) with warped 1970s display lettering and halftone photography.
+
+```text
+Design a vertical vintage two-tone screenprint event poster titled "CRATE DIGGERS" in oversized warped 1970s psychedelic display lettering across the upper half, paired with bold condensed date copy "SAT 14 SEPT / RIVERSIDE YARD" and a bottom footer strip reading "RECORDS · DJS · FOOD & DRINK · ALL VINYL · 10AM - 6PM · FREE ENTRY". Strictly lock a 3-color risograph ink palette: burnt terracotta orange #C84B1E, deep petrol teal #133C4B, and warm aged cream paper #F2E8D5. Render a halftone duotone illustration of outdoor wooden vinyl record crates by a riverside bridge with crisp registration grain and authentic paper wear.
+```
+
+> 💡 **ワークフローのコツ:** Swap the headline, event date, and two ink HEX codes to generate print-ready gig posters and market flyers.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/crate-diggers-vintage-screenprint-poster/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-032&capability=hex-font-control&scene=brand-poster&prompt=Design+a+vertical+vintage+two-tone+screenprint+event+poster+titled+%22CRATE+DIGGERS%22+in+oversized+warped+1970s+psychedelic+display+lettering+across+the+upper+half%2C+paired+with+bold+condensed+date+copy+%22SAT+14+SEPT+%2F+RIVERSIDE+YARD%22+and+a+bottom+footer+strip+reading+%22RECORDS+%C2%B7+DJS+%C2%B7+FOOD+%26+DRINK+%C2%B7+ALL+VINYL+%C2%B7+10AM+-+6P...) · *作成者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+
+#### NB3-033 · [Blueprint & Pop-Logic HEX-Locked Lab Manual Slide System](https://banana3.live/prompts/blueprint-pop-logic-hex-slide-system/)
+
+`16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/blueprint-pop-logic-hex-slide-system/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-033.jpg" alt="Blueprint &amp; Pop-Logic HEX-Locked Lab Manual Slide System" width="380" /></a>
+
+Enforce an exact 5-HEX engineering design system (#F2F2F2 grid, #B8D8BE sage blocks, #E91E63 alert pink, #FFF200 highlighter, #2D2926 hairline ink) with coordinate tags.
+
+```text
+[COLOR PALETTE - BLUEPRINT & POP LOGIC]
+- BACKGROUND: Professional grayish-white or faint blueprint grid texture (#F2F2F2).
+- SYSTEMIC BASE: Muted Teal/Sage Green (#B8D8BE) for major functional blocks and stable data zones.
+- HIGH-ALERT ACCENT: Vibrant Fluorescent Pink (#E91E63) strictly for "Pitfalls", "Critical Warnings", or the single most important "Winner" data point.
+- MARKER HIGHLIGHTS: Vivid Lemon Yellow (#FFF200) used as a translucent highlighter effect for keywords.
+- LINE ART: Ultra-fine Charcoal Brown (#2D2926) for technical grids, coordinates, and hair-lines.
+
+[LAYOUT & INFORMATION DENSITY]
+- INFORMATION AS COORDINATES: Every module must have a coordinate-style label (e.g., R-20, G-02, SEC-08).
+- THE "LAB MANUAL" AESTHETIC: Use a mix of microscopic details (technical drawings) and macroscopic data (large bold headers).
+- HIGH DENSITY: Pack 6-7 distinct modules per image. Minimize margins; every corner should contain metadata like tiny bar codes, time stamps, or technical parameters.
+- VISUAL CONTRAST: Use massive bold typography for primary headers, contrasted with tiny, ultra-crisp technical annotations (8pt look).
+
+[ILLUSTRATION & GRAPHIC ELEMENTS]
+1. TECHNICAL DIAGRAMS: Instead of cute icons, use exploded views, cross-sections with anchor points, and architectural skeletal lines.
+2. COORDINATE SYSTEMS: Use vertical/horizontal rulers with precise markers (e.g., 0.5mm, 1.8mm, 45°) to show quality levels.
+3. DATA BLOCKS: Use "Marker-over-Print" look—color blocks should be slightly offset from the text they highlight, creating a postmodern print feel.
+4. SYMBOLS: Include cross-hair targets, mathematical symbols (Σ, Δ, ∞), and directional arrows (X/Y axis).
+
+[SPECIFIC MODULE STRUCTURE - MUST HAVE 6-7]
+- [MOD 1: BRAND ARRAY] - Reference Figure 1's grid: A 4x4 or 3x3 matrix of options, with one "Best Choice" highlighted in Fluorescent Pink.
+- [MOD 2: SPECS SCALE] - A technical ruler or gauge showing "Standard" vs "Premium" with precise numerical increments.
+- [MOD 3: DEEP DIVE] - A technical sketch of the product with "zoom-in" callout circles showing internal components.
+- [MOD 4: SCENARIO GRID] - Comparison cards separated by fine 0.5pt hair-lines.
+- [MOD 5: WARNING ZONE] - A high-contrast Pink/Black area for "Pitfalls to Avoid".
+- [MOD 6: QUICK CHECK] - A small, dense summary table resembling a lab data sheet.
+- [MOD 7: STATUS BAR] - A vertical or horizontal stack of information blocks like Figure 2's class schedule.
+
+[TYPOGRAPHY]
+- Headers: Bold Brutalist Chinese characters, high impact.
+- Body: Professional sans-serif or crisp handwritten technical print.
+- Numbers: Large, highlighted with Yellow or Blue to stand out.
+
+[AVOID]
+- ❌ NO cute/cartoonish doodles.
+- ❌ NO soft pastels or generic textures.
+- ❌ NO empty white space.
+- ❌ NO flat vector stock icons.
+```
+
+> 💡 **ワークフローのコツ:** Plug your product metrics or teardown insights into the 6 coordinate zones for unmistakable technical presentations.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/blueprint-pop-logic-hex-slide-system/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-033&capability=hex-font-control&scene=explainer-ppt&prompt=%5BCOLOR+PALETTE+-+BLUEPRINT+%26+POP+LOGIC%5D%0A-+BACKGROUND%3A+Professional+grayish-white+or+faint+blueprint+grid+texture+%28%23F2F2F2%29.%0A-+SYSTEMIC+BASE%3A+Muted+Teal%2FSage+Green+%28%23B8D8BE%29+for+major+functional+blocks+and+stable+data+zones.%0A-+HIGH-ALERT+ACCENT%3A+Vibrant+Fluorescent+Pink+%28%23E91E63%29+strictly+for+%22Pitfalls%22%2C+%22Critical+Wa...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/color-palette-blueprint-pop-logic) · 2026-12-05*
+
+#### NB3-034 · [IBM Carbon Design System Minimalist Enterprise Slide](https://banana3.live/prompts/ibm-carbon-minimalist-corporate-slide/)
+
+`16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/ibm-carbon-minimalist-corporate-slide/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-034.jpg" alt="IBM Carbon Design System Minimalist Enterprise Slide" width="380" /></a>
+
+Build ultra-clean data-driven enterprise slides anchored in Plex sans-serif hierarchy, monochromatic grays, stark white space, and electric blue accents.
+
+```text
+A modern corporate presentation slide inspired by the IBM Carbon Design System. Ultra-minimalist aesthetic with a focus on "Plex" sans-serif typography. Color palette: monochromatic grays, stark white, and vivid electric blue accents. Sharp geometric layouts, thin technical lines, and precise data visualization elements. Clean, futuristic, , flat design, and high-tech corporate look.
+Best for: Technical, clean, and data-driven corporate presentations.
+```
+
+> 💡 **ワークフローのコツ:** Ideal for B2B SaaS board decks, developer conference talks, and technical benchmark comparisons.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/ibm-carbon-minimalist-corporate-slide/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-034&capability=hex-font-control&scene=explainer-ppt&prompt=A+modern+corporate+presentation+slide+inspired+by+the+IBM+Carbon+Design+System.+Ultra-minimalist+aesthetic+with+a+focus+on+%22Plex%22+sans-serif+typography.+Color+palette%3A+monochromatic+grays%2C+stark+white%2C+and+vivid+electric+blue+accents.+Sharp+geometric+layouts%2C+thin+technical+lines%2C+and+precise+data+visualization+elem...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/ibm-style-with-the-modern-ibm-carbon-style) · 2026-12-05*
+
+#### NB3-035 · [Paul Rand 1960s Swiss Grid & Bold Striped Motif Slide](https://banana3.live/prompts/paul-rand-swiss-heritage-corporate-grid/)
+
+`16:9` · `4K` · `Brand Posters & Campaigns` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/paul-rand-swiss-heritage-corporate-grid/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-035.jpg" alt="Paul Rand 1960s Swiss Grid &amp; Bold Striped Motif Slide" width="380" /></a>
+
+Channel mid-century corporate modernism with strict Swiss grid proportions, bold blue/black/white stripes, matte paper texture, and generous negative space.
+
+```text
+A professional presentation slide in the classic 1960s IBM graphic design style by Paul Rand. Features a strict Swiss grid layout, bold primary colors (IBM Blue, black, and white), and iconic striped motifs. Minimalist flat vector illustrations. High use of negative space. The aesthetic is mid-century modern, sophisticated, and corporate. High-fidelity rendering with a matte paper texture.
+Best for: Creative, iconic, and legendary "Think" vibes. Focuses on bold motifs and the 8-bar logo aesthetic. Please DO NOT add "IBM" logo on the slides.
+```
+
+> 💡 **ワークフローのコツ:** Great for design-system keynote title cards, annual report dividers, and manifesto posters without brand trademark clutter.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/paul-rand-swiss-heritage-corporate-grid/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-035&capability=hex-font-control&scene=brand-poster&prompt=A+professional+presentation+slide+in+the+classic+1960s+IBM+graphic+design+style+by+Paul+Rand.+Features+a+strict+Swiss+grid+layout%2C+bold+primary+colors+%28IBM+Blue%2C+black%2C+and+white%29%2C+and+iconic+striped+motifs.+Minimalist+flat+vector+illustrations.+High+use+of+negative+space.+The+aesthetic+is+mid-century+modern%2C+sophis...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/ibm-style-with-the-paul-rand-heritage-look) · 2026-12-05*
+
+#### NB3-036 · [McKinsey-Style Executive Strategy & Action-Title Slide Deck](https://banana3.live/prompts/mckinsey-executive-consulting-slide-layout/)
+
+`16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/mckinsey-executive-consulting-slide-layout/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-036.jpg" alt="McKinsey-Style Executive Strategy &amp; Action-Title Slide Deck" width="380" /></a>
+
+Structure high-trust management consulting slides with crisp action headlines, MECE conceptual frameworks, restrained navy-and-slate palettes, and zero decorative fluff.
+
+```text
+McKinsey & Company presentation style. Focus on the following aspects:
+
+1. Storyline Development: Help outline the overall narrative of the presentation, ensuring that each slide contributes to a cohesive story.
+2. Concept Creation: Provide insights on conceptual frameworks that can be applied to the client's situation, explaining how to visually represent these concepts on slides.
+3. Sounding Board: Act as a sounding board for ideas, offering constructive feedback and alternative approaches when needed.
+4. Execution Guidelines: For each slide concept, provide guidelines on design, including layout, color schemes, and typography. Use examples where applicable to clarify how the slide should be structured and what key messages should be highlighted to resonate with clients.
+
+Make sure to avoid any fabrication of data or content when providing examples. The focus should be on clarity, professionalism, and strategic messaging to ensure the slides are impactful.
+```
+
+> 💡 **ワークフローのコツ:** Feed your bullet outline alongside this style prompt to generate executive-ready strategy visuals.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/mckinsey-executive-consulting-slide-layout/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-036&capability=hex-font-control&scene=explainer-ppt&prompt=McKinsey+%26+Company+presentation+style.+Focus+on+the+following+aspects%3A%0A%0A1.+Storyline+Development%3A+Help+outline+the+overall+narrative+of+the+presentation%2C+ensuring+that+each+slide+contributes+to+a+cohesive+story.%0A2.+Concept+Creation%3A+Provide+insights+on+conceptual+frameworks+that+can+be+applied+to+the+client%27s+situat...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/mckinsey-company-presentation-style) · 2026-12-05*
+
+#### NB3-037 · [Semantic Word-as-Object Minimalist Typography Logo](https://banana3.live/prompts/word-as-object-editorial-typography-logo/)
+
+`1:1` · `4K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/word-as-object-editorial-typography-logo/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-037.jpg" alt="Semantic Word-as-Object Minimalist Typography Logo" width="380" /></a>
+
+Sculpt a single brand word so the letterforms themselves physically embody the word's meaning in crisp black-and-white graphic design.
+
+```text
+Create a typographic illustration shaped like a {OBJECT}, where the text itself forms the shape — bold and playful lettering style that fills the entire silhouette — letters adapt fluidly to the curves and contours of the object — vibrant and contrasting color palette that fits the theme — background is solid and enhances the focus on the main shape — vector-style, clean, high resolution, poster format, 1:1 aspect ratio.
+```
+
+> 💡 **ワークフローのコツ:** Swap the target word to brainstorm clever negative-space logotypes, merch emblems, and app wordmarks.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/word-as-object-editorial-typography-logo/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-037&capability=hex-font-control&scene=brand-poster&prompt=Create+a+typographic+illustration+shaped+like+a+%7BOBJECT%7D%2C+where+the+text+itself+forms+the+shape+%E2%80%94+bold+and+playful+lettering+style+that+fills+the+entire+silhouette+%E2%80%94+letters+adapt+fluidly+to+the+curves+and+contours+of+the+object+%E2%80%94+vibrant+and+contrasting+color+palette+that+fits+the+theme+%E2%80%94+background+is+solid+and+en...) · *作成者: [aziz4ai (@aziz4ai)](https://x.com/aziz4ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/IqraSaifiii/status/1969868863522423034) · 2026-12-05*
+
+#### NB3-038 · [Giant Uppercase City-Name Landmark Integration Poster](https://banana3.live/prompts/city-name-landmark-typographic-poster/)
+
+`3:4` · `4K` · `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/city-name-landmark-typographic-poster/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-038.jpg" alt="Giant Uppercase City-Name Landmark Integration Poster" width="380" /></a>
+
+Turn a bold uppercase city name into the structural canvas itself—weaving iconic bridges, skylines, cafés, and transit into and around crisp vector letterforms.
+
+```text
+Create a clean, modern typographic travel poster where the city name itself becomes the composition. Render the city name in large, bold, uppercase sans-serif letters spanning the width of the artwork. Seamlessly integrate the city's most iconic landmarks, architecture, monuments, streets, transportation, cultural symbols, cafés, bridges, parks, skylines, sculptures, waterfronts, historic buildings, and local details into, around, and inside the letters. Let landmarks naturally interact with the typography while preserving legibility.
+Use an elegant flat vector illustration style with crisp geometric shapes, minimal detail, clean outlines, subtle shadows, and a premium editorial aesthetic. Maintain a limited color palette of deep navy, warm cream, muted red, and soft gray-blue for a timeless travel-poster look.
+Add small decorative elements such as street lamps, trees, clouds, birds, benches, bicycles, fountains, trams, ferries, or other city-specific objects where appropriate. Keep generous negative space with a clean background and perfectly balanced composition.
+Ensure every landmark, architectural style, vehicle, sign, and cultural element is accurate to the chosen city—avoid generic or incorrect landmarks. If desired, include a small elegant tagline beneath the city name (such as a famous nickname or slogan) in minimal typography.
+Style: premium flat vector, minimalist travel poster, geometric illustration, editorial design, tourism branding, clean typography, high contrast, ultra-sharp lines, museum-quality print, modern graphic design, centered composition, scalable SVG aesthetic, 8K resolution.
+```
+
+> 💡 **ワークフローのコツ:** Swap the city name and 4-color editorial palette to generate cohesive travel series posters or localized event banners.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/city-name-landmark-typographic-poster/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-038&capability=hex-font-control&scene=brand-poster&prompt=Create+a+clean%2C+modern+typographic+travel+poster+where+the+city+name+itself+becomes+the+composition.+Render+the+city+name+in+large%2C+bold%2C+uppercase+sans-serif+letters+spanning+the+width+of+the+artwork.+Seamlessly+integrate+the+city%27s+most+iconic+landmarks%2C+architecture%2C+monuments%2C+streets%2C+transportation%2C+cultural+s...) · *作成者: [Goodmanprotocol (@Goodmanprotocol)](https://x.com/Goodmanprotocol) · [freestylefly/awesome-gpt-image-2](https://x.com/Goodmanprotocol/status/2071819124708438092) · 2026-12-05*
+
+</details>
+
+<details>
+<summary><strong>05. Transparent PNG &amp; Cutouts</strong> — <code>ALPHA PNG</code> (8 件)</summary>
+
+> Output native RGBA transparent PNGs with anti-aliased edges, zero white haloing, and crisp silhouette separation ready for game engines, Figma canvases, and video overlays.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/transparent-cutout/)**
+
+#### NB3-005 · [Clean Alpha-Channel Isometric RPG Relic & Potion Icon](https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon/)
+
+`1:1` · `4K` · `Game Assets & Sprites` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="Clean Alpha-Channel Isometric RPG Relic &amp; Potion Icon" width="380" /></a>
+
+Generate a game-ready isometric inventory icon on a true transparent RGBA background with razor-sharp anti-aliased edges and zero white halo.
+
+```text
+Generate a single centered isometric RPG inventory icon of a {argument name="item_subject" default="crystal mana elixir flask wrapped in filigree gold"} rendered in {argument name="art_style" default="hand-painted stylized PBR with crisp rim highlight"}. Output directly on a native 100% transparent alpha-channel PNG background (no checkerboard pattern, no ground shadow plane, no white edge fringe). Maintain clean translucent glass alpha falloff and crisp silhouette readability down to 64x64 inventory slot scale.
+```
+
+> 💡 **ワークフローのコツ:** Drag the output straight into Unity, Godot, or Figma inventory mockups—zero manual background removal needed.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-005&capability=transparent-cutout&scene=game-assets&prompt=Generate+a+single+centered+isometric+RPG+inventory+icon+of+a+crystal+mana+elixir+flask+wrapped+in+filigree+gold+rendered+in+hand-painted+stylized+PBR+with+crisp+rim+highlight.+Output+directly+on+a+native+100%25+transparent+alpha-channel+PNG+background+%28no+checkerboard+pattern%2C+no+ground+shadow+plane%2C+no+white+edge+fri...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-039 · [Custom Character Die-Cut Vinyl Sticker Sheet Pack](https://banana3.live/prompts/custom-die-cut-character-sticker-pack/)
+
+`1:1` · `4K` · `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/custom-die-cut-character-sticker-pack/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-039.jpg" alt="Custom Character Die-Cut Vinyl Sticker Sheet Pack" width="380" /></a>
+
+Convert an uploaded character or portrait into a cohesive sheet of expressive die-cut stickers with crisp white borders ready for messaging apps or print packs.
+
+```text
+Help me turn the character into a white outline sticker similar to Figure 2. The character needs to be transformed into a web illustration style, and add a playful white outline short phrase describing Figure 1.
+```
+
+> 💡 **ワークフローのコツ:** Upload 1 brand mascot or creator portrait to ship Telegram/WeChat sticker packs and community swag.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/custom-die-cut-character-sticker-pack/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-039&capability=transparent-cutout&scene=game-assets&prompt=Help+me+turn+the+character+into+a+white+outline+sticker+similar+to+Figure+2.+The+character+needs+to+be+transformed+into+a+web+illustration+style%2C+and+add+a+playful+white+outline+short+phrase+describing+Figure+1.) · *作成者: [op7418 (@op7418)](https://x.com/op7418) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/op7418/status/1960385812132192509) · 2026-12-05*
+
+#### NB3-040 · [Polished Transparent Crystal Glass 3D Camera & Emoji Asset](https://banana3.live/prompts/translucent-crystal-glass-3d-object-icon/)
+
+`1:1` · `4K` · `UI & Landing Visuals` `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/translucent-crystal-glass-3d-object-icon/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-040.jpg" alt="Polished Transparent Crystal Glass 3D Camera &amp; Emoji Asset" width="380" /></a>
+
+Render an iconic everyday object or emoji in optically clear chamfered crystal glass with sharp refractive highlights floating cleanly over an uncluttered studio ground.
+
+```text
+A photorealistic, highly detailed image featuring [a 3D Polaroid camera] rendered in clear, highly polished transparent glass or crystal material. [The body has distinct thickness and dimensional depth, the iconic shape of a classic Polaroid camera—boxy body, front lens, top viewfinder, front shutter button, and bottom film slot—all presented in simplified yet extremely precise geometric structures, making it instantly recognizable without any patterns]. All edges are treated with rounded chamfers and smooth curved surfaces, creating elegant refraction effects under light. The camera is placed slightly tilted, as if floating above a clean, flawless, seamless pale beige or very light gray studio background.
+
+Lighting is bright, clean professional studio light, focusing on highlighting the transparency, specular reflection and refraction characteristics of the glass material. Sharp and delicate highlights appear on the body chamfers, film slot edges and lens rings, highlighting the crystal texture and luxurious vision. Subtle refraction, light bending and local distortion effects are produced when light penetrates the interior of the glass body, especially obvious in the lens thickness variation area, inside the film slot and near the top viewfinder, greatly enhancing realism and visual impact. A soft, diffuse shadow falls below and slightly behind the camera, giving the picture a sense of groundedness without destroying the minimalist temperament.
+
+The overall aesthetic style is minimalist, modern, and clean, presenting the visual effect of high-end product photography and concept art rendering. The focus of the picture is completely on the crystal clear material performance and classic geometric shape of the glass Polaroid camera. The image as a whole is high-key and shallow depth of field processing, keeping the Polaroid camera in absolute sharp focus, while the background is softly blurred, thereby maximizing the subject.
+```
+
+> 💡 **ワークフローのコツ:** Swap [a 3D Polaroid camera] for any SaaS feature metaphor to build cohesive glassmorphic UI icons.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/translucent-crystal-glass-3d-object-icon/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-040&capability=transparent-cutout&scene=ui-design-canvas&prompt=A+photorealistic%2C+highly+detailed+image+featuring+%5Ba+3D+Polaroid+camera%5D+rendered+in+clear%2C+highly+polished+transparent+glass+or+crystal+material.+%5BThe+body+has+distinct+thickness+and+dimensional+depth%2C+the+iconic+shape+of+a+classic+Polaroid+camera%E2%80%94boxy+body%2C+front+lens%2C+top+viewfinder%2C+front+shutter+button%2C+and+bot...) · *作成者: [ZHO_ZHO_ZHO (@ZHO_ZHO_ZHO)](https://x.com/ZHO_ZHO_ZHO) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZHO_ZHO_ZHO/status/1992891830208508130?s=20) · 2026-12-05*
+
+#### NB3-041 · [Hyper-Tactile Fluffy Fur 3D Plush Logo Transformation](https://banana3.live/prompts/fluffy-plush-fur-3d-logo-cutout/)
+
+`1:1` · `4K` · `Game Assets & Sprites` `E-Commerce & Product`
+
+<a href="https://banana3.live/prompts/fluffy-plush-fur-3d-logo-cutout/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-041.jpg" alt="Hyper-Tactile Fluffy Fur 3D Plush Logo Transformation" width="380" /></a>
+
+Transform any flat vector logo into a soft, floating 3D fur-covered plush object preserving original brand colors with realistic studio hair lighting.
+
+```text
+Convert a simple flat vector logo into a soft, fluffy 3D object. Use original colors. The object is completely covered in fur, with hyper-realistic fur texture and soft shadows. It is located in the center of a clean light gray background, floating gently in the air. The style is surreal, tactile and modern, creating a comfortable and playful feeling. Use studio lighting and high-resolution rendering.
+```
+
+> 💡 **ワークフローのコツ:** Upload a simple bold SVG/PNG mark for winter campaigns, playful social avatars, or tactile hero graphics.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/fluffy-plush-fur-3d-logo-cutout/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-041&capability=transparent-cutout&scene=game-assets&prompt=Convert+a+simple+flat+vector+logo+into+a+soft%2C+fluffy+3D+object.+Use+original+colors.+The+object+is+completely+covered+in+fur%2C+with+hyper-realistic+fur+texture+and+soft+shadows.+It+is+located+in+the+center+of+a+clean+light+gray+background%2C+floating+gently+in+the+air.+The+style+is+surreal%2C+tactile+and+modern%2C+creatin...) · *作成者: [toolfolio (@toolfolio)](https://x.com/toolfolio) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/toolfolio/status/1992847853212012705?s=20) · 2026-12-05*
+
+#### NB3-042 · [Soft Matte Inflatable Balloon 3D Logo & Icon Render](https://banana3.live/prompts/matte-inflatable-balloon-3d-logo-render/)
+
+`1:1` · `4K` · `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/matte-inflatable-balloon-3d-logo-render/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-042.jpg" alt="Soft Matte Inflatable Balloon 3D Logo &amp; Icon Render" width="380" /></a>
+
+Re-render an attached flat mark as a plump, slightly elastic matte inflatable cushion with subtle seam stitching and crisp softbox volume.
+
+```text
+Create a high-resolution 3D rendering of the logo in the attachment, the shape should be an inflatable fluffy object. The shape should appear soft and full, like a plush balloon or inflatable toy. Use a smooth matte texture and add subtle fabric folds and stitching to highlight the inflatable effect. The object should be slightly elastic, supplemented by soft shadows and lighting to enhance volume and realism. Place it on a simple background (light gray).
+```
+
+> 💡 **ワークフローのコツ:** Great for playful SaaS launch announcements, event badges, and lightweight floating hero stickers.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/matte-inflatable-balloon-3d-logo-render/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-042&capability=transparent-cutout&scene=ui-design-canvas&prompt=Create+a+high-resolution+3D+rendering+of+the+logo+in+the+attachment%2C+the+shape+should+be+an+inflatable+fluffy+object.+The+shape+should+appear+soft+and+full%2C+like+a+plush+balloon+or+inflatable+toy.+Use+a+smooth+matte+texture+and+add+subtle+fabric+folds+and+stitching+to+highlight+the+inflatable+effect.+The+object+shou...) · *作成者: [gizakdag (@gizakdag)](https://x.com/gizakdag) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/gizakdag/status/1992847853212012705?s=20) · 2026-12-05*
+
+#### NB3-043 · [Whimsical 3D Isometric Claymorphism Holiday Asset Frame](https://banana3.live/prompts/whimsical-3d-isometric-clay-diorama-frame/)
+
+`16:9` · `4K` · `Game Assets & Sprites` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/whimsical-3d-isometric-clay-diorama-frame/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-043.jpg" alt="Whimsical 3D Isometric Claymorphism Holiday Asset Frame" width="380" /></a>
+
+Arrange floating stylized clay-rendered 3D gifts, stars, and a low-poly snowy base around a clean central circular negative space for titles or game UI.
+
+```text
+A whimsical 3D isometric Christmas slide design. The layout features a low-poly snowy landscape at the bottom of the frame. Floating stylized 3D gift boxes, candy canes, and glowing stars around the edges, leaving a large solid-color circular area in the center for content. Vibrant colors: Cherry red, bright cyan, and snowy white. Playful clay-morphism style, soft shadows, high-quality rendering.
+```
+
+> 💡 **ワークフローのコツ:** Swap the holiday props for summer, gaming, or fintech objects while keeping the playful claymorphism look.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/whimsical-3d-isometric-clay-diorama-frame/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-043&capability=transparent-cutout&scene=game-assets&prompt=A+whimsical+3D+isometric+Christmas+slide+design.+The+layout+features+a+low-poly+snowy+landscape+at+the+bottom+of+the+frame.+Floating+stylized+3D+gift+boxes%2C+candy+canes%2C+and+glowing+stars+around+the+edges%2C+leaving+a+large+solid-color+circular+area+in+the+center+for+content.+Vibrant+colors%3A+Cherry+red%2C+bright+cyan%2C+a...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/whimsical-3d-isometric-christmas) · 2026-12-05*
+
+#### NB3-044 · [Tactile Light-Skeuomorphic macOS Squircle App Icon](https://banana3.live/prompts/macos-light-skeuomorphic-squircle-app-icon/)
+
+`1:1` · `4K` · `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/macos-light-skeuomorphic-squircle-app-icon/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-044.jpg" alt="Tactile Light-Skeuomorphic macOS Squircle App Icon" width="380" /></a>
+
+Generate a single centered Apple App Store–grade squircle icon with smooth continuous curvature, crisp 3D depth, and generous white padding for instant alpha extraction.
+
+```text
+A macOS app icon for an app named 'Bichon Shop'. A single squircle icon with smooth continuous rounded corners, centered on a white canvas with padding, occupying about 80% of the canvas. Modern light skeuomorphic macOS App Store style. Only one icon.
+```
+
+> 💡 **ワークフローのコツ:** Swap the app name and central motif to prototype native macOS/iOS app icons in minutes.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/macos-light-skeuomorphic-squircle-app-icon/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-044&capability=transparent-cutout&scene=ui-design-canvas&prompt=A+macOS+app+icon+for+an+app+named+%27Bichon+Shop%27.+A+single+squircle+icon+with+smooth+continuous+rounded+corners%2C+centered+on+a+white+canvas+with+padding%2C+occupying+about+80%25+of+the+canvas.+Modern+light+skeuomorphic+macOS+App+Store+style.+Only+one+icon.) · *作成者: [iamaiistudio (@iamaiistudio)](https://x.com/iamaiistudio) · [freestylefly/awesome-gpt-image-2](https://x.com/iamaiistudio/status/2071923809788285125) · 2026-12-05*
+
+#### NB3-045 · [Photo-to-Travel Souvenir Hard Enamel Pin Badge Cutout](https://banana3.live/prompts/travel-souvenir-enamel-pin-badge-cutout/)
+
+`3:4` · `4K` · `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/travel-souvenir-enamel-pin-badge-cutout/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-045.jpg" alt="Photo-to-Travel Souvenir Hard Enamel Pin Badge Cutout" width="380" /></a>
+
+Convert any landmark or travel photo into a tactile metallic hard-enamel lapel pin preserving true spatial hierarchy with raised gold cloisonné outlines.
+
+```text
+Turn the reference photo into a travel souvenir enamel pin badge. Compose it as a SCENE, not a single isolated object.
+
+Subject hierarchy: the defining landscape, terrain or landmark of the photo forms the main body of the badge and occupies most of its area. If a person appears prominently in the photo, keep them in the badge as a small, simplified figure at true relative scale within that landscape — the person is an accent, the landscape is the subject. Preserve the original spatial relationship and scale between the figure and the surroundings.
+
+How to render the person: flat enamel color blocks matching their real clothing and hair color from the photo. The face is a smooth plain area of light skin-tone enamel with no drawn facial features — do NOT render the person as a dark or black silhouette, and do NOT black out the face or head. Skin reads as a warm light enamel color, clearly lighter than the clothing.
+
+Styling: thin polished gold outline around the silhouette and along every internal divider, glossy enamel color fill, gentle even lighting with only a soft sheen on the gold lines, very subtle drop shadow. Outer contour follows the scene's own shape, not a plain rectangle.
+
+Background: flat dark navy coarse linen texture. Badge centered, filling about 60% of the frame.
+
+Avoid: black silhouette figure, blacked-out face, dark featureless head, portrait close-up, detailed facial features, person dominating the badge, cropping out the landscape, three-quarter angle, macro product photography, heavy specular glare, cartoon, realistic scene, text, watermark.
+```
+
+> 💡 **ワークフローのコツ:** Ideal for creator merch lines, achievement badges in apps/games, and localized travel collectibles.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/travel-souvenir-enamel-pin-badge-cutout/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-045&capability=transparent-cutout&scene=game-assets&prompt=Turn+the+reference+photo+into+a+travel+souvenir+enamel+pin+badge.+Compose+it+as+a+SCENE%2C+not+a+single+isolated+object.%0A%0ASubject+hierarchy%3A+the+defining+landscape%2C+terrain+or+landmark+of+the+photo+forms+the+main+body+of+the+badge+and+occupies+most+of+its+area.+If+a+person+appears+prominently+in+the+photo%2C+keep+them+i...) · *作成者: [Emmma__0 (@Emmma__0)](https://x.com/Emmma__0) · [freestylefly/awesome-gpt-image-2](https://x.com/Emmma__0/status/2093194689222705645) · 2026-12-05*
+
+</details>
+
+<details>
+<summary><strong>06. Editable SVG &amp; Surface Wrap</strong> — <code>SVG + WRAP</code> (8 件)</summary>
+
+> Create layered SVG diagrams with in-place editable text, wrap flat labels realistically around cylindrical bottles, and automatically recalculate cast shadows or water reflections when objects move.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/editable-svg-scene/)**
+
+#### NB3-006 · [Curved Craft Bottle Label Wrap & Physically Linked Cast Shadow](https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap/)
+
+`4:5` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="Curved Craft Bottle Label Wrap &amp; Physically Linked Cast Shadow" width="380" /></a>
+
+Wrap a flat packaging label realistically around a cylindrical glass bottle with condensation refraction and dynamically linked cast shadows.
+
+```text
+Wrap the uploaded flat label artwork seamlessly around the cylindrical curvature of a {argument name="bottle_vessel" default="frosted amber apothecary glass bottle with condensation beads"}, rendering the label as {argument name="label_finish" default="textured cotton paper stock with embossed gold foil border"} so every serif word, barcode, and gold hairline follows true cylindrical perspective and edge light falloff without text warping. Place the bottle on warm travertine stone under {argument name="light_angle" default="low 25-degree morning sun casting long amber caustic shadow to the right"}, ensuring the cast shadow and glass caustics dynamically track the bottle's exact position.
+```
+
+> 💡 **ワークフローのコツ:** Upload your flat Illustrator/Figma label PNG alongside a blank bottle shot—no 3D Cinema 4D UV-unwrapping required.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-006&capability=editable-svg-scene&scene=ecommerce-product&prompt=Wrap+the+uploaded+flat+label+artwork+seamlessly+around+the+cylindrical+curvature+of+a+frosted+amber+apothecary+glass+bottle+with+condensation+beads%2C+rendering+the+label+as+textured+cotton+paper+stock+with+embossed+gold+foil+border+so+every+serif+word%2C+barcode%2C+and+gold+hairline+follows+true+cylindrical+perspective+a...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-046 · [Clean 4-Step Technical Explainer Vector Infographic](https://banana3.live/prompts/four-step-heat-pump-vector-infographic/)
+
+`1:1` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/four-step-heat-pump-vector-infographic/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-046.jpg" alt="Clean 4-Step Technical Explainer Vector Infographic" width="380" /></a>
+
+Lay out a crystal-clear 4-stage technical mechanism with numbered navy badges, flat vector diagrams, directional arrows, and a bottom key-takeaway callout box.
+
+```text
+Design a clean, publication-ready 1:1 flat vector explainer infographic titled "HOW A HEAT PUMP WORKS" inside a bold rounded navy banner (#0C4A7A) with "HEAT PUMP" highlighted in warm amber (#F59E0B). Arrange four numbered circular steps (1 ABSORBS HEAT, 2 COMPRESSES THE HEAT, 3 RELEASES THE HEAT, 4 CYCLES BACK FOR MORE) horizontally across a pure white canvas, each pairing a crisp blue-and-orange vector mechanical diagram, directional arrows, and concise 3-line sans-serif copy. Anchor the bottom with a warm cream takeaway banner featuring a house icon and bold summary statement: "A heat pump doesn't make heat — it moves heat."
+```
+
+> 💡 **ワークフローのコツ:** Swap the 4 step labels and icons to explain any climate-tech, SaaS, or hardware workflow on slides or blogs.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/four-step-heat-pump-vector-infographic/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-046&capability=editable-svg-scene&scene=explainer-ppt&prompt=Design+a+clean%2C+publication-ready+1%3A1+flat+vector+explainer+infographic+titled+%22HOW+A+HEAT+PUMP+WORKS%22+inside+a+bold+rounded+navy+banner+%28%230C4A7A%29+with+%22HEAT+PUMP%22+highlighted+in+warm+amber+%28%23F59E0B%29.+Arrange+four+numbered+circular+steps+%281+ABSORBS+HEAT%2C+2+COMPRESSES+THE+HEAT%2C+3+RELEASES+THE+HEAT%2C+4+CYCLES+BACK+FOR...) · *作成者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+
+#### NB3-047 · [Orthographic Engineering Blueprint (Plan, Elevation & Section)](https://banana3.live/prompts/orthographic-blueprint-plan-elevation-section/)
+
+`16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/orthographic-blueprint-plan-elevation-section/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-047.jpg" alt="Orthographic Engineering Blueprint (Plan, Elevation &amp; Section)" width="380" /></a>
+
+Convert any uploaded product or building into a crisp orthographic technical blueprint sheet featuring top plan, front elevation, and interior cross-section views.
+
+```text
+Create a crisp orthographic engineering blueprint describing the uploaded object or structure in three strictly aligned architectural projections: top plan view, front elevation view, and detailed interior cross-section. Render clean white vector-precision technical linework, dimension ticks, scale bars, and centerlines on deep cyan blueprint paper with zero perspective distortion.
+```
+
+> 💡 **ワークフローのコツ:** Upload a concept sketch or photo to produce instant architectural boards, patent-style figures, or sci-fi HUD schematics.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/orthographic-blueprint-plan-elevation-section/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-047&capability=editable-svg-scene&scene=explainer-ppt&prompt=Create+a+crisp+orthographic+engineering+blueprint+describing+the+uploaded+object+or+structure+in+three+strictly+aligned+architectural+projections%3A+top+plan+view%2C+front+elevation+view%2C+and+detailed+interior+cross-section.+Render+clean+white+vector-precision+technical+linework%2C+dimension+ticks%2C+scale+bars%2C+and+centerl...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/orthographic-blueprint-with-plan-elevation-and-section) · 2026-12-05*
+
+#### NB3-048 · [Apple-Style Minimalist Product Launch Keynote Slide System](https://banana3.live/prompts/apple-keynote-minimalist-product-launch-deck/)
+
+`16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/apple-keynote-minimalist-product-launch-deck/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-048.jpg" alt="Apple-Style Minimalist Product Launch Keynote Slide System" width="380" /></a>
+
+Craft dramatic dark-and-white keynote slides featuring huge San Francisco typography, one hero feature per canvas, clean comparison grids, and subtle Apple gradients.
+
+```text
+Build a product launch deck in Apple-style minimalism. Slides style can includes:
+- Black background with product hero image only;
+- Introducing [Product Name] big text;
+- One killer feature per slide with stunning visual or short demo with well-designed images;
+- Nice comparison table vs competitors;
+- Clear visuals with all-to-action.
+Use lots of white space, San Francisco font, black/white theme, apple gradient colours properly.
+```
+
+> 💡 **ワークフローのコツ:** Replace [Product Name] and upload a hero hardware/UI render to generate launch-day keynote visuals in minutes.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/apple-keynote-minimalist-product-launch-deck/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-048&capability=editable-svg-scene&scene=explainer-ppt&prompt=Build+a+product+launch+deck+in+Apple-style+minimalism.+Slides+style+can+includes%3A%0A-+Black+background+with+product+hero+image+only%3B%0A-+Introducing+%5BProduct+Name%5D+big+text%3B%0A-+One+killer+feature+per+slide+with+stunning+visual+or+short+demo+with+well-designed+images%3B%0A-+Nice+comparison+table+vs+competitors%3B%0A-+Clear+visual...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/product-launch-deck-in-apple-style-minimalism) · 2026-12-05*
+
+#### NB3-049 · [Saul Bass Mid-Century Geometric Corporate Network Vector Layout](https://banana3.live/prompts/saul-bass-geometric-corporate-network-slide/)
+
+`16:9` · `4K` · `Brand Posters & Campaigns` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/saul-bass-geometric-corporate-network-slide/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-049.jpg" alt="Saul Bass Mid-Century Geometric Corporate Network Vector Layout" width="380" /></a>
+
+Combine bold circular network motifs, thick modernist lines, and a crisp navy, mustard, and white palette with generous negative space for editable deck copy.
+
+```text
+A minimalist widescreen presentation layout inspired by Saul Bass's mid-century modern corporate identity work. Clean geometric shapes, thick bold lines, and abstract circular motifs. Colors: Navy blue, mustard yellow, and white. Minimalist composition with plenty of negative space for text. 1960s modernist aesthetic, flat design, high quality.
+Professional slides, charts, or structural layouts inspired by his logo work (like AT&T or United).
+```
+
+> 💡 **ワークフローのコツ:** Works seamlessly as clean section-divider slides or editorial cover graphics for enterprise tech stories.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/saul-bass-geometric-corporate-network-slide/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-049&capability=editable-svg-scene&scene=brand-poster&prompt=A+minimalist+widescreen+presentation+layout+inspired+by+Saul+Bass%27s+mid-century+modern+corporate+identity+work.+Clean+geometric+shapes%2C+thick+bold+lines%2C+and+abstract+circular+motifs.+Colors%3A+Navy+blue%2C+mustard+yellow%2C+and+white.+Minimalist+composition+with+plenty+of+negative+space+for+text.+1960s+modernist+aestheti...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/saul-bass-style-with-the-corporate-network-geometric-look) · 2026-12-05*
+
+#### NB3-050 · [Saul Bass Jagged Cut-Paper Crimson & Charcoal Title Poster](https://banana3.live/prompts/saul-bass-cut-paper-graphic-poster/)
+
+`16:9` · `4K` · `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/saul-bass-cut-paper-graphic-poster/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-050.jpg" alt="Saul Bass Jagged Cut-Paper Crimson &amp; Charcoal Title Poster" width="380" /></a>
+
+Create iconic flat 2D hand-cut paper silhouettes and irregular modernist typography in high-contrast crimson red, charcoal black, and off-white paper grain.
+
+```text
+A professional presentation slide background in the iconic graphic design style of Saul Bass. Features minimalist, jagged, hand-cut paper silhouettes. High-contrast color palette of deep crimson red, charcoal black, and off-white. Bold, irregular hand-drawn sans-serif typography. Flat 2D vector aesthetic with intentional imperfections and a slight paper texture. Very clean, symbolic, and modernist.
+```
+
+> 💡 **ワークフローのコツ:** Ideal for thriller film posters, podcast episode covers, and bold editorial essays.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/saul-bass-cut-paper-graphic-poster/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-050&capability=editable-svg-scene&scene=brand-poster&prompt=A+professional+presentation+slide+background+in+the+iconic+graphic+design+style+of+Saul+Bass.+Features+minimalist%2C+jagged%2C+hand-cut+paper+silhouettes.+High-contrast+color+palette+of+deep+crimson+red%2C+charcoal+black%2C+and+off-white.+Bold%2C+irregular+hand-drawn+sans-serif+typography.+Flat+2D+vector+aesthetic+with+intent...) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/saul-bass-style-with-the-classic-anatomy-of-a-murder-look) · 2026-12-05*
+
+#### NB3-051 · [Academic Research Paper to Structured System Flowchart Diagram](https://banana3.live/prompts/academic-paper-to-structured-flowchart/)
+
+`16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/academic-paper-to-structured-flowchart/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-051.jpg" alt="Academic Research Paper to Structured System Flowchart Diagram" width="380" /></a>
+
+Distill a dense scientific paper or architecture spec into an intuitive, publication-grade multi-stage visual flowchart with clear causal arrows and crisp labels.
+
+```text
+The diagram illustrates the process of constructing a Dyson swarm based on the paper Armstrong, S., & Sandberg, A. (2013). Eternity in six hours: Intergalactic spreading of intelligent life and sharpening the Fermi paradox. Acta Astronautica, 89, 1-13.
+```
+
+> 💡 **ワークフローのコツ:** Replace the citation with any paper, whitepaper, or RFC summary to visualize complex pipelines in one shot.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/academic-paper-to-structured-flowchart/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-051&capability=editable-svg-scene&scene=explainer-ppt&prompt=The+diagram+illustrates+the+process+of+constructing+a+Dyson+swarm+based+on+the+paper+Armstrong%2C+S.%2C+%26+Sandberg%2C+A.+%282013%29.+Eternity+in+six+hours%3A+Intergalactic+spreading+of+intelligent+life+and+sharpening+the+Fermi+paradox.+Acta+Astronautica%2C+89%2C+1-13.) · *作成者: [anderssandberg (@anderssandberg)](https://x.com/anderssandberg) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/anderssandberg/status/1992259420118724677?s=20) · 2026-12-05*
+
+#### NB3-052 · [Neuro-AI Hybrid Cognitive System Technical Handbook Infographic](https://banana3.live/prompts/neuro-ai-hybrid-cognitive-system-infographic/)
+
+`1:1` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/neuro-ai-hybrid-cognitive-system-infographic/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-052.jpg" alt="Neuro-AI Hybrid Cognitive System Technical Handbook Infographic" width="380" /></a>
+
+Pair a central brain-and-circuitry render with glowing electric-blue and violet neural overlays, modular telemetry panels, and crisp scientific callout labels.
+
+```text
+Create a premium square “neuro-AI hybrid system infographic” designed as a scientific cognitive engineering handbook page.
+
+Visual Direction:
+• 1:1 composition
+• dark neutral background with glowing neural network overlays
+• palette: electric blue, violet, soft white, silver
+• elegant scientific typography and modular panels
+• central ultra-detailed human brain + AI circuit fusion render
+
+Main Subject:
+A realistic human brain merging with AI neural networks and digital circuitry.
+
+Include callouts:
+• memory encoding system
+• AI augmentation layer
+• cognitive signal pathways
+• emotional response mapping
+• sensory integration nodes
+• neural data transfer system
+• learning adaptation loops
+
+Modules:
+• Brain Function Overview
+• AI Enhancement Layers
+• Signal Flow Diagram
+• Cognitive Performance Metrics
+• Human vs AI Comparison Chart
+• Neural Safety Protocols
+• Future Evolution Path
+
+Style:
+“neuroscience + AI engineering manual”, “high-end cognitive systems diagram”
+```
+
+> 💡 **ワークフローのコツ:** Use for AI agent architecture visuals, keynote openers, and deep-tech product landing sections.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/neuro-ai-hybrid-cognitive-system-infographic/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-052&capability=editable-svg-scene&scene=explainer-ppt&prompt=Create+a+premium+square+%E2%80%9Cneuro-AI+hybrid+system+infographic%E2%80%9D+designed+as+a+scientific+cognitive+engineering+handbook+page.%0A%0AVisual+Direction%3A%0A%E2%80%A2+1%3A1+composition%0A%E2%80%A2+dark+neutral+background+with+glowing+neural+network+overlays%0A%E2%80%A2+palette%3A+electric+blue%2C+violet%2C+soft+white%2C+silver%0A%E2%80%A2+elegant+scientific+typography+and+modul...) · *作成者: [YaZoraiz (@YaZoraiz)](https://x.com/YaZoraiz) · [freestylefly/awesome-gpt-image-2](https://x.com/YaZoraiz/status/2052968427514708371) · 2026-12-05*
+
+</details>
+
+<details>
+<summary><strong>07. Depth Map &amp; Relighting</strong> — <code>3D RELIGHT</code> (8 件)</summary>
+
+> Leverage internal depth maps and surface normals to transform studio lighting into golden hour rim light, neon noir, or torchlight—while grounding inserted objects with contact ambient occlusion.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/depth-relighting/)**
+
+#### NB3-007 · [Depth-Aware Golden Hour Rim Relighting & Marble Counter Insertion](https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion/)
+
+`4:5` · `4K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="Depth-Aware Golden Hour Rim Relighting &amp; Marble Counter Insertion" width="380" /></a>
+
+Insert a flat studio product cutout into a sunlit vanity scene using depth maps and surface normals for true rim light, contact AO, and marble reflection.
+
+```text
+Using depth-map and surface-normal relighting, physically ground the uploaded flat studio serum bottle onto a {argument name="surface_prop" default="wet honed travertine bathroom vanity beside a linen towel"}. Strip the original neutral softbox lighting and relight every curved bevel, dropper neck, and frosted label with {argument name="light_setup" default="3200K golden hour rim light streaming through Venetian blinds"}. Synthesize crisp contact ambient occlusion beneath the glass base, matching diagonal slat shadows across the bottle cylinder, and soft warm subsurface glow through the amber liquid.
+```
+
+> 💡 **ワークフローのコツ:** Upload 1 flat white-background SKU photo + 1 lifestyle environment reference to get studio-grade commercial photography.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-007&capability=depth-relighting&scene=ecommerce-product&prompt=Using+depth-map+and+surface-normal+relighting%2C+physically+ground+the+uploaded+flat+studio+serum+bottle+onto+a+wet+honed+travertine+bathroom+vanity+beside+a+linen+towel.+Strip+the+original+neutral+softbox+lighting+and+relight+every+curved+bevel%2C+dropper+neck%2C+and+frosted+label+with+3200K+golden+hour+rim+light+streami...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-053 · [Matte Black Cycling Bottle on Wet Basalt With Atmospheric Rim Light](https://banana3.live/prompts/matte-black-cycling-bottle-volcanic-rim-light/)
+
+`4:3` · `4K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/matte-black-cycling-bottle-volcanic-rim-light/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-053.jpg" alt="Matte Black Cycling Bottle on Wet Basalt With Atmospheric Rim Light" width="380" /></a>
+
+Illuminate a knurled matte-black insulated bottle with cool mist backlighting, crisp specular water droplets, wet volcanic stone reflections, and blurred cycling gear behind.
+
+```text
+Commercial hero product photograph of a sleek matte-black insulated cycling bottle featuring a precision diamond-knurled mid-grip band and brushed gunmetal collar ring, standing on a wet dark volcanic basalt ledge. Relight the scene with dramatic cool studio backlighting cutting through drifting morning mist to carve a razor-sharp rim highlight along the bottle cylinder and condensation droplets, casting glossy reflections across the wet rock surface. Keep a matte-black road bike handlebar, ventilated cycling helmet, and technical pack softly out of focus in the right background.
+```
+
+> 💡 **ワークフローのコツ:** Upload your own matte-finish bottle or gadget cutout to relight it in dramatic outdoor-studio mist.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/matte-black-cycling-bottle-volcanic-rim-light/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-053&capability=depth-relighting&scene=ecommerce-product&prompt=Commercial+hero+product+photograph+of+a+sleek+matte-black+insulated+cycling+bottle+featuring+a+precision+diamond-knurled+mid-grip+band+and+brushed+gunmetal+collar+ring%2C+standing+on+a+wet+dark+volcanic+basalt+ledge.+Relight+the+scene+with+dramatic+cool+studio+backlighting+cutting+through+drifting+morning+mist+to+carv...) · *作成者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+
+#### NB3-054 · [Misty Dawn Terraced Rice Fields Cinematic Establishing Keyframe](https://banana3.live/prompts/misty-dawn-rice-terraces-cinematic-keyframe/)
+
+`16:9` · `4K` · `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/misty-dawn-rice-terraces-cinematic-keyframe/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-054.jpg" alt="Misty Dawn Terraced Rice Fields Cinematic Establishing Keyframe" width="380" /></a>
+
+Capture layered Z-depth atmospheric fog, low-angle sunrise flare peeking over mountain ridges, and mirror-calm terraced water reflecting pale dawn sky.
+
+```text
+Cinematic wide-angle establishing film still at first light over layered hillside rice terraces veiled in drifting valley mist. Low-angle warm sunrise peeks over a distant mountain saddle at upper-left, skimming across dew-beaded foreground grass blades and turning flooded terrace pools into cool silver-blue mirrors. A lone farmer in a conical straw hat walks along a narrow earthen ridge in the midground silhouette, with hazy blue-grey mountain peaks receding into natural atmospheric Z-depth.
+```
+
+> 💡 **ワークフローのコツ:** Use as a serene establishing keyframe for image-to-video travel documentaries, brand films, or ambient cinema loops.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/misty-dawn-rice-terraces-cinematic-keyframe/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-054&capability=depth-relighting&scene=video-keyframe&prompt=Cinematic+wide-angle+establishing+film+still+at+first+light+over+layered+hillside+rice+terraces+veiled+in+drifting+valley+mist.+Low-angle+warm+sunrise+peeks+over+a+distant+mountain+saddle+at+upper-left%2C+skimming+across+dew-beaded+foreground+grass+blades+and+turning+flooded+terrace+pools+into+cool+silver-blue+mirrors...) · *作成者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+
+#### NB3-055 · [Directional Window-Lit Ceramic Artist Studio Editorial Portrait](https://banana3.live/prompts/window-lit-ceramic-artist-natural-portrait/)
+
+`3:4` · `4K` · `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/window-lit-ceramic-artist-natural-portrait/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-055.jpg" alt="Directional Window-Lit Ceramic Artist Studio Editorial Portrait" width="380" /></a>
+
+Sculpt authentic skin tones, linen apron weave, and clay-dusted fingers using soft directional north-window daylight against a warm ochre pottery studio wall.
+
+```text
+Naturalistic editorial portrait of a ceramic artist with short dark curly hair in her sunlit pottery studio, wearing a chunky charcoal wool sweater beneath a weathered raw-linen apron as her clay-dusted hands gently shape a small piece of wet stoneware. Soft directional daylight streams from a tall mullioned window on the left, modeling subtle cheek contours, natural skin pores, and rough linen fibers against a warm muted ochre plaster wall with blurred ceramic vessels on wooden shelves behind.
+```
+
+> 💡 **ワークフローのコツ:** Great for founder-story campaigns, artisanal D2C brand pages, and realistic talking-head video keyframes.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/window-lit-ceramic-artist-natural-portrait/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-055&capability=depth-relighting&scene=video-keyframe&prompt=Naturalistic+editorial+portrait+of+a+ceramic+artist+with+short+dark+curly+hair+in+her+sunlit+pottery+studio%2C+wearing+a+chunky+charcoal+wool+sweater+beneath+a+weathered+raw-linen+apron+as+her+clay-dusted+hands+gently+shape+a+small+piece+of+wet+stoneware.+Soft+directional+daylight+streams+from+a+tall+mullioned+window...) · *作成者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+
+#### NB3-056 · [Moody Atmospheric Fog & Dark Pine Forest Hiker Keyframe](https://banana3.live/prompts/moody-misty-forest-hiker-atmospheric-lighting/)
+
+`16:9` · `4K` · `Video Keyframes & Relighting` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/moody-misty-forest-hiker-atmospheric-lighting/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-056.jpg" alt="Moody Atmospheric Fog &amp; Dark Pine Forest Hiker Keyframe" width="380" /></a>
+
+Use heavy depth-layered forest fog and desaturated slate-blue lighting to frame a lone hiker silhouette wearing technical outdoor gear.
+
+```text
+Moody outdoor photography, heavy atmospheric fog, dark misty forest, desaturated blue and grey tones, silhouette of a hiker, cinematic lighting, mystery and solitude, high end technical gear
+```
+
+> 💡 **ワークフローのコツ:** Strong widescreen backdrop for outdoor apparel launches, bold white presentation title slides, or moody film openings.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/moody-misty-forest-hiker-atmospheric-lighting/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-056&capability=depth-relighting&scene=video-keyframe&prompt=Moody+outdoor+photography%2C+heavy+atmospheric+fog%2C+dark+misty+forest%2C+desaturated+blue+and+grey+tones%2C+silhouette+of+a+hiker%2C+cinematic+lighting%2C+mystery+and+solitude%2C+high+end+technical+gear) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/moody-outdoor-photography) · 2026-12-05*
+
+#### NB3-057 · [Nostalgic 35mm Kodak Portra Analog Film Light-Leak Aesthetic](https://banana3.live/prompts/analog-35mm-kodak-portra-film-lighting/)
+
+`16:9` · `4K` · `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/analog-35mm-kodak-portra-film-lighting/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-057.jpg" alt="Nostalgic 35mm Kodak Portra Analog Film Light-Leak Aesthetic" width="380" /></a>
+
+Infuse candid outdoor lifestyle photography with muted Kodak Portra warmth, fine 35mm emulsion grain, subtle edge light leaks, and a classic corner date stamp.
+
+```text
+Analog film photography aesthetic, 35mm film grain, outdoor lifestyle shot, slight light leak, vintage date stamp in corner, muted Kodak Portra color palette, candid hiking moment, nostalgic and authentic, soft focus.
+```
+
+> 💡 **ワークフローのコツ:** Ideal for lifestyle lookbooks, indie music visuals, and warm human-first social campaigns.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/analog-35mm-kodak-portra-film-lighting/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-057&capability=depth-relighting&scene=video-keyframe&prompt=Analog+film+photography+aesthetic%2C+35mm+film+grain%2C+outdoor+lifestyle+shot%2C+slight+light+leak%2C+vintage+date+stamp+in+corner%2C+muted+Kodak+Portra+color+palette%2C+candid+hiking+moment%2C+nostalgic+and+authentic%2C+soft+focus.) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/analog-film-photography-aesthetic) · 2026-12-05*
+
+#### NB3-058 · [Late-Night Smartphone Screen-Glow Intimate Sofa Portrait](https://banana3.live/prompts/late-night-phone-glow-sofa-portrait-relight/)
+
+`3:4` · `4K` · `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/late-night-phone-glow-sofa-portrait-relight/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-058.jpg" alt="Late-Night Smartphone Screen-Glow Intimate Sofa Portrait" width="380" /></a>
+
+Light a dim late-night living room almost exclusively with the cool directional glow of a foreground smartphone screen reflecting off thin metal glasses.
+
+```text
+A young adult woman with soft refined features, thin metal glasses, and shoulder-length dark tousled hair, leaning forward across a dark upholstered couch at night. She wears a pale cream lace-trim camisole with thin straps and matching soft shorts. One hand holds a smartphone close to the foreground, the screen glow casting cool reflections on her fingers and glasses lenses. Her expression is dreamy and softly tired, eyes lifted toward the camera as if she just looked up from scrolling, lips gently closed in a relaxed pout.
+
+Shot in a vertical 3:4 frame at slightly above eye level, medium close-up to three-quarter portrait. Warm dim tungsten room light mixed with cool phone-screen reflections, no flash, soft falloff across the couch and wall. Shallow depth of field, soft low-light grain, slight motion blur, natural imperfect sharpness. Background: plain beige-gray wall, minimal decor, late-night atmosphere. Soft glam makeup: subtle eyeliner, long lashes, smooth skin, glossy pink-nude lips. Realistic social-media night portrait aesthetic.
+```
+
+> 💡 **ワークフローのコツ:** A masterclass in single-source practical relighting for moody indie shorts, app lifestyle ads, and night scenes.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/late-night-phone-glow-sofa-portrait-relight/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-058&capability=depth-relighting&scene=video-keyframe&prompt=A+young+adult+woman+with+soft+refined+features%2C+thin+metal+glasses%2C+and+shoulder-length+dark+tousled+hair%2C+leaning+forward+across+a+dark+upholstered+couch+at+night.+She+wears+a+pale+cream+lace-trim+camisole+with+thin+straps+and+matching+soft+shorts.+One+hand+holds+a+smartphone+close+to+the+foreground%2C+the+screen+glo...) · *作成者: [iamaiistudio (@iamaiistudio)](https://x.com/iamaiistudio) · [freestylefly/awesome-gpt-image-2](https://x.com/iamaiistudio/status/2063231612478017579) · 2026-12-05*
+
+#### NB3-059 · [Grand Gothic Hall Candlelight & Glowing Pillar Volumetric Relighting](https://banana3.live/prompts/gothic-hall-volumetric-altar-relighting/)
+
+`16:9` · `4K` · `Video Keyframes & Relighting` `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/gothic-hall-volumetric-altar-relighting/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-059.jpg" alt="Grand Gothic Hall Candlelight &amp; Glowing Pillar Volumetric Relighting" width="380" /></a>
+
+Combine warm golden altar candlelight with eerie glowing stone-pillar cracks and mirror-wet floor reflections in a parameterized dark-fantasy wide shot.
+
+```text
+A highly detailed, cinematic wide shot of a grand, dark gothic hall with a {argument name="atmosphere" default="dark fantasy"} aesthetic. In the center, a single figure wearing a {argument name="clothing" default="long white robe"} kneels on a highly reflective stone floor, facing an ornate golden altar illuminated by a row of lit candles. To the right of the kneeling figure, a single {argument name="floor_object" default="wooden violin"} rests on the ground. The cavernous room is framed by massive dark stone pillars detailed with {argument name="accent_color" default="glowing blue"} ethereal cracks and veins. Suspended from the high ceiling are dozens of {argument name="floating_objects" default="white porcelain theatrical masks"} hanging on thin strings, filling the upper half of the space and creating a haunting, surreal atmosphere. The lighting is dramatic and moody, featuring a rich color palette of deep blacks, tarnished golds, and cool blue accents. Format 16:9.
+```
+
+> 💡 **ワークフローのコツ:** Customize the 5 live variables to spin up boss arenas, music-video sets, or fantasy trailer keyframes in seconds.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/gothic-hall-volumetric-altar-relighting/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-059&capability=depth-relighting&scene=video-keyframe&prompt=A+highly+detailed%2C+cinematic+wide+shot+of+a+grand%2C+dark+gothic+hall+with+a+dark+fantasy+aesthetic.+In+the+center%2C+a+single+figure+wearing+a+long+white+robe+kneels+on+a+highly+reflective+stone+floor%2C+facing+an+ornate+golden+altar+illuminated+by+a+row+of+lit+candles.+To+the+right+of+the+kneeling+figure%2C+a+single+woode...) · *作成者: [nomen_machine (@nomen_machine)](https://x.com/nomen_machine) · [freestylefly/awesome-gpt-image-2](https://x.com/nomen_machine) · 2026-12-05*
+
+</details>
+
+<details>
+<summary><strong>08. Native 8K &amp; Upscaling</strong> — <code>NATIVE 8K</code> (8 件)</summary>
+
+> Render print-grade 8K hero visuals or upscale 2K/4K drafts to 8K while preserving micro-typography, fabric weaves, brushed metal grain, and exact facial identity without invented artifacts.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/native-8k-upscale/)**
+
+#### NB3-008 · [2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock](https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale/)
+
+`16:9` · `8K` · `Brand Posters & Campaigns` `E-Commerce & Product`
+
+<a href="https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock" width="380" /></a>
+
+Upscale an approved 2K campaign visual to crisp 8K print resolution while strictly preserving tiny packaging copy and textures with zero hallucinated edits.
+
+```text
+Perform lossless 2K-to-8K super-resolution upscaling on the uploaded {argument name="source_res" default="2K approved campaign draft"} for large-format 300 DPI outdoor billboard printing. Faithfully resolve {argument name="texture_focus" default="fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain"} at native 8K sharpness (7680x4320). Strict zero-hallucination constraint: do NOT alter facial likeness, invent extra background objects, modify brand logos, or distort any letterform.
+```
+
+> 💡 **ワークフローのコツ:** Iterate cheaply at 2K until stakeholders sign off, then run this single lossless 8K pass right before sending to the print house.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-008&capability=native-8k-upscale&scene=brand-poster&prompt=Perform+lossless+2K-to-8K+super-resolution+upscaling+on+the+uploaded+2K+approved+campaign+draft+for+large-format+300+DPI+outdoor+billboard+printing.+Faithfully+resolve+fine+legal+disclaimer+micro-text%2C+brushed+aluminum+grain%2C+and+subtle+film+grain+at+native+8K+sharpness+%287680x4320%29.+Strict+zero-hallucination+constra...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-060 · [Qingming Shanghe Tu Ultra-Dense Silk Handscroll Modern City Panorama](https://banana3.live/prompts/qingming-scroll-modern-city-ultra-panorama/)
+
+`21:9` · `8K` · `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/qingming-scroll-modern-city-ultra-panorama/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-060.jpg" alt="Qingming Shanghe Tu Ultra-Dense Silk Handscroll Modern City Panorama" width="380" /></a>
+
+Reimagine a bustling contemporary riverwalk in Zhang Zeduan's scattered-perspective Song Dynasty ink-and-color handscroll style packed with microscopic crowds and bridges.
+
+```text
+A magnificent, highly detailed traditional Chinese ink and color handscroll painting on ancient silk, perfectly mimicking the artistic style, brushwork, and scattered perspective of Zhang Zeduan's masterpiece "Along the River During the Qingming Festival".
+Center Scene: Overlooking the bustling modern Chicago Riverwalk. The focus is the massive steel bascule bridge (DuSable Bridge/Michigan Avenue Bridge), with traffic, countless cars, yellow taxis, and Chicago Transit Authority (CTA) buses shuttling across, all depicted with precise traditional brushstrokes.
+Environmental Details: On the Chicago River below, modern architectural style cruise ships, water taxis, and kayaks shuttle back and forth. Skyscrapers of various styles line the riverbanks (resembling the Wrigley Building and Tribune Tower), painted using traditional "Jiehua" architectural painting techniques. Elevated railways and moving "L" trains are visible in the background.
+Human Activity: The Riverwalk and sidewalks by the bridge are crowded with hundreds of small figures in modern casual wear. Some are jogging, some are taking photos with smartphones, some are queuing at street food stalls (hot dog stands), and some are walking dogs. The whole scene is rich in detail, slightly chaotic, and presented in soft retro earth tones.
+```
+
+> 💡 **ワークフローのコツ:** Swap Chicago Riverwalk for Tokyo, Shanghai, or London to generate zoomable ultra-wide editorial panoramas.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/qingming-scroll-modern-city-ultra-panorama/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-060&capability=native-8k-upscale&scene=explainer-ppt&prompt=A+magnificent%2C+highly+detailed+traditional+Chinese+ink+and+color+handscroll+painting+on+ancient+silk%2C+perfectly+mimicking+the+artistic+style%2C+brushwork%2C+and+scattered+perspective+of+Zhang+Zeduan%27s+masterpiece+%22Along+the+River+During+the+Qingming+Festival%22.%0ACenter+Scene%3A+Overlooking+the+bustling+modern+Chicago+Riverw...) · *作成者: [dotey (@dotey)](https://x.com/dotey) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/dotey/status/1992469131438719122?s=20) · 2026-12-05*
+
+#### NB3-061 · [Museum-Grade Carved Polished Marble Sculpture Transformation](https://banana3.live/prompts/carved-polished-marble-sculpture-macro/)
+
+`1:1` · `8K` · `Brand Posters & Campaigns` `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/carved-polished-marble-sculpture-macro/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-061.jpg" alt="Museum-Grade Carved Polished Marble Sculpture Transformation" width="380" /></a>
+
+Sculpt any uploaded subject in luminous, hand-polished Carrara marble revealing fine mineral veining, chisel craftsmanship, and soft museum gallery lighting.
+
+```text
+A photorealistic image of an ultra-detailed sculpture of the subject in image made of shining marble. The sculpture should display smooth and reflective marble surface, emphasizing its luster and artistic craftsmanship. The design is elegant, highlighting the beauty and depth of marble. The lighting in the image should enhance the sculpture's contours and textures, creating a visually stunning and mesmerizing effect
+```
+
+> 💡 **ワークフローのコツ:** Upload a founder portrait, mascot, or product silhouette for timeless classical luxury campaign visuals.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/carved-polished-marble-sculpture-macro/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-061&capability=native-8k-upscale&scene=brand-poster&prompt=A+photorealistic+image+of+an+ultra-detailed+sculpture+of+the+subject+in+image+made+of+shining+marble.+The+sculpture+should+display+smooth+and+reflective+marble+surface%2C+emphasizing+its+luster+and+artistic+craftsmanship.+The+design+is+elegant%2C+highlighting+the+beauty+and+depth+of+marble.+The+lighting+in+the+image+sho...) · *作成者: [umesh_ai (@umesh_ai)](https://x.com/umesh_ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/umesh_ai/status/1960370946562564353) · 2026-12-05*
+
+#### NB3-062 · [WPA Vintage National Park Screenprint Landscape Poster](https://banana3.live/prompts/wpa-national-park-vintage-screenprint-poster/)
+
+`16:9` · `8K` · `Brand Posters & Campaigns` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/wpa-national-park-vintage-screenprint-poster/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-062.jpg" alt="WPA Vintage National Park Screenprint Landscape Poster" width="380" /></a>
+
+Capture heroic mountain silhouettes, hazy atmospheric layers, authentic screen-print ink grain, and bold vintage poster typography in burnt orange, sage, and navy.
+
+```text
+WPA National Park poster style, flat vector illustration, majestic mountain landscape, limited color palette of burnt orange, sage green, and navy blue, screen print texture, bold vintage typography, hazy atmospheric perspective, heroic and timeless
+```
+
+> 💡 **ワークフローのコツ:** Print-ready at large poster dimensions—swap the mountain range for your brand retreat, summit, or outdoor collection.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/wpa-national-park-vintage-screenprint-poster/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-062&capability=native-8k-upscale&scene=brand-poster&prompt=WPA+National+Park+poster+style%2C+flat+vector+illustration%2C+majestic+mountain+landscape%2C+limited+color+palette+of+burnt+orange%2C+sage+green%2C+and+navy+blue%2C+screen+print+texture%2C+bold+vintage+typography%2C+hazy+atmospheric+perspective%2C+heroic+and+timeless) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/wpa-national-park-poster-style) · 2026-12-05*
+
+#### NB3-063 · [New Chinese Minimalist Ink-Wash & Gold-Leaf Zen Illustration](https://banana3.live/prompts/new-chinese-ink-wash-minimalist-courtyard/)
+
+`16:9` · `8K` · `Brand Posters & Campaigns` `Explainer Slides & Podcasts`
+
+<a href="https://banana3.live/prompts/new-chinese-ink-wash-minimalist-courtyard/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-063.jpg" alt="New Chinese Minimalist Ink-Wash &amp; Gold-Leaf Zen Illustration" width="380" /></a>
+
+Balance black walls, winding white paths, traditional Cunfa rock textures, ancient pines, and delicate gold accents across tranquil Liubai negative space.
+
+```text
+New Chinese-style minimalist illustration, hierarchical composition of dark wall and winding white path. Color palette: Black, white, and gold accents. Textures: Soft light and shadow transitions, traditional ink wash rock textures (Cunfa technique). Elements: Ancient pines, hidden courtyard, tiny figures for scale. Vibe: Ethereal, tranquil, elegant, heavy use of negative space (Liubai), zen-like atmosphere.
+```
+
+> 💡 **ワークフローのコツ:** Ideal for tea/wellness packaging, cultural keynote openers, and serene editorial header art.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/new-chinese-ink-wash-minimalist-courtyard/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-063&capability=native-8k-upscale&scene=brand-poster&prompt=New+Chinese-style+minimalist+illustration%2C+hierarchical+composition+of+dark+wall+and+winding+white+path.+Color+palette%3A+Black%2C+white%2C+and+gold+accents.+Textures%3A+Soft+light+and+shadow+transitions%2C+traditional+ink+wash+rock+textures+%28Cunfa+technique%29.+Elements%3A+Ancient+pines%2C+hidden+courtyard%2C+tiny+figures+for+scale....) · *作成者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/new-chinese-style-minimalist-illustration) · 2026-12-05*
+
+#### NB3-064 · [Oversized Futuristic Comfort Clog Apple-Meets-Fashion Campaign](https://banana3.live/prompts/giant-futuristic-comfort-clog-campaign/)
+
+`3:4` · `8K` · `E-Commerce & Product` `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/giant-futuristic-comfort-clog-campaign/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-064.jpg" alt="Oversized Futuristic Comfort Clog Apple-Meets-Fashion Campaign" width="380" /></a>
+
+Stage a relaxed model leaning against a giant sculpted clog on a glossy reflective studio floor backed by a sky-blue-to-lavender gradient and towering behind-subject typography.
+
+```text
+Hyper-realistic premium product advertisement: an oversized futuristic comfort clog sits on a smooth glossy reflective floor. A modern model in soft neutral-toned athleisure (off-white / beige) leans casually against the giant shoe with a relaxed, confident posture.
+
+Backdrop: clean gradient flowing from soft sky blue into subtle lavender, with massive bold sans-serif typography reading "STEP INTO EASE" stretched vertically, partially tucked behind the subject.
+
+Lighting: high-end studio lighting, soft highlights, gentle floor reflections, and a subtle rim light tracing the model and the product for depth.
+
+Composition: editorial magazine layout, subject perfectly centered, generous negative space, luxury campaign mood.
+
+Small minimal copy at the bottom: "Designed for all-day comfort. Made to move with you."
+
+Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper-realistic, premium commercial photography, 8K, razor-sharp detail.
+```
+
+> 💡 **ワークフローのコツ:** Swap the clog and slogan "STEP INTO EASE" for any hero consumer product to craft flagship billboard campaigns.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/giant-futuristic-comfort-clog-campaign/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-064&capability=native-8k-upscale&scene=ecommerce-product&prompt=Hyper-realistic+premium+product+advertisement%3A+an+oversized+futuristic+comfort+clog+sits+on+a+smooth+glossy+reflective+floor.+A+modern+model+in+soft+neutral-toned+athleisure+%28off-white+%2F+beige%29+leans+casually+against+the+giant+shoe+with+a+relaxed%2C+confident+posture.%0A%0ABackdrop%3A+clean+gradient+flowing+from+soft+sky+bl...) · *作成者: [iamaiistudio (@iamaiistudio)](https://x.com/iamaiistudio) · [freestylefly/awesome-gpt-image-2](https://x.com/iamaiistudio/status/2057281549851377866) · 2026-12-05*
+
+#### NB3-065 · [Cinematic Tilt-Shift Miniature Road Rising Out of a Printed City Map](https://banana3.live/prompts/miniature-tilt-shift-city-map-diorama-poster/)
+
+`1:1` · `8K` · `Video Keyframes & Relighting` `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/miniature-tilt-shift-city-map-diorama-poster/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-065.jpg" alt="Cinematic Tilt-Shift Miniature Road Rising Out of a Printed City Map" width="380" /></a>
+
+Blend a printed vintage city map seamlessly into a golden-hour 3D tilt-shift diorama with a realistic vehicle curving toward iconic skyline landmarks.
+
+```text
+Create a highly detailed cinematic miniature tilt-shift travel scene of [CITY NAME] featuring a realistic [VEHICLE NAME] driving along a winding elevated road that emerges naturally from a printed vintage-style city map. The road should curve dramatically toward the background skyline and landmarks of [CITY NAME], while the vehicle remains the clear focal point in the foreground.
+
+Blend the real city seamlessly with the illustrated map surface so the road appears integrated into the map itself. Include recognizable local landmarks, waterways, architecture, vegetation, and atmosphere associated with [CITY NAME], but keep the composition clean and uncluttered.
+
+Show large bold typography of "[CITY NAME]" printed directly on the map in the foreground. Use warm golden-hour lighting, shallow depth of field, realistic textures, cinematic shadows, aerial perspective, and photorealistic detail. The overall aesthetic should feel like a premium Instagram travel poster mixed with a miniature diorama.
+
+Aspect ratio 1:1.
+```
+
+> 💡 **ワークフローのコツ:** Swap [CITY NAME] and [VEHICLE NAME] to produce high-engagement travel campaigns, mobility ads, or city launch announcements.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/miniature-tilt-shift-city-map-diorama-poster/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-065&capability=native-8k-upscale&scene=video-keyframe&prompt=Create+a+highly+detailed+cinematic+miniature+tilt-shift+travel+scene+of+%5BCITY+NAME%5D+featuring+a+realistic+%5BVEHICLE+NAME%5D+driving+along+a+winding+elevated+road+that+emerges+naturally+from+a+printed+vintage-style+city+map.+The+road+should+curve+dramatically+toward+the+background+skyline+and+landmarks+of+%5BCITY+NAME%5D%2C+w...) · *作成者: [SimplyAnnisa (@SimplyAnnisa)](https://x.com/SimplyAnnisa) · [freestylefly/awesome-gpt-image-2](https://x.com/SimplyAnnisa/status/2062358269172101240) · 2026-12-05*
+
+#### NB3-066 · [85mm Photorealistic Macro Miniature City Hidden Inside Human Hair](https://banana3.live/prompts/hyper-macro-miniature-city-in-human-hair/)
+
+`3:4` · `8K` · `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/hyper-macro-miniature-city-in-human-hair/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-066.jpg" alt="85mm Photorealistic Macro Miniature City Hidden Inside Human Hair" width="380" /></a>
+
+Test extreme native 8K micro-resolution with true skin pores, visible hair roots, weathered tiny buildings, and pedestrians nestled among real strands—zero CGI gloss.
+
+```text
+Macro photograph of a miniature city hidden in human hair, clearly on a real human head, with part of the forehead and hairline visible, realistic skin texture with pores, tiny people walking through the streets between the hair strands, extremely small but realistic proportions, macro photography, 85mm lens, shallow depth of field, natural lighting, neutral colors, no warm tones, ultra realistic hair with visible roots, natural imperfections, slightly messy strands, realistic materials, slightly dirty buildings, no perfect surfaces, photorealistic, looks like a real photo, no illustration, no CGI, no glow
+```
+
+> 💡 **ワークフローのコツ:** A show-stopping creative concept for surreal brand teasers, film festival posters, and optical detail benchmarks.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/hyper-macro-miniature-city-in-human-hair/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-066&capability=native-8k-upscale&scene=video-keyframe&prompt=Macro+photograph+of+a+miniature+city+hidden+in+human+hair%2C+clearly+on+a+real+human+head%2C+with+part+of+the+forehead+and+hairline+visible%2C+realistic+skin+texture+with+pores%2C+tiny+people+walking+through+the+streets+between+the+hair+strands%2C+extremely+small+but+realistic+proportions%2C+macro+photography%2C+85mm+lens%2C+shallo...) · *作成者: [krafterlab (@krafterlab)](https://x.com/krafterlab) · [freestylefly/awesome-gpt-image-2](https://x.com/krafterlab/status/2051399740986740986) · 2026-12-05*
+
+</details>
+
+<details>
+<summary><strong>09. 14-Ref Brand Consistency</strong> — <code>14-REF LOCK</code> (8 件)</summary>
+
+> Feed up to 14 reference images simultaneously to enforce multi-angle character turnarounds, consistent product geometry, and cohesive omnichannel campaign visuals across an entire launch.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/multi-ref-consistency/)**
+
+#### NB3-009 · [12-Reference Omnichannel Brand Campaign Hero & Packaging Lock](https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite/)
+
+`16:9` · `4K` · `Brand Posters & Campaigns` `E-Commerce & Product`
+
+<a href="https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12-Reference Omnichannel Brand Campaign Hero &amp; Packaging Lock" width="380" /></a>
+
+Bind 12 reference images across product angles, palette swatches, and art direction to generate on-brand campaign photography with zero logo drift.
+
+```text
+Synthesize an editorial hero visual set inside a {argument name="campaign_scene" default="sunlit architectural pop-up flagship display table"} strictly governed by all 12 uploaded brand references: lock {argument name="brand_dna_lock" default="Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling"}. Maintain exact bottle silhouettes, embossed wordmarks, cap proportions, and lighting temperature across every SKU on the table so this banner matches the rest of the Q4 launch suite seamlessly.
+```
+
+> 💡 **ワークフローのコツ:** Organize your 12 reference slots into 3 buckets (4 product angles + 4 palette/material refs + 4 lighting/layout refs) for rock-solid brand lock.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-009&capability=multi-ref-consistency&scene=brand-poster&prompt=Synthesize+an+editorial+hero+visual+set+inside+a+sunlit+architectural+pop-up+flagship+display+table+strictly+governed+by+all+12+uploaded+brand+references%3A+lock+Ref+1-4+packaging+geometry%2C+Ref+5-8+terracotta+%26+sage+color+board%2C+Ref+9-12+Swiss+typography+%26+prop+styling.+Maintain+exact+bottle+silhouettes%2C+embossed+word...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-067 · [Deep-Sea Salvage Diver 3-View Turnaround & Expression Sheet](https://banana3.live/prompts/deep-sea-salvage-diver-character-turnaround/)
+
+`4:3` · `4K` · `Game Assets & Sprites` `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/deep-sea-salvage-diver-character-turnaround/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-067.jpg" alt="Deep-Sea Salvage Diver 3-View Turnaround &amp; Expression Sheet" width="380" /></a>
+
+Generate a production-grade character bible featuring front, side, and back orthographic turnarounds, a close-up portrait, and three locked expressions on neutral studio gray.
+
+```text
+Production-grade realistic character concept turnaround sheet for "WREN — DEEP-SEA SALVAGE DIVER" on a clean neutral #D8DADC studio backdrop. Left half displays three aligned full-body orthographic views labeled "Front View", "Side View", and "Back View" wearing a weathered black-and-olive neoprene diving suit, brass collar ring, leather cross-body harness with analog pressure gauge, utility pouches, carabiners, and mud-scuffed heavy boots. Upper-right displays a sharp "Face Close-Up" portrait with messy dark updo and light freckles; lower-right shows three aligned "Expressions" panels labeled "Neutral", "Smirk", and "Angry" maintaining 100% facial identity and gear continuity across every view.
+```
+
+> 💡 **ワークフローのコツ:** Feed this single turnaround sheet into Nano Banana 3 multi-ref slots to lock the same character across an entire game or storyboard.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/deep-sea-salvage-diver-character-turnaround/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-067&capability=multi-ref-consistency&scene=game-assets&prompt=Production-grade+realistic+character+concept+turnaround+sheet+for+%22WREN+%E2%80%94+DEEP-SEA+SALVAGE+DIVER%22+on+a+clean+neutral+%23D8DADC+studio+backdrop.+Left+half+displays+three+aligned+full-body+orthographic+views+labeled+%22Front+View%22%2C+%22Side+View%22%2C+and+%22Back+View%22+wearing+a+weathered+black-and-olive+neoprene+diving+suit%2C+bras...) · *作成者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+
+#### NB3-068 · [Six-Panel 3:00 AM Artisan Bakery Cinematic Storyboard Sheet](https://banana3.live/prompts/six-panel-3am-bakery-cinematic-storyboard/)
+
+`16:9` · `4K` · `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/six-panel-3am-bakery-cinematic-storyboard/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-068.jpg" alt="Six-Panel 3:00 AM Artisan Bakery Cinematic Storyboard Sheet" width="380" /></a>
+
+Direct a 6-beat short film on one annotated contact sheet—locking the baker's likeness, cool moonlight-vs-warm-oven color script, and camera progression from wide to close-up.
+
+```text
+Create a clean 3x2 cinematic six-panel storyboard sheet on warm off-white paper with numbered shot captions and brief camera-composition notes beneath each 16:9 frame, telling the quiet morning story of a female artisan baker starting work at 3:00 AM. Panel 1: "EMPTY BAKERY KITCHEN — 3:00 AM" (static wide shot, cool blue moonlight through tall windows). Panel 2: "SHAPING DOUGH" (side medium shot, warm overhead lamp on hands and flour). Panel 3: "SLIDING TRAYS INTO THE OVEN" (over-shoulder medium shot, golden oven glow). Panel 4: "WAITING BY THE WINDOW" (calm profile holding a mug looking at rainy streetlamps). Panel 5: "FIRST CUSTOMER AT THE DOOR" (over-shoulder backlit silhouette at glass entry). Panel 6: "WARM BREAD & SHUTTERS RISE" (low close-up on steaming sourdough loaves beside a chalkboard reading "Fresh Bread 3AM"). Maintain strict character, apron, kitchen layout, and blue-amber color continuity across all six panels.
+```
+
+> 💡 **ワークフローのコツ:** Use one 6-panel storyboard to pitch directors or slice each frame individually as consistent start frames for video generation.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/six-panel-3am-bakery-cinematic-storyboard/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-068&capability=multi-ref-consistency&scene=video-keyframe&prompt=Create+a+clean+3x2+cinematic+six-panel+storyboard+sheet+on+warm+off-white+paper+with+numbered+shot+captions+and+brief+camera-composition+notes+beneath+each+16%3A9+frame%2C+telling+the+quiet+morning+story+of+a+female+artisan+baker+starting+work+at+3%3A00+AM.+Panel+1%3A+%22EMPTY+BAKERY+KITCHEN+%E2%80%94+3%3A00+AM%22+%28static+wide+shot%2C+cool...) · *作成者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+
+#### NB3-069 · [All-in-One Character Concept Bible (Proportions, 3-View, Expressions & Poses)](https://banana3.live/prompts/complete-character-concept-design-bible/)
+
+`4:3` · `4K` · `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/complete-character-concept-design-bible/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-069.jpg" alt="All-in-One Character Concept Bible (Proportions, 3-View, Expressions &amp; Poses)" width="380" /></a>
+
+Expand a single character reference into a complete production sheet covering head-to-body ratio guides, front/side/back views, expressions, action poses, and costume callouts.
+
+```text
+Generate character design for me (Character Design)
+
+Proportion design (different height comparisons, head-to-body ratio, etc.)
+
+Three views (front, side, back)
+
+Expression design (Expression Sheet) → like the image you sent
+
+Pose design (Pose Sheet) → various common poses
+
+Costume design (Costume Design)
+```
+
+> 💡 **ワークフローのコツ:** Upload 1 sketch or avatar to build a studio-ready character design doc for illustrators and 3D modelers.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/complete-character-concept-design-bible/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-069&capability=multi-ref-consistency&scene=game-assets&prompt=Generate+character+design+for+me+%28Character+Design%29%0A%0AProportion+design+%28different+height+comparisons%2C+head-to-body+ratio%2C+etc.%29%0A%0AThree+views+%28front%2C+side%2C+back%29%0A%0AExpression+design+%28Expression+Sheet%29+%E2%86%92+like+the+image+you+sent%0A%0APose+design+%28Pose+Sheet%29+%E2%86%92+various+common+poses%0A%0ACostume+design+%28Costume+Design%29) · *作成者: [ZHO_ZHO_ZHO (@ZHO_ZHO_ZHO)](https://x.com/ZHO_ZHO_ZHO) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZHO_ZHO_ZHO/status/1960669234276753542) · 2026-12-05*
+
+#### NB3-070 · [Multi-Reference Model, Vehicle, Garments & Pet Composite Scene](https://banana3.live/prompts/multi-reference-fashion-props-scene-fusion/)
+
+`16:9` · `4K` · `Video Keyframes & Relighting` `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/multi-reference-fashion-props-scene-fusion/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-070.jpg" alt="Multi-Reference Model, Vehicle, Garments &amp; Pet Composite Scene" width="380" /></a>
+
+Bind 5+ independent reference items—model, car, outfit, handbag keychain, shoulder parrot, and pug with headphones—into one coherent studio scene without dropping details.
+
+```text
+A model is posing and leaning against a pink bmw. She is wearing the following items, the scene is against a light grey background. The green alien is a keychain and it's attached to the pink handbag. The model also has a pink parrot on her shoulder. There is a pug sitting next to her wearing a pink collar and gold headphones.
+```
+
+> 💡 **ワークフローのコツ:** Demonstrates multi-object binding: upload separate PNGs of your subject, product, props, and accessories in one pass.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/multi-reference-fashion-props-scene-fusion/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-070&capability=multi-ref-consistency&scene=video-keyframe&prompt=A+model+is+posing+and+leaning+against+a+pink+bmw.+She+is+wearing+the+following+items%2C+the+scene+is+against+a+light+grey+background.+The+green+alien+is+a+keychain+and+it%27s+attached+to+the+pink+handbag.+The+model+also+has+a+pink+parrot+on+her+shoulder.+There+is+a+pug+sitting+next+to+her+wearing+a+pink+collar+and+gold...) · *作成者: [MrDavids1 (@MrDavids1)](https://x.com/MrDavids1) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/MrDavids1/status/1960783672665128970) · 2026-12-05*
+
+#### NB3-071 · [Hand-Drawn Fashion Character & Lifestyle Accessory Deconstruction](https://banana3.live/prompts/hand-drawn-fashion-character-deconstruction-sheet/)
+
+`16:9` · `4K` · `Game Assets & Sprites` `E-Commerce & Product`
+
+<a href="https://banana3.live/prompts/hand-drawn-fashion-character-deconstruction-sheet/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-071.jpg" alt="Hand-Drawn Fashion Character &amp; Lifestyle Accessory Deconstruction" width="380" /></a>
+
+Center a full-body character surrounded by zoomed clothing layers, fabric swatches, 3–4 facial expressions, and an open handbag flat-lay with handwritten material callouts.
+
+```text
+Hand-drawn style fashion concept breakdown diagram.
+
+Center: A full-body shot of a stylish, confident, slightly sexy (but not explicit) female character, with a natural and energetic pose.
+
+Surrounding: Structured layout of her key elements:
+
+• Clothing layers—showing coat, underwear, leggings (lace, tulle material), shapewear, and zooming in on detail patterns.
+
+• Expression sheet—3-4 facial expressions (neutral, shy, surprised, focused).
+
+• Close-up shots—fabric fold textures, skin details, hand gestures.
+
+• Lifestyle and accessories—opened handbag containing daily items: lipstick, perfume, compact powder, hand cream, diary, health supplements.
+
+• Material annotations—handwritten style notes next to each item (e.g., "soft lace", "matte leather", "shade #520").
+
+Background: Soft beige or parchment texture, creating a design sketch atmosphere.
+
+Lighting: Clean and soft shadows, making the image integrated.
+
+Output: 4K HD 2D illustration, combining sexiness and fashion sense.
+
+Language: Chinese and English labels.
+```
+
+> 💡 **ワークフローのコツ:** Popular across anime IP promotion, VTuber debut sheets, and editorial fashion styling breakdowns.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/hand-drawn-fashion-character-deconstruction-sheet/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-071&capability=multi-ref-consistency&scene=game-assets&prompt=Hand-drawn+style+fashion+concept+breakdown+diagram.%0A%0ACenter%3A+A+full-body+shot+of+a+stylish%2C+confident%2C+slightly+sexy+%28but+not+explicit%29+female+character%2C+with+a+natural+and+energetic+pose.%0A%0ASurrounding%3A+Structured+layout+of+her+key+elements%3A%0A%0A%E2%80%A2+Clothing+layers%E2%80%94showing+coat%2C+underwear%2C+leggings+%28lace%2C+tulle+material%29...) · *作成者: [cheerselflin (@cheerselflin)](https://x.com/cheerselflin) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/cheerselflin/status/1992877077570453712?s=20) · 2026-12-05*
+
+#### NB3-072 · [RPG Character 4-Stage Level Evolution Progression Lineup](https://banana3.live/prompts/rpg-character-four-tier-level-evolution/)
+
+`4:3` · `4K` · `Game Assets & Sprites`
+
+<a href="https://banana3.live/prompts/rpg-character-four-tier-level-evolution/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-072.jpg" alt="RPG Character 4-Stage Level Evolution Progression Lineup" width="380" /></a>
+
+Evolve an uploaded base hero across four side-by-side tiers—Beginner, Intermediate, Advanced, and Elite—escalating armor craft and aura while locking core identity.
+
+```text
+Game design illustration. Based on the reference image, create four versions of the character: beginner, intermediate, advanced, and elite. Each version should have a unique appearance and be arranged in order. Character name: [ A ]
+```
+
+> 💡 **ワークフローのコツ:** Ideal for RPG progression pitches, mobile-game store screenshots, and gacha ascension previews.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/rpg-character-four-tier-level-evolution/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-072&capability=multi-ref-consistency&scene=game-assets&prompt=Game+design+illustration.+Based+on+the+reference+image%2C+create+four+versions+of+the+character%3A+beginner%2C+intermediate%2C+advanced%2C+and+elite.+Each+version+should+have+a+unique+appearance+and+be+arranged+in+order.+Character+name%3A+%5B+A+%5D) · *作成者: [KanaWorks_AI (@KanaWorks_AI)](https://x.com/KanaWorks_AI) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/KanaWorks_AI/status/1993191807157768597?s=20) · 2026-12-05*
+
+#### NB3-073 · [Cyberpunk Anime Techwear Hacker Character Design Sheet](https://banana3.live/prompts/cyberpunk-anime-hacker-character-design-sheet/)
+
+`4:3` · `4K` · `Game Assets & Sprites` `Video Keyframes & Relighting`
+
+<a href="https://banana3.live/prompts/cyberpunk-anime-hacker-character-design-sheet/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-073.jpg" alt="Cyberpunk Anime Techwear Hacker Character Design Sheet" width="380" /></a>
+
+Assemble a polished cel-shaded turnaround (front, side, back) for "NEO // RIN" with translucent cyber visor, gadget close-ups, BYTE//NULL decals, and neon cyan/pink swatches.
+
+```text
+Ultra-detailed cyberpunk anime character design sheet of a teenage genius hacker girl named “NEO // RIN”, full body turnaround (front, side, back) plus close-up portrait and accessory callouts. Short silver-white bob haircut with neon cyan and magenta gradient streaks, glowing translucent cyber visor over one eye, pale skin, sharp violet eyes, calm confident expression. Oversized techwear jacket with black tactical cargo pants, belts, straps, dangling utility tags, cropped top, futuristic sneakers, holographic accessories, barcode decals, warning symbols, “BYTE//NULL” typography, hacker aesthetic.
+Color palette: matte black, dark gray, white, neon cyan, neon pink.
+Style inspired by high-end Japanese concept art, futuristic streetwear, cyberpunk fashion, Akira + Ghost in the Shell + modern anime key visual aesthetics.
+Include clean character reference sheet layout with labeled details, logo designs, UI graphics, gadget closeups, and color palette on white background.
+Highly polished cel shading, crisp lineart, soft glow effects, intricate clothing folds, layered accessories, dynamic fashion silhouette, professional game concept art quality, 4k, ultra detailed.
+```
+
+> 💡 **ワークフローのコツ:** Use the embedded color palette and gadget callouts as a visual bible for consistent game sprites or anime trailers.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/cyberpunk-anime-hacker-character-design-sheet/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-073&capability=multi-ref-consistency&scene=game-assets&prompt=Ultra-detailed+cyberpunk+anime+character+design+sheet+of+a+teenage+genius+hacker+girl+named+%E2%80%9CNEO+%2F%2F+RIN%E2%80%9D%2C+full+body+turnaround+%28front%2C+side%2C+back%29+plus+close-up+portrait+and+accessory+callouts.+Short+silver-white+bob+haircut+with+neon+cyan+and+magenta+gradient+streaks%2C+glowing+translucent+cyber+visor+over+one+eye%2C+p...) · *作成者: [Kashberg_0 (@Kashberg_0)](https://x.com/Kashberg_0) · [freestylefly/awesome-gpt-image-2](https://x.com/Kashberg_0/status/2055865126335762902) · 2026-12-05*
+
+</details>
+
+<details>
+<summary><strong>10. Batch GCS Pipeline</strong> — <code>GCS BATCH</code> (8 件)</summary>
+
+> Run deterministic JSON-driven batch jobs that generate localized ad matrices, multi-SKU e-commerce catalogs, or game skin rarity tiers and write output manifests directly to Google Cloud Storage buckets.
+>
+> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/batch-gcs-pipeline/)**
+
+#### NB3-010 · [Structured GCS Batch SKU Colorway & Multi-Angle Catalog Pipeline](https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix/)
+
+`1:1` · `4K` · `E-Commerce & Product` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="Structured GCS Batch SKU Colorway &amp; Multi-Angle Catalog Pipeline" width="380" /></a>
+
+Generate a deterministic 12-image SKU colorway × camera-angle matrix from base product refs and write outputs directly to a Cloud Storage (gs://) bucket.
+
+```text
+Execute a deterministic Nano Banana 3 batch generation job from the uploaded base studio product photo and lighting reference. Expand the Cartesian matrix across colorways [{argument name="sku_variants" default="SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653"}] and views [{argument name="camera_angles" default="front-hero, 45-degree-left, top-flatlay"}], locking exact product proportions, studio softbox reflections, and #F8F9FA seamless sweep across every output. Write 4K PNG deliverables directly to {argument name="gcs_output_uri" default="gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/"} using filename schema `{sku}_{angle}_4k.png` plus a JSON manifest.
+```
+
+> 💡 **ワークフローのコツ:** Connect the GCS output bucket to Shopify or your DAM webhook so new seasonal colorways publish straight into product pages.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-010&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=Execute+a+deterministic+Nano+Banana+3+batch+generation+job+from+the+uploaded+base+studio+product+photo+and+lighting+reference.+Expand+the+Cartesian+matrix+across+colorways+%5BSKU-01%3A%231D3557%2C+SKU-02%3A%232A9D8F%2C+SKU-03%3A%23E76F51%2C+SKU-04%3A%23264653%5D+and+views+%5Bfront-hero%2C+45-degree-left%2C+top-flatlay%5D%2C+locking+exact+product+propo...) · *作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+
+#### NB3-074 · [Article-to-Warm-Humanist Editorial PPT Deck Generation Pipeline](https://banana3.live/prompts/article-to-warm-editorial-ppt-deck-pipeline/)
+
+`4:5` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/article-to-warm-editorial-ppt-deck-pipeline/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-074.jpg" alt="Article-to-Warm-Humanist Editorial PPT Deck Generation Pipeline" width="380" /></a>
+
+Convert any long-form article into a structured multi-slide deck locked to warm cream paper (#F3F0E9), serif titles, crisp sans-serif body text, and unified illustration style.
+
+```text
+Help me create a set of Chinese PPTs that middle school students can understand based on the article below.
+
+First write a PPT outline, planning the content of each PPT page.
+
+Then throw the content of each PPT page to Nana Banana pro to generate the corresponding PPT page, ensuring consistent style.
+
+The specific style of the PPT should be "Anthropic/Claude style" "Warm Academic Humanism" design.
+
+Background: Use warm beige/cream (# F3F0E9) as the base color, mimicking high-quality paper texture.
+
+Font: Use elegant Serif for titles, and modern Sans-serif for body text.
+
+Color Scheme: Main colors are Terracotta Red (# D67052) and Mustard Yellow (# F0B857), with Dark Navy Blue as accents. Avoid neon colors or pure black.
+
+Visual Elements: Use a typography-focused grid layout, illustration style should be abstract, organic black hand-drawn line art, placed on solid Terracotta Red blocks, some key information uses card layout.
+
+Charts: Flat, minimalist bar charts, emphasizing data contrast, removing excess borders.
+
+Both text and images are generated by Nano Banana Pro, also do not turn the PPT into a single image, one image per page.
+
+Article content is: []
+```
+
+> 💡 **ワークフローのコツ:** Pair with a batch script to render every outline page in parallel with identical Anthropic-style warm editorial art direction.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/article-to-warm-editorial-ppt-deck-pipeline/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-074&capability=batch-gcs-pipeline&scene=explainer-ppt&prompt=Help+me+create+a+set+of+Chinese+PPTs+that+middle+school+students+can+understand+based+on+the+article+below.%0A%0AFirst+write+a+PPT+outline%2C+planning+the+content+of+each+PPT+page.%0A%0AThen+throw+the+content+of+each+PPT+page+to+Nana+Banana+pro+to+generate+the+corresponding+PPT+page%2C+ensuring+consistent+style.%0A%0AThe+specific+s...) · *作成者: [op7418 (@op7418)](https://x.com/op7418) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/op7418/status/1993159387796718006?s=20) · 2026-12-05*
+
+#### NB3-075 · [Parameterized Fantasy RPG Character Status Screen UI Template](https://banana3.live/prompts/rpg-character-status-ui-card-template/)
+
+`9:16` · `4K` · `Game Assets & Sprites` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/rpg-character-status-ui-card-template/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-075.jpg" alt="Parameterized Fantasy RPG Character Status Screen UI Template" width="380" /></a>
+
+Transform any uploaded character into a polished side-by-side RPG status screen pairing restyled fantasy costume art with structured stats, skills, and icon bars.
+
+```text
+Use the character in the original image to create a character status screen for an RPG game.
+Keep the character design and style from the original image, but change the costume to one from a fantasy RPG. Also, change the pose to suit the situation.
+Display the character from the original image and the status screen side by side.
+The status screen will list various parameters, skills, icons, etc.
+The background should be a fantasy background that matches the style of the original image.
+The status screen should be rich and stylish, like a game from 2025.
+```
+
+> 💡 **ワークフローのコツ:** Run across an entire roster of team avatars or game heroes to batch-generate matching character select cards.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/rpg-character-status-ui-card-template/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-075&capability=batch-gcs-pipeline&scene=game-assets&prompt=Use+the+character+in+the+original+image+to+create+a+character+status+screen+for+an+RPG+game.%0AKeep+the+character+design+and+style+from+the+original+image%2C+but+change+the+costume+to+one+from+a+fantasy+RPG.+Also%2C+change+the+pose+to+suit+the+situation.%0ADisplay+the+character+from+the+original+image+and+the+status+screen...) · *作成者: [AI_Kei75 (@AI_Kei75)](https://x.com/AI_Kei75) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AI_Kei75/status/1969358521356742756) · 2026-12-05*
+
+#### NB3-076 · [Ukiyoe Sumi-e Holographic Foil Collectible Trading Card Template](https://banana3.live/prompts/ukiyoe-holographic-trading-card-series/)
+
+`3:4` · `4K` · `Game Assets & Sprites` `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/ukiyoe-holographic-trading-card-series/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-076.jpg" alt="Ukiyoe Sumi-e Holographic Foil Collectible Trading Card Template" width="380" /></a>
+
+A structured collectible card recipe blending dynamic woodblock ink outlines, sumi-e elemental slashes, traditional patterned borders, and holographic foil sheen.
+
+```text
+Core Instruction: A Japanese Ukiyoe style collectible trading card design, vertical composition. The illustration style needs to closely mimic the visual aesthetics of "Demon Slayer", features include: ink outlines with varying thickness, traditional woodblock print color schemes, and dramatic dynamic composition.
+
+Subject Description: The card protagonist is {Character Name} (Title: {Hashira Name/Title}), in a dynamic fighting pose, holding {Weapon Description}. The character is performing {Breathing Style Move Name}, surrounded by {Visual Effect Description} (e.g., giant flames / water dragon / whirlwind), these effects need to be presented in Traditional Japanese Sumi-e style.
+
+Background and Material: The background needs to blend textured Holographic Foil effect, shimmering beneath the traditional ink elements.
+
+Border: The image should have a decorative border composed of Traditional Japanese Patterns (such as Seigaiha or Asanoha). At the bottom, there is a stylized banner with "{Japanese Kanji Name}" written in ancient Japanese calligraphy.
+```
+
+> 💡 **ワークフローのコツ:** Parameterize character name, weapon, and elemental move across CSV rows to mint an entire cohesive card collection.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/ukiyoe-holographic-trading-card-series/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-076&capability=batch-gcs-pipeline&scene=game-assets&prompt=Core+Instruction%3A+A+Japanese+Ukiyoe+style+collectible+trading+card+design%2C+vertical+composition.+The+illustration+style+needs+to+closely+mimic+the+visual+aesthetics+of+%22Demon+Slayer%22%2C+features+include%3A+ink+outlines+with+varying+thickness%2C+traditional+woodblock+print+color+schemes%2C+and+dramatic+dynamic+composition....) · *作成者: [MANISH1027512 (@MANISH1027512)](https://x.com/MANISH1027512) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/MANISH1027512/status/1992529793519120763) · 2026-12-05*
+
+#### NB3-077 · [2x2 Four-Season Packaging Campaign Grid With Locked Silhouette](https://banana3.live/prompts/four-season-packaging-campaign-matrix/)
+
+`1:1` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
+
+<a href="https://banana3.live/prompts/four-season-packaging-campaign-matrix/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-077.jpg" alt="2x2 Four-Season Packaging Campaign Grid With Locked Silhouette" width="380" /></a>
+
+Generate four seasonal campaign worlds (Spring, Summer, Autumn, Winter) in a single 2x2 matrix while locking the exact product bottle or box silhouette across every quadrant.
+
+```text
+PHASE 1 - PRODUCT: [ITEM] in [MATERIAL] packaging, minimal label design
+PHASE 2 - GRID: 2x2 seasonal grid, four distinct brand worlds
+PHASE 3 - COMPOSITION: each quadrant a full campaign scene with props and environment
+PHASE 4 - CONSISTENCY: same product silhouette, four distinct palettes
+
+Swap: [ITEM] / [MATERIAL] / [LABEL STYLE]
+```
+
+> 💡 **ワークフローのコツ:** Swap [ITEM], [MATERIAL], and [LABEL STYLE] to plan an entire year of seasonal e-commerce banners in one pass.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/four-season-packaging-campaign-matrix/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-077&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=PHASE+1+-+PRODUCT%3A+%5BITEM%5D+in+%5BMATERIAL%5D+packaging%2C+minimal+label+design%0APHASE+2+-+GRID%3A+2x2+seasonal+grid%2C+four+distinct+brand+worlds%0APHASE+3+-+COMPOSITION%3A+each+quadrant+a+full+campaign+scene+with+props+and+environment%0APHASE+4+-+CONSISTENCY%3A+same+product+silhouette%2C+four+distinct+palettes%0A%0ASwap%3A+%5BITEM%5D+%2F+%5BMATERIAL%5D...) · *作成者: [SRKDAN (@SRKDAN)](https://x.com/SRKDAN) · [freestylefly/awesome-gpt-image-2](https://x.com/SRKDAN/status/2048582939504431195) · 2026-12-05*
+
+#### NB3-078 · [Full-System Lifestyle Brand Touchpoint & Packaging Presentation Board](https://banana3.live/prompts/matcha-brand-complete-touchpoint-system-board/)
+
+`3:4` · `4K` · `Brand Posters & Campaigns` `E-Commerce & Product`
+
+<a href="https://banana3.live/prompts/matcha-brand-complete-touchpoint-system-board/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-078.jpg" alt="Full-System Lifestyle Brand Touchpoint &amp; Packaging Presentation Board" width="380" /></a>
+
+Produce an agency-grade identity board for "MATCHA MODE" uniting hero beverage photography, takeout cups, glass bottles, boxes, tote bags, seals, and priced menus.
+
+```text
+Create a premium “Matcha Brand Touchpoint System” visual board for a modern lifestyle brand called:
+
+“MATCHA MODE”
+
+Build a full brand identity system, not a single image.
+
+HERO SCENE:
+
+A hyper-realistic matcha drink in a ceramic cup placed on a clean natural surface.
+
+– vibrant green matcha foam with micro-bubbles
+– bamboo whisk (chasen) nearby
+– soft natural light
+– slight matcha powder dust on the surface
+– minimal Japanese aesthetic
+ATMOSPHERE:
+– calm, warm, soft daylight
+– clean background (off-white or beige)
+– subtle shadows and reflections
+– feeling of wellness and luxury
+FULL BRAND SYSTEM:
+– takeout cups (paper + glass bottles)
+– packaging boxes (minimalist design)
+– tote bags (premium lifestyle)
+– labels, stickers, seals
+– menu cards with pricing ($6.50, $8.90, etc.)
+– small typography everywhere
+– subtle imperfections (realism)
+
+DESIGN LANGUAGE:
+
+– modern minimalist typography
+– Japanese-inspired layout
+– soft green palette
+– elegant spacing
+
+INCLUDE:
+– matcha latte
+– iced matcha
+– matcha desserts
+– combo sets
+– lifestyle shots
+The composition must feel like a high-end design agency presentation.
+
+Ultra-detailed, realistic, clean, aesthetic, and highly shareable.
+```
+
+> 💡 **ワークフローのコツ:** Swap the brand name and signature beverage to pitch complete offline-to-online retail identity systems in one board.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/matcha-brand-complete-touchpoint-system-board/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-078&capability=batch-gcs-pipeline&scene=brand-poster&prompt=Create+a+premium+%E2%80%9CMatcha+Brand+Touchpoint+System%E2%80%9D+visual+board+for+a+modern+lifestyle+brand+called%3A%0A%0A%E2%80%9CMATCHA+MODE%E2%80%9D%0A%0ABuild+a+full+brand+identity+system%2C+not+a+single+image.%0A%0AHERO+SCENE%3A%0A%0AA+hyper-realistic+matcha+drink+in+a+ceramic+cup+placed+on+a+clean+natural+surface.%0A%0A%E2%80%93+vibrant+green+matcha+foam+with+micro-bubbles...) · *作成者: [Preda2005 (@Preda2005)](https://x.com/Preda2005) · [freestylefly/awesome-gpt-image-2](https://x.com/Preda2005/status/2049846981271699685) · 2026-12-05*
+
+#### NB3-079 · [2x2 Haute Horlogerie Mechanical Watch Technical Brochure Grid](https://banana3.live/prompts/haute-horlogerie-2x2-watch-spec-grid/)
+
+`16:9` · `4K` · `E-Commerce & Product` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/haute-horlogerie-2x2-watch-spec-grid/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-079.jpg" alt="2x2 Haute Horlogerie Mechanical Watch Technical Brochure Grid" width="380" /></a>
+
+Use a structured object-oriented prompt schema to render four exploded Swiss mechanical timepieces with sapphire cases, rose-gold gears, and crisp technical data panels.
+
+```text
+2x2 grid 16:9, do this for 4 most expensive strangest watches ever made:
+
+class Haute_Horlogerie_DNA:
+    def __init__(self):
+        self.subject = "[TIMEPIECE]"
+        self.parents = {
+            "composition_parent": "Exploded movement diagram with transparent case",
+            "material_parent": "Brushed titanium, sapphire crystal, rose gold gears, alligator leather",
+            "graphic_parent": "Swiss manufacture technical brochure with elegant data panels",
+            "atmosphere_parent": "Crisp daylight studio, pure white background, subtle reflection on polished surfaces"
+        }
+        self.mutations = {
+            "semantic_mutation": "The balance wheel reveals a miniature cosmos ticking inside",
+            "information_mutation": "Power reserve indicator, frequency, complication callouts, hand-finishing grades, assembly timeline",
+            "medium_mutation": "Smooth matte premium paper with embossed logo",
+            "scale_mutation": "Grain-level view of Côtes de Genève finishing and jewel bearings"
+        }
+        self.style_mix = [0.30, 0.30, 0.25, 0.10, 0.05]
+
+    def generate_subject(self):
+        subject = """
+        [TIMEPIECE] shown in its full mechanical glory. The dial, hands, movement,
+        and strap float in perfect alignment against a bright, clean background.
+        Every gear and spring is highlighted with exacting clarity.
+        """
+        return render(
+            subject,
+            format="luxury watch advertisement with technical insert",
+            title="[MODEL REFERENCE]",
+            subtitle="[MANUFACTURE / COLLECTION]",
+            constraints="bright white space, metallic brilliance, hyper-detailed, modern elegance"
+        )
+```
+
+> 💡 **ワークフローのコツ:** Demonstrates code-like structured prompting for deterministic batch catalog generation across complex luxury SKUs.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/haute-horlogerie-2x2-watch-spec-grid/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-079&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=2x2+grid+16%3A9%2C+do+this+for+4+most+expensive+strangest+watches+ever+made%3A%0A%0Aclass+Haute_Horlogerie_DNA%3A%0A++++def+__init__%28self%29%3A%0A++++++++self.subject+%3D+%22%5BTIMEPIECE%5D%22%0A++++++++self.parents+%3D+%7B%0A++++++++++++%22composition_parent%22%3A+%22Exploded+movement+diagram+with+transparent+case%22%2C%0A++++++++++++%22material_parent%22%3A+%22Brushed+tita...) · *作成者: [Gdgtify (@Gdgtify)](https://x.com/Gdgtify) · [freestylefly/awesome-gpt-image-2](https://x.com/Gdgtify/status/2056928396991488312) · 2026-12-05*
+
+#### NB3-080 · [3x2 Dynamic Water-Sculpted Brand Logo Campaign Grid](https://banana3.live/prompts/water-sculpted-brand-logos-3x2-campaign-grid/)
+
+`3:4` · `4K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
+
+<a href="https://banana3.live/prompts/water-sculpted-brand-logos-3x2-campaign-grid/" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-080.jpg" alt="3x2 Dynamic Water-Sculpted Brand Logo Campaign Grid" width="380" /></a>
+
+Render six distinct brand marks sculpted purely from transparent splashing ocean water floating above a bright sea with accurate refraction and crisp spray droplets.
+
+```text
+Create a premium 3x2 grid collage of iconic global brand logos recreated entirely from dynamic water formations, floating above a crystal-clear ocean under a vibrant blue sky. Each panel features a different logo sculpted from realistic transparent water, with detailed splashes, droplets, reflections, refractions, and flowing liquid textures. The water forms should look physically accurate, elegant, and instantly recognizable while remaining made completely of water.
+```
+
+> 💡 **ワークフローのコツ:** Swap water for molten chrome, frosted glass, or woven wool to batch-explore 6 material directions on one contact sheet.
+
+[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/water-sculpted-brand-logos-3x2-campaign-grid/) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-080&capability=batch-gcs-pipeline&scene=brand-poster&prompt=Create+a+premium+3x2+grid+collage+of+iconic+global+brand+logos+recreated+entirely+from+dynamic+water+formations%2C+floating+above+a+crystal-clear+ocean+under+a+vibrant+blue+sky.+Each+panel+features+a+different+logo+sculpted+from+realistic+transparent+water%2C+with+detailed+splashes%2C+droplets%2C+reflections%2C+refractions%2C+a...) · *作成者: [AIwithSynthia (@AIwithSynthia)](https://x.com/AIwithSynthia) · [freestylefly/awesome-gpt-image-2](https://x.com/AIwithSynthia/status/2062521441141088599) · 2026-12-05*
+
+</details>
 
 ## ⚡ Raycast / 動的変数構文ガイド
 
@@ -83,868 +2145,6 @@ Recolor only the woven knit upper of the running shoe to exact hex {argument nam
 - **[banana3.live](https://banana3.live) で**: `{argument name="..." default="..."}` が自動で入力フォームになり、編集結果をそのままコピーまたは Nano3 Studio で実行できます。
 - **Raycast Snippets で**: プロンプトをそのまま登録すれば、キーボード操作だけでパラメータ入力が完結します。
 - **バッチパイプラインで**: 変数名を CSV / JSON カラムに直接マッピングし、GCS 一括処理に組み込めます。
-
-## 📊 リポジトリ統計
-
-| 項目 | 値 |
-| :--- | :---: |
-| 収録プロンプト総数 | **30** |
-| 注目プロンプト（Featured） | **10** |
-| Nano Banana 3 コア機能数 | **10** |
-| 商用シーン数 | **6** |
-| 動的変数対応プロンプト数 | **30** |
-| 最終更新日 | `2026-12-05` |
-
-## 🌟 注目プロンプト（Featured）
-
-商用制作ですぐに使える厳選 Nano Banana 3 プロンプトです。
-
-### NB3-001 · Luxury Watch Dial & Bezel Swap Inside Binary Mask
-
-[`Precision Mask Editing`](https://banana3.live/capabilities/precision-mask) · `NB3 · Pixel Lock` · `4:5` · `4K` · `参照画像: 1` · [`E-Commerce & Product`](https://banana3.live/?scene=ecommerce-product) · [`Brand Posters & Campaigns`](https://banana3.live/?scene=brand-poster)
-
-<a href="https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="Luxury Watch Dial &amp; Bezel Swap Inside Binary Mask" width="680" /></a>
-
-Replace only the masked watch face and inner bezel while locking 100% of the steel bracelet, wrist skin, and studio reflections.
-
-> 💡 **ワークフローのコツ:** Paint a tight circular mask over the crystal interior only. Ideal for turning one studio hero shoot into a full 5-SKU watch dial catalog.
-
-```text
-Apply precision mask editing strictly inside the uploaded binary mask covering the watch dial interior. Replace the dial surface with {argument name="dial_material" default="sunburst emerald guilloché"} and render razor-sharp baton hour markers and dauphine hands in {argument name="index_metal" default="brushed 18k rose gold"}, preserving exact sapphire crystal glare angle. Hard-lock 100% of pixels outside the mask: zero drift on the brushed steel case, crown knurling, bracelet links, model wrist skin pores, or softbox specular highlights.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `dial_material` | Dial Surface Finish | `sunburst emerald guilloché` |
-| `index_metal` | Hands & Hour Markers | `brushed 18k rose gold` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Apply+precision+mask+editing+strictly+inside+the+uploaded+binary+mask+covering+the+watch+dial+interior.+Replace+the+dial+surface+with+sunburst+emerald+guilloch%C3%A9+and+render+razor-sharp+baton+hour+markers+and+dauphine+hands+in+brushed+18k+rose+gold%2C+preserving+exact+sapphire+crystal+glare+angle.+Hard-lock+100%25+of+pixels+outside+the+mask%3A+zero+drift+on+the+brushed+steel+case%2C+crown+knurling%2C+bracelet+links%2C+model+wrist+skin+pores%2C+or+softbox+specular+highlights.&capability=precision-mask&scene=ecommerce-product)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-### NB3-004 · Click-Select Jacket Fabric Swap to Waxed Canvas
-
-[`Local Object Selection`](https://banana3.live/capabilities/local-selection) · `NB3 · Click Select` · `3:4` · `4K` · `参照画像: 1` · [`E-Commerce & Product`](https://banana3.live/?scene=ecommerce-product) · [`Video Keyframes & Relighting`](https://banana3.live/?scene=video-keyframe)
-
-<a href="https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="Click-Select Jacket Fabric Swap to Waxed Canvas" width="680" /></a>
-
-Isolate only the model's outerwear via semantic local selection and swap fabric weight, sheen, and stitching while keeping pose and inner tee intact.
-
-> 💡 **ワークフローのコツ:** Click once on the jacket in your editor or pass a rough stroke; Nano Banana 3 handles hair-over-collar boundaries cleanly.
-
-```text
-Use local object selection to isolate ONLY the outer workwear jacket worn by the model—exclude the inner white crewneck tee, denim trousers, hands, hair strands, and concrete backdrop. Restyle the selected jacket surface into {argument name="fabric_type" default="heavyweight olive waxed canvas"} finished with {argument name="stitch_color" default="matte antique brass snaps with tobacco contrast stitching"}, preserving exact original sleeve creases, shoulder drape, and overcast daylight falloff. Leave every unselected garment, facial feature, and background pixel completely unaltered.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `fabric_type` | Target Jacket Material | `heavyweight olive waxed canvas` |
-| `stitch_color` | Topstitch & Hardware | `matte antique brass snaps with tobacco contrast stitching` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Use+local+object+selection+to+isolate+ONLY+the+outer+workwear+jacket+worn+by+the+model%E2%80%94exclude+the+inner+white+crewneck+tee%2C+denim+trousers%2C+hands%2C+hair+strands%2C+and+concrete+backdrop.+Restyle+the+selected+jacket+surface+into+heavyweight+olive+waxed+canvas+finished+with+matte+antique+brass+snaps+with+tobacco+contrast+stitching%2C+preserving+exact+original+sleeve+creases%2C+shoulder+drape%2C+and+overcast+daylight+falloff.+Leave+every+unselected+garment%2C+facial+feature%2C+and+background+pixel+completely+unaltered.&capability=local-selection&scene=ecommerce-product)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-### NB3-007 · Campaign Poster 4-Layer Decomposition With Background Inpainting
-
-[`Smart Layer Decomposition`](https://banana3.live/capabilities/layer-decomposition) · `NB3 · Layer Split` · `4:5` · `4K` · `参照画像: 1` · [`Brand Posters & Campaigns`](https://banana3.live/?scene=brand-poster) · [`UI & Landing Visuals`](https://banana3.live/?scene=ui-design-canvas)
-
-<a href="https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="Campaign Poster 4-Layer Decomposition With Background Inpainting" width="680" /></a>
-
-Decompose a flattened campaign poster into clean background, hero subject, foreground props, and typography layers while reconstructing hidden background pixels.
-
-> 💡 **ワークフローのコツ:** Drop the decomposed PNG layers directly into Figma or CapCut to resize one 4:5 poster into 16:9, 9:16, and animated banner formats.
-
-```text
-Perform smart layer decomposition on the uploaded flattened campaign poster, separating it into {argument name="layer_count" default="4 layers (clean background, hero product, foreground botanicals, headline typography)"} delivered as an {argument name="export_format" default="aligned RGBA PNG stack with alpha mattes"}. Cleanly inpaint every occluded background area behind the removed product, cast shadows, and headline letters so the background plate is 100% seamless when subjects are repositioned or animated in Figma or After Effects.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `layer_count` | Target Layer Stack | `4 layers (clean background, hero product, foreground botanicals, headline typography)` |
-| `export_format` | Output Layer Pack | `aligned RGBA PNG stack with alpha mattes` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Perform+smart+layer+decomposition+on+the+uploaded+flattened+campaign+poster%2C+separating+it+into+4+layers+%28clean+background%2C+hero+product%2C+foreground+botanicals%2C+headline+typography%29+delivered+as+an+aligned+RGBA+PNG+stack+with+alpha+mattes.+Cleanly+inpaint+every+occluded+background+area+behind+the+removed+product%2C+cast+shadows%2C+and+headline+letters+so+the+background+plate+is+100%25+seamless+when+subjects+are+repositioned+or+animated+in+Figma+or+After+Effects.&capability=layer-decomposition&scene=brand-poster)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-### NB3-010 · Exact HEX Sneaker Colorway Swap & Typography Callout
-
-[`HEX Color & Font Control`](https://banana3.live/capabilities/hex-font-control) · `NB3 · HEX + Font` · `16:9` · `4K` · `参照画像: 1` · [`E-Commerce & Product`](https://banana3.live/?scene=ecommerce-product) · [`Brand Posters & Campaigns`](https://banana3.live/?scene=brand-poster)
-
-<a href="https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="Exact HEX Sneaker Colorway Swap &amp; Typography Callout" width="680" /></a>
-
-Recolor only the knit upper and midsole heel clip to exact brand HEX codes while rendering razor-sharp spec typography in a named font family.
-
-> 💡 **ワークフローのコツ:** Paste your brand's exact Pantone-to-HEX values to produce 6 verified SKU colorways and hero banners from one base shoot.
-
-```text
-Using the uploaded studio sneaker hero photo, recolor ONLY the woven knit upper to exact hex {argument name="upper_hex" default="#E63946"} and the heel stabilizer clip to exact hex {argument name="accent_hex" default="#0B2545"}, preserving every knitted yarn pore, white foam midsole texture, shoelace shadow, and studio reflection without redrawing the shoe geometry. In the clean negative space at top-left, typeset the colorway spec block "EDITION 04 / AERO KNIT" using exact font family {argument name="font_family" default="Helvetica Neue Bold"} in crisp matte black #111111 with tight editorial tracking.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `upper_hex` | Knit Upper HEX | `#E63946` |
-| `accent_hex` | Midsole Accent HEX | `#0B2545` |
-| `font_family` | Spec Callout Font | `Helvetica Neue Bold` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Using+the+uploaded+studio+sneaker+hero+photo%2C+recolor+ONLY+the+woven+knit+upper+to+exact+hex+%23E63946+and+the+heel+stabilizer+clip+to+exact+hex+%230B2545%2C+preserving+every+knitted+yarn+pore%2C+white+foam+midsole+texture%2C+shoelace+shadow%2C+and+studio+reflection+without+redrawing+the+shoe+geometry.+In+the+clean+negative+space+at+top-left%2C+typeset+the+colorway+spec+block+%22EDITION+04+%2F+AERO+KNIT%22+using+exact+font+family+Helvetica+Neue+Bold+in+crisp+matte+black+%23111111+with+tight+editorial+tracking.&capability=hex-font-control&scene=ecommerce-product)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-### NB3-013 · Clean Alpha-Channel Isometric RPG Relic & Potion Icon
-
-[`Transparent PNG & Cutouts`](https://banana3.live/capabilities/transparent-cutout) · `NB3 · Alpha PNG` · `1:1` · `4K` · `テキストのみ（参照画像不要）` · [`Game Assets & Sprites`](https://banana3.live/?scene=game-assets) · [`UI & Landing Visuals`](https://banana3.live/?scene=ui-design-canvas)
-
-<a href="https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="Clean Alpha-Channel Isometric RPG Relic &amp; Potion Icon" width="680" /></a>
-
-Generate a game-ready isometric inventory icon on a true transparent RGBA background with razor-sharp anti-aliased edges and zero white halo.
-
-> 💡 **ワークフローのコツ:** Drag the output straight into Unity, Godot, or Figma inventory mockups—zero manual background removal needed.
-
-```text
-Generate a single centered isometric RPG inventory icon of a {argument name="item_subject" default="crystal mana elixir flask wrapped in filigree gold"} rendered in {argument name="art_style" default="hand-painted stylized PBR with crisp rim highlight"}. Output directly on a native 100% transparent alpha-channel PNG background (no checkerboard pattern, no ground shadow plane, no white edge fringe). Maintain clean translucent glass alpha falloff and crisp silhouette readability down to 64x64 inventory slot scale.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `item_subject` | Isometric Game Item | `crystal mana elixir flask wrapped in filigree gold` |
-| `art_style` | Rendering Style | `hand-painted stylized PBR with crisp rim highlight` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Generate+a+single+centered+isometric+RPG+inventory+icon+of+a+crystal+mana+elixir+flask+wrapped+in+filigree+gold+rendered+in+hand-painted+stylized+PBR+with+crisp+rim+highlight.+Output+directly+on+a+native+100%25+transparent+alpha-channel+PNG+background+%28no+checkerboard+pattern%2C+no+ground+shadow+plane%2C+no+white+edge+fringe%29.+Maintain+clean+translucent+glass+alpha+falloff+and+crisp+silhouette+readability+down+to+64x64+inventory+slot+scale.&capability=transparent-cutout&scene=game-assets)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-### NB3-016 · Curved Craft Bottle Label Wrap & Physically Linked Cast Shadow
-
-[`Editable SVG & Surface Wrap`](https://banana3.live/capabilities/editable-svg-scene) · `NB3 · SVG & Wrap` · `4:5` · `4K` · `参照画像: 2` · [`E-Commerce & Product`](https://banana3.live/?scene=ecommerce-product) · [`Brand Posters & Campaigns`](https://banana3.live/?scene=brand-poster)
-
-<a href="https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="Curved Craft Bottle Label Wrap &amp; Physically Linked Cast Shadow" width="680" /></a>
-
-Wrap a flat packaging label realistically around a cylindrical glass bottle with condensation refraction and dynamically linked cast shadows.
-
-> 💡 **ワークフローのコツ:** Upload your flat Illustrator/Figma label PNG alongside a blank bottle shot—no 3D Cinema 4D UV-unwrapping required.
-
-```text
-Wrap the uploaded flat label artwork seamlessly around the cylindrical curvature of a {argument name="bottle_vessel" default="frosted amber apothecary glass bottle with condensation beads"}, rendering the label as {argument name="label_finish" default="textured cotton paper stock with embossed gold foil border"} so every serif word, barcode, and gold hairline follows true cylindrical perspective and edge light falloff without text warping. Place the bottle on warm travertine stone under {argument name="light_angle" default="low 25-degree morning sun casting long amber caustic shadow to the right"}, ensuring the cast shadow and glass caustics dynamically track the bottle's exact position.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `bottle_vessel` | Curved Vessel Material | `frosted amber apothecary glass bottle with condensation beads` |
-| `label_finish` | Label Stock & Foil | `textured cotton paper stock with embossed gold foil border` |
-| `light_angle` | Dynamic Shadow Direction | `low 25-degree morning sun casting long amber caustic shadow to the right` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Wrap+the+uploaded+flat+label+artwork+seamlessly+around+the+cylindrical+curvature+of+a+frosted+amber+apothecary+glass+bottle+with+condensation+beads%2C+rendering+the+label+as+textured+cotton+paper+stock+with+embossed+gold+foil+border+so+every+serif+word%2C+barcode%2C+and+gold+hairline+follows+true+cylindrical+perspective+and+edge+light+falloff+without+text+warping.+Place+the+bottle+on+warm+travertine+stone+under+low+25-degree+morning+sun+casting+long+amber+caustic+shadow+to+the+right%2C+ensuring+the+cast+shadow+and+glass+caustics+dynamically+track+the+bottle%27s+exact+position.&capability=editable-svg-scene&scene=ecommerce-product)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-### NB3-019 · Depth-Aware Golden Hour Rim Relighting & Marble Counter Insertion
-
-[`Depth Map & Relighting`](https://banana3.live/capabilities/depth-relighting) · `NB3 · Depth Relight` · `4:5` · `4K` · `参照画像: 2` · [`E-Commerce & Product`](https://banana3.live/?scene=ecommerce-product) · [`Video Keyframes & Relighting`](https://banana3.live/?scene=video-keyframe)
-
-<a href="https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="Depth-Aware Golden Hour Rim Relighting &amp; Marble Counter Insertion" width="680" /></a>
-
-Insert a flat studio product cutout into a sunlit vanity scene using depth maps and surface normals for true rim light, contact AO, and marble reflection.
-
-> 💡 **ワークフローのコツ:** Upload 1 flat white-background SKU photo + 1 lifestyle environment reference to get studio-grade commercial photography.
-
-```text
-Using depth-map and surface-normal relighting, physically ground the uploaded flat studio serum bottle onto a {argument name="surface_prop" default="wet honed travertine bathroom vanity beside a linen towel"}. Strip the original neutral softbox lighting and relight every curved bevel, dropper neck, and frosted label with {argument name="light_setup" default="3200K golden hour rim light streaming through Venetian blinds"}. Synthesize crisp contact ambient occlusion beneath the glass base, matching diagonal slat shadows across the bottle cylinder, and soft warm subsurface glow through the amber liquid.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `light_setup` | Target Lighting Rig | `3200K golden hour rim light streaming through Venetian blinds` |
-| `surface_prop` | Grounded Placement Surface | `wet honed travertine bathroom vanity beside a linen towel` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Using+depth-map+and+surface-normal+relighting%2C+physically+ground+the+uploaded+flat+studio+serum+bottle+onto+a+wet+honed+travertine+bathroom+vanity+beside+a+linen+towel.+Strip+the+original+neutral+softbox+lighting+and+relight+every+curved+bevel%2C+dropper+neck%2C+and+frosted+label+with+3200K+golden+hour+rim+light+streaming+through+Venetian+blinds.+Synthesize+crisp+contact+ambient+occlusion+beneath+the+glass+base%2C+matching+diagonal+slat+shadows+across+the+bottle+cylinder%2C+and+soft+warm+subsurface+glow+through+the+amber+liquid.&capability=depth-relighting&scene=ecommerce-product)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-### NB3-022 · 2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock
-
-[`Native 8K & Upscaling`](https://banana3.live/capabilities/native-8k-upscale) · `NB3 · Native 8K` · `16:9` · `8K` · `参照画像: 1` · [`Brand Posters & Campaigns`](https://banana3.live/?scene=brand-poster) · [`E-Commerce & Product`](https://banana3.live/?scene=ecommerce-product)
-
-<a href="https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock" width="680" /></a>
-
-Upscale an approved 2K campaign visual to crisp 8K print resolution while strictly preserving tiny packaging copy and textures with zero hallucinated edits.
-
-> 💡 **ワークフローのコツ:** Iterate cheaply at 2K until stakeholders sign off, then run this single lossless 8K pass right before sending to the print house.
-
-```text
-Perform lossless 2K-to-8K super-resolution upscaling on the uploaded {argument name="source_res" default="2K approved campaign draft"} for large-format 300 DPI outdoor billboard printing. Faithfully resolve {argument name="texture_focus" default="fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain"} at native 8K sharpness (7680x4320). Strict zero-hallucination constraint: do NOT alter facial likeness, invent extra background objects, modify brand logos, or distort any letterform.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `source_res` | Input Draft Resolution | `2K approved campaign draft` |
-| `texture_focus` | Protected Micro-Textures | `fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Perform+lossless+2K-to-8K+super-resolution+upscaling+on+the+uploaded+2K+approved+campaign+draft+for+large-format+300+DPI+outdoor+billboard+printing.+Faithfully+resolve+fine+legal+disclaimer+micro-text%2C+brushed+aluminum+grain%2C+and+subtle+film+grain+at+native+8K+sharpness+%287680x4320%29.+Strict+zero-hallucination+constraint%3A+do+NOT+alter+facial+likeness%2C+invent+extra+background+objects%2C+modify+brand+logos%2C+or+distort+any+letterform.&capability=native-8k-upscale&scene=brand-poster)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-### NB3-025 · 12-Reference Omnichannel Brand Campaign Hero & Packaging Lock
-
-[`14-Ref Brand Consistency`](https://banana3.live/capabilities/multi-ref-consistency) · `NB3 · 14-Ref Lock` · `16:9` · `4K` · `参照画像: 12` · [`Brand Posters & Campaigns`](https://banana3.live/?scene=brand-poster) · [`E-Commerce & Product`](https://banana3.live/?scene=ecommerce-product)
-
-<a href="https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12-Reference Omnichannel Brand Campaign Hero &amp; Packaging Lock" width="680" /></a>
-
-Bind 12 reference images across product angles, palette swatches, and art direction to generate on-brand campaign photography with zero logo drift.
-
-> 💡 **ワークフローのコツ:** Organize your 12 reference slots into 3 buckets (4 product angles + 4 palette/material refs + 4 lighting/layout refs) for rock-solid brand lock.
-
-```text
-Synthesize an editorial hero visual set inside a {argument name="campaign_scene" default="sunlit architectural pop-up flagship display table"} strictly governed by all 12 uploaded brand references: lock {argument name="brand_dna_lock" default="Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling"}. Maintain exact bottle silhouettes, embossed wordmarks, cap proportions, and lighting temperature across every SKU on the table so this banner matches the rest of the Q4 launch suite seamlessly.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `campaign_scene` | Target Campaign Deliverable | `sunlit architectural pop-up flagship display table` |
-| `brand_dna_lock` | Locked Brand Guidelines | `Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Synthesize+an+editorial+hero+visual+set+inside+a+sunlit+architectural+pop-up+flagship+display+table+strictly+governed+by+all+12+uploaded+brand+references%3A+lock+Ref+1-4+packaging+geometry%2C+Ref+5-8+terracotta+%26+sage+color+board%2C+Ref+9-12+Swiss+typography+%26+prop+styling.+Maintain+exact+bottle+silhouettes%2C+embossed+wordmarks%2C+cap+proportions%2C+and+lighting+temperature+across+every+SKU+on+the+table+so+this+banner+matches+the+rest+of+the+Q4+launch+suite+seamlessly.&capability=multi-ref-consistency&scene=brand-poster)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-### NB3-028 · Structured GCS Batch SKU Colorway & Multi-Angle Catalog Pipeline
-
-[`Batch GCS Pipeline`](https://banana3.live/capabilities/batch-gcs-pipeline) · `NB3 · GCS Batch` · `1:1` · `4K` · `参照画像: 2` · [`E-Commerce & Product`](https://banana3.live/?scene=ecommerce-product) · [`UI & Landing Visuals`](https://banana3.live/?scene=ui-design-canvas)
-
-<a href="https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="Structured GCS Batch SKU Colorway &amp; Multi-Angle Catalog Pipeline" width="680" /></a>
-
-Generate a deterministic 12-image SKU colorway × camera-angle matrix from base product refs and write outputs directly to a Cloud Storage (gs://) bucket.
-
-> 💡 **ワークフローのコツ:** Connect the GCS output bucket to Shopify or your DAM webhook so new seasonal colorways publish straight into product pages.
-
-```text
-Execute a deterministic Nano Banana 3 batch generation job from the uploaded base studio product photo and lighting reference. Expand the Cartesian matrix across colorways [{argument name="sku_variants" default="SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653"}] and views [{argument name="camera_angles" default="front-hero, 45-degree-left, top-flatlay"}], locking exact product proportions, studio softbox reflections, and #F8F9FA seamless sweep across every output. Write 4K PNG deliverables directly to {argument name="gcs_output_uri" default="gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/"} using filename schema `{sku}_{angle}_4k.png` plus a JSON manifest.
-```
-
-**動的変数:**
-
-| 変数名 | パラメータ | デフォルト値 |
-| --- | --- | --- |
-| `gcs_output_uri` | Target GCS Output Bucket | `gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/` |
-| `sku_variants` | SKU Colorway Matrix (CSV) | `SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653` |
-| `camera_angles` | Camera Angle Set | `front-hero, 45-degree-left, top-flatlay` |
-
-**[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix)** &nbsp;|&nbsp; **[⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Execute+a+deterministic+Nano+Banana+3+batch+generation+job+from+the+uploaded+base+studio+product+photo+and+lighting+reference.+Expand+the+Cartesian+matrix+across+colorways+%5BSKU-01%3A%231D3557%2C+SKU-02%3A%232A9D8F%2C+SKU-03%3A%23E76F51%2C+SKU-04%3A%23264653%5D+and+views+%5Bfront-hero%2C+45-degree-left%2C+top-flatlay%5D%2C+locking+exact+product+proportions%2C+studio+softbox+reflections%2C+and+%23F8F9FA+seamless+sweep+across+every+output.+Write+4K+PNG+deliverables+directly+to+gs%3A%2F%2Fcommerce-assets-prod%2Fnb3%2Fsku-matrix%2F2026-q4%2F+using+filename+schema+%60%7Bsku%7D_%7Bangle%7D_4k.png%60+plus+a+JSON+manifest.&capability=batch-gcs-pipeline&scene=ecommerce-product)**
-
-*作成者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
-
----
-
-## 📚 機能別プロンプト一覧
-
-各機能セクションを開いて、プロンプト本文のコピーや Nano3 Studio での即時テストを行えます。
-
-<details>
-<summary><strong>01. Precision Mask Editing</strong> — <code>PIXEL LOCK</code> (3 件)</summary>
-
-> Modify products, faces, props, or UI screens strictly inside a binary mask region while preserving every pixel, grain structure, and lighting gradient outside the boundary with zero drift.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/precision-mask)**
-
-#### NB3-001 · [Luxury Watch Dial & Bezel Swap Inside Binary Mask](https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap)
-
-`NB3 · Pixel Lock` · `4:5` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
-
-<a href="https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="Luxury Watch Dial &amp; Bezel Swap Inside Binary Mask" width="420" /></a>
-
-Replace only the masked watch face and inner bezel while locking 100% of the steel bracelet, wrist skin, and studio reflections.
-
-```text
-Apply precision mask editing strictly inside the uploaded binary mask covering the watch dial interior. Replace the dial surface with {argument name="dial_material" default="sunburst emerald guilloché"} and render razor-sharp baton hour markers and dauphine hands in {argument name="index_metal" default="brushed 18k rose gold"}, preserving exact sapphire crystal glare angle. Hard-lock 100% of pixels outside the mask: zero drift on the brushed steel case, crown knurling, bracelet links, model wrist skin pores, or softbox specular highlights.
-```
-
-> 💡 **ワークフローのコツ:** Paint a tight circular mask over the crystal interior only. Ideal for turning one studio hero shoot into a full 5-SKU watch dial catalog.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/precision-mask-watch-dial-bezel-swap) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Apply+precision+mask+editing+strictly+inside+the+uploaded+binary+mask+covering+the+watch+dial+interior.+Replace+the+dial+surface+with+sunburst+emerald+guilloch%C3%A9+and+render+razor-sharp+baton+hour+markers+and+dauphine+hands+in+brushed+18k+rose+gold%2C+preserving+exact+sapphire+crystal+glare+angle.+Hard-lock+100%25+of+pixels+outside+the+mask%3A+zero+drift+on+the+brushed+steel+case%2C+crown+knurling%2C+bracelet+links%2C+model+wrist+skin+pores%2C+or+softbox+specular+highlights.&capability=precision-mask&scene=ecommerce-product) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-002 · [Video Keyframe Hand-Held Prop Replacement With Zero Flicker](https://banana3.live/prompts/precision-mask-video-keyframe-prop-swap)
-
-`NB3 · Pixel Lock` · `16:9` · `4K` · `Video Keyframes & Relighting` `E-Commerce & Product`
-
-<a href="https://banana3.live/prompts/precision-mask-video-keyframe-prop-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="Video Keyframe Hand-Held Prop Replacement With Zero Flicker" width="420" /></a>
-
-Swap the beverage cup inside a start-frame mask to your branded product while locking actor face, fingers, and café depth of field.
-
-```text
-Edit exclusively within the provided mask covering the cup held in the actor's right hand on this video start keyframe. Replace the generic cup with the uploaded product reference styled as a {argument name="replacement_prop" default="matte ceramic matcha tumbler"} displaying crisp curved lettering "{argument name="brand_mark" default="KOTO BREW"}". Match the warm window key light and slight lens motion blur inside the mask, while locking 100% of pixels outside the mask—including fingertips gripping the rim, actor expression, jacket folds, and café bokeh background—for flicker-free I2V continuity.
-```
-
-> 💡 **ワークフローのコツ:** Upload the video first frame + 1 clean product shot. Feed the pixel-locked result straight into your image-to-video generator.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/precision-mask-video-keyframe-prop-swap) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Edit+exclusively+within+the+provided+mask+covering+the+cup+held+in+the+actor%27s+right+hand+on+this+video+start+keyframe.+Replace+the+generic+cup+with+the+uploaded+product+reference+styled+as+a+matte+ceramic+matcha+tumbler+displaying+crisp+curved+lettering+%22KOTO+BREW%22.+Match+the+warm+window+key+light+and+slight+lens+motion+blur+inside+the+mask%2C+while+locking+100%25+of+pixels+outside+the+mask%E2%80%94including+fingertips+gripping+the+rim%2C+actor+expression%2C+jacket+folds%2C+and+caf%C3%A9+bokeh+background%E2%80%94for+flicker-free+I2V+continuity.&capability=precision-mask&scene=video-keyframe) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-003 · [Landing Page Hero Laptop Screen UI Injection](https://banana3.live/prompts/precision-mask-ui-hero-laptop-screen-swap)
-
-`NB3 · Pixel Lock` · `16:9` · `4K` · `UI & Landing Visuals` `Brand Posters & Campaigns`
-
-<a href="https://banana3.live/prompts/precision-mask-ui-hero-laptop-screen-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="Landing Page Hero Laptop Screen UI Injection" width="420" /></a>
-
-Inject an updated SaaS dashboard strictly inside the masked laptop display with perspective warp and realistic glass reflection.
-
-```text
-Confine all edits strictly to the quadrilateral display mask on the open aluminum laptop. Perspective-map the uploaded dashboard screenshot onto the screen as a {argument name="ui_theme" default="high-contrast dark mode analytics UI"} with crisp, legible 1px borders and sidebar labels, then overlay a {argument name="screen_glare" default="subtle 12% diagonal studio sheen"} matching the desk lamp direction. Lock 100% of pixels outside the screen bezel: keyboard keys, anodized chassis scratches, wooden desk grain, and ambient room lighting remain completely untouched.
-```
-
-> 💡 **ワークフローのコツ:** Use this every time your SaaS ships a UI refresh—update every marketing hero mockup in seconds without re-shooting photography.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/precision-mask-ui-hero-laptop-screen-swap) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Confine+all+edits+strictly+to+the+quadrilateral+display+mask+on+the+open+aluminum+laptop.+Perspective-map+the+uploaded+dashboard+screenshot+onto+the+screen+as+a+high-contrast+dark+mode+analytics+UI+with+crisp%2C+legible+1px+borders+and+sidebar+labels%2C+then+overlay+a+subtle+12%25+diagonal+studio+sheen+matching+the+desk+lamp+direction.+Lock+100%25+of+pixels+outside+the+screen+bezel%3A+keyboard+keys%2C+anodized+chassis+scratches%2C+wooden+desk+grain%2C+and+ambient+room+lighting+remain+completely+untouched.&capability=precision-mask&scene=ui-design-canvas) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
-
-<details>
-<summary><strong>02. Local Object Selection</strong> — <code>CLICK SELECT</code> (3 件)</summary>
-
-> Target individual garments, brand patches, packaging caps, or armor trim using semantic selection or rough strokes without disturbing adjacent textures, poses, or camera framing.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/local-selection)**
-
-#### NB3-004 · [Click-Select Jacket Fabric Swap to Waxed Canvas](https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap)
-
-`NB3 · Click Select` · `3:4` · `4K` · `E-Commerce & Product` `Video Keyframes & Relighting`
-
-<a href="https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="Click-Select Jacket Fabric Swap to Waxed Canvas" width="420" /></a>
-
-Isolate only the model's outerwear via semantic local selection and swap fabric weight, sheen, and stitching while keeping pose and inner tee intact.
-
-```text
-Use local object selection to isolate ONLY the outer workwear jacket worn by the model—exclude the inner white crewneck tee, denim trousers, hands, hair strands, and concrete backdrop. Restyle the selected jacket surface into {argument name="fabric_type" default="heavyweight olive waxed canvas"} finished with {argument name="stitch_color" default="matte antique brass snaps with tobacco contrast stitching"}, preserving exact original sleeve creases, shoulder drape, and overcast daylight falloff. Leave every unselected garment, facial feature, and background pixel completely unaltered.
-```
-
-> 💡 **ワークフローのコツ:** Click once on the jacket in your editor or pass a rough stroke; Nano Banana 3 handles hair-over-collar boundaries cleanly.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/local-selection-jacket-fabric-texture-swap) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Use+local+object+selection+to+isolate+ONLY+the+outer+workwear+jacket+worn+by+the+model%E2%80%94exclude+the+inner+white+crewneck+tee%2C+denim+trousers%2C+hands%2C+hair+strands%2C+and+concrete+backdrop.+Restyle+the+selected+jacket+surface+into+heavyweight+olive+waxed+canvas+finished+with+matte+antique+brass+snaps+with+tobacco+contrast+stitching%2C+preserving+exact+original+sleeve+creases%2C+shoulder+drape%2C+and+overcast+daylight+falloff.+Leave+every+unselected+garment%2C+facial+feature%2C+and+background+pixel+completely+unaltered.&capability=local-selection&scene=ecommerce-product) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-005 · [Isolated Cap Front Patch & Embroidery Logo Swap](https://banana3.live/prompts/local-selection-cap-embroidery-logo-swap)
-
-`NB3 · Click Select` · `1:1` · `4K` · `Brand Posters & Campaigns` `E-Commerce & Product`
-
-<a href="https://banana3.live/prompts/local-selection-cap-embroidery-logo-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="Isolated Cap Front Patch &amp; Embroidery Logo Swap" width="420" /></a>
-
-Select only the front logo patch on a baseball cap and swap in your uploaded brand mark rendered with realistic raised stitch threads.
-
-```text
-Isolate ONLY the embroidered front emblem on the structured baseball cap using local object selection. Remove the existing emblem cleanly and replace it with the uploaded brand mark rendered in {argument name="embroidery_style" default="3D satin-stitch raised puff embroidery"} using {argument name="thread_palette" default="cream white #F7F3E9 and cobalt blue #1D4ED8"}. Follow the curved twill crown tension, stitch shadow micro-relief, and cotton fabric grain underneath while leaving the cap visor, stitching eyelets, model, and studio background untouched.
-```
-
-> 💡 **ワークフローのコツ:** Upload 1 lifestyle cap photo + 1 flat PNG logo. Great for rapid merch mockups and co-branded drop teasers.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/local-selection-cap-embroidery-logo-swap) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Isolate+ONLY+the+embroidered+front+emblem+on+the+structured+baseball+cap+using+local+object+selection.+Remove+the+existing+emblem+cleanly+and+replace+it+with+the+uploaded+brand+mark+rendered+in+3D+satin-stitch+raised+puff+embroidery+using+cream+white+%23F7F3E9+and+cobalt+blue+%231D4ED8.+Follow+the+curved+twill+crown+tension%2C+stitch+shadow+micro-relief%2C+and+cotton+fabric+grain+underneath+while+leaving+the+cap+visor%2C+stitching+eyelets%2C+model%2C+and+studio+background+untouched.&capability=local-selection&scene=brand-poster) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-006 · [Local Selection RPG Armor Pauldrons & Rune Glow Swap](https://banana3.live/prompts/local-selection-game-armor-elemental-restyle)
-
-`NB3 · Click Select` · `3:4` · `4K` · `Game Assets & Sprites` `UI & Landing Visuals`
-
-<a href="https://banana3.live/prompts/local-selection-game-armor-elemental-restyle" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="Local Selection RPG Armor Pauldrons &amp; Rune Glow Swap" width="420" /></a>
-
-Select only the shoulder pauldrons and chestplate on character splash art to create elemental skin variants without shifting anatomy or silhouette.
-
-```text
-Using semantic local selection, isolate ONLY the shoulder pauldrons, chestplate, and gauntlets on the uploaded RPG hero splash art. Re-texture the selected armor plates into {argument name="element_theme" default="cracked obsidian plated with glowing frost-cyan runes"} bordered by {argument name="trim_accent" default="tarnished astral silver filigree"}, casting subtle local cyan bounce light only onto immediately adjacent metal bevels. Keep the character's face, hairstyle, cape silhouette, weapon geometry, and dark UI framing 100% locked.
-```
-
-> 💡 **ワークフローのコツ:** Perfect for testing battle-pass chroma skins in UI character-select previews while maintaining pixel-identical silhouette alignment.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/local-selection-game-armor-elemental-restyle) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Using+semantic+local+selection%2C+isolate+ONLY+the+shoulder+pauldrons%2C+chestplate%2C+and+gauntlets+on+the+uploaded+RPG+hero+splash+art.+Re-texture+the+selected+armor+plates+into+cracked+obsidian+plated+with+glowing+frost-cyan+runes+bordered+by+tarnished+astral+silver+filigree%2C+casting+subtle+local+cyan+bounce+light+only+onto+immediately+adjacent+metal+bevels.+Keep+the+character%27s+face%2C+hairstyle%2C+cape+silhouette%2C+weapon+geometry%2C+and+dark+UI+framing+100%25+locked.&capability=local-selection&scene=game-assets) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
-
-<details>
-<summary><strong>03. Smart Layer Decomposition</strong> — <code>PSD LAYERS</code> (3 件)</summary>
-
-> Decompose flattened posters, slides, or game backgrounds into cleanly separated editable layers while intelligently reconstructing every occluded area behind subjects and typography.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/layer-decomposition)**
-
-#### NB3-007 · [Campaign Poster 4-Layer Decomposition With Background Inpainting](https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split)
-
-`NB3 · Layer Split` · `4:5` · `4K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
-
-<a href="https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="Campaign Poster 4-Layer Decomposition With Background Inpainting" width="420" /></a>
-
-Decompose a flattened campaign poster into clean background, hero subject, foreground props, and typography layers while reconstructing hidden background pixels.
-
-```text
-Perform smart layer decomposition on the uploaded flattened campaign poster, separating it into {argument name="layer_count" default="4 layers (clean background, hero product, foreground botanicals, headline typography)"} delivered as an {argument name="export_format" default="aligned RGBA PNG stack with alpha mattes"}. Cleanly inpaint every occluded background area behind the removed product, cast shadows, and headline letters so the background plate is 100% seamless when subjects are repositioned or animated in Figma or After Effects.
-```
-
-> 💡 **ワークフローのコツ:** Drop the decomposed PNG layers directly into Figma or CapCut to resize one 4:5 poster into 16:9, 9:16, and animated banner formats.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/layer-decomp-campaign-poster-psd-split) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Perform+smart+layer+decomposition+on+the+uploaded+flattened+campaign+poster%2C+separating+it+into+4+layers+%28clean+background%2C+hero+product%2C+foreground+botanicals%2C+headline+typography%29+delivered+as+an+aligned+RGBA+PNG+stack+with+alpha+mattes.+Cleanly+inpaint+every+occluded+background+area+behind+the+removed+product%2C+cast+shadows%2C+and+headline+letters+so+the+background+plate+is+100%25+seamless+when+subjects+are+repositioned+or+animated+in+Figma+or+After+Effects.&capability=layer-decomposition&scene=brand-poster) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-008 · [Explainer Infographic Layer Split for Motion Graphics](https://banana3.live/prompts/layer-decomp-explainer-slide-parallax-split)
-
-`NB3 · Layer Split` · `16:9` · `4K` · `Explainer Slides & Podcasts` `Video Keyframes & Relighting`
-
-<a href="https://banana3.live/prompts/layer-decomp-explainer-slide-parallax-split" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="Explainer Infographic Layer Split for Motion Graphics" width="420" /></a>
-
-Separate editorial explainer artwork into base paper grid, central illustration, and floating data callouts for smooth step-by-step video reveals.
-
-```text
-Decompose the uploaded flat explainer slide visual into three strictly aligned transparent layers: (1) an unobstructed base canvas reconstructed as {argument name="bg_style" default="continuous warm editorial paper with faint dot grid"} with all covered areas seamlessly inpainted, (2) the central isometric illustration isolated with clean anti-aliased edges, and (3) floating {argument name="callout_group" default="data cards, connector arrows, and bold metric labels"} on their own top overlay layer ready for sequential slide builds or 2.5D motion graphics.
-```
-
-> 💡 **ワークフローのコツ:** Import the 3 separated layers into Keynote Magic Move, Remotion, or Premiere to animate callouts popping in over the voiceover.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/layer-decomp-explainer-slide-parallax-split) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Decompose+the+uploaded+flat+explainer+slide+visual+into+three+strictly+aligned+transparent+layers%3A+%281%29+an+unobstructed+base+canvas+reconstructed+as+continuous+warm+editorial+paper+with+faint+dot+grid+with+all+covered+areas+seamlessly+inpainted%2C+%282%29+the+central+isometric+illustration+isolated+with+clean+anti-aliased+edges%2C+and+%283%29+floating+data+cards%2C+connector+arrows%2C+and+bold+metric+labels+on+their+own+top+overlay+layer+ready+for+sequential+slide+builds+or+2.5D+motion+graphics.&capability=layer-decomposition&scene=explainer-ppt) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-009 · [Side-Scroller Environment Split Into 5 Parallax Planes](https://banana3.live/prompts/layer-decomp-game-scene-parallax-layers)
-
-`NB3 · Layer Split` · `16:9` · `4K` · `Game Assets & Sprites` `Video Keyframes & Relighting`
-
-<a href="https://banana3.live/prompts/layer-decomp-game-scene-parallax-layers" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="Side-Scroller Environment Split Into 5 Parallax Planes" width="420" /></a>
-
-Turn single-frame fantasy concept art into 5 clean alpha-separated depth planes with extra occluded infill for horizontal camera scrolling.
-
-```text
-Split the uploaded 2D fantasy environment artwork into {argument name="depth_planes" default="5 planes (sky backdrop, distant peaks, temple ruins, playable bridge, foreground silhouettes)"}. Output each depth plane as a clean transparent PNG with crisp atmospheric haze boundaries and generate {argument name="inpaint_margin" default="15% horizontal occlusion infill behind foreground edges"} so zero empty seams appear during horizontal parallax camera movement in Unity, Godot, or Unreal Engine.
-```
-
-> 💡 **ワークフローのコツ:** Bind each extracted plane to a distinct parallax scroll multiplier (0.1x to 1.3x) to ship playable 2.5D levels from one concept painting.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/layer-decomp-game-scene-parallax-layers) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Split+the+uploaded+2D+fantasy+environment+artwork+into+5+planes+%28sky+backdrop%2C+distant+peaks%2C+temple+ruins%2C+playable+bridge%2C+foreground+silhouettes%29.+Output+each+depth+plane+as+a+clean+transparent+PNG+with+crisp+atmospheric+haze+boundaries+and+generate+15%25+horizontal+occlusion+infill+behind+foreground+edges+so+zero+empty+seams+appear+during+horizontal+parallax+camera+movement+in+Unity%2C+Godot%2C+or+Unreal+Engine.&capability=layer-decomposition&scene=game-assets) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
-
-<details>
-<summary><strong>04. HEX Color &amp; Font Control</strong> — <code>HEX + FONT</code> (3 件)</summary>
-
-> Enforce strict brand guidelines by applying exact 6-digit HEX swatches and named typefaces directly onto products, campaign headlines, and data callouts while preserving layout geometry.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/hex-font-control)**
-
-#### NB3-010 · [Exact HEX Sneaker Colorway Swap & Typography Callout](https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock)
-
-`NB3 · HEX + Font` · `16:9` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
-
-<a href="https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="Exact HEX Sneaker Colorway Swap &amp; Typography Callout" width="420" /></a>
-
-Recolor only the knit upper and midsole heel clip to exact brand HEX codes while rendering razor-sharp spec typography in a named font family.
-
-```text
-Using the uploaded studio sneaker hero photo, recolor ONLY the woven knit upper to exact hex {argument name="upper_hex" default="#E63946"} and the heel stabilizer clip to exact hex {argument name="accent_hex" default="#0B2545"}, preserving every knitted yarn pore, white foam midsole texture, shoelace shadow, and studio reflection without redrawing the shoe geometry. In the clean negative space at top-left, typeset the colorway spec block "EDITION 04 / AERO KNIT" using exact font family {argument name="font_family" default="Helvetica Neue Bold"} in crisp matte black #111111 with tight editorial tracking.
-```
-
-> 💡 **ワークフローのコツ:** Paste your brand's exact Pantone-to-HEX values to produce 6 verified SKU colorways and hero banners from one base shoot.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/hex-font-sneaker-colorway-brand-lock) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Using+the+uploaded+studio+sneaker+hero+photo%2C+recolor+ONLY+the+woven+knit+upper+to+exact+hex+%23E63946+and+the+heel+stabilizer+clip+to+exact+hex+%230B2545%2C+preserving+every+knitted+yarn+pore%2C+white+foam+midsole+texture%2C+shoelace+shadow%2C+and+studio+reflection+without+redrawing+the+shoe+geometry.+In+the+clean+negative+space+at+top-left%2C+typeset+the+colorway+spec+block+%22EDITION+04+%2F+AERO+KNIT%22+using+exact+font+family+Helvetica+Neue+Bold+in+crisp+matte+black+%23111111+with+tight+editorial+tracking.&capability=hex-font-control&scene=ecommerce-product) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-011 · [Editorial Brand Poster Headline & Palette Lock Without Redraw](https://banana3.live/prompts/hex-font-luxury-launch-poster-typography)
-
-`NB3 · HEX + Font` · `4:5` · `4K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
-
-<a href="https://banana3.live/prompts/hex-font-luxury-launch-poster-typography" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="Editorial Brand Poster Headline &amp; Palette Lock Without Redraw" width="420" /></a>
-
-Swap poster backdrop tone and headline typography to exact brand HEX values and named serif fonts while preserving the hero photography intact.
-
-```text
-Keep the uploaded fragrance bottle photograph, shadows, and composition 100% intact without redrawing the glass geometry. Shift ONLY the studio paper backdrop tone to exact hex {argument name="bg_hex" default="#F4EFE6"} and replace the top campaign headline with "SILENT CEDAR NO. 09" set in authentic {argument name="headline_font" default="Playfair Display"} Regular, colored exact hex {argument name="ink_hex" default="#1C2A39"} with clean baseline kerning and zero font distortion.
-```
-
-> 💡 **ワークフローのコツ:** Ideal for brand teams enforcing strict VI manuals—swap seasonal campaign colors and headlines without re-rendering product glass.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/hex-font-luxury-launch-poster-typography) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Keep+the+uploaded+fragrance+bottle+photograph%2C+shadows%2C+and+composition+100%25+intact+without+redrawing+the+glass+geometry.+Shift+ONLY+the+studio+paper+backdrop+tone+to+exact+hex+%23F4EFE6+and+replace+the+top+campaign+headline+with+%22SILENT+CEDAR+NO.+09%22+set+in+authentic+Playfair+Display+Regular%2C+colored+exact+hex+%231C2A39+with+clean+baseline+kerning+and+zero+font+distortion.&capability=hex-font-control&scene=brand-poster) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-012 · [Explainer Slide Chart & KPI Callout Brand Palette Sync](https://banana3.live/prompts/hex-font-explainer-chart-palette-rebrand)
-
-`NB3 · HEX + Font` · `16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
-
-<a href="https://banana3.live/prompts/hex-font-explainer-chart-palette-rebrand" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="Explainer Slide Chart &amp; KPI Callout Brand Palette Sync" width="420" /></a>
-
-Rebrand an existing slide diagram to exact company HEX chart colors and Inter typography without altering bar heights or numeric values.
-
-```text
-Rebrand the uploaded explainer infographic slide without altering any bar height, line trajectory, or numeric figure. Remap primary chart bars to exact hex {argument name="primary_bar_hex" default="#2563EB"}, remap the peak milestone badge and callout arrow to exact hex {argument name="highlight_hex" default="#F59E0B"}, and normalize all axis labels and KPI headings into clean {argument name="label_font" default="Inter SemiBold"} on a crisp #FFFFFF canvas with subtle #E2E8F0 gridlines.
-```
-
-> 💡 **ワークフローのコツ:** Drop rough whiteboard or third-party report charts in and rebrand every slide to match your keynote deck's exact design tokens.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/hex-font-explainer-chart-palette-rebrand) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Rebrand+the+uploaded+explainer+infographic+slide+without+altering+any+bar+height%2C+line+trajectory%2C+or+numeric+figure.+Remap+primary+chart+bars+to+exact+hex+%232563EB%2C+remap+the+peak+milestone+badge+and+callout+arrow+to+exact+hex+%23F59E0B%2C+and+normalize+all+axis+labels+and+KPI+headings+into+clean+Inter+SemiBold+on+a+crisp+%23FFFFFF+canvas+with+subtle+%23E2E8F0+gridlines.&capability=hex-font-control&scene=explainer-ppt) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
-
-<details>
-<summary><strong>05. Transparent PNG &amp; Cutouts</strong> — <code>ALPHA PNG</code> (3 件)</summary>
-
-> Output native RGBA transparent PNGs with anti-aliased edges, zero white haloing, and crisp silhouette separation ready for game engines, Figma canvases, and video overlays.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/transparent-cutout)**
-
-#### NB3-013 · [Clean Alpha-Channel Isometric RPG Relic & Potion Icon](https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon)
-
-`NB3 · Alpha PNG` · `1:1` · `4K` · `Game Assets & Sprites` `UI & Landing Visuals`
-
-<a href="https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="Clean Alpha-Channel Isometric RPG Relic &amp; Potion Icon" width="420" /></a>
-
-Generate a game-ready isometric inventory icon on a true transparent RGBA background with razor-sharp anti-aliased edges and zero white halo.
-
-```text
-Generate a single centered isometric RPG inventory icon of a {argument name="item_subject" default="crystal mana elixir flask wrapped in filigree gold"} rendered in {argument name="art_style" default="hand-painted stylized PBR with crisp rim highlight"}. Output directly on a native 100% transparent alpha-channel PNG background (no checkerboard pattern, no ground shadow plane, no white edge fringe). Maintain clean translucent glass alpha falloff and crisp silhouette readability down to 64x64 inventory slot scale.
-```
-
-> 💡 **ワークフローのコツ:** Drag the output straight into Unity, Godot, or Figma inventory mockups—zero manual background removal needed.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/transparent-cutout-isometric-rpg-relic-icon) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Generate+a+single+centered+isometric+RPG+inventory+icon+of+a+crystal+mana+elixir+flask+wrapped+in+filigree+gold+rendered+in+hand-painted+stylized+PBR+with+crisp+rim+highlight.+Output+directly+on+a+native+100%25+transparent+alpha-channel+PNG+background+%28no+checkerboard+pattern%2C+no+ground+shadow+plane%2C+no+white+edge+fringe%29.+Maintain+clean+translucent+glass+alpha+falloff+and+crisp+silhouette+readability+down+to+64x64+inventory+slot+scale.&capability=transparent-cutout&scene=game-assets) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-014 · [Transparent PNG 3D Frosted-Glass SaaS Feature Badge](https://banana3.live/prompts/transparent-cutout-3d-ui-glass-badge)
-
-`NB3 · Alpha PNG` · `1:1` · `4K` · `UI & Landing Visuals` `Explainer Slides & Podcasts`
-
-<a href="https://banana3.live/prompts/transparent-cutout-3d-ui-glass-badge" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="Transparent PNG 3D Frosted-Glass SaaS Feature Badge" width="420" /></a>
-
-Produce a floating 3D frosted-glass UI icon with clean alpha transparency ready to layer over dark or light landing page hero sections.
-
-```text
-Render a single floating 3D UI feature badge depicting a {argument name="icon_metaphor" default="shield with floating lightning bolt core"} crafted from frosted translucent acrylic tinted {argument name="tint_hex" default="#6366F1"} with brushed titanium inner bevels and soft studio top-left rim light. Export with a true transparent alpha-channel PNG background, crisp outer edge anti-aliasing, zero background bleed, and clean semi-transparent frosted edges so it composites seamlessly over both #09090B dark-mode and #FFFFFF light-mode hero cards.
-```
-
-> 💡 **ワークフローのコツ:** Generate a matching set of 4 feature badges using the same HEX tint and drop them directly into Bento grid sections.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/transparent-cutout-3d-ui-glass-badge) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Render+a+single+floating+3D+UI+feature+badge+depicting+a+shield+with+floating+lightning+bolt+core+crafted+from+frosted+translucent+acrylic+tinted+%236366F1+with+brushed+titanium+inner+bevels+and+soft+studio+top-left+rim+light.+Export+with+a+true+transparent+alpha-channel+PNG+background%2C+crisp+outer+edge+anti-aliasing%2C+zero+background+bleed%2C+and+clean+semi-transparent+frosted+edges+so+it+composites+seamlessly+over+both+%2309090B+dark-mode+and+%23FFFFFF+light-mode+hero+cards.&capability=transparent-cutout&scene=ui-design-canvas) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-015 · [Die-Cut Creator Sticker & YouTube Thumbnail Subject Cutout](https://banana3.live/prompts/transparent-cutout-podcast-sticker-avatar)
-
-`NB3 · Alpha PNG` · `1:1` · `4K` · `Explainer Slides & Podcasts` `Brand Posters & Campaigns`
-
-<a href="https://banana3.live/prompts/transparent-cutout-podcast-sticker-avatar" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="Die-Cut Creator Sticker &amp; YouTube Thumbnail Subject Cutout" width="420" /></a>
-
-Extract a subject from a busy webcam or studio photo into a clean alpha-transparent die-cut vinyl sticker with crisp hair strands.
-
-```text
-Extract the podcast host from the uploaded photo—preserving exact facial likeness, glasses, and {argument name="expression_cue" default="pointing up toward headline with energetic smile"}—and output a clean transparent-background PNG cutout framed with a {argument name="border_style" default="crisp 8px matte white vinyl die-cut border"}. Completely strip the original cluttered room background using native alpha transparency with clean hair-edge separation and subtle editorial studio fill light on the face.
-```
-
-> 💡 **ワークフローのコツ:** Build a reusable library of 6 transparent host reaction cutouts to assemble YouTube thumbnails and podcast clips in 30 seconds.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/transparent-cutout-podcast-sticker-avatar) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Extract+the+podcast+host+from+the+uploaded+photo%E2%80%94preserving+exact+facial+likeness%2C+glasses%2C+and+pointing+up+toward+headline+with+energetic+smile%E2%80%94and+output+a+clean+transparent-background+PNG+cutout+framed+with+a+crisp+8px+matte+white+vinyl+die-cut+border.+Completely+strip+the+original+cluttered+room+background+using+native+alpha+transparency+with+clean+hair-edge+separation+and+subtle+editorial+studio+fill+light+on+the+face.&capability=transparent-cutout&scene=explainer-ppt) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
-
-<details>
-<summary><strong>06. Editable SVG &amp; Surface Wrap</strong> — <code>SVG + WRAP</code> (3 件)</summary>
-
-> Create layered SVG diagrams with in-place editable text, wrap flat labels realistically around cylindrical bottles, and automatically recalculate cast shadows or water reflections when objects move.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/editable-svg-scene)**
-
-#### NB3-016 · [Curved Craft Bottle Label Wrap & Physically Linked Cast Shadow](https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap)
-
-`NB3 · SVG & Wrap` · `4:5` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
-
-<a href="https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="Curved Craft Bottle Label Wrap &amp; Physically Linked Cast Shadow" width="420" /></a>
-
-Wrap a flat packaging label realistically around a cylindrical glass bottle with condensation refraction and dynamically linked cast shadows.
-
-```text
-Wrap the uploaded flat label artwork seamlessly around the cylindrical curvature of a {argument name="bottle_vessel" default="frosted amber apothecary glass bottle with condensation beads"}, rendering the label as {argument name="label_finish" default="textured cotton paper stock with embossed gold foil border"} so every serif word, barcode, and gold hairline follows true cylindrical perspective and edge light falloff without text warping. Place the bottle on warm travertine stone under {argument name="light_angle" default="low 25-degree morning sun casting long amber caustic shadow to the right"}, ensuring the cast shadow and glass caustics dynamically track the bottle's exact position.
-```
-
-> 💡 **ワークフローのコツ:** Upload your flat Illustrator/Figma label PNG alongside a blank bottle shot—no 3D Cinema 4D UV-unwrapping required.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/editable-svg-curved-bottle-label-wrap) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Wrap+the+uploaded+flat+label+artwork+seamlessly+around+the+cylindrical+curvature+of+a+frosted+amber+apothecary+glass+bottle+with+condensation+beads%2C+rendering+the+label+as+textured+cotton+paper+stock+with+embossed+gold+foil+border+so+every+serif+word%2C+barcode%2C+and+gold+hairline+follows+true+cylindrical+perspective+and+edge+light+falloff+without+text+warping.+Place+the+bottle+on+warm+travertine+stone+under+low+25-degree+morning+sun+casting+long+amber+caustic+shadow+to+the+right%2C+ensuring+the+cast+shadow+and+glass+caustics+dynamically+track+the+bottle%27s+exact+position.&capability=editable-svg-scene&scene=ecommerce-product) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-017 · [Layered Editable SVG Architecture Flowchart With In-Place Text](https://banana3.live/prompts/editable-svg-layered-explainer-architecture)
-
-`NB3 · SVG & Wrap` · `16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
-
-<a href="https://banana3.live/prompts/editable-svg-layered-explainer-architecture" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="Layered Editable SVG Architecture Flowchart With In-Place Text" width="420" /></a>
-
-Generate a crisp layered vector SVG diagram with cleanly grouped nodes, orthogonal connectors, and editable in-place text elements.
-
-```text
-Generate a clean editorial technical architecture diagram illustrating a {argument name="diagram_topic" default="4-stage AI Agent RAG Pipeline (Ingest → Embed → Retrieve → Synthesize)"} with layered editable SVG output enabled. Organize vector geometry into named groups (background grid, rounded stage cards, orthogonal bezier arrows, icons, and live editable <text> nodes) styled with {argument name="palette_spec" default="canvas #FAF9F6, ink #111827, accent #0F766E"}. Keep all typography crisp, properly aligned inside bounding boxes, and ready for direct in-place copy edits in Figma or Illustrator.
-```
-
-> 💡 **ワークフローのコツ:** Export as layered SVG so teammates can fix a typo or translate slide labels in Figma without regenerating the whole diagram.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/editable-svg-layered-explainer-architecture) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Generate+a+clean+editorial+technical+architecture+diagram+illustrating+a+4-stage+AI+Agent+RAG+Pipeline+%28Ingest+%E2%86%92+Embed+%E2%86%92+Retrieve+%E2%86%92+Synthesize%29+with+layered+editable+SVG+output+enabled.+Organize+vector+geometry+into+named+groups+%28background+grid%2C+rounded+stage+cards%2C+orthogonal+bezier+arrows%2C+icons%2C+and+live+editable+%3Ctext%3E+nodes%29+styled+with+canvas+%23FAF9F6%2C+ink+%23111827%2C+accent+%230F766E.+Keep+all+typography+crisp%2C+properly+aligned+inside+bounding+boxes%2C+and+ready+for+direct+in-place+copy+edits+in+Figma+or+Illustrator.&capability=editable-svg-scene&scene=explainer-ppt) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-018 · [Moved Packaging Hero With Auto-Recalculated Water Reflection & Shadow](https://banana3.live/prompts/editable-svg-packaging-water-reflection)
-
-`NB3 · SVG & Wrap` · `16:9` · `4K` · `Brand Posters & Campaigns` `Video Keyframes & Relighting`
-
-<a href="https://banana3.live/prompts/editable-svg-packaging-water-reflection" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="Moved Packaging Hero With Auto-Recalculated Water Reflection &amp; Shadow" width="420" /></a>
-
-Reposition a product box across the frame while Nano Banana 3 automatically recalculates physically accurate water ripples, inverted reflections, and cast shadows.
-
-```text
-Take the uploaded luxury skincare box and reposition it {argument name="object_shift" default="shifted 20% toward the right golden-ratio third on a black basalt plinth"} above a {argument name="water_surface" default="shallow mirror-dark infinity pool with concentric micro-ripples"}. Automatically recalculate the inverted box typography reflection distorted across the water ripples and update the directional cast shadow to match the new plinth coordinates, leaving generous unobstructed left-side copy space for editable campaign headline text.
-```
-
-> 💡 **ワークフローのコツ:** Move a centered product shot off-center to make room for ad headlines—reflection and cast shadow follow automatically.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/editable-svg-packaging-water-reflection) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Take+the+uploaded+luxury+skincare+box+and+reposition+it+shifted+20%25+toward+the+right+golden-ratio+third+on+a+black+basalt+plinth+above+a+shallow+mirror-dark+infinity+pool+with+concentric+micro-ripples.+Automatically+recalculate+the+inverted+box+typography+reflection+distorted+across+the+water+ripples+and+update+the+directional+cast+shadow+to+match+the+new+plinth+coordinates%2C+leaving+generous+unobstructed+left-side+copy+space+for+editable+campaign+headline+text.&capability=editable-svg-scene&scene=brand-poster) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
-
-<details>
-<summary><strong>07. Depth Map &amp; Relighting</strong> — <code>3D RELIGHT</code> (3 件)</summary>
-
-> Leverage internal depth maps and surface normals to transform studio lighting into golden hour rim light, neon noir, or torchlight—while grounding inserted objects with contact ambient occlusion.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/depth-relighting)**
-
-#### NB3-019 · [Depth-Aware Golden Hour Rim Relighting & Marble Counter Insertion](https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion)
-
-`NB3 · Depth Relight` · `4:5` · `4K` · `E-Commerce & Product` `Video Keyframes & Relighting`
-
-<a href="https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="Depth-Aware Golden Hour Rim Relighting &amp; Marble Counter Insertion" width="420" /></a>
-
-Insert a flat studio product cutout into a sunlit vanity scene using depth maps and surface normals for true rim light, contact AO, and marble reflection.
-
-```text
-Using depth-map and surface-normal relighting, physically ground the uploaded flat studio serum bottle onto a {argument name="surface_prop" default="wet honed travertine bathroom vanity beside a linen towel"}. Strip the original neutral softbox lighting and relight every curved bevel, dropper neck, and frosted label with {argument name="light_setup" default="3200K golden hour rim light streaming through Venetian blinds"}. Synthesize crisp contact ambient occlusion beneath the glass base, matching diagonal slat shadows across the bottle cylinder, and soft warm subsurface glow through the amber liquid.
-```
-
-> 💡 **ワークフローのコツ:** Upload 1 flat white-background SKU photo + 1 lifestyle environment reference to get studio-grade commercial photography.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/depth-relighting-golden-hour-skincare-insertion) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Using+depth-map+and+surface-normal+relighting%2C+physically+ground+the+uploaded+flat+studio+serum+bottle+onto+a+wet+honed+travertine+bathroom+vanity+beside+a+linen+towel.+Strip+the+original+neutral+softbox+lighting+and+relight+every+curved+bevel%2C+dropper+neck%2C+and+frosted+label+with+3200K+golden+hour+rim+light+streaming+through+Venetian+blinds.+Synthesize+crisp+contact+ambient+occlusion+beneath+the+glass+base%2C+matching+diagonal+slat+shadows+across+the+bottle+cylinder%2C+and+soft+warm+subsurface+glow+through+the+amber+liquid.&capability=depth-relighting&scene=ecommerce-product) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-020 · [Day-for-Night Video Keyframe Relighting to Rainy Neon Noir](https://banana3.live/prompts/depth-relighting-cinema-keyframe-neon-noir)
-
-`NB3 · Depth Relight` · `21:9` · `4K` · `Video Keyframes & Relighting` `Brand Posters & Campaigns`
-
-<a href="https://banana3.live/prompts/depth-relighting-cinema-keyframe-neon-noir" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="Day-for-Night Video Keyframe Relighting to Rainy Neon Noir" width="420" /></a>
-
-Convert an overcast daytime video frame into a rain-slicked neon noir scene using 3D depth normals while keeping camera angle and actor identity locked.
-
-```text
-Relight the uploaded overcast daytime cinema keyframe into a moody rainy night scene using full 3D depth-map and surface-normal awareness—do NOT alter actor pose, facial structure, vehicle geometry, or lens focal length. Cast {argument name="key_light" default="electric cyan #00E5FF storefront neon from frame-left"} across the actor's cheekbone and wet trench coat collar, balanced by {argument name="fill_light" default="warm sodium-vapor amber #FF7A1A reflections off wet asphalt"} behind the foreground depth plane, with atmospheric rain mist deepening smoothly along the Z-depth axis.
-```
-
-> 💡 **ワークフローのコツ:** Shoot daytime rehearsal frames on an iPhone, relight the opening frame here, and drive consistent night-scene video generation.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/depth-relighting-cinema-keyframe-neon-noir) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Relight+the+uploaded+overcast+daytime+cinema+keyframe+into+a+moody+rainy+night+scene+using+full+3D+depth-map+and+surface-normal+awareness%E2%80%94do+NOT+alter+actor+pose%2C+facial+structure%2C+vehicle+geometry%2C+or+lens+focal+length.+Cast+electric+cyan+%2300E5FF+storefront+neon+from+frame-left+across+the+actor%27s+cheekbone+and+wet+trench+coat+collar%2C+balanced+by+warm+sodium-vapor+amber+%23FF7A1A+reflections+off+wet+asphalt+behind+the+foreground+depth+plane%2C+with+atmospheric+rain+mist+deepening+smoothly+along+the+Z-depth+axis.&capability=depth-relighting&scene=video-keyframe) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-021 · [Surface-Normal Torchlight Relighting for Flat Game Key Art](https://banana3.live/prompts/depth-relighting-game-character-torchlight-bake)
-
-`NB3 · Depth Relight` · `16:9` · `4K` · `Game Assets & Sprites` `Video Keyframes & Relighting`
-
-<a href="https://banana3.live/prompts/depth-relighting-game-character-torchlight-bake" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="Surface-Normal Torchlight Relighting for Flat Game Key Art" width="420" /></a>
-
-Bake dramatic point-source torchlight and cold cavern shadows onto flat-lit game concept art without losing painted brushwork or costume detail.
-
-```text
-Apply surface-normal aware relighting to the uploaded neutral-lit fantasy character illustration while preserving every line-art contour, armor engraving, and painted brush texture. Introduce a localized {argument name="point_light" default="flickering 2200K dungeon torch held at lower-right foreground"} with physically accurate inverse-square light falloff across the hero's face, leather straps, and hammered breastplate, contrasted against {argument name="ambient_bounce" default="cold moonlit cavern blue #1E3A5F from upper-left"} in deep shadow pockets.
-```
-
-> 💡 **ワークフローのコツ:** Paint character art once in neutral flat light, then relight the exact same painting for dungeon, daylight, and boss-arena cutscenes.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/depth-relighting-game-character-torchlight-bake) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Apply+surface-normal+aware+relighting+to+the+uploaded+neutral-lit+fantasy+character+illustration+while+preserving+every+line-art+contour%2C+armor+engraving%2C+and+painted+brush+texture.+Introduce+a+localized+flickering+2200K+dungeon+torch+held+at+lower-right+foreground+with+physically+accurate+inverse-square+light+falloff+across+the+hero%27s+face%2C+leather+straps%2C+and+hammered+breastplate%2C+contrasted+against+cold+moonlit+cavern+blue+%231E3A5F+from+upper-left+in+deep+shadow+pockets.&capability=depth-relighting&scene=game-assets) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
-
-<details>
-<summary><strong>08. Native 8K &amp; Upscaling</strong> — <code>NATIVE 8K</code> (3 件)</summary>
-
-> Render print-grade 8K hero visuals or upscale 2K/4K drafts to 8K while preserving micro-typography, fabric weaves, brushed metal grain, and exact facial identity without invented artifacts.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/native-8k-upscale)**
-
-#### NB3-022 · [2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock](https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale)
-
-`NB3 · Native 8K` · `16:9` · `8K` · `Brand Posters & Campaigns` `E-Commerce & Product`
-
-<a href="https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock" width="420" /></a>
-
-Upscale an approved 2K campaign visual to crisp 8K print resolution while strictly preserving tiny packaging copy and textures with zero hallucinated edits.
-
-```text
-Perform lossless 2K-to-8K super-resolution upscaling on the uploaded {argument name="source_res" default="2K approved campaign draft"} for large-format 300 DPI outdoor billboard printing. Faithfully resolve {argument name="texture_focus" default="fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain"} at native 8K sharpness (7680x4320). Strict zero-hallucination constraint: do NOT alter facial likeness, invent extra background objects, modify brand logos, or distort any letterform.
-```
-
-> 💡 **ワークフローのコツ:** Iterate cheaply at 2K until stakeholders sign off, then run this single lossless 8K pass right before sending to the print house.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/native-8k-billboard-hero-lossless-upscale) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Perform+lossless+2K-to-8K+super-resolution+upscaling+on+the+uploaded+2K+approved+campaign+draft+for+large-format+300+DPI+outdoor+billboard+printing.+Faithfully+resolve+fine+legal+disclaimer+micro-text%2C+brushed+aluminum+grain%2C+and+subtle+film+grain+at+native+8K+sharpness+%287680x4320%29.+Strict+zero-hallucination+constraint%3A+do+NOT+alter+facial+likeness%2C+invent+extra+background+objects%2C+modify+brand+logos%2C+or+distort+any+letterform.&capability=native-8k-upscale&scene=brand-poster) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-023 · [Native 8K Luxury Jewelry & Leather Grain Macro Hero Render](https://banana3.live/prompts/native-8k-luxury-jewelry-leather-macro)
-
-`NB3 · Native 8K` · `4:5` · `8K` · `E-Commerce & Product` `UI & Landing Visuals`
-
-<a href="https://banana3.live/prompts/native-8k-luxury-jewelry-leather-macro" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="Native 8K Luxury Jewelry &amp; Leather Grain Macro Hero Render" width="420" /></a>
-
-Generate native 8K zoom-ready e-commerce macro photography resolving diamond facet refraction and full-grain leather pores with zero plastic smoothing.
-
-```text
-Render a native 8K ultra-detailed commercial hero photograph of a {argument name="hero_object" default="platinum emerald-cut solitaire ring resting on pebble-grain calfskin"}, captured as {argument name="lens_spec" default="100mm f/5.6 focus-stacked commercial macro photography"}. Resolve authentic microscopic textures at 100% zoom: microscopic platinum polish lines, clean internal step-cut facet dispersion, stitched saddle thread fibers, and natural leather pore variation without artificial oversharpening or AI waxiness.
-```
-
-> 💡 **ワークフローのコツ:** Built for high-DPI Retina product zoom lenses and 4x e-commerce detail magnifiers where 2K assets look blurry.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/native-8k-luxury-jewelry-leather-macro) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Render+a+native+8K+ultra-detailed+commercial+hero+photograph+of+a+platinum+emerald-cut+solitaire+ring+resting+on+pebble-grain+calfskin%2C+captured+as+100mm+f%2F5.6+focus-stacked+commercial+macro+photography.+Resolve+authentic+microscopic+textures+at+100%25+zoom%3A+microscopic+platinum+polish+lines%2C+clean+internal+step-cut+facet+dispersion%2C+stitched+saddle+thread+fibers%2C+and+natural+leather+pore+variation+without+artificial+oversharpening+or+AI+waxiness.&capability=native-8k-upscale&scene=ecommerce-product) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-024 · [4K-to-8K Fantasy World Map & Key Art Upscale Without Hallucination](https://banana3.live/prompts/native-8k-game-world-concept-art-upscale)
-
-`NB3 · Native 8K` · `16:9` · `8K` · `Game Assets & Sprites` `Explainer Slides & Podcasts`
-
-<a href="https://banana3.live/prompts/native-8k-game-world-concept-art-upscale" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="4K-to-8K Fantasy World Map &amp; Key Art Upscale Without Hallucination" width="420" /></a>
-
-Upscale dense world maps or collector-edition key art from 4K to 8K while preserving tiny calligraphic region labels and painterly stroke fidelity.
-
-```text
-Losslessly upscale the uploaded 4K fantasy map artwork to native 8K resolution while faithfully preserving its {argument name="art_medium" default="traditional ink-and-watercolor cartography on parchment"}. Sharpen fine paper fiber grain and keep every {argument name="detail_lock" default="hand-lettered region names, compass rose ticks, and coastal contour lines"} crisp and legible. Zero creative deviation: do not invent extra islands, garble map calligraphy, or smooth away handmade ink cross-hatching.
-```
-
-> 💡 **ワークフローのコツ:** Use for zoomable lore wiki maps, collector artbooks, and 4K/8K YouTube lore explainer pan-and-zoom sequences.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/native-8k-game-world-concept-art-upscale) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Losslessly+upscale+the+uploaded+4K+fantasy+map+artwork+to+native+8K+resolution+while+faithfully+preserving+its+traditional+ink-and-watercolor+cartography+on+parchment.+Sharpen+fine+paper+fiber+grain+and+keep+every+hand-lettered+region+names%2C+compass+rose+ticks%2C+and+coastal+contour+lines+crisp+and+legible.+Zero+creative+deviation%3A+do+not+invent+extra+islands%2C+garble+map+calligraphy%2C+or+smooth+away+handmade+ink+cross-hatching.&capability=native-8k-upscale&scene=game-assets) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
-
-<details>
-<summary><strong>09. 14-Ref Brand Consistency</strong> — <code>14-REF LOCK</code> (3 件)</summary>
-
-> Feed up to 14 reference images simultaneously to enforce multi-angle character turnarounds, consistent product geometry, and cohesive omnichannel campaign visuals across an entire launch.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/multi-ref-consistency)**
-
-#### NB3-025 · [12-Reference Omnichannel Brand Campaign Hero & Packaging Lock](https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite)
-
-`NB3 · 14-Ref Lock` · `16:9` · `4K` · `Brand Posters & Campaigns` `E-Commerce & Product`
-
-<a href="https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12-Reference Omnichannel Brand Campaign Hero &amp; Packaging Lock" width="420" /></a>
-
-Bind 12 reference images across product angles, palette swatches, and art direction to generate on-brand campaign photography with zero logo drift.
-
-```text
-Synthesize an editorial hero visual set inside a {argument name="campaign_scene" default="sunlit architectural pop-up flagship display table"} strictly governed by all 12 uploaded brand references: lock {argument name="brand_dna_lock" default="Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling"}. Maintain exact bottle silhouettes, embossed wordmarks, cap proportions, and lighting temperature across every SKU on the table so this banner matches the rest of the Q4 launch suite seamlessly.
-```
-
-> 💡 **ワークフローのコツ:** Organize your 12 reference slots into 3 buckets (4 product angles + 4 palette/material refs + 4 lighting/layout refs) for rock-solid brand lock.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/multi-ref-12img-brand-campaign-suite) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Synthesize+an+editorial+hero+visual+set+inside+a+sunlit+architectural+pop-up+flagship+display+table+strictly+governed+by+all+12+uploaded+brand+references%3A+lock+Ref+1-4+packaging+geometry%2C+Ref+5-8+terracotta+%26+sage+color+board%2C+Ref+9-12+Swiss+typography+%26+prop+styling.+Maintain+exact+bottle+silhouettes%2C+embossed+wordmarks%2C+cap+proportions%2C+and+lighting+temperature+across+every+SKU+on+the+table+so+this+banner+matches+the+rest+of+the+Q4+launch+suite+seamlessly.&capability=multi-ref-consistency&scene=brand-poster) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-026 · [10-Reference Game Mascot 4-View Turnaround & Expression Sheet](https://banana3.live/prompts/multi-ref-10img-game-character-turnaround)
-
-`NB3 · 14-Ref Lock` · `16:9` · `4K` · `Game Assets & Sprites` `Video Keyframes & Relighting`
-
-<a href="https://banana3.live/prompts/multi-ref-10img-game-character-turnaround" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="10-Reference Game Mascot 4-View Turnaround &amp; Expression Sheet" width="420" /></a>
-
-Feed 10 concept sketches and prop studies to generate a production-locked 4-view orthographic turnaround sheet ready for 3D modeling and storyboards.
-
-```text
-Using all 10 uploaded character and prop reference images (Ref 1-4 face & hair, Ref 5-7 outfit color keys, Ref 8-10 backpack & weapon details), generate a clean studio production {argument name="sheet_layout" default="4-view orthographic turnaround (front, 3/4, side profile, back) plus 3 close-up expressions"} on a neutral #ECEEF2 blueprint grid. Enforce strict cross-view proportion lines and lock every micro-detail including {argument name="prop_anchors" default="scarf knot count, brass goggles strap, satchel buckle, and asymmetric boot cuffs"} identically across all four angles.
-```
-
-> 💡 **ワークフローのコツ:** Hand this turnaround directly to 3D artists or feed individual crops into video-keyframe pipelines to keep character continuity locked.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/multi-ref-10img-game-character-turnaround) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Using+all+10+uploaded+character+and+prop+reference+images+%28Ref+1-4+face+%26+hair%2C+Ref+5-7+outfit+color+keys%2C+Ref+8-10+backpack+%26+weapon+details%29%2C+generate+a+clean+studio+production+4-view+orthographic+turnaround+%28front%2C+3%2F4%2C+side+profile%2C+back%29+plus+3+close-up+expressions+on+a+neutral+%23ECEEF2+blueprint+grid.+Enforce+strict+cross-view+proportion+lines+and+lock+every+micro-detail+including+scarf+knot+count%2C+brass+goggles+strap%2C+satchel+buckle%2C+and+asymmetric+boot+cuffs+identically+across+all+four+angles.&capability=multi-ref-consistency&scene=game-assets) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-027 · [8-Reference Consistent Explainer Slide & Podcast Chapter Deck](https://banana3.live/prompts/multi-ref-8img-explainer-series-visual-bible)
-
-`NB3 · 14-Ref Lock` · `16:9` · `4K` · `Explainer Slides & Podcasts` `UI & Landing Visuals`
-
-<a href="https://banana3.live/prompts/multi-ref-8img-explainer-series-visual-bible" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="8-Reference Consistent Explainer Slide &amp; Podcast Chapter Deck" width="420" /></a>
-
-Lock stroke weight, risograph texture, and editorial metaphors across 8 style-bible references so every chapter in a 20-slide deck feels drawn by one illustrator.
-
-```text
-Illustrate a new 16:9 keynote chapter opener depicting {argument name="chapter_metaphor" default="global payment rails converging into a single glowing ledger hub"}, strictly matching the unified editorial style locked across all 8 uploaded visual-bible reference slides. Preserve exact {argument name="style_lock" default="2px charcoal ink stroke, risograph grain, warm cream #FBF8F1 paper, coral #E76F51 & teal #2A9D8F accents"}, keeping the left 38% open for clean chapter headline typography so the entire deck maintains museum-grade consistency.
-```
-
-> 💡 **ワークフローのコツ:** Once you love your first 8 slides, pin them as your permanent visual bible so every future episode or investor update ships in the exact same voice.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/multi-ref-8img-explainer-series-visual-bible) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Illustrate+a+new+16%3A9+keynote+chapter+opener+depicting+global+payment+rails+converging+into+a+single+glowing+ledger+hub%2C+strictly+matching+the+unified+editorial+style+locked+across+all+8+uploaded+visual-bible+reference+slides.+Preserve+exact+2px+charcoal+ink+stroke%2C+risograph+grain%2C+warm+cream+%23FBF8F1+paper%2C+coral+%23E76F51+%26+teal+%232A9D8F+accents%2C+keeping+the+left+38%25+open+for+clean+chapter+headline+typography+so+the+entire+deck+maintains+museum-grade+consistency.&capability=multi-ref-consistency&scene=explainer-ppt) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
-
-<details>
-<summary><strong>10. Batch GCS Pipeline</strong> — <code>GCS BATCH</code> (3 件)</summary>
-
-> Run deterministic JSON-driven batch jobs that generate localized ad matrices, multi-SKU e-commerce catalogs, or game skin rarity tiers and write output manifests directly to Google Cloud Storage buckets.
->
-> **[Banana3.live でこの機能の全プロンプトを見る →](https://banana3.live/capabilities/batch-gcs-pipeline)**
-
-#### NB3-028 · [Structured GCS Batch SKU Colorway & Multi-Angle Catalog Pipeline](https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix)
-
-`NB3 · GCS Batch` · `1:1` · `4K` · `E-Commerce & Product` `UI & Landing Visuals`
-
-<a href="https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="Structured GCS Batch SKU Colorway &amp; Multi-Angle Catalog Pipeline" width="420" /></a>
-
-Generate a deterministic 12-image SKU colorway × camera-angle matrix from base product refs and write outputs directly to a Cloud Storage (gs://) bucket.
-
-```text
-Execute a deterministic Nano Banana 3 batch generation job from the uploaded base studio product photo and lighting reference. Expand the Cartesian matrix across colorways [{argument name="sku_variants" default="SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653"}] and views [{argument name="camera_angles" default="front-hero, 45-degree-left, top-flatlay"}], locking exact product proportions, studio softbox reflections, and #F8F9FA seamless sweep across every output. Write 4K PNG deliverables directly to {argument name="gcs_output_uri" default="gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/"} using filename schema `{sku}_{angle}_4k.png` plus a JSON manifest.
-```
-
-> 💡 **ワークフローのコツ:** Connect the GCS output bucket to Shopify or your DAM webhook so new seasonal colorways publish straight into product pages.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/batch-gcs-ecommerce-sku-colorway-matrix) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Execute+a+deterministic+Nano+Banana+3+batch+generation+job+from+the+uploaded+base+studio+product+photo+and+lighting+reference.+Expand+the+Cartesian+matrix+across+colorways+%5BSKU-01%3A%231D3557%2C+SKU-02%3A%232A9D8F%2C+SKU-03%3A%23E76F51%2C+SKU-04%3A%23264653%5D+and+views+%5Bfront-hero%2C+45-degree-left%2C+top-flatlay%5D%2C+locking+exact+product+proportions%2C+studio+softbox+reflections%2C+and+%23F8F9FA+seamless+sweep+across+every+output.+Write+4K+PNG+deliverables+directly+to+gs%3A%2F%2Fcommerce-assets-prod%2Fnb3%2Fsku-matrix%2F2026-q4%2F+using+filename+schema+%60%7Bsku%7D_%7Bangle%7D_4k.png%60+plus+a+JSON+manifest.&capability=batch-gcs-pipeline&scene=ecommerce-product) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-029 · [Multi-Locale Campaign Poster Batch Output to Cloud Storage](https://banana3.live/prompts/batch-gcs-localized-ad-banner-variants)
-
-`NB3 · GCS Batch` · `16:9` · `4K` · `Brand Posters & Campaigns` `Explainer Slides & Podcasts`
-
-<a href="https://banana3.live/prompts/batch-gcs-localized-ad-banner-variants" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="Multi-Locale Campaign Poster Batch Output to Cloud Storage" width="420" /></a>
-
-Generate localized ad creatives across 4 languages and 3 aspect ratios from one approved master poster, writing organized folders straight to GCS.
-
-```text
-Run a structured batch localization pipeline anchored to the uploaded master campaign poster and brand typography sheet. Render localized variants covering {argument name="locale_list" default="en-US, ja-JP, de-DE, zh-CN × (16:9, 4:5, 9:16)"}, locking hero product pixels, brand HEX palette, and safe-zone CTA placement while adapting native script kerning and line breaks cleanly for each locale. Stream every rendered asset directly to {argument name="gcs_bucket_path" default="gs://growth-creatives/nb3/global-launch-v3/"} structured as `{locale}/{ratio}/hero.png` for immediate ad-network ingestion.
-```
-
-> 💡 **ワークフローのコツ:** Replaces hours of manual Figma resizing for global growth teams—one master approval produces 12 ready-to-traffic ad creatives.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/batch-gcs-localized-ad-banner-variants) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Run+a+structured+batch+localization+pipeline+anchored+to+the+uploaded+master+campaign+poster+and+brand+typography+sheet.+Render+localized+variants+covering+en-US%2C+ja-JP%2C+de-DE%2C+zh-CN+%C3%97+%2816%3A9%2C+4%3A5%2C+9%3A16%29%2C+locking+hero+product+pixels%2C+brand+HEX+palette%2C+and+safe-zone+CTA+placement+while+adapting+native+script+kerning+and+line+breaks+cleanly+for+each+locale.+Stream+every+rendered+asset+directly+to+gs%3A%2F%2Fgrowth-creatives%2Fnb3%2Fglobal-launch-v3%2F+structured+as+%60%7Blocale%7D%2F%7Bratio%7D%2Fhero.png%60+for+immediate+ad-network+ingestion.&capability=batch-gcs-pipeline&scene=brand-poster) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-#### NB3-030 · [Batch GCS Pipeline for Game Weapon Rarity & Elemental Skins](https://banana3.live/prompts/batch-gcs-game-weapon-rarity-tiers)
-
-`NB3 · GCS Batch` · `1:1` · `4K` · `Game Assets & Sprites` `Video Keyframes & Relighting`
-
-<a href="https://banana3.live/prompts/batch-gcs-game-weapon-rarity-tiers" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="Batch GCS Pipeline for Game Weapon Rarity &amp; Elemental Skins" width="420" /></a>
-
-Turn one base weapon silhouette into 4 pixel-aligned transparent rarity tiers and export directly into a GCS CI/CD asset bucket.
-
-```text
-Run a batch asset-variant pipeline using the uploaded base weapon silhouette as an exact geometry lock. Generate four pixel-aligned transparent-alpha PNG variants matching {argument name="rarity_matrix" default="Common(iron #9CA3AF), Rare(cobalt #3B82F6), Epic(amethyst #A855F7), Legendary(solar-gold #F59E0B)"}, escalating surface engraving complexity and subtle rune glow per tier while maintaining identical hit-box outline and icon padding. Output directly to {argument name="gcs_asset_uri" default="gs://studio-game-assets/nb3/weapons/tier-pack-07/"} as `weapon_{tier}_rgba.png` with an accompanying asset metadata JSON.
-```
-
-> 💡 **ワークフローのコツ:** Wire your GCS bucket straight into your Unity Addressables build pipeline to ship entire loot tables in minutes.
-
-[🎨 Banana3.live で変数を調整して実行](https://banana3.live/prompts/batch-gcs-game-weapon-rarity-tiers) · [⚡ Nano3 Studio で試す](https://apps.open-design.ai/nano-banana-3?utm_source=banana3.live&utm_medium=prompt_card&utm_campaign=nb3_launch&prompt=Run+a+batch+asset-variant+pipeline+using+the+uploaded+base+weapon+silhouette+as+an+exact+geometry+lock.+Generate+four+pixel-aligned+transparent-alpha+PNG+variants+matching+Common%28iron+%239CA3AF%29%2C+Rare%28cobalt+%233B82F6%29%2C+Epic%28amethyst+%23A855F7%29%2C+Legendary%28solar-gold+%23F59E0B%29%2C+escalating+surface+engraving+complexity+and+subtle+rune+glow+per+tier+while+maintaining+identical+hit-box+outline+and+icon+padding.+Output+directly+to+gs%3A%2F%2Fstudio-game-assets%2Fnb3%2Fweapons%2Ftier-pack-07%2F+as+%60weapon_%7Btier%7D_rgba.png%60+with+an+accompanying+asset+metadata+JSON.&capability=batch-gcs-pipeline&scene=game-assets) · *作成者: [OpenDesign Lab](https://open-design.ai)*
-
-</details>
 
 ## 🤝 コントリビュート方法
 

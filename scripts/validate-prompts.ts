@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -69,21 +70,49 @@ function extractPlaceholders(scope: string, text: string): Set<string> {
   return found;
 }
 
-function checkImageAsset(scope: string, imagePath: string): void {
-  if (!isNonEmptyString(imagePath)) {
-    addError(scope, "image must be a non-empty string.");
-    return;
-  }
-  if (/^https?:\/\//.test(imagePath)) {
-    return;
-  }
+const MIN_IMAGE_BYTES = 5 * 1024;
+
+function normalizePromptText(text: string): string {
+  return text.trim().toLowerCase().replace(/\s+/g, " ");
+}
+
+function resolveLocalAssetPath(imagePath: string): string {
   const normalized = imagePath.replace(/^\/+/, "");
-  const assetPath = normalized.startsWith("public/")
+  return normalized.startsWith("public/")
     ? path.join(ROOT_DIR, normalized)
     : path.join(ROOT_DIR, "public", normalized);
-  if (!fs.existsSync(assetPath)) {
-    addWarning(scope, `Referenced image not yet found at ${path.relative(ROOT_DIR, assetPath)}`);
+}
+
+function checkImageAsset(scope: string, imagePath: string, hardError = false): { assetPath?: string; sha256?: string } {
+  if (!isNonEmptyString(imagePath)) {
+    addError(scope, "image must be a non-empty string.");
+    return {};
   }
+  if (/^https?:\/\//.test(imagePath)) {
+    if (hardError) {
+      addError(scope, `Prompt image must be self-hosted under public/, not external URL "${imagePath}".`);
+    }
+    return {};
+  }
+  const assetPath = resolveLocalAssetPath(imagePath);
+  if (!fs.existsSync(assetPath)) {
+    const msg = `Referenced image not found on disk at ${path.relative(ROOT_DIR, assetPath)}`;
+    if (hardError) {
+      addError(scope, msg);
+    } else {
+      addWarning(scope, msg);
+    }
+    return {};
+  }
+  const buf = fs.readFileSync(assetPath);
+  if (hardError && buf.length < MIN_IMAGE_BYTES) {
+    addError(
+      scope,
+      `Image file ${path.relative(ROOT_DIR, assetPath)} is too small (${buf.length} bytes < ${MIN_IMAGE_BYTES} bytes).`
+    );
+  }
+  const sha256 = crypto.createHash("sha256").update(buf).digest("hex");
+  return { assetPath, sha256 };
 }
 
 function main(): void {
@@ -192,6 +221,10 @@ function main(): void {
   // Validate prompts.json
   const seenPromptIds = new Set<string>();
   const seenPromptSlugs = new Set<string>();
+  const seenImagePaths = new Map<string, string>();
+  const seenImageHashes = new Map<string, string>();
+  const seenEnPrompts = new Map<string, string>();
+  const seenEnTitles = new Map<string, string>();
   let featuredCount = 0;
   let totalVariables = 0;
 
@@ -280,7 +313,27 @@ function main(): void {
       addError(scope, `Invalid createdAt "${item?.createdAt}" (expected YYYY-MM-DD).`);
     }
 
-    checkImageAsset(scope, item?.image);
+    const imgCheck = checkImageAsset(scope, item?.image, true);
+    if (isNonEmptyString(item?.image)) {
+      const canonicalImg = item.image.trim();
+      const prevByPath = seenImagePaths.get(canonicalImg);
+      if (prevByPath) {
+        addError(scope, `Duplicate image path "${canonicalImg}" (already used by ${prevByPath}).`);
+      } else {
+        seenImagePaths.set(canonicalImg, item?.id ?? `index-${idx}`);
+      }
+    }
+    if (imgCheck.sha256) {
+      const prevByHash = seenImageHashes.get(imgCheck.sha256);
+      if (prevByHash) {
+        addError(
+          scope,
+          `Duplicate image content SHA-256 ${imgCheck.sha256.slice(0, 12)}... (identical image bytes already used by ${prevByHash}).`
+        );
+      } else {
+        seenImageHashes.set(imgCheck.sha256, item?.id ?? `index-${idx}`);
+      }
+    }
 
     for (const locale of ["en", "zh"] as const) {
       const loc = item?.[locale];
@@ -292,6 +345,25 @@ function main(): void {
         if (!isNonEmptyString(loc[field])) {
           addError(scope, `Missing or empty ${locale}.${field}.`);
         }
+      }
+    }
+
+    if (isNonEmptyString(item?.en?.prompt)) {
+      const normalizedEn = normalizePromptText(item.en.prompt);
+      const prevPrompt = seenEnPrompts.get(normalizedEn);
+      if (prevPrompt) {
+        addError(scope, `Duplicate normalized en.prompt text (identical to ${prevPrompt}).`);
+      } else {
+        seenEnPrompts.set(normalizedEn, item?.id ?? `index-${idx}`);
+      }
+    }
+    if (isNonEmptyString(item?.en?.title)) {
+      const normalizedTitle = normalizePromptText(item.en.title);
+      const prevTitle = seenEnTitles.get(normalizedTitle);
+      if (prevTitle) {
+        addError(scope, `Duplicate en.title "${item.en.title}" (already used by ${prevTitle}).`);
+      } else {
+        seenEnTitles.set(normalizedTitle, item?.id ?? `index-${idx}`);
       }
     }
 
@@ -349,7 +421,7 @@ function main(): void {
   // Print summary
   console.log("=== Awesome Nano Banana 3 Prompts Validation ===");
   console.log(
-    `Capabilities: ${capabilities.length} | Scenes: ${scenes.length} | Prompts: ${prompts.length} (Featured: ${featuredCount}) | Variables: ${totalVariables}`
+    `Capabilities: ${capabilities.length} | Scenes: ${scenes.length} | Prompts: ${prompts.length} (Featured: ${featuredCount}) | Unique Images: ${seenImageHashes.size} | Variables: ${totalVariables}`
   );
 
   if (warnings.length > 0) {

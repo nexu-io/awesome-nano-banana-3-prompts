@@ -63,6 +63,8 @@ export interface PromptItem {
   requiresReferenceImage: boolean;
   referenceCount: number;
   author: PromptAuthor;
+  sourceRepo?: string;
+  sourceUrl?: string;
   createdAt: string;
   image: string;
   variables: PromptVariable[];

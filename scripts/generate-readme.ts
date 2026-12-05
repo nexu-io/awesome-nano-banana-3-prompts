@@ -38,47 +38,63 @@ function toRepoImagePath(imagePath: string): string {
   return cleaned.startsWith("public/") ? cleaned : `public/${cleaned}`;
 }
 
+function localizedSiteUrl(locale: LocaleConfig, subPath = ""): string {
+  const prefix = locale.dataLocale === "zh" ? "/zh" : "";
+  if (!subPath || subPath === "/") {
+    return prefix ? `${SITE_URL}${prefix}/` : SITE_URL;
+  }
+  if (subPath.startsWith("?")) {
+    return `${SITE_URL}${prefix}/${subPath}`;
+  }
+  const normalized = subPath.startsWith("/") ? subPath : `/${subPath}`;
+  return `${SITE_URL}${prefix}${normalized}`;
+}
+
 function escapeTableCell(text: string): string {
-  return text.replace(/\|/g, "\\|").replace(/\r?\n/g, " ");
+  return text.replace(/\|/g, "\\|").replace(/\r?\n/g, " ").trim();
 }
 
 function escapeHtmlAttr(text: string): string {
-  return text.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  return text
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
 }
 
 function resolvePromptDefaults(promptText: string, variables: PromptItem["variables"]): string {
-  const defaults = new Map(variables.map((v) => [v.name, v.defaultValue]));
+  const defaults = new Map((variables ?? []).map((v) => [v.name, v.defaultValue]));
   return promptText.replace(
     /\{argument\s+name="([a-zA-Z0-9_-]+)"(?:\s+default="([^"]*)")?\}/g,
     (_match, name: string, inlineDefault?: string) => inlineDefault ?? defaults.get(name) ?? name
   );
 }
 
-function buildStudioUrl(
+function buildCompactStudioUrl(
+  item: PromptItem,
   promptText: string,
-  variables: PromptItem["variables"],
-  capabilitySlug: string,
-  sceneSlug: string
+  firstScene: string
 ): string {
-  const resolved = resolvePromptDefaults(promptText, variables);
-  // Keep URL well within safe browser/markdown length while preserving full prompt whenever possible
-  const safePrompt = resolved.length > 1200 ? `${resolved.slice(0, 1197)}...` : resolved;
+  const resolved = resolvePromptDefaults(promptText, item.variables);
+  // Keep README markdown clean and safe from URL length limits while still pre-filling prompt context
+  const safePrompt = resolved.length > 320 ? `${resolved.slice(0, 317).trimEnd()}...` : resolved;
   const params = new URLSearchParams({
-    utm_source: "banana3.live",
-    utm_medium: "prompt_card",
+    utm_source: "github",
+    utm_medium: "readme_prompt",
     utm_campaign: "nb3_launch",
+    prompt_id: item.id,
+    capability: item.capability,
+    scene: firstScene,
     prompt: safePrompt,
-    capability: capabilitySlug,
-    scene: sceneSlug,
   });
   return `${SCENE_CTA_URL}?${params.toString()}`;
 }
 
 function buildLanguageSwitcher(currentCode: LocaleConfig["code"]): string {
   return LOCALES.map((loc) => {
-    const color = loc.code === currentCode ? "F59E0B" : "334155";
+    const color = loc.code === currentCode ? "F5D033" : "334155";
     const encodedLabel = encodeURIComponent(loc.badgeLabel);
-    return `[![${loc.badgeLabel}](https://img.shields.io/badge/${encodedLabel}-${color}?style=for-the-badge)](${loc.filename})`;
+    return `[![${loc.badgeLabel}](https://img.shields.io/badge/${encodedLabel}-${color}?style=flat-square)](${loc.filename})`;
   }).join(" ");
 }
 
@@ -88,6 +104,68 @@ function getLatestDate(prompts: PromptItem[]): string {
     .filter((d): d is string => typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d))
     .sort();
   return dates.length > 0 ? dates[dates.length - 1] : new Date().toISOString().slice(0, 10);
+}
+
+function formatCreditLine(item: PromptItem, locale: LocaleConfig): string {
+  const { ui, dataLocale } = locale;
+  const authorDisplay = item.author.handle
+    ? `${item.author.name} (${item.author.handle})`
+    : item.author.name;
+  const authorLink = item.author.url ? `[${authorDisplay}](${item.author.url})` : authorDisplay;
+  const parts = [`${ui.authorLabel}: ${authorLink}`];
+  if (item.sourceUrl) {
+    const sourceLabel = item.sourceRepo
+      ? item.sourceRepo
+      : dataLocale === "zh"
+      ? "原帖来源"
+      : "Original Source";
+    parts.push(`[${sourceLabel}](${item.sourceUrl})`);
+  } else if (item.sourceRepo) {
+    parts.push(`\`${item.sourceRepo}\``);
+  }
+  if (item.createdAt) {
+    parts.push(item.createdAt);
+  }
+  return `*${parts.join(" · ")}*`;
+}
+
+function renderVisualShowcaseGrid(
+  featuredPrompts: PromptItem[],
+  locale: LocaleConfig,
+  capMap: Map<string, Capability>
+): string {
+  const { dataLocale } = locale;
+  const rows: string[] = [];
+  rows.push("<table>");
+  for (let i = 0; i < featuredPrompts.length; i += 2) {
+    const pair = featuredPrompts.slice(i, i + 2);
+    rows.push("  <tr>");
+    for (const item of pair) {
+      const loc = item[dataLocale];
+      const cap = capMap.get(item.capability);
+      const capName = cap ? cap[dataLocale].name : item.capability;
+      const capBadge = cap ? cap.badge : item.modelBadge;
+      const promptUrl = localizedSiteUrl(locale, `/prompts/${encodeURIComponent(item.slug)}/`);
+      const imgSrc = toRepoImagePath(item.image);
+      const viewLabel = dataLocale === "zh" ? "查看 / 改变量 →" : "Customize & Copy →";
+
+      rows.push('    <td width="50%" valign="top">');
+      rows.push(
+        `      <a href="${promptUrl}" target="_blank" rel="noopener noreferrer"><img src="${imgSrc}" alt="${escapeHtmlAttr(loc.title)}" width="100%" /></a><br />`
+      );
+      rows.push(`      <strong>${escapeHtmlAttr(loc.title)}</strong><br />`);
+      rows.push(
+        `      <code>${escapeHtmlAttr(capBadge)}</code> · ${escapeHtmlAttr(capName)} · <a href="${promptUrl}">${viewLabel}</a>`
+      );
+      rows.push("    </td>");
+    }
+    if (pair.length === 1) {
+      rows.push('    <td width="50%"></td>');
+    }
+    rows.push("  </tr>");
+  }
+  rows.push("</table>");
+  return rows.join("\n");
 }
 
 function renderFeaturedPrompt(
@@ -100,53 +178,48 @@ function renderFeaturedPrompt(
   const loc = item[dataLocale];
   const cap = capMap.get(item.capability);
   const capName = cap ? cap[dataLocale].name : item.capability;
-  const sceneBadges = item.scenes
-    .map((sid) => {
-      const s = sceneMap.get(sid);
-      const label = s ? s[dataLocale].name : sid;
-      return `[\`${label}\`](${SITE_URL}/?scene=${encodeURIComponent(sid)})`;
-    })
-    .join(" · ");
-
   const firstScene = item.scenes[0] ?? "ecommerce-product";
-  const galleryPromptUrl = `${SITE_URL}/prompts/${encodeURIComponent(item.slug)}`;
-  const studioUrl = buildStudioUrl(loc.prompt, item.variables, item.capability, firstScene);
+  const galleryPromptUrl = localizedSiteUrl(locale, `/prompts/${encodeURIComponent(item.slug)}/`);
+  const capUrl = localizedSiteUrl(locale, `/capabilities/${encodeURIComponent(item.capability)}/`);
+  const studioUrl = buildCompactStudioUrl(item, loc.prompt, firstScene);
   const imgSrc = toRepoImagePath(item.image);
-  const refBadge = item.requiresReferenceImage
-    ? `\`${ui.refImagesRequired}: ${item.referenceCount}\``
-    : `\`${ui.refImagesNone}\``;
+
+  const sceneNames = item.scenes
+    .map((sid) => sceneMap.get(sid)?.[dataLocale].name ?? sid)
+    .join(" / ");
+
+  const refText = item.requiresReferenceImage
+    ? `${ui.refImagesRequired}: ${item.referenceCount}`
+    : ui.refImagesNone;
 
   const lines: string[] = [];
   lines.push(`### ${item.id.toUpperCase()} · ${loc.title}`);
   lines.push("");
   lines.push(
-    `[\`${capName}\`](${SITE_URL}/capabilities/${encodeURIComponent(item.capability)}) · \`${item.modelBadge}\` · \`${item.aspectRatio}\` · \`${item.resolution}\` · ${refBadge} · ${sceneBadges}`
+    `[**${capName}**](${capUrl}) · \`${item.aspectRatio}\` · \`${item.resolution}\` · \`${refText}\` · ${sceneNames}`
   );
   lines.push("");
   lines.push(
-    `<a href="${galleryPromptUrl}" target="_blank" rel="noopener noreferrer"><img src="${imgSrc}" alt="${escapeHtmlAttr(loc.title)}" width="680" /></a>`
+    `<a href="${galleryPromptUrl}" target="_blank" rel="noopener noreferrer"><img src="${imgSrc}" alt="${escapeHtmlAttr(loc.title)}" width="540" /></a>`
   );
   lines.push("");
   lines.push(loc.summary);
-  lines.push("");
-  lines.push(`> 💡 **${ui.workflowTipLabel}:** ${loc.workflowTip}`);
   lines.push("");
   lines.push("```text");
   lines.push(loc.prompt);
   lines.push("```");
 
   if (item.variables.length > 0) {
+    const inlineVars = item.variables
+      .map((v) => `\`${v.name}\` (\`${v.defaultValue}\`)`)
+      .join(" · ");
     lines.push("");
-    lines.push(`**${ui.variablesLabel}:**`);
+    lines.push(`**${ui.variablesLabel}:** ${inlineVars}`);
+  }
+
+  if (loc.workflowTip) {
     lines.push("");
-    lines.push(`| ${ui.varColName} | ${ui.varColLabel} | ${ui.varColDefault} |`);
-    lines.push("| --- | --- | --- |");
-    for (const v of item.variables) {
-      const vLabel = dataLocale === "zh" ? v.labelZh : v.labelEn;
-      lines.push(
-        `| \`${escapeTableCell(v.name)}\` | ${escapeTableCell(vLabel)} | \`${escapeTableCell(v.defaultValue)}\` |`
-      );
-    }
+    lines.push(`> 💡 **${ui.workflowTipLabel}:** ${loc.workflowTip}`);
   }
 
   lines.push("");
@@ -154,7 +227,7 @@ function renderFeaturedPrompt(
     `**[${ui.customizeOnGallery}](${galleryPromptUrl})** &nbsp;|&nbsp; **[${ui.tryInStudio}](${studioUrl})**`
   );
   lines.push("");
-  lines.push(`*${ui.authorLabel}: [${item.author.name} (${item.author.handle})](${item.author.url}) · ${item.createdAt}*`);
+  lines.push(formatCreditLine(item, locale));
   lines.push("");
   lines.push("---");
 
@@ -169,25 +242,20 @@ function renderCompactPrompt(
   const { ui, dataLocale } = locale;
   const loc = item[dataLocale];
   const firstScene = item.scenes[0] ?? "ecommerce-product";
-  const galleryPromptUrl = `${SITE_URL}/prompts/${encodeURIComponent(item.slug)}`;
-  const studioUrl = buildStudioUrl(loc.prompt, item.variables, item.capability, firstScene);
+  const galleryPromptUrl = localizedSiteUrl(locale, `/prompts/${encodeURIComponent(item.slug)}/`);
+  const studioUrl = buildCompactStudioUrl(item, loc.prompt, firstScene);
   const imgSrc = toRepoImagePath(item.image);
-  const sceneLabels = item.scenes
-    .map((sid) => {
-      const s = sceneMap.get(sid);
-      return `\`${s ? s[dataLocale].name : sid}\``;
-    })
+  const sceneBadges = item.scenes
+    .map((sid) => `\`${sceneMap.get(sid)?.[dataLocale].name ?? sid}\``)
     .join(" ");
 
   const lines: string[] = [];
   lines.push(`#### ${item.id.toUpperCase()} · [${loc.title}](${galleryPromptUrl})`);
   lines.push("");
-  lines.push(
-    `\`${item.modelBadge}\` · \`${item.aspectRatio}\` · \`${item.resolution}\` · ${sceneLabels}`
-  );
+  lines.push(`\`${item.aspectRatio}\` · \`${item.resolution}\` · ${sceneBadges}`);
   lines.push("");
   lines.push(
-    `<a href="${galleryPromptUrl}" target="_blank" rel="noopener noreferrer"><img src="${imgSrc}" alt="${escapeHtmlAttr(loc.title)}" width="420" /></a>`
+    `<a href="${galleryPromptUrl}" target="_blank" rel="noopener noreferrer"><img src="${imgSrc}" alt="${escapeHtmlAttr(loc.title)}" width="380" /></a>`
   );
   lines.push("");
   lines.push(loc.summary);
@@ -195,11 +263,13 @@ function renderCompactPrompt(
   lines.push("```text");
   lines.push(loc.prompt);
   lines.push("```");
-  lines.push("");
-  lines.push(`> 💡 **${ui.workflowTipLabel}:** ${loc.workflowTip}`);
+  if (loc.workflowTip) {
+    lines.push("");
+    lines.push(`> 💡 **${ui.workflowTipLabel}:** ${loc.workflowTip}`);
+  }
   lines.push("");
   lines.push(
-    `[${ui.customizeOnGallery}](${galleryPromptUrl}) · [${ui.tryInStudio}](${studioUrl}) · *${ui.authorLabel}: [${item.author.name}](${item.author.url})*`
+    `[${ui.customizeOnGallery}](${galleryPromptUrl}) · [${ui.tryInStudio}](${studioUrl}) · ${formatCreditLine(item, locale)}`
   );
   lines.push("");
 
@@ -228,18 +298,33 @@ function renderReadme(
   }
 
   const featuredPrompts = prompts.filter((p) => p.featured);
-  const variablePromptCount = prompts.filter((p) => p.variables.length > 0).length;
   const lastUpdated = getLatestDate(prompts);
+  const siteHome = localizedSiteUrl(locale, "/");
+  const studioHomeUrl = `${SCENE_CTA_URL}?utm_source=github&utm_medium=readme_hero&utm_campaign=nb3_launch`;
 
-  const studioHomeUrl = `${SCENE_CTA_URL}?utm_source=banana3.live&utm_medium=readme_hero&utm_campaign=nb3_launch`;
+  const quickStats =
+    dataLocale === "zh"
+      ? `**${prompts.length}** 条去重精选提示词（100% 独立实图） · **${sortedCapabilities.length}** 项 NB3 原生能力 · **${scenes.length}** 大商业场景 · **${LOCALES.length}** 种语言 · 更新于 \`${lastUpdated}\``
+      : `**${prompts.length}** Curated Prompts (100% Unique Visuals) · **${sortedCapabilities.length}** Native NB3 Capabilities · **${scenes.length}** Commercial Scenes · **${LOCALES.length}** Languages · Updated \`${lastUpdated}\``;
+
+  const showcaseTitle =
+    dataLocale === "zh" ? "## 🖼️ 十大原生能力视觉速览" : "## 🖼️ Visual Showcase (10 Native NB3 Capabilities)";
+  const showcaseIntro =
+    dataLocale === "zh"
+      ? `点击任意卡片即可前往 **[Banana3.live](${siteHome})** 在线调整变量、复制完整提示词或一键运行。`
+      : `Click any card to open **[Banana3.live](${siteHome})**, tweak live parameters, copy the prompt, or launch directly in Nano3 Studio.`;
+
+  const sceneColScene = dataLocale === "zh" ? "商业场景" : "Commercial Scene";
+  const sceneColCount = dataLocale === "zh" ? "数量" : "Count";
+  const sceneColDesc = dataLocale === "zh" ? "核心价值与直达入口" : "Best For & Studio Launch";
 
   const lines: string[] = [];
 
-  // 1. Top clickable banner + Title + Badges + Language Switcher
+  // 1. Clean Hero Block
   lines.push(`<div align="center">`);
   lines.push("");
   lines.push(
-    `<a href="${SITE_URL}" target="_blank" rel="noopener noreferrer"><img src="public/images/og-cover.png" alt="${escapeHtmlAttr(ui.bannerAlt)}" width="100%" /></a>`
+    `<a href="${siteHome}" target="_blank" rel="noopener noreferrer"><img src="public/images/og-cover.png" alt="${escapeHtmlAttr(ui.bannerAlt)}" width="100%" /></a>`
   );
   lines.push("");
   lines.push(`# ${ui.title}`);
@@ -249,9 +334,9 @@ function renderReadme(
   lines.push(
     [
       `[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)`,
-      `[![GitHub stars](https://img.shields.io/github/stars/${REPO_SLUG}?style=flat&logo=github&color=F59E0B)](${GITHUB_REPO_URL}/stargazers)`,
+      `[![GitHub stars](https://img.shields.io/github/stars/${REPO_SLUG}?style=flat&logo=github&color=F5D033)](${GITHUB_REPO_URL}/stargazers)`,
       `[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)`,
-      `[![Auto-Update README](${GITHUB_REPO_URL}/actions/workflows/update-readme.yml/badge.svg)](${GITHUB_REPO_URL}/actions/workflows/update-readme.yml)`,
+      `[![Auto-Update](${GITHUB_REPO_URL}/actions/workflows/update-readme.yml/badge.svg)](${GITHUB_REPO_URL}/actions/workflows/update-readme.yml)`,
       `[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)`,
     ].join(" ")
   );
@@ -259,15 +344,25 @@ function renderReadme(
   lines.push(buildLanguageSwitcher(locale.code));
   lines.push("");
   lines.push(
-    `**[${ui.ctaGalleryPrimary}](${SITE_URL})** &nbsp;•&nbsp; **[${ui.ctaStudioPrimary}](${studioHomeUrl})**`
+    `**[${ui.ctaGalleryPrimary}](${siteHome})** &nbsp;•&nbsp; **[${ui.ctaStudioPrimary}](${studioHomeUrl})**`
   );
+  lines.push("");
+  lines.push(quickStats);
   lines.push("");
   lines.push(`</div>`);
   lines.push("");
   lines.push("---");
   lines.push("");
 
-  // 2. Browse on Banana3.live Web Gallery comparison table
+  // 2. Visual 2-Column Showcase right up front for instant scannability
+  lines.push(showcaseTitle);
+  lines.push("");
+  lines.push(showcaseIntro);
+  lines.push("");
+  lines.push(renderVisualShowcaseGrid(featuredPrompts, locale, capMap));
+  lines.push("");
+
+  // 3. Why use Banana3.live Web Gallery
   lines.push(`## ${ui.galleryHeading}`);
   lines.push("");
   lines.push(ui.galleryIntro);
@@ -286,7 +381,7 @@ function renderReadme(
   }
   lines.push("");
 
-  // 3. What's New in Nano Banana 3 (10 Core Capabilities)
+  // 4. Unified 10 Core Capabilities Table (zero duplication!)
   lines.push(`## ${ui.whatsNewHeading}`);
   lines.push("");
   lines.push(ui.whatsNewIntro);
@@ -298,74 +393,34 @@ function renderReadme(
   for (const cap of sortedCapabilities) {
     const capLoc = cap[dataLocale];
     const count = promptsByCapability.get(cap.id)?.length ?? 0;
-    const capUrl = `${SITE_URL}/capabilities/${encodeURIComponent(cap.id)}`;
+    const capPageUrl = localizedSiteUrl(locale, `/capabilities/${encodeURIComponent(cap.id)}/`);
+    const filterUrl = localizedSiteUrl(locale, `?capability=${encodeURIComponent(cap.id)}`);
     lines.push(
-      `| ${String(cap.index).padStart(2, "0")} | [**${escapeTableCell(capLoc.name)}**](${capUrl}) | \`${escapeTableCell(cap.badge)}\` | ${escapeTableCell(capLoc.tagline)} | ${count} |`
+      `| ${String(cap.index).padStart(2, "0")} | [**${escapeTableCell(capLoc.name)}**](${capPageUrl}) | \`${escapeTableCell(cap.badge)}\` | ${escapeTableCell(capLoc.tagline)} | [${count}](${filterUrl}) |`
     );
   }
   lines.push("");
 
-  // 4. Browse by Capability & Browse by Commercial Scene
-  lines.push(`## ${ui.browseCapHeading}`);
-  lines.push("");
-  lines.push(ui.browseCapIntro);
-  lines.push("");
-  for (const cap of sortedCapabilities) {
-    const capLoc = cap[dataLocale];
-    const count = promptsByCapability.get(cap.id)?.length ?? 0;
-    const filterUrl = `${SITE_URL}/?capability=${encodeURIComponent(cap.id)}`;
-    lines.push(
-      `- **${String(cap.index).padStart(2, "0")}. [${capLoc.name}](${filterUrl})** \`${cap.badge}\` (${count} ${ui.promptsUnit}) — ${capLoc.tagline}`
-    );
-  }
-  lines.push("");
-
+  // 5. Crisp 6 Commercial Scenes Table
   lines.push(`## ${ui.browseSceneHeading}`);
   lines.push("");
   lines.push(ui.browseSceneIntro);
   lines.push("");
+  lines.push(`| ${sceneColScene} | ${sceneColCount} | ${sceneColDesc} |`);
+  lines.push("| :--- | :---: | :--- |");
   for (const scene of scenes) {
     const sceneLoc = scene[dataLocale];
-    const sceneFilterUrl = `${SITE_URL}/?scene=${encodeURIComponent(scene.id)}`;
+    const sceneFilterUrl = localizedSiteUrl(locale, `?scene=${encodeURIComponent(scene.id)}`);
     const scenePromptCount = prompts.filter((p) => p.scenes.includes(scene.id)).length;
     const ctaLabel = dataLocale === "zh" ? scene.targetCtaLabelZh : scene.targetCtaLabelEn;
-    const studioSceneUrl = `${SCENE_CTA_URL}?utm_source=banana3.live&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=${encodeURIComponent(scene.id)}`;
+    const studioSceneUrl = `${SCENE_CTA_URL}?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=${encodeURIComponent(scene.id)}`;
     lines.push(
-      `- **[${sceneLoc.name}](${sceneFilterUrl})** (${scenePromptCount} ${ui.promptsUnit}) — ${sceneLoc.description} ([${ctaLabel} →](${studioSceneUrl}))`
+      `| [**${escapeTableCell(sceneLoc.name)}**](${sceneFilterUrl}) | **${scenePromptCount}** | ${escapeTableCell(sceneLoc.description)} · [**${escapeTableCell(ctaLabel)} →**](${studioSceneUrl}) |`
     );
   }
   lines.push("");
 
-  // 5. Raycast / Dynamic Variable Syntax
-  lines.push(`## ${ui.raycastHeading}`);
-  lines.push("");
-  lines.push(ui.raycastIntro);
-  lines.push("");
-  lines.push("```text");
-  lines.push(
-    'Recolor only the woven knit upper of the running shoe to exact hex {argument name="hex_color" default="#E63946"} while keeping sole texture, laces, and studio shadows 100% pixel-locked.'
-  );
-  lines.push("```");
-  lines.push("");
-  lines.push(`- ${ui.raycastBullet1}`);
-  lines.push(`- ${ui.raycastBullet2}`);
-  lines.push(`- ${ui.raycastBullet3}`);
-  lines.push("");
-
-  // 6. Statistics
-  lines.push(`## ${ui.statsHeading}`);
-  lines.push("");
-  lines.push(`| ${ui.statsColMetric} | ${ui.statsColValue} |`);
-  lines.push("| :--- | :---: |");
-  lines.push(`| ${ui.statTotalPrompts} | **${prompts.length}** |`);
-  lines.push(`| ${ui.statFeaturedPrompts} | **${featuredPrompts.length}** |`);
-  lines.push(`| ${ui.statCapabilities} | **${sortedCapabilities.length}** |`);
-  lines.push(`| ${ui.statScenes} | **${scenes.length}** |`);
-  lines.push(`| ${ui.statVariablePrompts} | **${variablePromptCount}** |`);
-  lines.push(`| ${ui.statLastUpdated} | \`${lastUpdated}\` |`);
-  lines.push("");
-
-  // 7. Featured Prompts
+  // 6. Featured Prompts (Full copy-ready prompts)
   lines.push(`## ${ui.featuredHeading}`);
   lines.push("");
   lines.push(ui.featuredIntro);
@@ -375,7 +430,7 @@ function renderReadme(
     lines.push("");
   }
 
-  // 8. All Prompts by Capability (collapsible <details> sections)
+  // 7. Full Library (All 80 Prompts collapsible by capability)
   lines.push(`## ${ui.allByCapHeading}`);
   lines.push("");
   lines.push(ui.allByCapIntro);
@@ -384,7 +439,7 @@ function renderReadme(
   for (const cap of sortedCapabilities) {
     const capLoc = cap[dataLocale];
     const items = promptsByCapability.get(cap.id) ?? [];
-    const capPageUrl = `${SITE_URL}/capabilities/${encodeURIComponent(cap.id)}`;
+    const capPageUrl = localizedSiteUrl(locale, `/capabilities/${encodeURIComponent(cap.id)}/`);
 
     lines.push("<details>");
     lines.push(
@@ -404,7 +459,23 @@ function renderReadme(
     lines.push("");
   }
 
-  // 9. How to Contribute
+  // 8. Dynamic Variable Syntax
+  lines.push(`## ${ui.raycastHeading}`);
+  lines.push("");
+  lines.push(ui.raycastIntro);
+  lines.push("");
+  lines.push("```text");
+  lines.push(
+    'Recolor only the woven knit upper of the running shoe to exact hex {argument name="hex_color" default="#E63946"} while keeping sole texture, laces, and studio shadows 100% pixel-locked.'
+  );
+  lines.push("```");
+  lines.push("");
+  lines.push(`- ${ui.raycastBullet1}`);
+  lines.push(`- ${ui.raycastBullet2}`);
+  lines.push(`- ${ui.raycastBullet3}`);
+  lines.push("");
+
+  // 9. Contribute, License & Star History
   lines.push(`## ${ui.contributeHeading}`);
   lines.push("");
   lines.push(ui.contributeIntro);
@@ -418,7 +489,6 @@ function renderReadme(
   });
   lines.push("");
 
-  // 10. License
   lines.push(`## ${ui.licenseHeading}`);
   lines.push("");
   lines.push(ui.licenseBody);
@@ -426,7 +496,6 @@ function renderReadme(
   lines.push(ui.copyrightNotice);
   lines.push("");
 
-  // 11. Star History
   lines.push(`## ${ui.starHistoryHeading}`);
   lines.push("");
   lines.push(
