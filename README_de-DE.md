@@ -12,7 +12,7 @@ Produktionsreife Prompts für alle **10 Kernfunktionen von Nano Banana 3** und *
 
 **[🌐 Visuelle Galerie auf OpenDesign Apps öffnen](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch)** &nbsp;•&nbsp; **[⚡ Nano3 Studio starten](https://apps.open-design.ai?utm_source=github&utm_medium=readme_hero&utm_campaign=nb3_launch)**
 
-**80** Curated Prompts (100% Unique Visuals) · **10** Native NB3 Capabilities · **6** Commercial Scenes · **8** Languages · Updated `2026-12-05`
+**100** Curated Prompts (100% Unique Visuals) · **10** Native NB3 Capabilities · **6** Commercial Scenes · **8** Languages · Updated `2026-12-05`
 
 </div>
 
@@ -104,16 +104,16 @@ Nano Banana 3 geht weit über Text-zu-Bild hinaus: pixelgesperrtes Masking, nati
 
 | # | Fähigkeit | Badge | Vorteil | Prompts |
 | :---: | :--- | :---: | :--- | :---: |
-| 01 | [**Precision Mask Editing**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) | `PIXEL LOCK` | Edit inside the mask while locking 100% of surrounding pixels. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) |
-| 02 | [**Local Object Selection**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) | `CLICK SELECT` | Isolate a jacket, logo, or component by prompt, sketch, or click. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) |
-| 03 | [**Smart Layer Decomposition**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) | `PSD LAYERS` | Split flat artwork into background, subject, and text layers with auto-inpainting. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) |
-| 04 | [**HEX Color & Font Control**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) | `HEX + FONT` | Lock exact brand HEX codes and named font families without global redraws. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) |
-| 05 | [**Transparent PNG & Cutouts**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) | `ALPHA PNG` | Generate razor-clean alpha-channel stickers, game icons, and UI assets. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) |
-| 06 | [**Editable SVG & Surface Wrap**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) | `SVG + WRAP` | Editable vector layers, dynamic cast shadows, curved wraps, and water reflections. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) |
-| 07 | [**Depth Map & Relighting**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) | `3D RELIGHT` | Surface-normal aware relighting and physically grounded object insertion. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) |
-| 08 | [**Native 8K & Upscaling**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) | `NATIVE 8K` | Native 8K generation and 2K/4K→8K lossless upscaling without hallucinations. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) |
-| 09 | [**14-Ref Brand Consistency**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) | `14-REF LOCK` | Bind 6–14 reference images to lock brand palette, mascots, and campaign suites. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) |
-| 10 | [**Batch GCS Pipeline**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) | `GCS BATCH` | Structured batch templates writing directly to Cloud Storage (gs://) URIs. | [8](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) |
+| 01 | [**Precision Mask Editing**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) | `PIXEL LOCK` | Edit inside the mask while locking 100% of surrounding pixels. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) |
+| 02 | [**Local Object Selection**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) | `CLICK SELECT` | Isolate a jacket, logo, or component by prompt, sketch, or click. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) |
+| 03 | [**Smart Layer Decomposition**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) | `PSD LAYERS` | Split flat artwork into background, subject, and text layers with auto-inpainting. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) |
+| 04 | [**HEX Color & Font Control**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) | `HEX + FONT` | Lock exact brand HEX codes and named font families without global redraws. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) |
+| 05 | [**Transparent PNG & Cutouts**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) | `ALPHA PNG` | Generate razor-clean alpha-channel stickers, game icons, and UI assets. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) |
+| 06 | [**Editable SVG & Surface Wrap**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) | `SVG + WRAP` | Editable vector layers, dynamic cast shadows, curved wraps, and water reflections. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) |
+| 07 | [**Depth Map & Relighting**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) | `3D RELIGHT` | Surface-normal aware relighting and physically grounded object insertion. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) |
+| 08 | [**Native 8K & Upscaling**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) | `NATIVE 8K` | Native 8K generation and 2K/4K→8K lossless upscaling without hallucinations. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) |
+| 09 | [**14-Ref Brand Consistency**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) | `14-REF LOCK` | Bind 6–14 reference images to lock brand palette, mascots, and campaign suites. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) |
+| 10 | [**Batch GCS Pipeline**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) | `GCS BATCH` | Structured batch templates writing directly to Cloud Storage (gs://) URIs. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) |
 
 ## 🎯 Nach kommerziellem Einsatzbereich
 
@@ -121,12 +121,12 @@ Workflows strukturiert nach realen Produktionsszenarien:
 
 | Commercial Scene | Count | Best For & Studio Launch |
 | :--- | :---: | :--- |
-| [**E-Commerce & Product**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ecommerce-product) | **24** | High-converting product hero shots, exact-HEX SKU colorways, curved packaging mockups, and studio-to-lifestyle relighting built for Shopify, Amazon, and DTC brands. · [**Open E-Commerce Studio →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ecommerce-product) |
-| [**Brand Posters & Campaigns**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=brand-poster) | **24** | Launch key visuals, print-ready 8K billboards, multi-reference campaign suites, and layered editable posters that strictly follow brand HEX codes and typography. · [**Open Brand Poster Canvas →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=brand-poster) |
-| [**Explainer Slides & Podcasts**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=explainer-ppt) | **24** | Clean editable SVG diagrams, parallax-ready layered visuals, consistent chapter covers, and die-cut creator stickers for YouTube explainers, podcasts, and executive decks. · [**Open Explainer Slide Maker →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=explainer-ppt) |
-| [**Game Assets & Sprites**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=game-assets) | **19** | Alpha-transparent isometric items, 10-ref character turnarounds, parallax environment splits, torchlight relighting, and batch rarity-tier weapon skins for indie and AAA pipelines. · [**Open Game Asset Forge →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=game-assets) |
-| [**UI & Landing Visuals**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ui-design-canvas) | **25** | Crisp laptop mockup injections, glassmorphic 3D transparent UI badges, editable SVG hero diagrams, and HEX-matched SaaS graphics ready for Figma and web production. · [**Open UI Visual Canvas →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ui-design-canvas) |
-| [**Video Keyframes & Relighting**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=video-keyframe) | **20** | Pixel-locked start-frame prop swaps, depth-map cinematic relighting, parallax foreground splits, and consistent storyboard frames for AI video generators and commercial edits. · [**Open Video Keyframe Lab →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=video-keyframe) |
+| [**E-Commerce & Product**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ecommerce-product) | **32** | High-converting product hero shots, exact-HEX SKU colorways, curved packaging mockups, and studio-to-lifestyle relighting built for Shopify, Amazon, and DTC brands. · [**Open E-Commerce Studio →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ecommerce-product) |
+| [**Brand Posters & Campaigns**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=brand-poster) | **34** | Launch key visuals, print-ready 8K billboards, multi-reference campaign suites, and layered editable posters that strictly follow brand HEX codes and typography. · [**Open Brand Poster Canvas →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=brand-poster) |
+| [**Explainer Slides & Podcasts**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=explainer-ppt) | **27** | Clean editable SVG diagrams, parallax-ready layered visuals, consistent chapter covers, and die-cut creator stickers for YouTube explainers, podcasts, and executive decks. · [**Open Explainer Slide Maker →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=explainer-ppt) |
+| [**Game Assets & Sprites**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=game-assets) | **23** | Alpha-transparent isometric items, 10-ref character turnarounds, parallax environment splits, torchlight relighting, and batch rarity-tier weapon skins for indie and AAA pipelines. · [**Open Game Asset Forge →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=game-assets) |
+| [**UI & Landing Visuals**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ui-design-canvas) | **32** | Crisp laptop mockup injections, glassmorphic 3D transparent UI badges, editable SVG hero diagrams, and HEX-matched SaaS graphics ready for Figma and web production. · [**Open UI Visual Canvas →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ui-design-canvas) |
+| [**Video Keyframes & Relighting**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=video-keyframe) | **27** | Pixel-locked start-frame prop swaps, depth-map cinematic relighting, parallax foreground splits, and consistent storyboard frames for AI video generators and commercial edits. · [**Open Video Keyframe Lab →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=video-keyframe) |
 
 ## 🌟 Ausgewählte Prompts (Featured)
 
@@ -357,7 +357,7 @@ Execute a deterministic Nano Banana 3 batch generation job from the uploaded bas
 Klappe eine beliebige Fähigkeit auf, um alle Prompts zu kopieren oder direkt im Nano3 Studio zu testen.
 
 <details>
-<summary><strong>01. Precision Mask Editing</strong> — <code>PIXEL LOCK</code> (8 Prompts)</summary>
+<summary><strong>01. Precision Mask Editing</strong> — <code>PIXEL LOCK</code> (10 Prompts)</summary>
 
 > Modify products, faces, props, or UI screens strictly inside a binary mask region while preserving every pixel, grain structure, and lighting gradient outside the boundary with zero drift.
 >
@@ -458,7 +458,7 @@ Overall atmosphere: Dreamy surreal city scene, a huge, friendly illustration cre
 
 > 💡 **Workflow-Tipp:** Upload any urban street photograph—great for music festival posters, streetwear campaigns, and mixed-media reels.
 
-[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=giant-neon-creature-city-skyline-mask) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-014&capability=precision-mask&scene=video-keyframe&prompt=Use+the+uploaded+city+photo+as+the+base+map.+Do+not+change+the+real+buildings%2C+streets%2C+vehicles+or+people+in+the+photo.+Maintain+the+authenticity+of+the+photo.+Add+a+very+huge%2C+stylized+illustration+creature+in+the+sky+above+and+behind+the+buildings%2C+as+if+it+is+overlooking+the+entire+city.+The+creature+should+be+d...) · *Autor: [AI_GIRL_DESIGN (@AI_GIRL_DESIGN)](https://x.com/ai_girl_design) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AI_GIRL_DESIGN/status/1993244246225392089?s=20) · 2026-12-05*
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=giant-neon-creature-city-skyline-mask) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-014&capability=precision-mask&scene=video-keyframe&prompt=Use+the+uploaded+city+photo+as+the+base+map.+Do+not+change+the+real+buildings%2C+streets%2C+vehicles+or+people+in+the+photo.+Maintain+the+authenticity+of+the+photo.+Add+a+very+huge%2C+stylized+illustration+creature+in+the+sky+above+and+behind+the+buildings%2C+as+if+it+is+overlooking+the+entire+city.+The+creature+should+be+d...) · *Autor: [AI_GIRL_DESIGN (@AI_GIRL_DESIGN)](https://x.com/AI_GIRL_DESIGN) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AI_GIRL_DESIGN/status/1993244246225392089?s=20) · 2026-12-05*
 
 #### NB3-015 · [3D Laser Facial Scan & Skincare Telemetry Overlay](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=clinical-facial-age-scan-infographic-overlay)
 
@@ -534,10 +534,42 @@ Ultra-detailed, sharp UI design, realistic portrait adaptation, sophisticated ed
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=monochrome-luxury-facial-aesthetics-dashboard) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-017&capability=precision-mask&scene=ui-design-canvas&prompt=Create+a+clean%2C+minimal%2C+luxury-style+facial+aesthetics+analysis+report+based+on+the+uploaded+portrait+photo.%0ADesign+style%3A%0AUltra-modern+black+and+white+interface%2C+premium+editorial+aesthetic%2C+thin+elegant+divider+lines%2C+soft+rounded+cards%2C+subtle+shadows%2C+spacious+layout%2C+luxury+skincare+%2F+fashion+magazine+vibe%2C+mo...) · *Autor: [saniaspeaks_ (@saniaspeaks_)](https://x.com/saniaspeaks_) · [freestylefly/awesome-gpt-image-2](https://x.com/saniaspeaks_/status/2055857787637522908) · 2026-12-05*
 
+#### NB3-081 · [Website Screen Insertion & Desk-Environment Mockup Replacement](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=website-screen-mockup-and-desk-environment-replacement)
+
+`16:9` · `4K` · `UI & Landing Visuals` `E-Commerce & Product`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=website-screen-mockup-and-desk-environment-replacement" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-081.jpg" alt="Website Screen Insertion &amp; Desk-Environment Mockup Replacement" width="380" /></a>
+
+Composite a live website screenshot accurately onto a desktop monitor while masking and replacing the room view and desk material to match the site's visual mood.
+
+```text
+Place the website UI from the second uploaded photo accurately onto the computer monitor screen in the first photo, preserving realistic screen perspective, glass reflections, and bezel edges. Replace only the surrounding background with {argument name="environment_view" default="a quiet architectural office looking out at moonlit grassy mountains and hills"} that complements the aesthetic and color tone of the website. Change the desk surface to {argument name="desk_material" default="warm white oak and brushed aluminum"} while keeping the monitor geometry, keyboard, and ambient studio lighting physically coherent.
+```
+
+> 💡 **Workflow-Tipp:** Upload 1 base desktop hardware photo + 1 crisp 16:9 landing-page screenshot. Prompt credit noted by author to @BrettFromDJ; works cleanly for Dribbble, Product Hunt, and portfolio hero visuals.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=website-screen-mockup-and-desk-environment-replacement) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-081&capability=precision-mask&scene=ui-design-canvas&prompt=Place+the+website+UI+from+the+second+uploaded+photo+accurately+onto+the+computer+monitor+screen+in+the+first+photo%2C+preserving+realistic+screen+perspective%2C+glass+reflections%2C+and+bezel+edges.+Replace+only+the+surrounding+background+with+a+quiet+architectural+office+looking+out+at+moonlit+grassy+mountains+and+hills...) · *Autor: [Tanzim (@tanzim31)](https://x.com/tanzim31) · [X / Twitter](https://x.com/tanzim31/status/1997620825332363714) · 2026-12-05*
+
+#### NB3-082 · [Split-Face Typographic Clipping Mask Editorial Studio Portrait](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=split-face-typographic-clipping-mask-studio-portrait)
+
+`3:4` · `4K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=split-face-typographic-clipping-mask-studio-portrait" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-082.jpg" alt="Split-Face Typographic Clipping Mask Editorial Studio Portrait" width="380" /></a>
+
+Lock the subject's left facial profile while masking the right half exclusively inside bold vertical stacked letters with pixel-accurate anatomical alignment.
+
+```text
+Transform the uploaded portrait into a modern editorial studio poster while strictly preserving the subject's exact facial identity, freckles, hair strands, and knitwear texture. Show the left half of the face photorealistically on the left side of the frame; on the right half, stack the letters of "{argument name="display_name" default="AMELIA"}" vertically in bold geometric sans-serif typography, using each letter as a precision clipping mask filled seamlessly with the exact matching photographic details from the hidden right half of the face. Set against a clean {argument name="backdrop_color" default="warm cream beige"} seamless studio backdrop with soft diffused natural lighting and razor-sharp alignment across the vertical split.
+```
+
+> 💡 **Workflow-Tipp:** Upload a straight-on, eye-level portrait with clean lighting. Short 4–7 letter uppercase names produce the boldest letterforms and cleanest eye/lip alignment.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=split-face-typographic-clipping-mask-studio-portrait) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-082&capability=precision-mask&scene=brand-poster&prompt=Transform+the+uploaded+portrait+into+a+modern+editorial+studio+poster+while+strictly+preserving+the+subject%27s+exact+facial+identity%2C+freckles%2C+hair+strands%2C+and+knitwear+texture.+Show+the+left+half+of+the+face+photorealistically+on+the+left+side+of+the+frame%3B+on+the+right+half%2C+stack+the+letters+of+%22AMELIA%22+vertical...) · *Autor: [Emma (@Emmma___0)](https://x.com/Emmma___0) · [X / Twitter](https://x.com/Emmma___0/status/2108777847800426542) · 2026-12-05*
+
 </details>
 
 <details>
-<summary><strong>02. Local Object Selection</strong> — <code>CLICK SELECT</code> (8 Prompts)</summary>
+<summary><strong>02. Local Object Selection</strong> — <code>CLICK SELECT</code> (10 Prompts)</summary>
 
 > Target individual garments, brand patches, packaging caps, or armor trim using semantic selection or rough strokes without disturbing adjacent textures, poses, or camera framing.
 >
@@ -682,10 +714,42 @@ Swap: [BRAND IDENTITY] / [PRODUCT] / [FORMAT]
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=brand-envelope-world-product-wrapper) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-024&capability=local-selection&scene=ecommerce-product&prompt=The+Brand+Envelope+%7C+GPT+Image-2+Prompt+%2389%0A%0AThis+takes+any+product+photo+and+wraps+it+in+your+specific+brand+world.+Different+product+each+time.+Same+brand%2C+every+time.%0A%0APHASE+1+%2F+ANCHOR%3A+Describe+%5BBRAND+IDENTITY%5D+in+2+lines.+Palette%2C+texture%2C+mood.%0APHASE+2+%2F+INJECT%3A+Place+%5BPRODUCT%5D+inside+that+brand+world%2C+not+the...) · *Autor: [SRKDAN (@SRKDAN)](https://x.com/SRKDAN) · [freestylefly/awesome-gpt-image-2](https://x.com/SRKDAN/status/2051482047248560393) · 2026-12-05*
 
+#### NB3-083 · [Surgical In-Hand Object & Brand Logo Swap With Believable Grip](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=in-hand-object-and-brand-logo-swap-natural-grip)
+
+`16:9` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=in-hand-object-and-brand-logo-swap-natural-grip" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-083.jpg" alt="Surgical In-Hand Object &amp; Brand Logo Swap With Believable Grip" width="380" /></a>
+
+Select only the held icon in an atmospheric photograph, swap it with an uploaded brand mark, and naturally re-pose the fingers so light spills realistically across skin.
+
+```text
+Using the first uploaded photograph and the brand mark from the second image, replace {argument name="target_object" default="the glowing Wi-Fi icon"} held by the hand with the exact glowing brand logo from the second reference image. Adjust the camera angle slightly and re-pose the fingers so the hand grips the new luminous logo firmly and naturally, casting realistic warm glow reflections onto the fingertips and palm while locking the deep dark blue moody atmosphere and film grain untouched.
+```
+
+> 💡 **Workflow-Tipp:** Upload 1 moody hand-holding base shot + 1 clean high-contrast logo PNG. Works brilliantly in a 2-step refinement loop: first swap the mark, then refine finger grip and glow spill.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=in-hand-object-and-brand-logo-swap-natural-grip) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-083&capability=local-selection&scene=ecommerce-product&prompt=Using+the+first+uploaded+photograph+and+the+brand+mark+from+the+second+image%2C+replace+the+glowing+Wi-Fi+icon+held+by+the+hand+with+the+exact+glowing+brand+logo+from+the+second+reference+image.+Adjust+the+camera+angle+slightly+and+re-pose+the+fingers+so+the+hand+grips+the+new+luminous+logo+firmly+and+naturally%2C+casti...) · *Autor: [Tatiana Tsiguleva (@ciguleva)](https://x.com/ciguleva) · [X / Twitter](https://x.com/ciguleva/status/1993729993495740675) · 2026-12-05*
+
+#### NB3-084 · [Subject-Locked Interactive Hand-Drawn Doodle Overlay](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=subject-locked-interactive-hand-drawn-doodle-overlay)
+
+`3:4` · `4K` · `Brand Posters & Campaigns` `Video Keyframes & Relighting`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=subject-locked-interactive-hand-drawn-doodle-overlay" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-084.jpg" alt="Subject-Locked Interactive Hand-Drawn Doodle Overlay" width="380" /></a>
+
+Keep 100% of an original candid product or lifestyle photo intact while layering playful white hand-drawn doodles that react directly to the subject's silhouette.
+
+```text
+Analyze the uploaded photograph and strictly preserve the original subject, hands, background signage, composition, and natural lighting without altering a single underlying photographic detail. Layer playful, expressive hand-drawn doodles ({argument name="doodle_style" default="bold white chalk-marker superhero arms, tiny face, star emblem, cape, and cartoon boots"}) that interact directly with the main object's silhouette, posture, and gesture—mimicking motion lines, sparkles, and character limbs that respond naturally to the real photo.
+```
+
+> 💡 **Workflow-Tipp:** Ideal for F&B social campaigns, Instagram Reels covers, and UGC product posts. Upload any casual smartphone shot of a beverage, sneaker, or pet.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=subject-locked-interactive-hand-drawn-doodle-overlay) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-084&capability=local-selection&scene=brand-poster&prompt=Analyze+the+uploaded+photograph+and+strictly+preserve+the+original+subject%2C+hands%2C+background+signage%2C+composition%2C+and+natural+lighting+without+altering+a+single+underlying+photographic+detail.+Layer+playful%2C+expressive+hand-drawn+doodles+%28bold+white+chalk-marker+superhero+arms%2C+tiny+face%2C+star+emblem%2C+cape%2C+and+ca...) · *Autor: [Oogie (@oggii_0)](https://x.com/oggii_0) · [X / Twitter](https://x.com/oggii_0/status/2051000319078006954) · 2026-12-05*
+
 </details>
 
 <details>
-<summary><strong>03. Smart Layer Decomposition</strong> — <code>PSD LAYERS</code> (8 Prompts)</summary>
+<summary><strong>03. Smart Layer Decomposition</strong> — <code>PSD LAYERS</code> (10 Prompts)</summary>
 
 > Decompose flattened posters, slides, or game backgrounds into cleanly separated editable layers while intelligently reconstructing every occluded area behind subjects and typography.
 >
@@ -903,10 +967,42 @@ Ultra-detailed food textures, premium commercial aesthetic, 8K.
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hyper-realistic-exploded-taco-vertical-infographic) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-031&capability=layer-decomposition&scene=explainer-ppt&prompt=Create+a+hyper-realistic+exploded+vertical+infographic+composition+of+tacos.%0A%0ATop+%E2%86%92+Bottom+structure%3A%0AFresh+Lettuce+%28crisp+green+texture+with+natural+folds%29%0A%E2%86%92+Tomato+%26+Salsa+Layer+%28juicy+diced+tomatoes+and+salsa+mix%29%0A%E2%86%92+Melted+Cheese+%28smooth+cheddar+texture%29%0A%E2%86%92+Grilled+Meat+Filling+%28juicy+seasoned+meat+detail%29%0A%E2%86%92+Taco...) · *Autor: [Strength04_X (@Strength04_X)](https://x.com/Strength04_X) · [freestylefly/awesome-gpt-image-2](https://x.com/Strength04_X/status/2056018963084226866) · 2026-12-05*
 
+#### NB3-085 · [Industrial Product Exploded-View Internal Component Disassembly](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=industrial-product-exploded-view-component-disassembly)
+
+`16:9` · `4K` · `E-Commerce & Product` `Explainer Slides & Podcasts`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=industrial-product-exploded-view-component-disassembly" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-085.jpg" alt="Industrial Product Exploded-View Internal Component Disassembly" width="380" /></a>
+
+Decompose any flagship hardware product or vehicle into cleanly separated 3D assemblies with accurate perspective, studio lighting, and crisp engineering leader lines.
+
+```text
+Industrial product design exploded-view technical diagram of {argument name="product_subject" default="an aero-EV carbon-fiber sports coupe with matte orange trim accents"}, cleanly separated into three-dimensional floating assemblies along consistent isometric perspective axes. Reveal highly detailed internal mechanical and electronic components (chassis, battery pack, motors, suspension, interior cabin, and outer body shell) with crisp thin black engineering leader lines and concise uppercase technical labels on a pure solid white background, soft studio lighting, photorealistic CAD product photography, razor-sharp 4K clarity.
+```
+
+> 💡 **Workflow-Tipp:** Swap the variable for headphones, espresso machines, drones, or EVs. Great for hardware launch keynotes, pitch decks, and engineering explainer slides.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=industrial-product-exploded-view-component-disassembly) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-085&capability=layer-decomposition&scene=ecommerce-product&prompt=Industrial+product+design+exploded-view+technical+diagram+of+an+aero-EV+carbon-fiber+sports+coupe+with+matte+orange+trim+accents%2C+cleanly+separated+into+three-dimensional+floating+assemblies+along+consistent+isometric+perspective+axes.+Reveal+highly+detailed+internal+mechanical+and+electronic+components+%28chassis%2C+ba...) · *Autor: [Pierrick Chevallier | IA (@CharaspowerAI)](https://x.com/CharaspowerAI) · [X / Twitter](https://x.com/CharaspowerAI/status/2028145757174276584) · 2026-12-05*
+
+#### NB3-086 · [Vertical Exploded Espresso Coffee Layer Commercial Infographic](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=vertical-exploded-espresso-coffee-layer-infographic)
+
+`2:3` · `8K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=vertical-exploded-espresso-coffee-layer-infographic" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-086.jpg" alt="Vertical Exploded Espresso Coffee Layer Commercial Infographic" width="380" /></a>
+
+Separate a beverage vertically into five floating photorealistic ingredient layers—frozen crema splash, dark espresso, roasted beans, sugar crystals, and ceramic cup—with minimal pointer labels.
+
+```text
+Create a hyper-realistic vertical exploded infographic composition of {argument name="beverage_item" default="a morning espresso coffee"}. At the top, a glossy golden coffee crema splash frozen mid-air with crisp micro-bubbles and droplets. Below it, a rich dark espresso liquid layer, followed by floating roasted coffee beans with visible oil sheen and roast texture. Underneath, fine translucent sugar crystals gently suspended in air, anchored at the bottom by a minimalist white ceramic cup base. Pure white studio background, soft commercial lighting with subtle shadows beneath each floating layer, ultra-sharp DSLR macro focus, clean minimalist sans-serif labels with thin horizontal pointer lines on the right, 8K quality.
+```
+
+> 💡 **Workflow-Tipp:** Pair this vertical exploded frame with a clean assembled hero cup shot to animate smooth start-to-end ingredient separation videos in Kling or Seedance.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=vertical-exploded-espresso-coffee-layer-infographic) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-086&capability=layer-decomposition&scene=ecommerce-product&prompt=Create+a+hyper-realistic+vertical+exploded+infographic+composition+of+a+morning+espresso+coffee.+At+the+top%2C+a+glossy+golden+coffee+crema+splash+frozen+mid-air+with+crisp+micro-bubbles+and+droplets.+Below+it%2C+a+rich+dark+espresso+liquid+layer%2C+followed+by+floating+roasted+coffee+beans+with+visible+oil+sheen+and+roas...) · *Autor: [M-studioAi (@Strength04_X)](https://x.com/Strength04_X) · [X / Twitter](https://x.com/Strength04_X/status/2008566612266483822) · 2026-12-05*
+
 </details>
 
 <details>
-<summary><strong>04. HEX Color &amp; Font Control</strong> — <code>HEX + FONT</code> (8 Prompts)</summary>
+<summary><strong>04. HEX Color &amp; Font Control</strong> — <code>HEX + FONT</code> (10 Prompts)</summary>
 
 > Enforce strict brand guidelines by applying exact 6-digit HEX swatches and named typefaces directly onto products, campaign headlines, and data callouts while preserving layout geometry.
 >
@@ -1090,10 +1186,42 @@ Style: premium flat vector, minimalist travel poster, geometric illustration, ed
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=city-name-landmark-typographic-poster) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-038&capability=hex-font-control&scene=brand-poster&prompt=Create+a+clean%2C+modern+typographic+travel+poster+where+the+city+name+itself+becomes+the+composition.+Render+the+city+name+in+large%2C+bold%2C+uppercase+sans-serif+letters+spanning+the+width+of+the+artwork.+Seamlessly+integrate+the+city%27s+most+iconic+landmarks%2C+architecture%2C+monuments%2C+streets%2C+transportation%2C+cultural+s...) · *Autor: [Goodmanprotocol (@Goodmanprotocol)](https://x.com/Goodmanprotocol) · [freestylefly/awesome-gpt-image-2](https://x.com/Goodmanprotocol/status/2071819124708438092) · 2026-12-05*
 
+#### NB3-087 · [Exact-HEX Studio Backdrop Executive Headshot From Any Selfie](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=exact-hex-studio-backdrop-executive-headshot-from-selfie)
+
+`1:1` · `4K` · `UI & Landing Visuals` `Brand Posters & Campaigns`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=exact-hex-studio-backdrop-executive-headshot-from-selfie" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-087.jpg" alt="Exact-HEX Studio Backdrop Executive Headshot From Any Selfie" width="380" /></a>
+
+Transform a casual selfie into a crisp 85mm studio profile portrait locked to an exact brand HEX background color—no photoshoot required.
+
+```text
+A professional, high-resolution executive studio profile photo maintaining the exact facial structure, identity, eyeglasses, and key features of the person in the input selfie. Framed from the chest up with balanced headroom, looking directly into the camera with a warm, confident expression. Styled in {argument name="attire" default="a tailored smart-casual charcoal gray wool blazer over a dark collared shirt"}. The background is a solid exact "{argument name="backdrop_hex" default="#562226"}" studio seamless backdrop. Soft, airy diffused studio lighting creates subtle catchlights in the eyes. Captured on an 85mm f/1.8 lens with shallow depth of field, tack-sharp focus on the eyes, crisp wool fabric weave, individual hair strands, and authentic natural skin texture.
+```
+
+> 💡 **Workflow-Tipp:** Lock your company's exact brand HEX code in the backdrop parameter to generate unified About-Us team headshots across remote employees.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=exact-hex-studio-backdrop-executive-headshot-from-selfie) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-087&capability=hex-font-control&scene=ui-design-canvas&prompt=A+professional%2C+high-resolution+executive+studio+profile+photo+maintaining+the+exact+facial+structure%2C+identity%2C+eyeglasses%2C+and+key+features+of+the+person+in+the+input+selfie.+Framed+from+the+chest+up+with+balanced+headroom%2C+looking+directly+into+the+camera+with+a+warm%2C+confident+expression.+Styled+in+a+tailored+sm...) · *Autor: [Pavol Rusnak (@PavolRusnak)](https://x.com/PavolRusnak) · [X / Twitter](https://x.com/PavolRusnak/status/1994097306526994558) · 2026-12-05*
+
+#### NB3-088 · [Logo-Driven Complete Brand Identity Guideline Board (HEX & Type)](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=logo-driven-complete-brand-identity-guideline-board)
+
+`3:4` · `4K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=logo-driven-complete-brand-identity-guideline-board" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-088.jpg" alt="Logo-Driven Complete Brand Identity Guideline Board (HEX &amp; Type)" width="380" /></a>
+
+Expand a single uploaded brand logo into a dense, Behance-grade 4:5 brand system board with labeled HEX swatches, font hierarchy, visual tiles, UI kit, and real-world mockups.
+
+```text
+Using the uploaded logo as the sole DNA source, generate a dense, agency-grade 4:5 vertical Brand Identity System poster that feels like a top Behance client guideline board. Derive every color, gradient, texture, and personality trait ({argument name="brand_tone" default="Bold / Energetic / Iconic"}) directly from the logo. Organize into numbered modular grid sections: Top Hero Header (brand wordmark + 6-word brand statement + 3-word identity); 01 Color System (primary, secondary, and accent color blocks with crisp HEX codes + gradient bars + pairings); 02 Typography System (headline, subheadline, and body hierarchy with specimen phrases); 03 Visual Language (5 art-directed photo tiles); 04 Brand Applications (packaging, website hero, mobile UI, 3 social posts, business card, OOH billboard); 05 UI Layout System & Buttons; 06 Iconography Set (8–10 matched line icons); 07 Patterns & Surface Textures; 08 Micro Material Craftsmanship.
+```
+
+> 💡 **Workflow-Tipp:** Upload 1 clean vector/PNG logo on transparent or dark background. Generates an instant brand-book direction board for client kickoff meetings in one shot.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=logo-driven-complete-brand-identity-guideline-board) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-088&capability=hex-font-control&scene=brand-poster&prompt=Using+the+uploaded+logo+as+the+sole+DNA+source%2C+generate+a+dense%2C+agency-grade+4%3A5+vertical+Brand+Identity+System+poster+that+feels+like+a+top+Behance+client+guideline+board.+Derive+every+color%2C+gradient%2C+texture%2C+and+personality+trait+%28Bold+%2F+Energetic+%2F+Iconic%29+directly+from+the+logo.+Organize+into+numbered+modula...) · *Autor: [simeon-sanai (@Naiknelofar788)](https://x.com/Naiknelofar788) · [X / Twitter](https://x.com/Naiknelofar788/status/2050229191841620373) · 2026-12-05*
+
 </details>
 
 <details>
-<summary><strong>05. Transparent PNG &amp; Cutouts</strong> — <code>ALPHA PNG</code> (8 Prompts)</summary>
+<summary><strong>05. Transparent PNG &amp; Cutouts</strong> — <code>ALPHA PNG</code> (10 Prompts)</summary>
 
 > Output native RGBA transparent PNGs with anti-aliased edges, zero white haloing, and crisp silhouette separation ready for game engines, Figma canvases, and video overlays.
 >
@@ -1241,10 +1369,42 @@ Avoid: black silhouette figure, blacked-out face, dark featureless head, portrai
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=travel-souvenir-enamel-pin-badge-cutout) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-045&capability=transparent-cutout&scene=game-assets&prompt=Turn+the+reference+photo+into+a+travel+souvenir+enamel+pin+badge.+Compose+it+as+a+SCENE%2C+not+a+single+isolated+object.%0A%0ASubject+hierarchy%3A+the+defining+landscape%2C+terrain+or+landmark+of+the+photo+forms+the+main+body+of+the+badge+and+occupies+most+of+its+area.+If+a+person+appears+prominently+in+the+photo%2C+keep+them+i...) · *Autor: [Emmma__0 (@Emmma__0)](https://x.com/Emmma__0) · [freestylefly/awesome-gpt-image-2](https://x.com/Emmma__0/status/2093194689222705645) · 2026-12-05*
 
+#### NB3-089 · [Transparent 4x4 16-Bit Pixel-Art Combat Sprite Sheet (16 Frames)](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-4x4-16-bit-pixel-art-combat-sprite-sheet)
+
+`1:1` · `4K` · `Game Assets & Sprites`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-4x4-16-bit-pixel-art-combat-sprite-sheet" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-089.jpg" alt="Transparent 4x4 16-Bit Pixel-Art Combat Sprite Sheet (16 Frames)" width="380" /></a>
+
+Convert any uploaded character design into a game-ready 4×4 RGBA transparent pixel-art battle animation sheet with locked ground baseline and smooth loop registration.
+
+```text
+Using the uploaded character reference image, generate a crisp 16-bit game-style pixel-art combat sprite sheet on a genuinely transparent background (pure clean alpha cutout, zero checkerboard pattern, zero grid lines, zero text or frame numbers). Arrange exactly 4 columns × 4 rows (16 equal-sized cells playing left-to-right, top-to-bottom) forming one coherent combat animation loop: ready stance → anticipation → strike with {argument name="attack_element" default="flowing water-slash energy arcs"} → impact peak → effect dissipation → smooth recovery back to frame 1. Translate the character's exact hairstyle, outfit pattern, colors, and weapon into consistent chibi pixel proportions with sharp pixel edges, fixed camera scale, stable ground baseline, and generous transparent padding so no weapon or effect crosses cell boundaries.
+```
+
+> 💡 **Workflow-Tipp:** Slice the resulting 4×4 square sheet evenly into 16 tiles in Godot, Unity, or Aseprite to get an instant looping 1.5s combat animation.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-4x4-16-bit-pixel-art-combat-sprite-sheet) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-089&capability=transparent-cutout&scene=game-assets&prompt=Using+the+uploaded+character+reference+image%2C+generate+a+crisp+16-bit+game-style+pixel-art+combat+sprite+sheet+on+a+genuinely+transparent+background+%28pure+clean+alpha+cutout%2C+zero+checkerboard+pattern%2C+zero+grid+lines%2C+zero+text+or+frame+numbers%29.+Arrange+exactly+4+columns+%C3%97+4+rows+%2816+equal-sized+cells+playing+left...) · *Autor: [Kiki (@Mayz1169)](https://x.com/Mayz1169) · [X / Twitter](https://x.com/Mayz1169/status/2097539942985728162) · 2026-12-05*
+
+#### NB3-090 · [Matte Kneaded-Clay 3D Toy Character Icon Cutout](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-kneaded-clay-3d-character-icon-cutout)
+
+`3:2` · `4K` · `Game Assets & Sprites` `UI & Landing Visuals`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-kneaded-clay-3d-character-icon-cutout" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-090.jpg" alt="Matte Kneaded-Clay 3D Toy Character Icon Cutout" width="380" /></a>
+
+Generate a charming matte clay-textured 3D designer toy mascot centered on a clean studio background ready for instant alpha cutout into apps, games, and empty states.
+
+```text
+Cute 3D render of {argument name="subject" default="a streetwear vinyl-toy character wearing a ribbed purple beanie, teal puffer vest, baggy denim, and pink sneakers"}, {argument name="action_pose" default="throwing playful rock-on hand signs with rosy cheeks and cheerful energy"}. Matte kneaded-clay icon aesthetic with rounded designer-toy proportions, soft sculpted folds, tactile knitted wool and smooth vinyl contrast, vibrant lavender, mint teal, and bubblegum pink accents. Isolated centered on a clean minimal seamless studio backdrop with soft ambient global illumination and a gentle contact shadow underneath, polished collectible figurine finish, 4K.
+```
+
+> 💡 **Workflow-Tipp:** Swap the subject and pose to build an entire consistent mascot family for onboarding screens, Notion badges, or Discord stickers.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-kneaded-clay-3d-character-icon-cutout) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-090&capability=transparent-cutout&scene=game-assets&prompt=Cute+3D+render+of+a+streetwear+vinyl-toy+character+wearing+a+ribbed+purple+beanie%2C+teal+puffer+vest%2C+baggy+denim%2C+and+pink+sneakers%2C+throwing+playful+rock-on+hand+signs+with+rosy+cheeks+and+cheerful+energy.+Matte+kneaded-clay+icon+aesthetic+with+rounded+designer-toy+proportions%2C+soft+sculpted+folds%2C+tactile+knitted...) · *Autor: [Amira Zairi (@azed_ai)](https://x.com/azed_ai) · [X / Twitter](https://x.com/azed_ai/status/2128806280588669044) · 2026-12-05*
+
 </details>
 
 <details>
-<summary><strong>06. Editable SVG &amp; Surface Wrap</strong> — <code>SVG + WRAP</code> (8 Prompts)</summary>
+<summary><strong>06. Editable SVG &amp; Surface Wrap</strong> — <code>SVG + WRAP</code> (10 Prompts)</summary>
 
 > Create layered SVG diagrams with in-place editable text, wrap flat labels realistically around cylindrical bottles, and automatically recalculate cast shadows or water reflections when objects move.
 >
@@ -1416,10 +1576,42 @@ Style:
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=neuro-ai-hybrid-cognitive-system-infographic) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-052&capability=editable-svg-scene&scene=explainer-ppt&prompt=Create+a+premium+square+%E2%80%9Cneuro-AI+hybrid+system+infographic%E2%80%9D+designed+as+a+scientific+cognitive+engineering+handbook+page.%0A%0AVisual+Direction%3A%0A%E2%80%A2+1%3A1+composition%0A%E2%80%A2+dark+neutral+background+with+glowing+neural+network+overlays%0A%E2%80%A2+palette%3A+electric+blue%2C+violet%2C+soft+white%2C+silver%0A%E2%80%A2+elegant+scientific+typography+and+modul...) · *Autor: [YaZoraiz (@YaZoraiz)](https://x.com/YaZoraiz) · [freestylefly/awesome-gpt-image-2](https://x.com/YaZoraiz/status/2052968427514708371) · 2026-12-05*
 
+#### NB3-091 · [Minimalist Flat-Vector Architectural City Travel Poster](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=minimalist-flat-vector-architectural-city-travel-poster)
+
+`3:4` · `4K` · `Brand Posters & Campaigns` `Explainer Slides & Podcasts`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=minimalist-flat-vector-architectural-city-travel-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-091.jpg" alt="Minimalist Flat-Vector Architectural City Travel Poster" width="380" /></a>
+
+Compose an editorial Japanese-stationery-inspired flat-vector travel poster anchored by clean geometric architecture, subtle local transit, airy sky blues, and spacious serif typography.
+
+```text
+Premium minimalist flat-vector travel poster for {argument name="city_name" default="Istanbul, Türkiye"}, 3:4 vertical format. Build an original, purpose-built architectural composition around five authentic local elements: 1) one iconic landmark skyline focal point, 2) a distinctive local transit vessel or vehicle, 3) 3–5 small-scale quiet lifestyle figures along a promenade, 4) native coastal flora, and 5) a spacious viewpoint natural to the city. Place "{argument name="city_name" default="Istanbul, Türkiye"}" and the understated tagline "{argument name="tagline" default="Where Two Worlds Meet"}" in refined editorial serif typography in the upper-left sky with generous clean negative space. Japanese stationery-inspired commercial flat-vector artwork with crisp uniform outlines, simple geometric forms, zero gradients or photorealism, cohesive palette of pale powder blue, warm ivory cream, muted terracotta, and dusty sage.
+```
+
+> 💡 **Workflow-Tipp:** Clean flat color regions and uniform strokes make this output vector-trace-ready for editable SVG print posters, slide chapter covers, and travel merch.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=minimalist-flat-vector-architectural-city-travel-poster) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-091&capability=editable-svg-scene&scene=brand-poster&prompt=Premium+minimalist+flat-vector+travel+poster+for+Istanbul%2C+T%C3%BCrkiye%2C+3%3A4+vertical+format.+Build+an+original%2C+purpose-built+architectural+composition+around+five+authentic+local+elements%3A+1%29+one+iconic+landmark+skyline+focal+point%2C+2%29+a+distinctive+local+transit+vessel+or+vehicle%2C+3%29+3%E2%80%935+small-scale+quiet+lifestyle+fi...) · *Autor: [Yasmina Ai (@aiwithyasmina)](https://x.com/aiwithyasmina) · [X / Twitter](https://x.com/aiwithyasmina/status/2091349007922778211) · 2026-12-05*
+
+#### NB3-092 · [Engraved Crystal-Clear Holographic Acrylic Business Card](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=engraved-crystal-clear-holographic-acrylic-business-card)
+
+`3:2` · `4K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=engraved-crystal-clear-holographic-acrylic-business-card" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-092.jpg" alt="Engraved Crystal-Clear Holographic Acrylic Business Card" width="380" /></a>
+
+Render laser-etched typography, vector contact icons, and a clean brand mark onto a hand-held translucent acrylic card with blue-violet neon edge lighting.
+
+```text
+A photorealistic macro cyber-aesthetic photograph of a left hand holding a horizontal, crystal-clear borderless acrylic business card (3.5" × 2" ratio) filling most of the frame. The card features smooth rounded edges glowing with soft cyan-blue, pink, and violet neon edge gradients against a dark bokeh tech background, casting subtle colored reflections onto the fingertips. All layout elements appear finely laser-engraved directly onto the clear glass surface with crisp hierarchy: clean brand icon + "{argument name="company_name" default="OpenAI"}" top-left; "{argument name="person_name" default="Sam Altman"}" and "{argument name="role_title" default="CEO"}" middle-left; structured contact icon rows (phone, email, web, X handle) on the right; and centered footer tagline "{argument name="tagline" default="Advancing safe AGI for humanity"}".
+```
+
+> 💡 **Workflow-Tipp:** Optionally attach your own logo PNG so Nano Banana 3 wraps and etches your real brand mark directly onto the transparent acrylic surface.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=engraved-crystal-clear-holographic-acrylic-business-card) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-092&capability=editable-svg-scene&scene=brand-poster&prompt=A+photorealistic+macro+cyber-aesthetic+photograph+of+a+left+hand+holding+a+horizontal%2C+crystal-clear+borderless+acrylic+business+card+%283.5%22+%C3%97+2%22+ratio%29+filling+most+of+the+frame.+The+card+features+smooth+rounded+edges+glowing+with+soft+cyan-blue%2C+pink%2C+and+violet+neon+edge+gradients+against+a+dark+bokeh+tech+backgro...) · *Autor: [宝玉 (@dotey)](https://x.com/dotey) · [X / Twitter](https://x.com/dotey/status/1996091290509832533) · 2026-12-05*
+
 </details>
 
 <details>
-<summary><strong>07. Depth Map &amp; Relighting</strong> — <code>3D RELIGHT</code> (8 Prompts)</summary>
+<summary><strong>07. Depth Map &amp; Relighting</strong> — <code>3D RELIGHT</code> (10 Prompts)</summary>
 
 > Leverage internal depth maps and surface normals to transform studio lighting into golden hour rim light, neon noir, or torchlight—while grounding inserted objects with contact ambient occlusion.
 >
@@ -1555,10 +1747,42 @@ A highly detailed, cinematic wide shot of a grand, dark gothic hall with a {argu
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=gothic-hall-volumetric-altar-relighting) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-059&capability=depth-relighting&scene=video-keyframe&prompt=A+highly+detailed%2C+cinematic+wide+shot+of+a+grand%2C+dark+gothic+hall+with+a+dark+fantasy+aesthetic.+In+the+center%2C+a+single+figure+wearing+a+long+white+robe+kneels+on+a+highly+reflective+stone+floor%2C+facing+an+ornate+golden+altar+illuminated+by+a+row+of+lit+candles.+To+the+right+of+the+kneeling+figure%2C+a+single+woode...) · *Autor: [nomen_machine (@nomen_machine)](https://x.com/nomen_machine) · [freestylefly/awesome-gpt-image-2](https://x.com/nomen_machine) · 2026-12-05*
 
+#### NB3-093 · [Moody Black-Studio 35mm Softbox Automotive Fashion Relighting](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=moody-black-studio-35mm-softbox-automotive-fashion-relighting)
+
+`3:4` · `8K` · `Video Keyframes & Relighting` `E-Commerce & Product`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=moody-black-studio-35mm-softbox-automotive-fashion-relighting" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-093.jpg" alt="Moody Black-Studio 35mm Softbox Automotive Fashion Relighting" width="380" /></a>
+
+Direct five-point studio lighting (45° softbox key, low fill, shoulder rim, rear flood, and metallic accent) on Kodak Portra 400 film stock for dark-cyclorama automotive lookbooks.
+
+```text
+A realistic 35mm film photograph of a young woman standing confidently beside {argument name="vehicle_subject" default="a brushed-steel Tesla Cybertruck"} inside a cavernous matte-black photo studio with slightly reflective dark concrete flooring. Full-body shot, one hand casually in pocket, wearing {argument name="outfit_style" default="a matte black puffer jacket, black cargo pants, and chunky black boots"}. Precision studio lighting setup: large 5500K softbox key light visible at 45° front-left casting soft directional falloff, subtle opposite reflector fill, warm rim backlight behind the roofline creating specular edge glow across the vehicle's stainless steel body panels and the concrete floor. Shot on 35mm f/1.8 lens with Kodak Portra 400 color grading, organic fine film grain, rich tonal shadows, cinematic fashion-editorial realism, 8K.
+```
+
+> 💡 **Workflow-Tipp:** Specify exact key, fill, rim, and specular accent light roles to control metallic reflections cleanly across automotive, consumer hardware, and fashion keyframes.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=moody-black-studio-35mm-softbox-automotive-fashion-relighting) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-093&capability=depth-relighting&scene=video-keyframe&prompt=A+realistic+35mm+film+photograph+of+a+young+woman+standing+confidently+beside+a+brushed-steel+Tesla+Cybertruck+inside+a+cavernous+matte-black+photo+studio+with+slightly+reflective+dark+concrete+flooring.+Full-body+shot%2C+one+hand+casually+in+pocket%2C+wearing+a+matte+black+puffer+jacket%2C+black+cargo+pants%2C+and+chunky+b...) · *Autor: [Heisenberg (@rovvmut_)](https://x.com/rovvmut_) · [X / Twitter](https://x.com/rovvmut_/status/1986755697758048593) · 2026-12-05*
+
+#### NB3-094 · [Low-Key Charcoal Studio Rembrandt Rim-Light Menswear Campaign](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=low-key-charcoal-studio-rembrandt-rim-light-menswear)
+
+`2:3` · `8K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=low-key-charcoal-studio-rembrandt-rim-light-menswear" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-094.jpg" alt="Low-Key Charcoal Studio Rembrandt Rim-Light Menswear Campaign" width="380" /></a>
+
+Sculpt high-contrast luxury menswear portraits using a single directional key softbox and subtle shoulder rim light against a seamless dark charcoal backdrop.
+
+```text
+A high-end luxury menswear studio campaign portrait of a young European male model standing with calm authority against a seamless dark matte charcoal backdrop. He wears {argument name="garment_look" default="a razor-sharp bespoke deep black wool suit, crisp white dress shirt, black silk tie with silver tie bar, and white pocket square"}. Cinematic low-key lighting setup featuring a single directional softbox sculpting soft Rembrandt highlights across his cheekbones and crisp white collar, paired with a restrained rear rim light separating the black wool lapels from the dark background. Captured on 85mm f/1.8 DSLR lens, tack-sharp focus on natural skin pores and tailored fabric grain, deep rich shadows, editorial magazine cover color grading, RAW 8K photorealism.
+```
+
+> 💡 **Workflow-Tipp:** Attach a garment or model reference image to relight flat e-commerce catalog shots directly into dark-mode luxury campaign visuals.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=low-key-charcoal-studio-rembrandt-rim-light-menswear) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-094&capability=depth-relighting&scene=ecommerce-product&prompt=A+high-end+luxury+menswear+studio+campaign+portrait+of+a+young+European+male+model+standing+with+calm+authority+against+a+seamless+dark+matte+charcoal+backdrop.+He+wears+a+razor-sharp+bespoke+deep+black+wool+suit%2C+crisp+white+dress+shirt%2C+black+silk+tie+with+silver+tie+bar%2C+and+white+pocket+square.+Cinematic+low-key...) · *Autor: [Johnn (@john_my07)](https://x.com/john_my07) · [X / Twitter](https://x.com/john_my07/status/2075071069073862733) · 2026-12-05*
+
 </details>
 
 <details>
-<summary><strong>08. Native 8K &amp; Upscaling</strong> — <code>NATIVE 8K</code> (8 Prompts)</summary>
+<summary><strong>08. Native 8K &amp; Upscaling</strong> — <code>NATIVE 8K</code> (10 Prompts)</summary>
 
 > Render print-grade 8K hero visuals or upscale 2K/4K drafts to 8K while preserving micro-typography, fabric weaves, brushed metal grain, and exact facial identity without invented artifacts.
 >
@@ -1711,10 +1935,42 @@ Macro photograph of a miniature city hidden in human hair, clearly on a real hum
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hyper-macro-miniature-city-in-human-hair) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-066&capability=native-8k-upscale&scene=video-keyframe&prompt=Macro+photograph+of+a+miniature+city+hidden+in+human+hair%2C+clearly+on+a+real+human+head%2C+with+part+of+the+forehead+and+hairline+visible%2C+realistic+skin+texture+with+pores%2C+tiny+people+walking+through+the+streets+between+the+hair+strands%2C+extremely+small+but+realistic+proportions%2C+macro+photography%2C+85mm+lens%2C+shallo...) · *Autor: [krafterlab (@krafterlab)](https://x.com/krafterlab) · [freestylefly/awesome-gpt-image-2](https://x.com/krafterlab/status/2051399740986740986) · 2026-12-05*
 
+#### NB3-095 · [High-Fidelity Archival Photo Restoration & Native 4K Color Upscale](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=archival-damaged-photo-restoration-and-4k-color-upscale)
+
+`1:1` · `8K` · `Video Keyframes & Relighting` `Brand Posters & Campaigns`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=archival-damaged-photo-restoration-and-4k-color-upscale" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-095.jpg" alt="High-Fidelity Archival Photo Restoration &amp; Native 4K Color Upscale" width="380" /></a>
+
+Repair severe creases, tears, water stains, and fading on century-old portraits while faithfully restoring natural skin texture, fabric weave, and 4K/8K photographic clarity.
+
+```text
+Faithfully restore this damaged archival photograph with maximum fidelity to modern studio photograph quality in {argument name="color_treatment" default="authentic full natural color with museum-grade portrait lighting"}, upscaling natively to 4K/8K clarity. Completely remove all paper creases, cracks, scratches, water stains, dust, and sepia fading while strictly preserving the subject's exact historical facial structure, age lines, expression, hair parting, lace collar details, and wool jacket weave without modernizing or beautifying the face.
+```
+
+> 💡 **Workflow-Tipp:** Official @NanoBanana restoration benchmark (6,400+ likes). Ideal for documentary archives, family heritage prints, and heritage brand campaign retrospectives.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=archival-damaged-photo-restoration-and-4k-color-upscale) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-095&capability=native-8k-upscale&scene=video-keyframe&prompt=Faithfully+restore+this+damaged+archival+photograph+with+maximum+fidelity+to+modern+studio+photograph+quality+in+authentic+full+natural+color+with+museum-grade+portrait+lighting%2C+upscaling+natively+to+4K%2F8K+clarity.+Completely+remove+all+paper+creases%2C+cracks%2C+scratches%2C+water+stains%2C+dust%2C+and+sepia+fading+while+st...) · *Autor: [Nano Banana 2.1 (@NanoBanana)](https://x.com/NanoBanana) · [X / Twitter](https://x.com/NanoBanana/status/1993980476902527425) · 2026-12-05*
+
+#### NB3-096 · [Geographic Map-to-3D Miniature City Relief Macro Diorama](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=geographic-map-to-3d-miniature-city-relief-macro-diorama)
+
+`1:1` · `8K` · `Explainer Slides & Podcasts` `Brand Posters & Campaigns`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=geographic-map-to-3d-miniature-city-relief-macro-diorama" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-096.jpg" alt="Geographic Map-to-3D Miniature City Relief Macro Diorama" width="380" /></a>
+
+Render an ultra-detailed tilt-shift macro photograph where iconic landmarks of a real city rise physically as a 3D miniature sculpture directly from its exact coordinates on a vintage printed map.
+
+```text
+A realistic, ultra-detailed macro photograph of a vintage printed geographic map viewed from an elevated oblique angle, accurately depicting the coastline and street grid of {argument name="country" default="California, United States"}. Rising seamlessly out of the paper map surface at its true geographic coordinates is an intricately sculpted 3D miniature architectural diorama of {argument name="city" default="San Francisco"}, featuring recognizable bridges, skyscrapers, historic row houses, tiny cable cars, water bay resin, and lush miniature trees. Ultra-realistic physical model materials, crisp micro-architectural detail, shallow macro depth of field, warm directional studio daylight with soft contact shadows, square 1:1 composition, 8K clarity.
+```
+
+> 💡 **Workflow-Tipp:** Swap any city and region to produce eye-catching regional expansion slides, travel editorial covers, and real-estate location storytelling visuals.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=geographic-map-to-3d-miniature-city-relief-macro-diorama) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-096&capability=native-8k-upscale&scene=explainer-ppt&prompt=A+realistic%2C+ultra-detailed+macro+photograph+of+a+vintage+printed+geographic+map+viewed+from+an+elevated+oblique+angle%2C+accurately+depicting+the+coastline+and+street+grid+of+California%2C+United+States.+Rising+seamlessly+out+of+the+paper+map+surface+at+its+true+geographic+coordinates+is+an+intricately+sculpted+3D+mini...) · *Autor: [Mo (@Kerroudjm)](https://x.com/Kerroudjm) · [X / Twitter](https://x.com/Kerroudjm/status/2008937653694013753) · 2026-12-05*
+
 </details>
 
 <details>
-<summary><strong>09. 14-Ref Brand Consistency</strong> — <code>14-REF LOCK</code> (8 Prompts)</summary>
+<summary><strong>09. 14-Ref Brand Consistency</strong> — <code>14-REF LOCK</code> (10 Prompts)</summary>
 
 > Feed up to 14 reference images simultaneously to enforce multi-angle character turnarounds, consistent product geometry, and cohesive omnichannel campaign visuals across an entire launch.
 >
@@ -1884,10 +2140,42 @@ Highly polished cel shading, crisp lineart, soft glow effects, intricate clothin
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=cyberpunk-anime-hacker-character-design-sheet) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-073&capability=multi-ref-consistency&scene=game-assets&prompt=Ultra-detailed+cyberpunk+anime+character+design+sheet+of+a+teenage+genius+hacker+girl+named+%E2%80%9CNEO+%2F%2F+RIN%E2%80%9D%2C+full+body+turnaround+%28front%2C+side%2C+back%29+plus+close-up+portrait+and+accessory+callouts.+Short+silver-white+bob+haircut+with+neon+cyan+and+magenta+gradient+streaks%2C+glowing+translucent+cyber+visor+over+one+eye%2C+p...) · *Autor: [Kashberg_0 (@Kashberg_0)](https://x.com/Kashberg_0) · [freestylefly/awesome-gpt-image-2](https://x.com/Kashberg_0/status/2055865126335762902) · 2026-12-05*
 
+#### NB3-097 · [24-Panel Photorealistic Film-Production Character Consistency Bible](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=24-panel-photorealistic-film-character-consistency-bible)
+
+`1:1` · `4K` · `Video Keyframes & Relighting` `Game Assets & Sprites`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=24-panel-photorealistic-film-character-consistency-bible" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-097.jpg" alt="24-Panel Photorealistic Film-Production Character Consistency Bible" width="380" /></a>
+
+Generate an identity-locked master production sheet from one portrait—combining head/body turnarounds, macro facial close-ups, outfit breakdown, expressions, and skin-tone swatches.
+
+```text
+Create a professional, ultra-photorealistic CHARACTER CONSISTENCY SHEET using the uploaded reference image as the ONLY definitive source for the character's identity. Do NOT redesign, beautify, or alter facial structure, eyes, nose, lips, skin tone, hairline, or body proportions. Organize cleanly on a neutral studio reference board with thin borders and minimal uppercase labels: 1) Large front portrait close-up, 2) Head views (front, 3/4 left, 3/4 right, left profile, right profile, back), 3) Full-body turnaround views (front, 3/4 left, side, 3/4 right, back), 4) Macro detail close-ups (eyes, eyebrows, nose, lips, jewelry/accessories, clothing details), 5) Isolated outfit & footwear flat-lay reference, 6) Hair parting/texture panels, 7) Expression strip (neutral, smile, soft smile, look left, look right), and 8) Color palette & skin-tone texture swatch. Soft realistic studio lighting, authentic pores, zero CGI or plastic skin.
+```
+
+> 💡 **Workflow-Tipp:** Generate this master character bible once, then feed it back as a persistent reference image across all downstream Seedance, Veo, or Nano Banana 3 storyboard shots.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=24-panel-photorealistic-film-character-consistency-bible) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-097&capability=multi-ref-consistency&scene=video-keyframe&prompt=Create+a+professional%2C+ultra-photorealistic+CHARACTER+CONSISTENCY+SHEET+using+the+uploaded+reference+image+as+the+ONLY+definitive+source+for+the+character%27s+identity.+Do+NOT+redesign%2C+beautify%2C+or+alter+facial+structure%2C+eyes%2C+nose%2C+lips%2C+skin+tone%2C+hairline%2C+or+body+proportions.+Organize+cleanly+on+a+neutral+studio...) · *Autor: [M. Asif (@meAsifAi)](https://x.com/meAsifAi) · [X / Twitter](https://x.com/meAsifAi/status/2098345090573873640) · 2026-12-05*
+
+#### NB3-098 · [8-Angle 360° Product Turnaround Sheet (45° Clockwise 2x4 Grid)](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=8-angle-360-degree-product-turnaround-sheet-2x4-grid)
+
+`4:3` · `4K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=8-angle-360-degree-product-turnaround-sheet-2x4-grid" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-098.jpg" alt="8-Angle 360° Product Turnaround Sheet (45° Clockwise 2x4 Grid)" width="380" /></a>
+
+Rotate any uploaded physical SKU across eight exact 45° studio angles while locking curved label typography, nutrition tables, barcodes, and specular material finish.
+
+```text
+Create a 360° product turnaround reference sheet of the exact physical object in the uploaded reference image. Show eight full-object studio views arranged in a clean 2 × 4 grid, rotating the exact same object 45° clockwise per view: front (0°), front-right (45°), right side (90°), rear-right (135°), back (180°), rear-left (225°), left side (270°), and front-left (315°). Strictly preserve the object's exact silhouette, proportions, brand colors, metallic/matte materials, curved wraparound logos, nutrition facts, barcode, and micro-lettering across every angle. Keep the entire product centered at identical scale and camera height in every panel on a seamless light-gray studio background with consistent soft natural lighting, subtle contact shadows, and zero added text.
+```
+
+> 💡 **Workflow-Tipp:** Upload front + back packshots when available. This 8-angle turnaround sheet prevents logo distortion when generating multi-angle product videos or 3D e-commerce spins.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=8-angle-360-degree-product-turnaround-sheet-2x4-grid) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-098&capability=multi-ref-consistency&scene=ecommerce-product&prompt=Create+a+360%C2%B0+product+turnaround+reference+sheet+of+the+exact+physical+object+in+the+uploaded+reference+image.+Show+eight+full-object+studio+views+arranged+in+a+clean+2+%C3%97+4+grid%2C+rotating+the+exact+same+object+45%C2%B0+clockwise+per+view%3A+front+%280%C2%B0%29%2C+front-right+%2845%C2%B0%29%2C+right+side+%2890%C2%B0%29%2C+rear-right+%28135%C2%B0%29%2C+back+%28180%C2%B0%29%2C+re...) · *Autor: [Simone Canc (@simonecanciello)](https://x.com/simonecanciello) · [X / Twitter](https://x.com/simonecanciello/status/2124527658172088468) · 2026-12-05*
+
 </details>
 
 <details>
-<summary><strong>10. Batch GCS Pipeline</strong> — <code>GCS BATCH</code> (8 Prompts)</summary>
+<summary><strong>10. Batch GCS Pipeline</strong> — <code>GCS BATCH</code> (10 Prompts)</summary>
 
 > Run deterministic JSON-driven batch jobs that generate localized ad matrices, multi-SKU e-commerce catalogs, or game skin rarity tiers and write output manifests directly to Google Cloud Storage buckets.
 >
@@ -2131,6 +2419,38 @@ Create a premium 3x2 grid collage of iconic global brand logos recreated entirel
 > 💡 **Workflow-Tipp:** Swap water for molten chrome, frosted glass, or woven wool to batch-explore 6 material directions on one contact sheet.
 
 [🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=water-sculpted-brand-logos-3x2-campaign-grid) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-080&capability=batch-gcs-pipeline&scene=brand-poster&prompt=Create+a+premium+3x2+grid+collage+of+iconic+global+brand+logos+recreated+entirely+from+dynamic+water+formations%2C+floating+above+a+crystal-clear+ocean+under+a+vibrant+blue+sky.+Each+panel+features+a+different+logo+sculpted+from+realistic+transparent+water%2C+with+detailed+splashes%2C+droplets%2C+reflections%2C+refractions%2C+a...) · *Autor: [AIwithSynthia (@AIwithSynthia)](https://x.com/AIwithSynthia) · [freestylefly/awesome-gpt-image-2](https://x.com/AIwithSynthia/status/2062521441141088599) · 2026-12-05*
+
+#### NB3-099 · [3x3 Tactile 3D Themed Icon & Emoji Pack Grid on White](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=3x3-tactile-3d-themed-icon-pack-grid-on-white)
+
+`1:1` · `4K` · `UI & Landing Visuals` `Game Assets & Sprites`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=3x3-tactile-3d-themed-icon-pack-grid-on-white" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-099.jpg" alt="3x3 Tactile 3D Themed Icon &amp; Emoji Pack Grid on White" width="380" /></a>
+
+Batch-generate nine cohesive, colorful sculpted 3D icons sharing identical clay-plush material language and studio lighting on pure white for effortless automated slicing.
+
+```text
+Create a cohesive collection of 9 distinct tactile 3D icons representing "{argument name="icon_theme" default="dogs with different emotions"}" so they clearly belong together as a single unified design system. Arrange them evenly in a clean, well-spaced 3×3 grid on a pure solid white background with generous padding between icons. Render every icon in a colorful, expressive, sculpted clay-and-matte-vinyl 3D style with soft diffused studio lighting, rich micro-texture, consistent front-facing scale, and subtle ambient occlusion. Zero text, zero grid lines, zero drop shadows bleeding across cells.
+```
+
+> 💡 **Workflow-Tipp:** Official @NanoBanana batch icon workflow (2,590+ likes). Swap the theme variable across categories in a batch script, then auto-slice the 3×3 output into 9 transparent app icons.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=3x3-tactile-3d-themed-icon-pack-grid-on-white) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-099&capability=batch-gcs-pipeline&scene=ui-design-canvas&prompt=Create+a+cohesive+collection+of+9+distinct+tactile+3D+icons+representing+%22dogs+with+different+emotions%22+so+they+clearly+belong+together+as+a+single+unified+design+system.+Arrange+them+evenly+in+a+clean%2C+well-spaced+3%C3%973+grid+on+a+pure+solid+white+background+with+generous+padding+between+icons.+Render+every+icon+in+a...) · *Autor: [Nano Banana 2.1 (@NanoBanana)](https://x.com/NanoBanana) · [X / Twitter](https://x.com/NanoBanana/status/2009660363227152653) · 2026-12-05*
+
+#### NB3-100 · [Single-SKU to 3x3 Multi-Scene Lifestyle & Commercial Ad Grid](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid)
+
+`1:1` · `4K` · `E-Commerce & Product` `Brand Posters & Campaigns`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-100.jpg" alt="Single-SKU to 3x3 Multi-Scene Lifestyle &amp; Commercial Ad Grid" width="380" /></a>
+
+Expand one clean SKU photo into nine distinct commercial photography setups—home, outdoor, macro label, hands-on use, minimal studio, flat-lay, and hero ad—in a single batch generation.
+
+```text
+Using the uploaded reference photo of this {argument name="product_name" default="azure glass eau de parfum bottle"}, generate a crisp 3×3 grid collage displaying 9 distinct, photorealistic commercial product photography scenes while strictly locking the exact bottle shape, cap finish, glass color, and label typography across every frame. Include these nine dedicated frames: 1) Home shelf lifestyle use, 2) Outdoor nature stream scene, 3) Extreme macro label & cap detail shot, 4) Real hands-on usage by a person, 5) Minimal architectural studio plinth setup, 6) Premium botanical water-ripple advertising scene, 7) Everyday desk practical usage, 8) Creative overhead geometric flat-lay composition, and 9) Dramatic backlit product hero shot. Clean separated square tiles, consistent commercial DSLR lighting, natural shadows, ultra-realistic 4K advertising quality.
+```
+
+> 💡 **Workflow-Tipp:** Feed an entire Shopify catalog one SKU at a time through this 3×3 template to produce 9 ready-to-crop detail-page and paid-social ad creatives per API call.
+
+[🎨 Auf OpenDesign Apps anpassen & starten](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid) · [⚡ Im Nano3 Studio testen](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-100&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=Using+the+uploaded+reference+photo+of+this+azure+glass+eau+de+parfum+bottle%2C+generate+a+crisp+3%C3%973+grid+collage+displaying+9+distinct%2C+photorealistic+commercial+product+photography+scenes+while+strictly+locking+the+exact+bottle+shape%2C+cap+finish%2C+glass+color%2C+and+label+typography+across+every+frame.+Include+these+nin...) · *Autor: [Ur Meer (@UrMeer289)](https://x.com/UrMeer289) · [X / Twitter](https://x.com/UrMeer289/status/2061456561034387618) · 2026-12-05*
 
 </details>
 
