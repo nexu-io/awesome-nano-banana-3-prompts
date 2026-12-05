@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Curated, production-ready Nano Banana 3 prompts covering all 10 core capabilities and 6 commercial workflows — powering banana3.live.",
-  "homepage": "https://banana3.live",
+  "description": "Curated, production-ready Nano Banana 3 prompts covering all 10 core capabilities and 6 commercial workflows — powering apps.open-design.ai.",
+  "homepage": "https://apps.open-design.ai",
   "repository": {
     "type": "git",
     "url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts.git"

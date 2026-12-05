@@ -1,6 +1,6 @@
 # Contributing to Awesome Nano Banana 3 Prompts
 
-Thank you for helping build the most actionable open-source prompt library for **Nano Banana 3**! Every merged prompt automatically updates all 8 localized READMEs in this repository and syncs to the interactive gallery at **[banana3.live](https://banana3.live)**.
+Thank you for helping build the most actionable open-source prompt library for **Nano Banana 3**! Every merged prompt automatically updates all 8 localized READMEs in this repository and syncs to the interactive gallery at **[apps.open-design.ai](https://apps.open-design.ai)**.
 
 ---
 
@@ -89,7 +89,7 @@ If you are comfortable editing JSON and running a quick local script:
 ## Prompt Quality Guidelines
 
 - **Showcase Real Nano Banana 3 Capabilities**: Make sure your prompt genuinely leverages one of the 10 core Nano Banana 3 strengths (`precision-mask`, `local-selection`, `layer-decomposition`, `hex-font-control`, `transparent-cutout`, `editable-svg-scene`, `depth-relighting`, `native-8k-upscale`, `multi-ref-consistency`, or `batch-gcs-pipeline`).
-- **Use Dynamic Variables**: Parameterize colors, brands, materials, text copy, or lighting moods with `{argument name="var_name" default="default_value"}` so users can customize them live on [banana3.live](https://banana3.live) or in Raycast.
+- **Use Dynamic Variables**: Parameterize colors, brands, materials, text copy, or lighting moods with `{argument name="var_name" default="default_value"}` so users can customize them live on [apps.open-design.ai](https://apps.open-design.ai) or in Raycast.
 - **No Unattributed Scraping**: Only submit original prompts or prompts where the original creator is clearly credited.
 - **Commercial Readiness**: Prefer repeatable, production-ready prompts with clear workflow tips over one-off art experiments.
 

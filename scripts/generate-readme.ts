@@ -9,10 +9,12 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, "..");
 const DATA_DIR = path.join(ROOT_DIR, "data");
 
-const SITE_URL = (process.env.PUBLIC_SITE_URL || "https://banana3.live").replace(/\/+$/, "");
+const SITE_URL = (process.env.PUBLIC_SITE_URL || "https://apps.open-design.ai").replace(/\/+$/, "");
 const SCENE_CTA_URL = (
-  process.env.PUBLIC_SCENE_CTA_URL || "https://apps.open-design.ai/nano-banana-3"
+  process.env.PUBLIC_SCENE_CTA_URL || "https://apps.open-design.ai"
 ).replace(/\/+$/, "");
+const HAS_GALLERY_SUBPATHS = !SITE_URL.includes("apps.open-design.ai");
+const SITE_DISPLAY_NAME = HAS_GALLERY_SUBPATHS ? "Banana3.live" : "OpenDesign Apps";
 const GITHUB_REPO_URL = (
   process.env.PUBLIC_GITHUB_REPO_URL || "https://github.com/nexu-io/awesome-nano-banana-3-prompts"
 ).replace(/\/+$/, "");
@@ -39,6 +41,26 @@ function toRepoImagePath(imagePath: string): string {
 }
 
 function localizedSiteUrl(locale: LocaleConfig, subPath = ""): string {
+  if (!HAS_GALLERY_SUBPATHS) {
+    const params = new URLSearchParams({
+      utm_source: "github",
+      utm_medium: "readme",
+      utm_campaign: "nb3_launch",
+    });
+    const promptMatch = /^\/prompts\/([^/]+)\/?$/.exec(subPath);
+    const capMatch = /^\/capabilities\/([^/]+)\/?$/.exec(subPath);
+    if (promptMatch) {
+      params.set("prompt_slug", decodeURIComponent(promptMatch[1]));
+    } else if (capMatch) {
+      params.set("capability", decodeURIComponent(capMatch[1]));
+    } else if (subPath.startsWith("?")) {
+      const incoming = new URLSearchParams(subPath.slice(1));
+      for (const [k, v] of incoming.entries()) {
+        params.set(k, v);
+      }
+    }
+    return `${SITE_URL}/?${params.toString()}`;
+  }
   const prefix = locale.dataLocale === "zh" ? "/zh" : "";
   if (!subPath || subPath === "/") {
     return prefix ? `${SITE_URL}${prefix}/` : SITE_URL;
@@ -311,8 +333,8 @@ function renderReadme(
     dataLocale === "zh" ? "## 🖼️ 十大原生能力视觉速览" : "## 🖼️ Visual Showcase (10 Native NB3 Capabilities)";
   const showcaseIntro =
     dataLocale === "zh"
-      ? `点击任意卡片即可前往 **[Banana3.live](${siteHome})** 在线调整变量、复制完整提示词或一键运行。`
-      : `Click any card to open **[Banana3.live](${siteHome})**, tweak live parameters, copy the prompt, or launch directly in Nano3 Studio.`;
+      ? `点击任意卡片即可前往 **[${SITE_DISPLAY_NAME}](${siteHome})** 在线体验、复制完整提示词或一键运行。`
+      : `Click any card to open **[${SITE_DISPLAY_NAME}](${siteHome})**, customize parameters, copy the prompt, or run live.`;
 
   const sceneColScene = dataLocale === "zh" ? "商业场景" : "Commercial Scene";
   const sceneColCount = dataLocale === "zh" ? "数量" : "Count";
