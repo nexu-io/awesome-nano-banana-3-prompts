@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "nb3-001",
+    "slug": "precision-mask-watch-dial-bezel-swap",
+    "featured": true,
+    "capability": "precision-mask",
+    "scenes": ["ecommerce-product", "brand-poster"],
+    "tags": ["Mask", "Pixel Lock", "Luxury", "Watch"],
+    "modelBadge": "NB3 · Pixel Lock",
+    "aspectRatio": "4:5",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-precision-mask.png",
+    "variables": [
+      {
+        "name": "dial_material",
+        "labelEn": "Dial Surface Finish",
+        "labelZh": "表盘材质纹理",
+        "defaultValue": "sunburst emerald guilloché"
+      },
+      {
+        "name": "index_metal",
+        "labelEn": "Hands & Hour Markers",
+        "labelZh": "指针与刻度金属",
+        "defaultValue": "brushed 18k rose gold"
+      }
+    ],
+    "en": {
+      "title": "Luxury Watch Dial & Bezel Swap Inside Binary Mask",
+      "summary": "Replace only the masked watch face and inner bezel while locking 100% of the steel bracelet, wrist skin, and studio reflections.",
+      "prompt": "Apply precision mask editing strictly inside the uploaded binary mask covering the watch dial interior. Replace the dial surface with {argument name=\"dial_material\" default=\"sunburst emerald guilloché\"} and render razor-sharp baton hour markers and dauphine hands in {argument name=\"index_metal\" default=\"brushed 18k rose gold\"}, preserving exact sapphire crystal glare angle. Hard-lock 100% of pixels outside the mask: zero drift on the brushed steel case, crown knurling, bracelet links, model wrist skin pores, or softbox specular highlights.",
+      "workflowTip": "Paint a tight circular mask over the crystal interior only. Ideal for turning one studio hero shoot into a full 5-SKU watch dial catalog."
+    },
+    "zh": {
+      "title": "精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）",
+      "summary": "仅在表盘蒙版内替换纹路与指针材质，蒙版外的精钢表带、皮肤毛孔与柔和反光 100% 像素锁定。",
+      "prompt": "启用精准蒙版编辑，仅在上传的表盘内部二值蒙版区域内修改：将表盘底纹替换为 {argument name=\"dial_material\" default=\"sunburst emerald guilloché\"}，并将立体条形刻度与太妃针材质改为 {argument name=\"index_metal\" default=\"brushed 18k rose gold\"}，严格保留原蓝宝石表镜的斜向反光角度。蒙版外 100% 像素强制锁定：表壳拉丝纹、表冠防滑齿、钢带链节、手腕皮肤质感与周围棚拍光影零漂移、零重绘。",
+      "workflowTip": "只需紧贴表镜内圈涂抹蒙版，一次棚拍底图即可在 3 分钟内衍生出 5 款不同表盘 SKU 主图。"
+    }
+  },
+  {
+    "id": "nb3-002",
+    "slug": "precision-mask-video-keyframe-prop-swap",
+    "featured": false,
+    "capability": "precision-mask",
+    "scenes": ["video-keyframe", "ecommerce-product"],
+    "tags": ["Mask", "Keyframe", "Prop Swap", "Video"],
+    "modelBadge": "NB3 · Pixel Lock",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 2,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-precision-mask.png",
+    "variables": [
+      {
+        "name": "replacement_prop",
+        "labelEn": "Replacement Product Prop",
+        "labelZh": "替换的商品道具",
+        "defaultValue": "matte ceramic matcha tumbler"
+      },
+      {
+        "name": "brand_mark",
+        "labelEn": "Printed Logo Text",
+        "labelZh": "瓶身印刷标语",
+        "defaultValue": "KOTO BREW"
+      }
+    ],
+    "en": {
+      "title": "Video Keyframe Hand-Held Prop Replacement With Zero Flicker",
+      "summary": "Swap the beverage cup inside a start-frame mask to your branded product while locking actor face, fingers, and café depth of field.",
+      "prompt": "Edit exclusively within the provided mask covering the cup held in the actor's right hand on this video start keyframe. Replace the generic cup with the uploaded product reference styled as a {argument name=\"replacement_prop\" default=\"matte ceramic matcha tumbler\"} displaying crisp curved lettering \"{argument name=\"brand_mark\" default=\"KOTO BREW\"}\". Match the warm window key light and slight lens motion blur inside the mask, while locking 100% of pixels outside the mask—including fingertips gripping the rim, actor expression, jacket folds, and café bokeh background—for flicker-free I2V continuity.",
+      "workflowTip": "Upload the video first frame + 1 clean product shot. Feed the pixel-locked result straight into your image-to-video generator."
+    },
+    "zh": {
+      "title": "视频首帧手持商品无闪烁替换（锁死人物与手指）",
+      "summary": "仅在手持杯具蒙版区植入品牌新品，严格锁定演员表情、指尖握持轮廓与背景焦外散景，避免图生视频跳帧。",
+      "prompt": "仅在视频首帧人物右手杯具的蒙版选区内执行精准编辑：将原普通纸杯替换为参考图同款的 {argument name=\"replacement_prop\" default=\"matte ceramic matcha tumbler\"}，杯身按曲面透视清晰印制文字 \"{argument name=\"brand_mark\" default=\"KOTO BREW\"}\"。选区内自动匹配窗边暖色主光与轻微镜头动态模糊；选区外 100% 像素绝对锁定——包括握持杯壁的手指边缘、演员五官神态、衣褶纹理与咖啡馆虚化背景，确保后续图生视频零闪烁。",
+      "workflowTip": "上传视频第 1 帧 + 1 张商品白底参考图，出图后可直接送入图生视频模型生成口播或带货镜头。"
+    }
+  },
+  {
+    "id": "nb3-003",
+    "slug": "precision-mask-ui-hero-laptop-screen-swap",
+    "featured": false,
+    "capability": "precision-mask",
+    "scenes": ["ui-design-canvas", "brand-poster"],
+    "tags": ["Mask", "UI Mockup", "SaaS", "Landing Page"],
+    "modelBadge": "NB3 · Pixel Lock",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 2,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-precision-mask.png",
+    "variables": [
+      {
+        "name": "ui_theme",
+        "labelEn": "Dashboard Theme Mode",
+        "labelZh": "界面主题模式",
+        "defaultValue": "high-contrast dark mode analytics UI"
+      },
+      {
+        "name": "screen_glare",
+        "labelEn": "Glass Glare Intensity",
+        "labelZh": "屏幕玻璃反光强度",
+        "defaultValue": "subtle 12% diagonal studio sheen"
+      }
+    ],
+    "en": {
+      "title": "Landing Page Hero Laptop Screen UI Injection",
+      "summary": "Inject an updated SaaS dashboard strictly inside the masked laptop display with perspective warp and realistic glass reflection.",
+      "prompt": "Confine all edits strictly to the quadrilateral display mask on the open aluminum laptop. Perspective-map the uploaded dashboard screenshot onto the screen as a {argument name=\"ui_theme\" default=\"high-contrast dark mode analytics UI\"} with crisp, legible 1px borders and sidebar labels, then overlay a {argument name=\"screen_glare\" default=\"subtle 12% diagonal studio sheen\"} matching the desk lamp direction. Lock 100% of pixels outside the screen bezel: keyboard keys, anodized chassis scratches, wooden desk grain, and ambient room lighting remain completely untouched.",
+      "workflowTip": "Use this every time your SaaS ships a UI refresh—update every marketing hero mockup in seconds without re-shooting photography."
+    },
+    "zh": {
+      "title": "官网首屏笔记本 UI 界面像素级替换",
+      "summary": "将最新 SaaS 仪表盘截图按透视精准注入笔记本屏幕蒙版，叠加真实玻璃反光，键盘与桌面零变动。",
+      "prompt": "严格限定编辑范围在笔记本显示屏的四边形蒙版内：将上传的软件界面截图按原屏幕透视无畸变贴合为 {argument name=\"ui_theme\" default=\"high-contrast dark mode analytics UI\"}，保持 1px 细线边框与侧边栏小字锐利可读，并在玻璃表层叠加贴合台灯方向的 {argument name=\"screen_glare\" default=\"subtle 12% diagonal studio sheen\"}。屏幕边框外 100% 像素死锁不动，键盘字母、金属机身倒角、实木桌面木纹与环境光影完全保持原样。",
+      "workflowTip": "产品每次大版本 UI 改版时，直接替换官网已有实拍样机的屏幕画面，省去重新找素材或 PS 抠图调色。"
+    }
+  },
+  {
+    "id": "nb3-004",
+    "slug": "local-selection-jacket-fabric-texture-swap",
+    "featured": true,
+    "capability": "local-selection",
+    "scenes": ["ecommerce-product", "video-keyframe"],
+    "tags": ["Local Select", "Apparel", "Fabric", "Lookbook"],
+    "modelBadge": "NB3 · Click Select",
+    "aspectRatio": "3:4",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-local-selection.png",
+    "variables": [
+      {
+        "name": "fabric_type",
+        "labelEn": "Target Jacket Material",
+        "labelZh": "目标外套面料",
+        "defaultValue": "heavyweight olive waxed canvas"
+      },
+      {
+        "name": "stitch_color",
+        "labelEn": "Topstitch & Hardware",
+        "labelZh": "明线与五金细节",
+        "defaultValue": "matte antique brass snaps with tobacco contrast stitching"
+      }
+    ],
+    "en": {
+      "title": "Click-Select Jacket Fabric Swap to Waxed Canvas",
+      "summary": "Isolate only the model's outerwear via semantic local selection and swap fabric weight, sheen, and stitching while keeping pose and inner tee intact.",
+      "prompt": "Use local object selection to isolate ONLY the outer workwear jacket worn by the model—exclude the inner white crewneck tee, denim trousers, hands, hair strands, and concrete backdrop. Restyle the selected jacket surface into {argument name=\"fabric_type\" default=\"heavyweight olive waxed canvas\"} finished with {argument name=\"stitch_color\" default=\"matte antique brass snaps with tobacco contrast stitching\"}, preserving exact original sleeve creases, shoulder drape, and overcast daylight falloff. Leave every unselected garment, facial feature, and background pixel completely unaltered.",
+      "workflowTip": "Click once on the jacket in your editor or pass a rough stroke; Nano Banana 3 handles hair-over-collar boundaries cleanly."
+    },
+    "zh": {
+      "title": "局部点选外套面料替换（保留内搭、发型与自然褶皱）",
+      "summary": "仅语义抠选模特外穿夹克，替换面料克重、蜡质光泽与明线五金，内搭 T 恤、头发丝与背景建筑毫发无损。",
+      "prompt": "使用局部抠选能力，仅精准隔离模特身上外穿的工装夹克主体，严格排除内搭白色圆领 T 恤、牛仔裤、手部、垂落发丝与水泥背景墙。将选中外套的面料替换为 {argument name=\"fabric_type\" default=\"heavyweight olive waxed canvas\"}，并搭配 {argument name=\"stitch_color\" default=\"matte antique brass snaps with tobacco contrast stitching\"}，完整承接原图袖口折痕、肩部垂坠感与阴天散射光影。未选中的人物五官、配饰与环境像素保持零修改。",
+      "workflowTip": "服装电商拍一套版型图即可快速延展灯芯绒、油蜡帆布、麂皮绒等多面料详情页，大幅压缩样衣拍摄成本。"
+    }
+  },
+  {
+    "id": "nb3-005",
+    "slug": "local-selection-cap-embroidery-logo-swap",
+    "featured": false,
+    "capability": "local-selection",
+    "scenes": ["brand-poster", "ecommerce-product"],
+    "tags": ["Local Select", "Logo", "Embroidery", "Merch"],
+    "modelBadge": "NB3 · Click Select",
+    "aspectRatio": "1:1",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 2,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-local-selection.png",
+    "variables": [
+      {
+        "name": "embroidery_style",
+        "labelEn": "Embroidery Craft Style",
+        "labelZh": "刺绣工艺风格",
+        "defaultValue": "3D satin-stitch raised puff embroidery"
+      },
+      {
+        "name": "thread_palette",
+        "labelEn": "Thread Color Palette",
+        "labelZh": "绣线配色",
+        "defaultValue": "cream white #F7F3E9 and cobalt blue #1D4ED8"
+      }
+    ],
+    "en": {
+      "title": "Isolated Cap Front Patch & Embroidery Logo Swap",
+      "summary": "Select only the front logo patch on a baseball cap and swap in your uploaded brand mark rendered with realistic raised stitch threads.",
+      "prompt": "Isolate ONLY the embroidered front emblem on the structured baseball cap using local object selection. Remove the existing emblem cleanly and replace it with the uploaded brand mark rendered in {argument name=\"embroidery_style\" default=\"3D satin-stitch raised puff embroidery\"} using {argument name=\"thread_palette\" default=\"cream white #F7F3E9 and cobalt blue #1D4ED8\"}. Follow the curved twill crown tension, stitch shadow micro-relief, and cotton fabric grain underneath while leaving the cap visor, stitching eyelets, model, and studio background untouched.",
+      "workflowTip": "Upload 1 lifestyle cap photo + 1 flat PNG logo. Great for rapid merch mockups and co-branded drop teasers."
+    },
+    "zh": {
+      "title": "局部抠选帽檐刺绣 Logo 替换（真实立体绣线质感）",
+      "summary": "只选中棒球帽正面旧徽标并替换为上传的品牌 Logo，自动还原立体缎面绣线阴影与帽顶弧度。",
+      "prompt": "通过局部抠选仅锁定棒球帽正面硬挺帽冠上的旧刺绣徽标区域：无痕清除原图案，并将上传的品牌 Logo 以 {argument name=\"embroidery_style\" default=\"3D satin-stitch raised puff embroidery\"} 工艺重新绣制上去，绣线颜色采用 {argument name=\"thread_palette\" default=\"cream white #F7F3E9 and cobalt blue #1D4ED8\"}。真实还原斜纹棉布上的曲面张力、针脚方向与微弱立体投影；帽檐、透气孔、人物皮肤及背景完全保持原状。",
+      "workflowTip": "上传 1 张戴帽实拍图 + 1 张透明底 Logo，周边联名或品牌快闪预热图 1 分钟直接出片。"
+    }
+  },
+  {
+    "id": "nb3-006",
+    "slug": "local-selection-game-armor-elemental-restyle",
+    "featured": false,
+    "capability": "local-selection",
+    "scenes": ["game-assets", "ui-design-canvas"],
+    "tags": ["Local Select", "RPG", "Skin Variant", "Armor"],
+    "modelBadge": "NB3 · Click Select",
+    "aspectRatio": "3:4",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-local-selection.png",
+    "variables": [
+      {
+        "name": "element_theme",
+        "labelEn": "Elemental Material Theme",
+        "labelZh": "元素材质主题",
+        "defaultValue": "cracked obsidian plated with glowing frost-cyan runes"
+      },
+      {
+        "name": "trim_accent",
+        "labelEn": "Trim Accent Finish",
+        "labelZh": "包边镶嵌质感",
+        "defaultValue": "tarnished astral silver filigree"
+      }
+    ],
+    "en": {
+      "title": "Local Selection RPG Armor Pauldrons & Rune Glow Swap",
+      "summary": "Select only the shoulder pauldrons and chestplate on character splash art to create elemental skin variants without shifting anatomy or silhouette.",
+      "prompt": "Using semantic local selection, isolate ONLY the shoulder pauldrons, chestplate, and gauntlets on the uploaded RPG hero splash art. Re-texture the selected armor plates into {argument name=\"element_theme\" default=\"cracked obsidian plated with glowing frost-cyan runes\"} bordered by {argument name=\"trim_accent\" default=\"tarnished astral silver filigree\"}, casting subtle local cyan bounce light only onto immediately adjacent metal bevels. Keep the character's face, hairstyle, cape silhouette, weapon geometry, and dark UI framing 100% locked.",
+      "workflowTip": "Perfect for testing battle-pass chroma skins in UI character-select previews while maintaining pixel-identical silhouette alignment."
+    },
+    "zh": {
+      "title": "局部点选 RPG 角色护甲换肤（死锁五官与立绘轮廓）",
+      "summary": "仅抠选角色肩甲、胸甲与护手，快速衍生冰霜/暗影等元素变体皮肤，立绘剪影与 UI 排版像素对齐。",
+      "prompt": "利用语义局部抠选，仅精准选中角色立绘中的双肩护甲、胸甲与护腕金属件：将选中护甲材质重塑为 {argument name=\"element_theme\" default=\"cracked obsidian plated with glowing frost-cyan runes\"}，边缘镶嵌 {argument name=\"trim_accent\" default=\"tarnished astral silver filigree\"}，仅在紧邻金属倒角处产生克制的冰蓝漫反射。角色五官、发型、披风轮廓、武器造型及界面底图 100% 锁定不偏移。",
+      "workflowTip": "特别适合游戏通行证换色皮肤提案与角色选择界面预览，无需重画整张立绘即可保证切图无缝叠加。"
+    }
+  },
+  {
+    "id": "nb3-007",
+    "slug": "layer-decomp-campaign-poster-psd-split",
+    "featured": true,
+    "capability": "layer-decomposition",
+    "scenes": ["brand-poster", "ui-design-canvas"],
+    "tags": ["Layers", "Inpainting", "Poster", "PSD"],
+    "modelBadge": "NB3 · Layer Split",
+    "aspectRatio": "4:5",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-layer-decomposition.png",
+    "variables": [
+      {
+        "name": "layer_count",
+        "labelEn": "Target Layer Stack",
+        "labelZh": "拆分图层结构",
+        "defaultValue": "4 layers (clean background, hero product, foreground botanicals, headline typography)"
+      },
+      {
+        "name": "export_format",
+        "labelEn": "Output Layer Pack",
+        "labelZh": "输出图层格式",
+        "defaultValue": "aligned RGBA PNG stack with alpha mattes"
+      }
+    ],
+    "en": {
+      "title": "Campaign Poster 4-Layer Decomposition With Background Inpainting",
+      "summary": "Decompose a flattened campaign poster into clean background, hero subject, foreground props, and typography layers while reconstructing hidden background pixels.",
+      "prompt": "Perform smart layer decomposition on the uploaded flattened campaign poster, separating it into {argument name=\"layer_count\" default=\"4 layers (clean background, hero product, foreground botanicals, headline typography)\"} delivered as an {argument name=\"export_format\" default=\"aligned RGBA PNG stack with alpha mattes\"}. Cleanly inpaint every occluded background area behind the removed product, cast shadows, and headline letters so the background plate is 100% seamless when subjects are repositioned or animated in Figma or After Effects.",
+      "workflowTip": "Drop the decomposed PNG layers directly into Figma or CapCut to resize one 4:5 poster into 16:9, 9:16, and animated banner formats."
+    },
+    "zh": {
+      "title": "扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）",
+      "summary": "将成稿海报一键拆分为纯净背景、主商品、前景装饰与标题文字 4 层，并自动补全商品和字样背后的完整背景。",
+      "prompt": "对上传的扁平商业海报执行图像智能分层，将其拆解为 {argument name=\"layer_count\" default=\"4 layers (clean background, hero product, foreground botanicals, headline typography)\"}，输出为严格对齐的 {argument name=\"export_format\" default=\"aligned RGBA PNG stack with alpha mattes\"}。自动智能补全商品主体、投影及大字标题背后的所有被遮挡背景纹理，确保底图 100% 连续无残影，方便导入 Figma 或剪映自由挪位与延展多尺寸。",
+      "workflowTip": "拆出的图层可直接做 4:5 → 16:9 / 9:16 全渠道尺寸适配，或加简单入场动画变成信息流视频广告。"
+    }
+  },
+  {
+    "id": "nb3-008",
+    "slug": "layer-decomp-explainer-slide-parallax-split",
+    "featured": false,
+    "capability": "layer-decomposition",
+    "scenes": ["explainer-ppt", "video-keyframe"],
+    "tags": ["Layers", "Explainer", "Motion", "PPT"],
+    "modelBadge": "NB3 · Layer Split",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-layer-decomposition.png",
+    "variables": [
+      {
+        "name": "callout_group",
+        "labelEn": "Isolated Callout Layer",
+        "labelZh": "独立标注层内容",
+        "defaultValue": "data cards, connector arrows, and bold metric labels"
+      },
+      {
+        "name": "bg_style",
+        "labelEn": "Reconstructed Base Grid",
+        "labelZh": "补全后的底板风格",
+        "defaultValue": "continuous warm editorial paper with faint dot grid"
+      }
+    ],
+    "en": {
+      "title": "Explainer Infographic Layer Split for Motion Graphics",
+      "summary": "Separate editorial explainer artwork into base paper grid, central illustration, and floating data callouts for smooth step-by-step video reveals.",
+      "prompt": "Decompose the uploaded flat explainer slide visual into three strictly aligned transparent layers: (1) an unobstructed base canvas reconstructed as {argument name=\"bg_style\" default=\"continuous warm editorial paper with faint dot grid\"} with all covered areas seamlessly inpainted, (2) the central isometric illustration isolated with clean anti-aliased edges, and (3) floating {argument name=\"callout_group\" default=\"data cards, connector arrows, and bold metric labels\"} on their own top overlay layer ready for sequential slide builds or 2.5D motion graphics.",
+      "workflowTip": "Import the 3 separated layers into Keynote Magic Move, Remotion, or Premiere to animate callouts popping in over the voiceover."
+    },
+    "zh": {
+      "title": "知识解说信息图 3 层拆解（适配 PPT 渐显与动效）",
+      "summary": "将静态解说配图拆成纯净底纹、核心插画与浮动数据标注 3 层，支持口播逐条弹出与 2.5D 镜头推进。",
+      "prompt": "对上传的扁平解说配图进行智能分层，输出三层像素对齐的透明素材：（1）完整重建的底层画布，无痕补全所有遮挡区域为 {argument name=\"bg_style\" default=\"continuous warm editorial paper with faint dot grid\"}；（2）边缘抗锯齿的独立核心插画主体层；（3）单独剥离在顶层的 {argument name=\"callout_group\" default=\"data cards, connector arrows, and bold metric labels\"}，便于直接制作口播分步出现动效或 PPT 神奇移动。",
+      "workflowTip": "导入 Keynote、Premiere 或 Remotion 后，只需给顶层标注加淡入位移，静态图瞬间变高级科普动效。"
+    }
+  },
+  {
+    "id": "nb3-009",
+    "slug": "layer-decomp-game-scene-parallax-layers",
+    "featured": false,
+    "capability": "layer-decomposition",
+    "scenes": ["game-assets", "video-keyframe"],
+    "tags": ["Layers", "Parallax", "Game Art", "2.5D"],
+    "modelBadge": "NB3 · Layer Split",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-layer-decomposition.png",
+    "variables": [
+      {
+        "name": "depth_planes",
+        "labelEn": "Depth Planes to Extract",
+        "labelZh": "拆分深度景别",
+        "defaultValue": "5 planes (sky backdrop, distant peaks, temple ruins, playable bridge, foreground silhouettes)"
+      },
+      {
+        "name": "inpaint_margin",
+        "labelEn": "Parallax Reveal Margin",
+        "labelZh": "视差补全安全边距",
+        "defaultValue": "15% horizontal occlusion infill behind foreground edges"
+      }
+    ],
+    "en": {
+      "title": "Side-Scroller Environment Split Into 5 Parallax Planes",
+      "summary": "Turn single-frame fantasy concept art into 5 clean alpha-separated depth planes with extra occluded infill for horizontal camera scrolling.",
+      "prompt": "Split the uploaded 2D fantasy environment artwork into {argument name=\"depth_planes\" default=\"5 planes (sky backdrop, distant peaks, temple ruins, playable bridge, foreground silhouettes)\"}. Output each depth plane as a clean transparent PNG with crisp atmospheric haze boundaries and generate {argument name=\"inpaint_margin\" default=\"15% horizontal occlusion infill behind foreground edges\"} so zero empty seams appear during horizontal parallax camera movement in Unity, Godot, or Unreal Engine.",
+      "workflowTip": "Bind each extracted plane to a distinct parallax scroll multiplier (0.1x to 1.3x) to ship playable 2.5D levels from one concept painting."
+    },
+    "zh": {
+      "title": "横版游戏原画 5 层景深视差拆分（含遮挡外扩补全）",
+      "summary": "将单张奇幻概念场景拆成天空、远山、遗迹、主路径与前景剪影 5 层，并额外补全 15% 遮挡边缘，横移镜头不穿帮。",
+      "prompt": "将上传的 2D 奇幻场景原画智能拆分为 {argument name=\"depth_planes\" default=\"5 planes (sky backdrop, distant peaks, temple ruins, playable bridge, foreground silhouettes)\"}。每层输出独立 RGBA 透明 PNG，保留空气透视雾气过渡，并在前景遮挡边界后自动执行 {argument name=\"inpaint_margin\" default=\"15% horizontal occlusion infill behind foreground edges\"}，确保导入 Unity、Godot 或剪辑软件做横向视差滚动时绝不露白缝。",
+      "workflowTip": "单张概念图拆层后为每层设置 0.1x–1.3x 滚动速率，独立游戏团队 10 分钟就能搭出电影级 2.5D 关卡背景。"
+    }
+  },
+  {
+    "id": "nb3-010",
+    "slug": "hex-font-sneaker-colorway-brand-lock",
+    "featured": true,
+    "capability": "hex-font-control",
+    "scenes": ["ecommerce-product", "brand-poster"],
+    "tags": ["HEX", "Typography", "Color Swap", "Ecommerce"],
+    "modelBadge": "NB3 · HEX + Font",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-hex-font-control.png",
+    "variables": [
+      {
+        "name": "upper_hex",
+        "labelEn": "Knit Upper HEX",
+        "labelZh": "鞋面针织色号 (HEX)",
+        "defaultValue": "#E63946"
+      },
+      {
+        "name": "accent_hex",
+        "labelEn": "Midsole Accent HEX",
+        "labelZh": "中底点缀色号 (HEX)",
+        "defaultValue": "#0B2545"
+      },
+      {
+        "name": "font_family",
+        "labelEn": "Spec Callout Font",
+        "labelZh": "海报规格字体",
+        "defaultValue": "Helvetica Neue Bold"
+      }
+    ],
+    "en": {
+      "title": "Exact HEX Sneaker Colorway Swap & Typography Callout",
+      "summary": "Recolor only the knit upper and midsole heel clip to exact brand HEX codes while rendering razor-sharp spec typography in a named font family.",
+      "prompt": "Using the uploaded studio sneaker hero photo, recolor ONLY the woven knit upper to exact hex {argument name=\"upper_hex\" default=\"#E63946\"} and the heel stabilizer clip to exact hex {argument name=\"accent_hex\" default=\"#0B2545\"}, preserving every knitted yarn pore, white foam midsole texture, shoelace shadow, and studio reflection without redrawing the shoe geometry. In the clean negative space at top-left, typeset the colorway spec block \"EDITION 04 / AERO KNIT\" using exact font family {argument name=\"font_family\" default=\"Helvetica Neue Bold\"} in crisp matte black #111111 with tight editorial tracking.",
+      "workflowTip": "Paste your brand's exact Pantone-to-HEX values to produce 6 verified SKU colorways and hero banners from one base shoot."
+    },
+    "zh": {
+      "title": "精准 HEX 运动鞋换色 + 指定字体规格海报",
+      "summary": "仅将编织鞋面与后跟稳定片精准改为品牌 HEX 色号，锁定鞋底光影不重绘，并在留白区以指定字体排布规格文案。",
+      "prompt": "基于上传的棚拍运动鞋主图，仅将编织鞋面精准改色为指定色号 {argument name=\"upper_hex\" default=\"#E63946\"}，后跟稳定片改为 {argument name=\"accent_hex\" default=\"#0B2545\"}，绝对保留原始织物孔洞、白色发泡中底纹理、鞋带阴影与棚拍高光，不重绘鞋型轮廓。在画面左上角留白区，严格使用 {argument name=\"font_family\" default=\"Helvetica Neue Bold\"} 字体与哑光黑 #111111 排版规格文字 \"EDITION 04 / AERO KNIT\"，字距紧凑锐利。",
+      "workflowTip": "直接套用品牌色卡 HEX 值，一张白底或棚拍图 2 分钟产出全套 6 色 SKU 电商主图与社媒发售预告。"
+    }
+  },
+  {
+    "id": "nb3-011",
+    "slug": "hex-font-luxury-launch-poster-typography",
+    "featured": false,
+    "capability": "hex-font-control",
+    "scenes": ["brand-poster", "ui-design-canvas"],
+    "tags": ["HEX", "Font Family", "Editorial", "Poster"],
+    "modelBadge": "NB3 · HEX + Font",
+    "aspectRatio": "4:5",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-hex-font-control.png",
+    "variables": [
+      {
+        "name": "headline_font",
+        "labelEn": "Display Serif Font",
+        "labelZh": "主标题衬线字体",
+        "defaultValue": "Playfair Display"
+      },
+      {
+        "name": "bg_hex",
+        "labelEn": "Backdrop Paper HEX",
+        "labelZh": "背景底色 (HEX)",
+        "defaultValue": "#F4EFE6"
+      },
+      {
+        "name": "ink_hex",
+        "labelEn": "Typography Ink HEX",
+        "labelZh": "文字主色 (HEX)",
+        "defaultValue": "#1C2A39"
+      }
+    ],
+    "en": {
+      "title": "Editorial Brand Poster Headline & Palette Lock Without Redraw",
+      "summary": "Swap poster backdrop tone and headline typography to exact brand HEX values and named serif fonts while preserving the hero photography intact.",
+      "prompt": "Keep the uploaded fragrance bottle photograph, shadows, and composition 100% intact without redrawing the glass geometry. Shift ONLY the studio paper backdrop tone to exact hex {argument name=\"bg_hex\" default=\"#F4EFE6\"} and replace the top campaign headline with \"SILENT CEDAR NO. 09\" set in authentic {argument name=\"headline_font\" default=\"Playfair Display\"} Regular, colored exact hex {argument name=\"ink_hex\" default=\"#1C2A39\"} with clean baseline kerning and zero font distortion.",
+      "workflowTip": "Ideal for brand teams enforcing strict VI manuals—swap seasonal campaign colors and headlines without re-rendering product glass."
+    },
+    "zh": {
+      "title": "杂志感品牌海报精准改色换字（保留实拍主体零重绘）",
+      "summary": "锁死香水瓶实拍造型与玻璃光影，仅将背景纸切换为品牌 HEX 底色，并用指定衬线字体替换主标题。",
+      "prompt": "保持上传的香水瓶实拍主体、玻璃折射与桌面阴影 100% 不重绘。仅将棚拍背景纸色温与底色精准调整为 {argument name=\"bg_hex\" default=\"#F4EFE6\"}，并将顶部活动主标题替换为 \"SILENT CEDAR NO. 09\"，严格指定字体为 {argument name=\"headline_font\" default=\"Playfair Display\"} Regular、字色锁定为 {argument name=\"ink_hex\" default=\"#1C2A39\"}，字距规范无变形。",
+      "workflowTip": "品牌大促换季更新物料时，不用反复重新生成商品图，直接按 VI 手册替换底色与字体即可过审。"
+    }
+  },
+  {
+    "id": "nb3-012",
+    "slug": "hex-font-explainer-chart-palette-rebrand",
+    "featured": false,
+    "capability": "hex-font-control",
+    "scenes": ["explainer-ppt", "ui-design-canvas"],
+    "tags": ["HEX", "Data Viz", "PPT", "Brand Sync"],
+    "modelBadge": "NB3 · HEX + Font",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-hex-font-control.png",
+    "variables": [
+      {
+        "name": "primary_bar_hex",
+        "labelEn": "Primary Series HEX",
+        "labelZh": "主数据色号 (HEX)",
+        "defaultValue": "#2563EB"
+      },
+      {
+        "name": "highlight_hex",
+        "labelEn": "Highlight Callout HEX",
+        "labelZh": "强调高亮色号 (HEX)",
+        "defaultValue": "#F59E0B"
+      },
+      {
+        "name": "label_font",
+        "labelEn": "Chart Label Font",
+        "labelZh": "图表标签字体",
+        "defaultValue": "Inter SemiBold"
+      }
+    ],
+    "en": {
+      "title": "Explainer Slide Chart & KPI Callout Brand Palette Sync",
+      "summary": "Rebrand an existing slide diagram to exact company HEX chart colors and Inter typography without altering bar heights or numeric values.",
+      "prompt": "Rebrand the uploaded explainer infographic slide without altering any bar height, line trajectory, or numeric figure. Remap primary chart bars to exact hex {argument name=\"primary_bar_hex\" default=\"#2563EB\"}, remap the peak milestone badge and callout arrow to exact hex {argument name=\"highlight_hex\" default=\"#F59E0B\"}, and normalize all axis labels and KPI headings into clean {argument name=\"label_font\" default=\"Inter SemiBold\"} on a crisp #FFFFFF canvas with subtle #E2E8F0 gridlines.",
+      "workflowTip": "Drop rough whiteboard or third-party report charts in and rebrand every slide to match your keynote deck's exact design tokens."
+    },
+    "zh": {
+      "title": "PPT 与解说图表品牌色同步（锁死数据比例与数值）",
+      "summary": "在不改变任何柱高与数字的前提下，把外部图表一键统一为公司品牌 HEX 色系与标准无衬线字体。",
+      "prompt": "对上传的解说信息图幻灯片执行品牌色重映射，严禁篡改任何柱状高度、折线走势或具体数值：将主系列柱体精准改为 {argument name=\"primary_bar_hex\" default=\"#2563EB\"}，峰值里程碑徽章与指示箭头改为 {argument name=\"highlight_hex\" default=\"#F59E0B\"}，并将所有坐标轴与核心指标标题统一为干净锐利的 {argument name=\"label_font\" default=\"Inter SemiBold\"}，画布底色锁定 #FFFFFF、网格线锁定 #E2E8F0。",
+      "workflowTip": "做融资 BP 或行业研究解说视频时，把不同来源的丑图表一键刷成同一套公司设计 Token，视觉质感瞬间拉齐。"
+    }
+  },
+  {
+    "id": "nb3-013",
+    "slug": "transparent-cutout-isometric-rpg-relic-icon",
+    "featured": true,
+    "capability": "transparent-cutout",
+    "scenes": ["game-assets", "ui-design-canvas"],
+    "tags": ["Alpha PNG", "Isometric", "Game Icon", "Cutout"],
+    "modelBadge": "NB3 · Alpha PNG",
+    "aspectRatio": "1:1",
+    "resolution": "4K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-transparent-cutout.png",
+    "variables": [
+      {
+        "name": "item_subject",
+        "labelEn": "Isometric Game Item",
+        "labelZh": "等距游戏道具主体",
+        "defaultValue": "crystal mana elixir flask wrapped in filigree gold"
+      },
+      {
+        "name": "art_style",
+        "labelEn": "Rendering Style",
+        "labelZh": "材质渲染风格",
+        "defaultValue": "hand-painted stylized PBR with crisp rim highlight"
+      }
+    ],
+    "en": {
+      "title": "Clean Alpha-Channel Isometric RPG Relic & Potion Icon",
+      "summary": "Generate a game-ready isometric inventory icon on a true transparent RGBA background with razor-sharp anti-aliased edges and zero white halo.",
+      "prompt": "Generate a single centered isometric RPG inventory icon of a {argument name=\"item_subject\" default=\"crystal mana elixir flask wrapped in filigree gold\"} rendered in {argument name=\"art_style\" default=\"hand-painted stylized PBR with crisp rim highlight\"}. Output directly on a native 100% transparent alpha-channel PNG background (no checkerboard pattern, no ground shadow plane, no white edge fringe). Maintain clean translucent glass alpha falloff and crisp silhouette readability down to 64x64 inventory slot scale.",
+      "workflowTip": "Drag the output straight into Unity, Godot, or Figma inventory mockups—zero manual background removal needed."
+    },
+    "zh": {
+      "title": "原生透明底等距视角 RPG 道具图标（零白边直进引擎）",
+      "summary": "直接输出带真实 Alpha 透明通道的等距游戏背包道具，玻璃半透明过渡自然，64px 小图依然轮廓清晰。",
+      "prompt": "生成一个居中的等距视角（Isometric）RPG 背包道具图标：主体为 {argument name=\"item_subject\" default=\"crystal mana elixir flask wrapped in filigree gold\"}，采用 {argument name=\"art_style\" default=\"hand-painted stylized PBR with crisp rim highlight\"} 质感表现。直接以原生 100% 透明 Alpha 通道 PNG 输出（严禁出现棋盘格伪透明底、严禁地面投影、严禁白边残留），保留瓶身玻璃真实半透明边缘，确保缩小至 64x64 格子图标时辨识度拉满。",
+      "workflowTip": "出图后无需抠图去底，直接拖入 Unity、Godot 或游戏 UI 原型就能作为正式背包图标测试。"
+    }
+  },
+  {
+    "id": "nb3-014",
+    "slug": "transparent-cutout-3d-ui-glass-badge",
+    "featured": false,
+    "capability": "transparent-cutout",
+    "scenes": ["ui-design-canvas", "explainer-ppt"],
+    "tags": ["Alpha PNG", "3D Icon", "Glassmorphism", "UI"],
+    "modelBadge": "NB3 · Alpha PNG",
+    "aspectRatio": "1:1",
+    "resolution": "4K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-transparent-cutout.png",
+    "variables": [
+      {
+        "name": "icon_metaphor",
+        "labelEn": "UI Feature Metaphor",
+        "labelZh": "功能图标隐喻",
+        "defaultValue": "shield with floating lightning bolt core"
+      },
+      {
+        "name": "tint_hex",
+        "labelEn": "Frosted Glass Accent HEX",
+        "labelZh": "磨砂玻璃主色 (HEX)",
+        "defaultValue": "#6366F1"
+      }
+    ],
+    "en": {
+      "title": "Transparent PNG 3D Frosted-Glass SaaS Feature Badge",
+      "summary": "Produce a floating 3D frosted-glass UI icon with clean alpha transparency ready to layer over dark or light landing page hero sections.",
+      "prompt": "Render a single floating 3D UI feature badge depicting a {argument name=\"icon_metaphor\" default=\"shield with floating lightning bolt core\"} crafted from frosted translucent acrylic tinted {argument name=\"tint_hex\" default=\"#6366F1\"} with brushed titanium inner bevels and soft studio top-left rim light. Export with a true transparent alpha-channel PNG background, crisp outer edge anti-aliasing, zero background bleed, and clean semi-transparent frosted edges so it composites seamlessly over both #09090B dark-mode and #FFFFFF light-mode hero cards.",
+      "workflowTip": "Generate a matching set of 4 feature badges using the same HEX tint and drop them directly into Bento grid sections."
+    },
+    "zh": {
+      "title": "透明底 3D 磨砂玻璃 SaaS 功能徽章（适配深浅色官网）",
+      "summary": "原生 Alpha 通道输出悬浮 3D 磨砂亚克力图标，半透明边缘干净无溢色，深色/浅色 Bento 卡片通吃。",
+      "prompt": "渲染一枚独立悬浮的 3D UI 功能徽章，视觉隐喻为 {argument name=\"icon_metaphor\" default=\"shield with floating lightning bolt core\"}，采用 {argument name=\"tint_hex\" default=\"#6366F1\"} 色调的半透明磨砂亚克力与拉丝钛金属内倒角，左上角柔和棚拍轮廓光。输出为原生纯透明 Alpha 通道 PNG，外缘抗锯齿锐利、无背景杂色渗边，确保直接叠加在 #09090B 深色模式或 #FFFFFF 浅色官网卡片上都自然融合。",
+      "workflowTip": "保持相同主色 HEX 连出 4 枚功能徽章，直接放进官网 Bento Grid 卖点区，告别千篇一律的扁平线框图标。"
+    }
+  },
+  {
+    "id": "nb3-015",
+    "slug": "transparent-cutout-podcast-sticker-avatar",
+    "featured": false,
+    "capability": "transparent-cutout",
+    "scenes": ["explainer-ppt", "brand-poster"],
+    "tags": ["Alpha PNG", "Sticker", "YouTube", "Cutout"],
+    "modelBadge": "NB3 · Alpha PNG",
+    "aspectRatio": "1:1",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-transparent-cutout.png",
+    "variables": [
+      {
+        "name": "border_style",
+        "labelEn": "Die-Cut Sticker Border",
+        "labelZh": "贴纸描边风格",
+        "defaultValue": "crisp 8px matte white vinyl die-cut border"
+      },
+      {
+        "name": "expression_cue",
+        "labelEn": "Pose / Gesture Focus",
+        "labelZh": "表情与动作强调",
+        "defaultValue": "pointing up toward headline with energetic smile"
+      }
+    ],
+    "en": {
+      "title": "Die-Cut Creator Sticker & YouTube Thumbnail Subject Cutout",
+      "summary": "Extract a subject from a busy webcam or studio photo into a clean alpha-transparent die-cut vinyl sticker with crisp hair strands.",
+      "prompt": "Extract the podcast host from the uploaded photo—preserving exact facial likeness, glasses, and {argument name=\"expression_cue\" default=\"pointing up toward headline with energetic smile\"}—and output a clean transparent-background PNG cutout framed with a {argument name=\"border_style\" default=\"crisp 8px matte white vinyl die-cut border\"}. Completely strip the original cluttered room background using native alpha transparency with clean hair-edge separation and subtle editorial studio fill light on the face.",
+      "workflowTip": "Build a reusable library of 6 transparent host reaction cutouts to assemble YouTube thumbnails and podcast clips in 30 seconds."
+    },
+    "zh": {
+      "title": "透明底播客/视频博主贴纸抠图（自带洁净刀版白边）",
+      "summary": "从杂乱实拍背景中精准抠出博主人物，保留真实神态与发丝细节，原生透明底并加贴纸白边，直出封面素材。",
+      "prompt": "从上传的实拍照片中精准抠出主讲人主体，完整保留真实五官相似度、眼镜与 {argument name=\"expression_cue\" default=\"pointing up toward headline with energetic smile\"} 的动作神态，并为人物外轮廓加上 {argument name=\"border_style\" default=\"crisp 8px matte white vinyl die-cut border\"}。通过原生 Alpha 通道彻底剔除原杂乱房间背景，发丝边缘干脆无毛边，仅对面部做轻微均匀补光，输出可直接叠加的透明底 PNG 贴纸。",
+      "workflowTip": "一口气把博主常用 6 种情绪表情做成透明底贴纸库，后续做 B 站/YouTube 封面或 PPT 配图 30 秒拼完。"
+    }
+  },
+  {
+    "id": "nb3-016",
+    "slug": "editable-svg-curved-bottle-label-wrap",
+    "featured": true,
+    "capability": "editable-svg-scene",
+    "scenes": ["ecommerce-product", "brand-poster"],
+    "tags": ["Surface Wrap", "Packaging", "Dynamic Shadow", "Beverage"],
+    "modelBadge": "NB3 · SVG & Wrap",
+    "aspectRatio": "4:5",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 2,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-editable-svg-scene.png",
+    "variables": [
+      {
+        "name": "bottle_vessel",
+        "labelEn": "Curved Vessel Material",
+        "labelZh": "曲面瓶身材质",
+        "defaultValue": "frosted amber apothecary glass bottle with condensation beads"
+      },
+      {
+        "name": "label_finish",
+        "labelEn": "Label Stock & Foil",
+        "labelZh": "标签纸质与烫金",
+        "defaultValue": "textured cotton paper stock with embossed gold foil border"
+      },
+      {
+        "name": "light_angle",
+        "labelEn": "Dynamic Shadow Direction",
+        "labelZh": "动态投影方向",
+        "defaultValue": "low 25-degree morning sun casting long amber caustic shadow to the right"
+      }
+    ],
+    "en": {
+      "title": "Curved Craft Bottle Label Wrap & Physically Linked Cast Shadow",
+      "summary": "Wrap a flat packaging label realistically around a cylindrical glass bottle with condensation refraction and dynamically linked cast shadows.",
+      "prompt": "Wrap the uploaded flat label artwork seamlessly around the cylindrical curvature of a {argument name=\"bottle_vessel\" default=\"frosted amber apothecary glass bottle with condensation beads\"}, rendering the label as {argument name=\"label_finish\" default=\"textured cotton paper stock with embossed gold foil border\"} so every serif word, barcode, and gold hairline follows true cylindrical perspective and edge light falloff without text warping. Place the bottle on warm travertine stone under {argument name=\"light_angle\" default=\"low 25-degree morning sun casting long amber caustic shadow to the right\"}, ensuring the cast shadow and glass caustics dynamically track the bottle's exact position.",
+      "workflowTip": "Upload your flat Illustrator/Figma label PNG alongside a blank bottle shot—no 3D Cinema 4D UV-unwrapping required."
+    },
+    "zh": {
+      "title": "弧形瓶身包装精准曲面贴合 + 物理联动焦散投影",
+      "summary": "将平面标签按圆柱透视无缝包裹到磨砂玻璃瓶身，保留水珠折射与烫金压纹，且投影与光斑随瓶位动态跟随。",
+      "prompt": "将上传的平面包装标签无畸变曲面贴合至 {argument name=\"bottle_vessel\" default=\"frosted amber apothecary glass bottle with condensation beads\"} 的圆柱瓶身，标签质感表现为 {argument name=\"label_finish\" default=\"textured cotton paper stock with embossed gold foil border\"}，确保所有小字、条形码与细线条严格遵循圆柱透视弧度与边缘明暗衰减。将瓶体置于暖色洞石台面，启用 {argument name=\"light_angle\" default=\"low 25-degree morning sun casting long amber caustic shadow to the right\"}，使地面长投影与琥珀色玻璃焦散光斑与瓶身位置实时物理联动。",
+      "workflowTip": "设计师导出平面刀版 PNG 即可直接看立体包装实拍效果，免去 C4D 展 UV 和漫长渲染等待。"
+    }
+  },
+  {
+    "id": "nb3-017",
+    "slug": "editable-svg-layered-explainer-architecture",
+    "featured": false,
+    "capability": "editable-svg-scene",
+    "scenes": ["explainer-ppt", "ui-design-canvas"],
+    "tags": ["Editable SVG", "Vector", "Architecture", "Slides"],
+    "modelBadge": "NB3 · SVG & Wrap",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-editable-svg-scene.png",
+    "variables": [
+      {
+        "name": "diagram_topic",
+        "labelEn": "System Flowchart Topic",
+        "labelZh": "架构流程图主题",
+        "defaultValue": "4-stage AI Agent RAG Pipeline (Ingest → Embed → Retrieve → Synthesize)"
+      },
+      {
+        "name": "palette_spec",
+        "labelEn": "Vector Color Tokens",
+        "labelZh": "矢量配色规范",
+        "defaultValue": "canvas #FAF9F6, ink #111827, accent #0F766E"
+      }
+    ],
+    "en": {
+      "title": "Layered Editable SVG Architecture Flowchart With In-Place Text",
+      "summary": "Generate a crisp layered vector SVG diagram with cleanly grouped nodes, orthogonal connectors, and editable in-place text elements.",
+      "prompt": "Generate a clean editorial technical architecture diagram illustrating a {argument name=\"diagram_topic\" default=\"4-stage AI Agent RAG Pipeline (Ingest → Embed → Retrieve → Synthesize)\"} with layered editable SVG output enabled. Organize vector geometry into named groups (background grid, rounded stage cards, orthogonal bezier arrows, icons, and live editable <text> nodes) styled with {argument name=\"palette_spec\" default=\"canvas #FAF9F6, ink #111827, accent #0F766E\"}. Keep all typography crisp, properly aligned inside bounding boxes, and ready for direct in-place copy edits in Figma or Illustrator.",
+      "workflowTip": "Export as layered SVG so teammates can fix a typo or translate slide labels in Figma without regenerating the whole diagram."
+    },
+    "zh": {
+      "title": "分层可编辑 SVG 技术架构图（文字原地可改）",
+      "summary": "直出结构清晰的分组矢量 SVG 流程图，节点、连线与文字独立成组，导入 Figma 后可双击直接修改文案。",
+      "prompt": "生成一张杂志级技术架构流程图，清晰展示 {argument name=\"diagram_topic\" default=\"4-stage AI Agent RAG Pipeline (Ingest → Embed → Retrieve → Synthesize)\"}，开启分层可编辑 SVG 输出模式。将矢量元素按逻辑分组（底纹网格、圆角阶段卡片、正交贝塞尔箭头、线性图标以及独立可编辑的 <text> 文本节点），整体配色严格执行 {argument name=\"palette_spec\" default=\"canvas #FAF9F6, ink #111827, accent #0F766E\"}，保证文字不越界、对齐精准，导入 Figma 即可原地改字换色。",
+      "workflowTip": "特别适合技术文档、产品发布会 PPT 与海外双语课件，换语言只需双击改 SVG 文本，排版零崩坏。"
+    }
+  },
+  {
+    "id": "nb3-018",
+    "slug": "editable-svg-packaging-water-reflection",
+    "featured": false,
+    "capability": "editable-svg-scene",
+    "scenes": ["brand-poster", "video-keyframe"],
+    "tags": ["Water Reflection", "Dynamic Shadow", "Packaging", "Surface Wrap"],
+    "modelBadge": "NB3 · SVG & Wrap",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-editable-svg-scene.png",
+    "variables": [
+      {
+        "name": "object_shift",
+        "labelEn": "Repositioned Subject Placement",
+        "labelZh": "物体移动目标位置",
+        "defaultValue": "shifted 20% toward the right golden-ratio third on a black basalt plinth"
+      },
+      {
+        "name": "water_surface",
+        "labelEn": "Water Ripple Behavior",
+        "labelZh": "水面波纹反射质感",
+        "defaultValue": "shallow mirror-dark infinity pool with concentric micro-ripples"
+      }
+    ],
+    "en": {
+      "title": "Moved Packaging Hero With Auto-Recalculated Water Reflection & Shadow",
+      "summary": "Reposition a product box across the frame while Nano Banana 3 automatically recalculates physically accurate water ripples, inverted reflections, and cast shadows.",
+      "prompt": "Take the uploaded luxury skincare box and reposition it {argument name=\"object_shift\" default=\"shifted 20% toward the right golden-ratio third on a black basalt plinth\"} above a {argument name=\"water_surface\" default=\"shallow mirror-dark infinity pool with concentric micro-ripples\"}. Automatically recalculate the inverted box typography reflection distorted across the water ripples and update the directional cast shadow to match the new plinth coordinates, leaving generous unobstructed left-side copy space for editable campaign headline text.",
+      "workflowTip": "Move a centered product shot off-center to make room for ad headlines—reflection and cast shadow follow automatically."
+    },
+    "zh": {
+      "title": "移动包装位置并自动重构水面倒影与动态投影",
+      "summary": "将居中商品盒移至右侧黄金分割位以腾出文案区，水波倒影中的倒置文字与地面投影自动随坐标重新计算。",
+      "prompt": "提取上传的奢品护肤礼盒，将其位置调整为 {argument name=\"object_shift\" default=\"shifted 20% toward the right golden-ratio third on a black basalt plinth\"}，底部承接 {argument name=\"water_surface\" default=\"shallow mirror-dark infinity pool with concentric micro-ripples\"}。自动根据新坐标重新计算水面波纹中倒置畸变的包装文字倒影与物理方向投影，同时在画面左侧留出干净通透的负空间，便于原地叠放可编辑活动主标题。",
+      "workflowTip": "做信息流横版 Banner 或视频片头定格帧时，把居中产品向右挪出文字安全区，倒影和光影完全不穿帮。"
+    }
+  },
+  {
+    "id": "nb3-019",
+    "slug": "depth-relighting-golden-hour-skincare-insertion",
+    "featured": true,
+    "capability": "depth-relighting",
+    "scenes": ["ecommerce-product", "video-keyframe"],
+    "tags": ["Depth Map", "Relighting", "Golden Hour", "Product"],
+    "modelBadge": "NB3 · Depth Relight",
+    "aspectRatio": "4:5",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 2,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-depth-relighting.png",
+    "variables": [
+      {
+        "name": "light_setup",
+        "labelEn": "Target Lighting Rig",
+        "labelZh": "目标布光方案",
+        "defaultValue": "3200K golden hour rim light streaming through Venetian blinds"
+      },
+      {
+        "name": "surface_prop",
+        "labelEn": "Grounded Placement Surface",
+        "labelZh": "物理植入台面",
+        "defaultValue": "wet honed travertine bathroom vanity beside a linen towel"
+      }
+    ],
+    "en": {
+      "title": "Depth-Aware Golden Hour Rim Relighting & Marble Counter Insertion",
+      "summary": "Insert a flat studio product cutout into a sunlit vanity scene using depth maps and surface normals for true rim light, contact AO, and marble reflection.",
+      "prompt": "Using depth-map and surface-normal relighting, physically ground the uploaded flat studio serum bottle onto a {argument name=\"surface_prop\" default=\"wet honed travertine bathroom vanity beside a linen towel\"}. Strip the original neutral softbox lighting and relight every curved bevel, dropper neck, and frosted label with {argument name=\"light_setup\" default=\"3200K golden hour rim light streaming through Venetian blinds\"}. Synthesize crisp contact ambient occlusion beneath the glass base, matching diagonal slat shadows across the bottle cylinder, and soft warm subsurface glow through the amber liquid.",
+      "workflowTip": "Upload 1 flat white-background SKU photo + 1 lifestyle environment reference to get studio-grade commercial photography."
+    },
+    "zh": {
+      "title": "深度图感知黄金时刻重打光 + 大理石台面物理植入",
+      "summary": "剥离原白底棚拍平光，依据深度图与表面法线给精华瓶重打百叶窗暖阳逆光，自动生成接触阴影与瓶液透光。",
+      "prompt": "启用深度映射与表面法线重打光：将上传的白底棚拍精华瓶物理植入到 {argument name=\"surface_prop\" default=\"wet honed travertine bathroom vanity beside a linen towel\"}。彻底剥离原图平淡柔光箱照明，改用 {argument name=\"light_setup\" default=\"3200K golden hour rim light streaming through Venetian blinds\"} 沿瓶身曲面与滴管金属圈重塑高光轮廓；在瓶底精确生成接触环境光遮蔽（Contact AO）、贴合瓶身弧度的百叶窗条纹阴影，以及琥珀色液体内部的暖调次表面透射光。",
+      "workflowTip": "只需 1 张普通白底 SKU 图 + 1 张环境图，即可替代高价外景实拍，细节真实到看不出合成痕迹。"
+    }
+  },
+  {
+    "id": "nb3-020",
+    "slug": "depth-relighting-cinema-keyframe-neon-noir",
+    "featured": false,
+    "capability": "depth-relighting",
+    "scenes": ["video-keyframe", "brand-poster"],
+    "tags": ["Depth Map", "Cinema", "Neon Noir", "Keyframe"],
+    "modelBadge": "NB3 · Depth Relight",
+    "aspectRatio": "21:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-depth-relighting.png",
+    "variables": [
+      {
+        "name": "key_light",
+        "labelEn": "Primary Practical Light",
+        "labelZh": "主实用光源设定",
+        "defaultValue": "electric cyan #00E5FF storefront neon from frame-left"
+      },
+      {
+        "name": "fill_light",
+        "labelEn": "Rim / Backlight Contrast",
+        "labelZh": "轮廓逆光配色",
+        "defaultValue": "warm sodium-vapor amber #FF7A1A reflections off wet asphalt"
+      }
+    ],
+    "en": {
+      "title": "Day-for-Night Video Keyframe Relighting to Rainy Neon Noir",
+      "summary": "Convert an overcast daytime video frame into a rain-slicked neon noir scene using 3D depth normals while keeping camera angle and actor identity locked.",
+      "prompt": "Relight the uploaded overcast daytime cinema keyframe into a moody rainy night scene using full 3D depth-map and surface-normal awareness—do NOT alter actor pose, facial structure, vehicle geometry, or lens focal length. Cast {argument name=\"key_light\" default=\"electric cyan #00E5FF storefront neon from frame-left\"} across the actor's cheekbone and wet trench coat collar, balanced by {argument name=\"fill_light\" default=\"warm sodium-vapor amber #FF7A1A reflections off wet asphalt\"} behind the foreground depth plane, with atmospheric rain mist deepening smoothly along the Z-depth axis.",
+      "workflowTip": "Shoot daytime rehearsal frames on an iPhone, relight the opening frame here, and drive consistent night-scene video generation."
+    },
+    "zh": {
+      "title": "视频首帧白天转雨夜霓虹重打光（锁死人物与机位）",
+      "summary": "基于 3D 深度图与表面法线将阴天实拍帧重打为雨夜赛博电影感，沿 Z 轴自然衰减雨雾，人物姿态与焦段零变动。",
+      "prompt": "对上传的阴天日景视频首帧执行 3D 深度图与表面法线级重打光，将其重构为潮湿雨夜电影氛围，严禁改变人物姿态、面部结构、车辆造型与镜头焦段：从画面左侧投射 {argument name=\"key_light\" default=\"electric cyan #00E5FF storefront neon from frame-left\"} 勾勒演员颧骨与潮湿风衣领口，背景与地面辅以 {argument name=\"fill_light\" default=\"warm sodium-vapor amber #FF7A1A reflections off wet asphalt\"} 形成冷暖反差，并沿场景 Z 轴深度自然叠加雨夜薄雾层次。",
+      "workflowTip": "手机白天实拍走位即可当底片，先用 NB3 重打电影级雨夜首帧，再进视频模型生成全片，低成本拍出大片质感。"
+    }
+  },
+  {
+    "id": "nb3-021",
+    "slug": "depth-relighting-game-character-torchlight-bake",
+    "featured": false,
+    "capability": "depth-relighting",
+    "scenes": ["game-assets", "video-keyframe"],
+    "tags": ["Surface Normal", "Relighting", "Game Art", "Torchlight"],
+    "modelBadge": "NB3 · Depth Relight",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-depth-relighting.png",
+    "variables": [
+      {
+        "name": "point_light",
+        "labelEn": "Point Light Position & Temp",
+        "labelZh": "点光源位置与色温",
+        "defaultValue": "flickering 2200K dungeon torch held at lower-right foreground"
+      },
+      {
+        "name": "ambient_bounce",
+        "labelEn": "Shadow Fill Tone",
+        "labelZh": "暗部环境光色温",
+        "defaultValue": "cold moonlit cavern blue #1E3A5F from upper-left"
+      }
+    ],
+    "en": {
+      "title": "Surface-Normal Torchlight Relighting for Flat Game Key Art",
+      "summary": "Bake dramatic point-source torchlight and cold cavern shadows onto flat-lit game concept art without losing painted brushwork or costume detail.",
+      "prompt": "Apply surface-normal aware relighting to the uploaded neutral-lit fantasy character illustration while preserving every line-art contour, armor engraving, and painted brush texture. Introduce a localized {argument name=\"point_light\" default=\"flickering 2200K dungeon torch held at lower-right foreground\"} with physically accurate inverse-square light falloff across the hero's face, leather straps, and hammered breastplate, contrasted against {argument name=\"ambient_bounce\" default=\"cold moonlit cavern blue #1E3A5F from upper-left\"} in deep shadow pockets.",
+      "workflowTip": "Paint character art once in neutral flat light, then relight the exact same painting for dungeon, daylight, and boss-arena cutscenes."
+    },
+    "zh": {
+      "title": "游戏平光原画法线重打光（火把点光源 + 冷月光烘焙）",
+      "summary": "在不破坏原画笔触与装备雕花的前提下，为平光角色图烘焙真实距离衰减的火把点光源与幽蓝暗部反光。",
+      "prompt": "对上传的平光奇幻角色原画执行表面法线级重打光，完整保留全部线稿轮廓、铠甲雕纹与厚涂笔触：在画面右下方引入 {argument name=\"point_light\" default=\"flickering 2200K dungeon torch held at lower-right foreground\"}，按真实平方反比衰减照亮角色面部、皮革绑带与锻打胸甲；暗部阴影区则融入 {argument name=\"ambient_bounce\" default=\"cold moonlit cavern blue #1E3A5F from upper-left\"}，立体感瞬间拉满。",
+      "workflowTip": "角色立绘只需画一套平光底稿，即可按地牢、雪山、Boss 战等剧情环境批量重打光，过场 CG 效率翻倍。"
+    }
+  },
+  {
+    "id": "nb3-022",
+    "slug": "native-8k-billboard-hero-lossless-upscale",
+    "featured": true,
+    "capability": "native-8k-upscale",
+    "scenes": ["brand-poster", "ecommerce-product"],
+    "tags": ["8K", "Lossless Upscale", "Print", "Micro-Text"],
+    "modelBadge": "NB3 · Native 8K",
+    "aspectRatio": "16:9",
+    "resolution": "8K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-native-8k-upscale.png",
+    "variables": [
+      {
+        "name": "source_res",
+        "labelEn": "Input Draft Resolution",
+        "labelZh": "输入原稿分辨率",
+        "defaultValue": "2K approved campaign draft"
+      },
+      {
+        "name": "texture_focus",
+        "labelEn": "Protected Micro-Textures",
+        "labelZh": "重点保真微纹理",
+        "defaultValue": "fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain"
+      }
+    ],
+    "en": {
+      "title": "2K-to-8K Lossless Print Billboard Upscale With Micro-Text Lock",
+      "summary": "Upscale an approved 2K campaign visual to crisp 8K print resolution while strictly preserving tiny packaging copy and textures with zero hallucinated edits.",
+      "prompt": "Perform lossless 2K-to-8K super-resolution upscaling on the uploaded {argument name=\"source_res\" default=\"2K approved campaign draft\"} for large-format 300 DPI outdoor billboard printing. Faithfully resolve {argument name=\"texture_focus\" default=\"fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain\"} at native 8K sharpness (7680x4320). Strict zero-hallucination constraint: do NOT alter facial likeness, invent extra background objects, modify brand logos, or distort any letterform.",
+      "workflowTip": "Iterate cheaply at 2K until stakeholders sign off, then run this single lossless 8K pass right before sending to the print house."
+    },
+    "zh": {
+      "title": "2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）",
+      "summary": "将定稿 2K 战役图无损放大至 8K 印刷精度，拉丝金属与极小免责声明文字纤毫毕现，零额外幻觉涂改。",
+      "prompt": "对上传的 {argument name=\"source_res\" default=\"2K approved campaign draft\"} 执行无损 2K→8K 超分上采样，直接满足大型户外广告牌 300 DPI 印刷标准。以原生 8K 锐度（7680x4320）清晰还原 {argument name=\"texture_focus\" default=\"fine legal disclaimer micro-text, brushed aluminum grain, and subtle film grain\"}。严格遵守零幻觉约束：严禁改动人物长相、严禁凭空新增背景杂物、严禁扭曲任何品牌 Logo 或细小字母笔画。",
+      "workflowTip": "前期用 2K 快速出方案确认创意，过稿后临送印前跑一遍无损 8K 放大，兼顾算力成本与印刷清晰度。"
+    }
+  },
+  {
+    "id": "nb3-023",
+    "slug": "native-8k-luxury-jewelry-leather-macro",
+    "featured": false,
+    "capability": "native-8k-upscale",
+    "scenes": ["ecommerce-product", "ui-design-canvas"],
+    "tags": ["Native 8K", "Macro", "Jewelry", "Luxury"],
+    "modelBadge": "NB3 · Native 8K",
+    "aspectRatio": "4:5",
+    "resolution": "8K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-native-8k-upscale.png",
+    "variables": [
+      {
+        "name": "hero_object",
+        "labelEn": "Macro Luxury Product",
+        "labelZh": "微距奢品主体",
+        "defaultValue": "platinum emerald-cut solitaire ring resting on pebble-grain calfskin"
+      },
+      {
+        "name": "lens_spec",
+        "labelEn": "Optical Macro Look",
+        "labelZh": "微距光学质感",
+        "defaultValue": "100mm f/5.6 focus-stacked commercial macro photography"
+      }
+    ],
+    "en": {
+      "title": "Native 8K Luxury Jewelry & Leather Grain Macro Hero Render",
+      "summary": "Generate native 8K zoom-ready e-commerce macro photography resolving diamond facet refraction and full-grain leather pores with zero plastic smoothing.",
+      "prompt": "Render a native 8K ultra-detailed commercial hero photograph of a {argument name=\"hero_object\" default=\"platinum emerald-cut solitaire ring resting on pebble-grain calfskin\"}, captured as {argument name=\"lens_spec\" default=\"100mm f/5.6 focus-stacked commercial macro photography\"}. Resolve authentic microscopic textures at 100% zoom: microscopic platinum polish lines, clean internal step-cut facet dispersion, stitched saddle thread fibers, and natural leather pore variation without artificial oversharpening or AI waxiness.",
+      "workflowTip": "Built for high-DPI Retina product zoom lenses and 4x e-commerce detail magnifiers where 2K assets look blurry."
+    },
+    "zh": {
+      "title": "原生 8K 奢品珠宝与头层皮纹微距直出（支持 4 倍细节放大）",
+      "summary": "直出原生 8K 焦点堆栈商业微距图，钻石阶梯切面火彩、铂金微抛光纹与荔枝皮毛孔在 100% 放大镜下毫无塑料感。",
+      "prompt": "原生 8K 直出一张超高精度商业微距主图，主体为 {argument name=\"hero_object\" default=\"platinum emerald-cut solitaire ring resting on pebble-grain calfskin\"}，呈现 {argument name=\"lens_spec\" default=\"100mm f/5.6 focus-stacked commercial macro photography\"} 的清晰景深。确保 100% 局部放大仍真实可信：铂金极细抛光纹理、祖母绿切工干净折射火彩、马鞍针法缝线纤维与天然皮面毛孔起伏，杜绝过度锐化与 AI 蜡质感。",
+      "workflowTip": "专为高客单价独立站 4 倍放大镜交互与 Retina 视网膜屏首屏打造，彻底解决普通 2K 图一放大就糊的痛点。"
+    }
+  },
+  {
+    "id": "nb3-024",
+    "slug": "native-8k-game-world-concept-art-upscale",
+    "featured": false,
+    "capability": "native-8k-upscale",
+    "scenes": ["game-assets", "explainer-ppt"],
+    "tags": ["8K", "Upscale", "World Map", "Key Art"],
+    "modelBadge": "NB3 · Native 8K",
+    "aspectRatio": "16:9",
+    "resolution": "8K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-native-8k-upscale.png",
+    "variables": [
+      {
+        "name": "art_medium",
+        "labelEn": "Original Painting Medium",
+        "labelZh": "原画绘画媒介",
+        "defaultValue": "traditional ink-and-watercolor cartography on parchment"
+      },
+      {
+        "name": "detail_lock",
+        "labelEn": "Locked Cartographic Details",
+        "labelZh": "强制锁定细节",
+        "defaultValue": "hand-lettered region names, compass rose ticks, and coastal contour lines"
+      }
+    ],
+    "en": {
+      "title": "4K-to-8K Fantasy World Map & Key Art Upscale Without Hallucination",
+      "summary": "Upscale dense world maps or collector-edition key art from 4K to 8K while preserving tiny calligraphic region labels and painterly stroke fidelity.",
+      "prompt": "Losslessly upscale the uploaded 4K fantasy map artwork to native 8K resolution while faithfully preserving its {argument name=\"art_medium\" default=\"traditional ink-and-watercolor cartography on parchment\"}. Sharpen fine paper fiber grain and keep every {argument name=\"detail_lock\" default=\"hand-lettered region names, compass rose ticks, and coastal contour lines\"} crisp and legible. Zero creative deviation: do not invent extra islands, garble map calligraphy, or smooth away handmade ink cross-hatching.",
+      "workflowTip": "Use for zoomable lore wiki maps, collector artbooks, and 4K/8K YouTube lore explainer pan-and-zoom sequences."
+    },
+    "zh": {
+      "title": "4K→8K 奇幻世界地图与设定集原画无损超分",
+      "summary": "将高信息密度地图或典藏版原画无损升至 8K，手写地名、罗盘刻度与羊皮纸纤维清晰可读，绝不篡改版图或乱造文字。",
+      "prompt": "将上传的 4K 奇幻世界地图无损上采样至原生 8K 分辨率，忠实保留原画的 {argument name=\"art_medium\" default=\"traditional ink-and-watercolor cartography on parchment\"} 质感。细腻还原纸张纤维纹理，并确保所有 {argument name=\"detail_lock\" default=\"hand-lettered region names, compass rose ticks, and coastal contour lines\"} 锐利清晰。严格禁止任何擅自发挥：不得凭空增加岛屿、不得涂乱手写地名拼写、不得磨平手工钢笔排线。",
+      "workflowTip": "非常适合游戏官网可缩放世界观地图、实体设定集印刷，以及知识解说视频里的 4K 镜头推近特写。"
+    }
+  },
+  {
+    "id": "nb3-025",
+    "slug": "multi-ref-12img-brand-campaign-suite",
+    "featured": true,
+    "capability": "multi-ref-consistency",
+    "scenes": ["brand-poster", "ecommerce-product"],
+    "tags": ["14-Ref", "Brand Lock", "Campaign", "Packaging"],
+    "modelBadge": "NB3 · 14-Ref Lock",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 12,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-multi-ref-consistency.png",
+    "variables": [
+      {
+        "name": "campaign_scene",
+        "labelEn": "Target Campaign Deliverable",
+        "labelZh": "本次生成战役物料",
+        "defaultValue": "sunlit architectural pop-up flagship display table"
+      },
+      {
+        "name": "brand_dna_lock",
+        "labelEn": "Locked Brand Guidelines",
+        "labelZh": "锁定的品牌规范",
+        "defaultValue": "Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling"
+      }
+    ],
+    "en": {
+      "title": "12-Reference Omnichannel Brand Campaign Hero & Packaging Lock",
+      "summary": "Bind 12 reference images across product angles, palette swatches, and art direction to generate on-brand campaign photography with zero logo drift.",
+      "prompt": "Synthesize an editorial hero visual set inside a {argument name=\"campaign_scene\" default=\"sunlit architectural pop-up flagship display table\"} strictly governed by all 12 uploaded brand references: lock {argument name=\"brand_dna_lock\" default=\"Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling\"}. Maintain exact bottle silhouettes, embossed wordmarks, cap proportions, and lighting temperature across every SKU on the table so this banner matches the rest of the Q4 launch suite seamlessly.",
+      "workflowTip": "Organize your 12 reference slots into 3 buckets (4 product angles + 4 palette/material refs + 4 lighting/layout refs) for rock-solid brand lock."
+    },
+    "zh": {
+      "title": "12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）",
+      "summary": "一次绑定 12 张产品多角度、品牌色板与美术参考图，确保整套新品发布海报与陈列图零 Logo 漂移。",
+      "prompt": "基于上传的全部 12 张品牌参考图，生成一张位于 {argument name=\"campaign_scene\" default=\"sunlit architectural pop-up flagship display table\"} 的商业战役主视觉：严格锁定 {argument name=\"brand_dna_lock\" default=\"Ref 1-4 packaging geometry, Ref 5-8 terracotta & sage color board, Ref 9-12 Swiss typography & prop styling\"}。确保陈列桌上每一件 SKU 的瓶身比例、浮雕标语、瓶盖材质与整体光影色温 100% 忠于参考规范，与同季度其他渠道海报无缝成套。",
+      "workflowTip": "把 12 张参考槽分成 3 组（4 张产品多角度 + 4 张色板材质 + 4 张光影构图），是团队批量控品牌的最佳实践。"
+    }
+  },
+  {
+    "id": "nb3-026",
+    "slug": "multi-ref-10img-game-character-turnaround",
+    "featured": false,
+    "capability": "multi-ref-consistency",
+    "scenes": ["game-assets", "video-keyframe"],
+    "tags": ["14-Ref", "Character Sheet", "Mascot", "Turnaround"],
+    "modelBadge": "NB3 · 14-Ref Lock",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 10,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-multi-ref-consistency.png",
+    "variables": [
+      {
+        "name": "sheet_layout",
+        "labelEn": "Turnaround Layout Spec",
+        "labelZh": "三视图/四视图排版",
+        "defaultValue": "4-view orthographic turnaround (front, 3/4, side profile, back) plus 3 close-up expressions"
+      },
+      {
+        "name": "prop_anchors",
+        "labelEn": "Locked Costume & Prop Anchors",
+        "labelZh": "强制锁定装扮锚点",
+        "defaultValue": "scarf knot count, brass goggles strap, satchel buckle, and asymmetric boot cuffs"
+      }
+    ],
+    "en": {
+      "title": "10-Reference Game Mascot 4-View Turnaround & Expression Sheet",
+      "summary": "Feed 10 concept sketches and prop studies to generate a production-locked 4-view orthographic turnaround sheet ready for 3D modeling and storyboards.",
+      "prompt": "Using all 10 uploaded character and prop reference images (Ref 1-4 face & hair, Ref 5-7 outfit color keys, Ref 8-10 backpack & weapon details), generate a clean studio production {argument name=\"sheet_layout\" default=\"4-view orthographic turnaround (front, 3/4, side profile, back) plus 3 close-up expressions\"} on a neutral #ECEEF2 blueprint grid. Enforce strict cross-view proportion lines and lock every micro-detail including {argument name=\"prop_anchors\" default=\"scarf knot count, brass goggles strap, satchel buckle, and asymmetric boot cuffs\"} identically across all four angles.",
+      "workflowTip": "Hand this turnaround directly to 3D artists or feed individual crops into video-keyframe pipelines to keep character continuity locked."
+    },
+    "zh": {
+      "title": "10 图锁定游戏主角/IP 吉祥物四视图与表情设定表",
+      "summary": "喂入 10 张五官、服装与道具参考图，一键生成比例严格对齐的正/侧/背/四分之三正交设定表，直通 3D 建模。",
+      "prompt": "综合绑定上传的 10 张角色与道具参考图（图 1-4 五官发型、图 5-7 服装色卡、图 8-10 背包与武器细节），在中性 #ECEEF2 基准网格上输出专业制作级 {argument name=\"sheet_layout\" default=\"4-view orthographic turnaround (front, 3/4, side profile, back) plus 3 close-up expressions\"}。各视图头身比与水平参考线严格对齐，并在全部角度中分毫不差地锁定 {argument name=\"prop_anchors\" default=\"scarf knot count, brass goggles strap, satchel buckle, and asymmetric boot cuffs\"}。",
+      "workflowTip": "生成后可直接交付 3D 建模师起模，或裁切单视图作为分镜参考，彻底解决连载视频里角色越画越歪的难题。"
+    }
+  },
+  {
+    "id": "nb3-027",
+    "slug": "multi-ref-8img-explainer-series-visual-bible",
+    "featured": false,
+    "capability": "multi-ref-consistency",
+    "scenes": ["explainer-ppt", "ui-design-canvas"],
+    "tags": ["14-Ref", "Explainer Deck", "Illustration", "Series"],
+    "modelBadge": "NB3 · 14-Ref Lock",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 8,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-multi-ref-consistency.png",
+    "variables": [
+      {
+        "name": "chapter_metaphor",
+        "labelEn": "New Chapter Visual Concept",
+        "labelZh": "新章节插画概念",
+        "defaultValue": "global payment rails converging into a single glowing ledger hub"
+      },
+      {
+        "name": "style_lock",
+        "labelEn": "Locked Visual Bible Rules",
+        "labelZh": "锁定画风规范",
+        "defaultValue": "2px charcoal ink stroke, risograph grain, warm cream #FBF8F1 paper, coral #E76F51 & teal #2A9D8F accents"
+      }
+    ],
+    "en": {
+      "title": "8-Reference Consistent Explainer Slide & Podcast Chapter Deck",
+      "summary": "Lock stroke weight, risograph texture, and editorial metaphors across 8 style-bible references so every chapter in a 20-slide deck feels drawn by one illustrator.",
+      "prompt": "Illustrate a new 16:9 keynote chapter opener depicting {argument name=\"chapter_metaphor\" default=\"global payment rails converging into a single glowing ledger hub\"}, strictly matching the unified editorial style locked across all 8 uploaded visual-bible reference slides. Preserve exact {argument name=\"style_lock\" default=\"2px charcoal ink stroke, risograph grain, warm cream #FBF8F1 paper, coral #E76F51 & teal #2A9D8F accents\"}, keeping the left 38% open for clean chapter headline typography so the entire deck maintains museum-grade consistency.",
+      "workflowTip": "Once you love your first 8 slides, pin them as your permanent visual bible so every future episode or investor update ships in the exact same voice."
+    },
+    "zh": {
+      "title": "8 图视觉手册锁定连载解说/PPT 章节配图",
+      "summary": "用 8 张已定稿插画锁死描边粗细、孔版印刷噪点与双色体系，20 页长 PPT 或系列播客宛如同一插画师手绘。",
+      "prompt": "严格遵循上传的 8 张视觉规范参考页，绘制一张新的 16:9 章节开篇插画，表现概念为 {argument name=\"chapter_metaphor\" default=\"global payment rails converging into a single glowing ledger hub\"}。完全锁死全套系列的 {argument name=\"style_lock\" default=\"2px charcoal ink stroke, risograph grain, warm cream #FBF8F1 paper, coral #E76F51 & teal #2A9D8F accents\"}，画面左侧留出 38% 干净空白用于排版章节标题，保证整套汇报或系列视频视觉高度统一。",
+      "workflowTip": "团队沉淀好 8 张标杆页做成长期参考集，之后每期播客、公众号长文或季度复盘 PPT 都能秒出同款画风。"
+    }
+  },
+  {
+    "id": "nb3-028",
+    "slug": "batch-gcs-ecommerce-sku-colorway-matrix",
+    "featured": true,
+    "capability": "batch-gcs-pipeline",
+    "scenes": ["ecommerce-product", "ui-design-canvas"],
+    "tags": ["GCS", "Batch API", "SKU Matrix", "Automation"],
+    "modelBadge": "NB3 · GCS Batch",
+    "aspectRatio": "1:1",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 2,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-batch-gcs-pipeline.png",
+    "variables": [
+      {
+        "name": "gcs_output_uri",
+        "labelEn": "Target GCS Output Bucket",
+        "labelZh": "GCS 输出目录 URI",
+        "defaultValue": "gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/"
+      },
+      {
+        "name": "sku_variants",
+        "labelEn": "SKU Colorway Matrix (CSV)",
+        "labelZh": "批量 SKU 配色矩阵",
+        "defaultValue": "SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653"
+      },
+      {
+        "name": "camera_angles",
+        "labelEn": "Camera Angle Set",
+        "labelZh": "批量镜头视角",
+        "defaultValue": "front-hero, 45-degree-left, top-flatlay"
+      }
+    ],
+    "en": {
+      "title": "Structured GCS Batch SKU Colorway & Multi-Angle Catalog Pipeline",
+      "summary": "Generate a deterministic 12-image SKU colorway × camera-angle matrix from base product refs and write outputs directly to a Cloud Storage (gs://) bucket.",
+      "prompt": "Execute a deterministic Nano Banana 3 batch generation job from the uploaded base studio product photo and lighting reference. Expand the Cartesian matrix across colorways [{argument name=\"sku_variants\" default=\"SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653\"}] and views [{argument name=\"camera_angles\" default=\"front-hero, 45-degree-left, top-flatlay\"}], locking exact product proportions, studio softbox reflections, and #F8F9FA seamless sweep across every output. Write 4K PNG deliverables directly to {argument name=\"gcs_output_uri\" default=\"gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/\"} using filename schema `{sku}_{angle}_4k.png` plus a JSON manifest.",
+      "workflowTip": "Connect the GCS output bucket to Shopify or your DAM webhook so new seasonal colorways publish straight into product pages."
+    },
+    "zh": {
+      "title": "GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线",
+      "summary": "按配色表与机位矩阵自动展开批量生成，锁定统一棚拍光影并按规范命名直写 Google Cloud Storage（gs://）。",
+      "prompt": "基于上传的标准棚拍底图与光影参考，启动确定性 Nano Banana 3 批量生成任务：按笛卡尔积展开配色矩阵 [{argument name=\"sku_variants\" default=\"SKU-01:#1D3557, SKU-02:#2A9D8F, SKU-03:#E76F51, SKU-04:#264653\"}] 与镜头视角 [{argument name=\"camera_angles\" default=\"front-hero, 45-degree-left, top-flatlay\"}]，全程死锁产品比例、柔光箱反光位与 #F8F9FA 纯净背景。所有 4K PNG 成品按 `{sku}_{angle}_4k.png` 命名规范直写至云存储目录 {argument name=\"gcs_output_uri\" default=\"gs://commerce-assets-prod/nb3/sku-matrix/2026-q4/\"}，并同步输出 JSON 清单文件。",
+      "workflowTip": "将该 GCS 存储桶绑定 Shopify 或企业 DAM 回调，新品换季上新时全套 SKU 主图可自动入库上架。"
+    }
+  },
+  {
+    "id": "nb3-029",
+    "slug": "batch-gcs-localized-ad-banner-variants",
+    "featured": false,
+    "capability": "batch-gcs-pipeline",
+    "scenes": ["brand-poster", "explainer-ppt"],
+    "tags": ["GCS", "Localization", "Ad Matrix", "Batch"],
+    "modelBadge": "NB3 · GCS Batch",
+    "aspectRatio": "16:9",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 2,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-batch-gcs-pipeline.png",
+    "variables": [
+      {
+        "name": "gcs_bucket_path",
+        "labelEn": "Campaign GCS Path",
+        "labelZh": "广告素材 GCS 路径",
+        "defaultValue": "gs://growth-creatives/nb3/global-launch-v3/"
+      },
+      {
+        "name": "locale_list",
+        "labelEn": "Target Locales & Ratios",
+        "labelZh": "多语种与版式清单",
+        "defaultValue": "en-US, ja-JP, de-DE, zh-CN × (16:9, 4:5, 9:16)"
+      }
+    ],
+    "en": {
+      "title": "Multi-Locale Campaign Poster Batch Output to Cloud Storage",
+      "summary": "Generate localized ad creatives across 4 languages and 3 aspect ratios from one approved master poster, writing organized folders straight to GCS.",
+      "prompt": "Run a structured batch localization pipeline anchored to the uploaded master campaign poster and brand typography sheet. Render localized variants covering {argument name=\"locale_list\" default=\"en-US, ja-JP, de-DE, zh-CN × (16:9, 4:5, 9:16)\"}, locking hero product pixels, brand HEX palette, and safe-zone CTA placement while adapting native script kerning and line breaks cleanly for each locale. Stream every rendered asset directly to {argument name=\"gcs_bucket_path\" default=\"gs://growth-creatives/nb3/global-launch-v3/\"} structured as `{locale}/{ratio}/hero.png` for immediate ad-network ingestion.",
+      "workflowTip": "Replaces hours of manual Figma resizing for global growth teams—one master approval produces 12 ready-to-traffic ad creatives."
+    },
+    "zh": {
+      "title": "全球化多语种 × 多尺寸广告海报 GCS 批量管线",
+      "summary": "基于单张定稿母版海报，批量衍生 4 种语言 × 3 种投放比例的合规广告素材，按目录直写 GCS 供投放系统拉取。",
+      "prompt": "以已定稿的战役母版海报与品牌字体规范表为基准，执行结构化多语种批量流水线：自动输出 {argument name=\"locale_list\" default=\"en-US, ja-JP, de-DE, zh-CN × (16:9, 4:5, 9:16)\"} 全矩阵变体，死锁商品主体像素、品牌 HEX 色值与 CTA 安全区位置，并按各国文字排版习惯自动优化换行与字距。全部成品按 `{locale}/{ratio}/hero.png` 路径直写至 {argument name=\"gcs_bucket_path\" default=\"gs://growth-creatives/nb3/global-launch-v3/\"}，方便广告投放平台一键拉取。",
+      "workflowTip": "出海增长团队省去大量人工延展尺寸与换字工作，母版过审一次即可直接产出 12 套全球可投放素材。"
+    }
+  },
+  {
+    "id": "nb3-030",
+    "slug": "batch-gcs-game-weapon-rarity-tiers",
+    "featured": false,
+    "capability": "batch-gcs-pipeline",
+    "scenes": ["game-assets", "video-keyframe"],
+    "tags": ["GCS", "Game Pipeline", "Rarity Tiers", "Batch"],
+    "modelBadge": "NB3 · GCS Batch",
+    "aspectRatio": "1:1",
+    "resolution": "4K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Lab",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "createdAt": "2026-12-05",
+    "image": "/images/prompts/cap-batch-gcs-pipeline.png",
+    "variables": [
+      {
+        "name": "gcs_asset_uri",
+        "labelEn": "Game Asset GCS URI",
+        "labelZh": "游戏资产 GCS 地址",
+        "defaultValue": "gs://studio-game-assets/nb3/weapons/tier-pack-07/"
+      },
+      {
+        "name": "rarity_matrix",
+        "labelEn": "Rarity Tier Color Spec",
+        "labelZh": "稀有度材质分级表",
+        "defaultValue": "Common(iron #9CA3AF), Rare(cobalt #3B82F6), Epic(amethyst #A855F7), Legendary(solar-gold #F59E0B)"
+      }
+    ],
+    "en": {
+      "title": "Batch GCS Pipeline for Game Weapon Rarity & Elemental Skins",
+      "summary": "Turn one base weapon silhouette into 4 pixel-aligned transparent rarity tiers and export directly into a GCS CI/CD asset bucket.",
+      "prompt": "Run a batch asset-variant pipeline using the uploaded base weapon silhouette as an exact geometry lock. Generate four pixel-aligned transparent-alpha PNG variants matching {argument name=\"rarity_matrix\" default=\"Common(iron #9CA3AF), Rare(cobalt #3B82F6), Epic(amethyst #A855F7), Legendary(solar-gold #F59E0B)\"}, escalating surface engraving complexity and subtle rune glow per tier while maintaining identical hit-box outline and icon padding. Output directly to {argument name=\"gcs_asset_uri\" default=\"gs://studio-game-assets/nb3/weapons/tier-pack-07/\"} as `weapon_{tier}_rgba.png` with an accompanying asset metadata JSON.",
+      "workflowTip": "Wire your GCS bucket straight into your Unity Addressables build pipeline to ship entire loot tables in minutes."
+    },
+    "zh": {
+      "title": "游戏武器稀有度分级皮肤 GCS 批量生成流水线",
+      "summary": "锁死基础武器剪影与透明底规范，一键批量产出普通/稀有/史诗/传说 4 档质感变体并直写 CI/CD 云存储。",
+      "prompt": "以上传的基础武器剪影作为严格几何锚点，运行批量资产变体流水线：按 {argument name=\"rarity_matrix\" default=\"Common(iron #9CA3AF), Rare(cobalt #3B82F6), Epic(amethyst #A855F7), Legendary(solar-gold #F59E0B)\"} 生成四档像素完全对齐的原生透明底 PNG 变体，随稀有度递增雕纹精细度与符文微光，同时保持碰撞盒外轮廓与画布留白一致。成品按 `weapon_{tier}_rgba.png` 命名直写至 {argument name=\"gcs_asset_uri\" default=\"gs://studio-game-assets/nb3/weapons/tier-pack-07/\"} 并附带元数据 JSON。",
+      "workflowTip": "将云存储桶接入 Unity Addressables 或引擎资源构建流，几分钟即可填满整张赛季装备掉落表。"
+    }
+  }
+]

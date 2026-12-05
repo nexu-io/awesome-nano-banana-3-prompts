@@ -1,0 +1,24 @@
+{
+  "name": "awesome-nano-banana-3-prompts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Curated, production-ready Nano Banana 3 prompts covering all 10 core capabilities and 6 commercial workflows — powering banana3.live.",
+  "homepage": "https://banana3.live",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nexu-io/awesome-nano-banana-3-prompts.git"
+  },
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "validate": "tsx scripts/validate-prompts.ts",
+    "generate": "tsx scripts/generate-readme.ts",
+    "build": "npm run validate && npm run generate",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

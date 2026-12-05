@@ -1,0 +1,58 @@
+name: Copyright / Attribution Removal Request
+description: Request attribution updates or immediate removal of a prompt or visual asset.
+title: "[Copyright / Removal]: "
+labels:
+  - "copyright"
+  - "high-priority"
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We respect all creators' rights. If you are the copyright holder or original creator of a prompt or showcase image in this repository or on **banana3.live**, please fill out this form and we will process your request promptly (typically within 24–48 hours).
+
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request Type
+      options:
+        - Remove prompt and associated image completely
+        - Update / correct author attribution and link
+        - Remove showcase image only (keep prompt text)
+    validations:
+      required: true
+
+  - type: input
+    id: item_ref
+    attributes:
+      label: Prompt ID / Slug / URL
+      description: Specify the prompt ID (e.g., `nb3-001`), slug, or link on GitHub / banana3.live.
+      placeholder: "e.g., nb3-001 or https://banana3.live/prompts/..."
+    validations:
+      required: true
+
+  - type: input
+    id: original_source
+    attributes:
+      label: Original Source / Proof of Ownership
+      description: Link to your original post, portfolio, repository, or creator profile.
+      placeholder: "https://..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Additional Details or Desired Attribution
+      description: Include the exact attribution name/handle/URL you would like displayed, or any context for removal.
+      placeholder: "Please update attribution to ... / Please remove this item from data/prompts.json and banana3.live."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Good-Faith Declaration
+      options:
+        - label: I confirm I am the original creator or authorized representative for the referenced material.
+          required: true

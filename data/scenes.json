@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ecommerce-product",
+    "en": {
+      "name": "E-Commerce & Product",
+      "description": "High-converting product hero shots, exact-HEX SKU colorways, curved packaging mockups, and studio-to-lifestyle relighting built for Shopify, Amazon, and DTC brands."
+    },
+    "zh": {
+      "name": "电商主图与商品精修",
+      "description": "面向跨境电商、独立站与品牌详情页的高转化主图方案：精准 HEX 换色、瓶身曲面贴标、深度感知场景重打光与 SKU 批量出图。"
+    },
+    "targetCtaLabelEn": "Open E-Commerce Studio",
+    "targetCtaLabelZh": "打开电商出图场景",
+    "recommendedCapabilities": ["precision-mask", "hex-font-control", "editable-svg-scene", "depth-relighting", "batch-gcs-pipeline"]
+  },
+  {
+    "id": "brand-poster",
+    "en": {
+      "name": "Brand Posters & Campaigns",
+      "description": "Launch key visuals, print-ready 8K billboards, multi-reference campaign suites, and layered editable posters that strictly follow brand HEX codes and typography."
+    },
+    "zh": {
+      "name": "品牌海报与可编辑物料",
+      "description": "严守品牌 VI 的新品发布主视觉、8K 户外大牌、多图联动战役套图与可分层再编辑的商业活动海报。"
+    },
+    "targetCtaLabelEn": "Open Brand Poster Canvas",
+    "targetCtaLabelZh": "打开品牌海报画布",
+    "recommendedCapabilities": ["hex-font-control", "layer-decomposition", "native-8k-upscale", "multi-ref-consistency", "batch-gcs-pipeline"]
+  },
+  {
+    "id": "explainer-ppt",
+    "en": {
+      "name": "Explainer Slides & Podcasts",
+      "description": "Clean editable SVG diagrams, parallax-ready layered visuals, consistent chapter covers, and die-cut creator stickers for YouTube explainers, podcasts, and executive decks."
+    },
+    "zh": {
+      "name": "知识解说视频与 PPT 配图",
+      "description": "适配知识类短视频、播客封面与汇报 PPT 的可编辑 SVG 架构图、视差动效分层图、统一风格章节页与透明底人物贴纸。"
+    },
+    "targetCtaLabelEn": "Open Explainer Slide Maker",
+    "targetCtaLabelZh": "打开解说配图工作台",
+    "recommendedCapabilities": ["editable-svg-scene", "layer-decomposition", "hex-font-control", "transparent-cutout", "multi-ref-consistency"]
+  },
+  {
+    "id": "game-assets",
+    "en": {
+      "name": "Game Assets & Sprites",
+      "description": "Alpha-transparent isometric items, 10-ref character turnarounds, parallax environment splits, torchlight relighting, and batch rarity-tier weapon skins for indie and AAA pipelines."
+    },
+    "zh": {
+      "name": "透明底游戏资产与角色设定",
+      "description": "直接接入 Unity/Unreal/Godot 管线的原生透明底等距道具、多图锁定角色四视图、横版分层场景与批量武器稀有度皮肤。"
+    },
+    "targetCtaLabelEn": "Open Game Asset Forge",
+    "targetCtaLabelZh": "打开游戏资产工坊",
+    "recommendedCapabilities": ["transparent-cutout", "multi-ref-consistency", "layer-decomposition", "local-selection", "batch-gcs-pipeline"]
+  },
+  {
+    "id": "ui-design-canvas",
+    "en": {
+      "name": "UI & Landing Visuals",
+      "description": "Crisp laptop mockup injections, glassmorphic 3D transparent UI badges, editable SVG hero diagrams, and HEX-matched SaaS graphics ready for Figma and web production."
+    },
+    "zh": {
+      "name": "UI 与落地页设计画布",
+      "description": "专为官网落地页与产品设计打造：像素级屏幕样机植入、透明底 3D 玻璃徽章、可编辑 SVG 示意图与品牌色同步视觉组件。"
+    },
+    "targetCtaLabelEn": "Open UI Visual Canvas",
+    "targetCtaLabelZh": "打开 UI 视觉画布",
+    "recommendedCapabilities": ["transparent-cutout", "precision-mask", "editable-svg-scene", "hex-font-control", "layer-decomposition"]
+  },
+  {
+    "id": "video-keyframe",
+    "en": {
+      "name": "Video Keyframes & Relighting",
+      "description": "Pixel-locked start-frame prop swaps, depth-map cinematic relighting, parallax foreground splits, and consistent storyboard frames for AI video generators and commercial edits."
+    },
+    "zh": {
+      "name": "视频首帧修复与商品替换",
+      "description": "面向 AI 视频首帧与商业短片的前期精修：锁定原画人物只换手中道具、深度图电影级重打光、动态倒影植入与连贯分镜控制。"
+    },
+    "targetCtaLabelEn": "Open Video Keyframe Lab",
+    "targetCtaLabelZh": "打开视频首帧精修台",
+    "recommendedCapabilities": ["depth-relighting", "precision-mask", "local-selection", "editable-svg-scene", "multi-ref-consistency"]
+  }
+]

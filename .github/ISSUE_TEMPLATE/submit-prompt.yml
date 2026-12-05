@@ -1,0 +1,119 @@
+name: Submit a Nano Banana 3 Prompt
+description: Share a verified Nano Banana 3 prompt to be added to awesome-nano-banana-3-prompts and banana3.live.
+title: "[Prompt]: "
+labels:
+  - "prompt-submission"
+  - "needs-review"
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to **Awesome Nano Banana 3 Prompts**!
+        Submitted prompts that pass verification will be published in all 8 localized READMEs and featured on **[banana3.live](https://banana3.live)** with full author credit.
+
+  - type: input
+    id: title_en
+    attributes:
+      label: Prompt Title (English)
+      description: Clear, descriptive title highlighting the Nano Banana 3 technique and output.
+      placeholder: "e.g., Exact HEX Sneaker Colorway Swap Without Touching Studio Lighting"
+    validations:
+      required: true
+
+  - type: input
+    id: title_zh
+    attributes:
+      label: Prompt Title (Chinese / 中文标题，可选)
+      description: Optional Chinese title for README_zh.md and banana3.live/zh.
+      placeholder: "例如：精准 HEX 运动鞋换色（锁定鞋底纹理与棚拍光影）"
+    validations:
+      required: false
+
+  - type: dropdown
+    id: capability
+    attributes:
+      label: Core Nano Banana 3 Capability
+      description: Select the primary Nano Banana 3 capability demonstrated by this prompt.
+      options:
+        - "precision-mask — Precision Mask Editing"
+        - "local-selection — Local Object Selection"
+        - "layer-decomposition — Smart Layer Decomposition"
+        - "hex-font-control — HEX Color & Font Control"
+        - "transparent-cutout — Transparent PNG & Cutouts"
+        - "editable-svg-scene — Editable SVG & Surface Wrap"
+        - "depth-relighting — Depth Map & Relighting"
+        - "native-8k-upscale — Native 8K & Upscaling"
+        - "multi-ref-consistency — 14-Ref Brand Consistency"
+        - "batch-gcs-pipeline — Batch GCS Pipeline"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: scenes
+    attributes:
+      label: Commercial Application Scenes
+      description: Select all scenes where this prompt is directly useful.
+      options:
+        - label: "ecommerce-product (E-Commerce & Product)"
+        - label: "brand-poster (Brand Posters & Campaigns)"
+        - label: "explainer-ppt (Explainer Slides & Podcasts)"
+        - label: "game-assets (Game Assets & Sprites)"
+        - label: "ui-design-canvas (UI & Landing Visuals)"
+        - label: "video-keyframe (Video Keyframes & Relighting)"
+
+  - type: textarea
+    id: prompt_text
+    attributes:
+      label: Full Prompt Text
+      description: |
+        Paste the exact prompt. Use Raycast-compatible dynamic variable syntax for customizable fields:
+        `{argument name="hex_color" default="#E63946"}`
+      placeholder: |
+        Using the uploaded product photo, recolor only the woven knit upper to exact hex {argument name="hex_color" default="#E63946"}. Lock all pixels outside the upper mesh...
+      render: text
+    validations:
+      required: true
+
+  - type: textarea
+    id: variables
+    attributes:
+      label: Dynamic Variables (Optional)
+      description: List any `{argument name="..."}` variables used above (`name | label | default`).
+      placeholder: |
+        hex_color | Target HEX Color | #E63946
+    validations:
+      required: false
+
+  - type: input
+    id: specs
+    attributes:
+      label: Generation Settings (Aspect Ratio / Resolution / Reference Images)
+      placeholder: "e.g., 16:9, 4K, requires 2 reference images"
+    validations:
+      required: false
+
+  - type: textarea
+    id: workflow_tip
+    attributes:
+      label: Workflow Tip & Preview Output
+      description: Share practical usage tips and drag-and-drop a sample generated image below.
+      placeholder: "Upload 1 clean product shot + 1 optional brand palette swatch. Paste output screenshot here."
+    validations:
+      required: true
+
+  - type: input
+    id: author
+    attributes:
+      label: Author Attribution (Name, @handle, and Profile URL)
+      placeholder: "e.g., Alex Chen (@alexchen) - https://x.com/alexchen"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: license_confirm
+    attributes:
+      label: License & Originality Confirmation
+      options:
+        - label: I confirm this prompt is original (or properly attributed) and agree to share it under the CC BY 4.0 license.
+          required: true

@@ -1,0 +1,63 @@
+name: Validate Data & Update READMEs
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "package.json"
+  pull_request:
+    paths:
+      - "data/**"
+      - "scripts/**"
+      - "package.json"
+  schedule:
+    # Run daily at 00:30 UTC to keep READMEs & badges fresh
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  validate-and-generate:
+    name: Validate JSON & Regenerate 8 Localized READMEs
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Typecheck scripts
+        run: npm run typecheck
+
+      - name: Validate prompt data against SCHEMA.md
+        run: npm run validate
+
+      - name: Generate 8 localized README files
+        run: npm run generate
+
+      - name: Commit updated READMEs (on push / schedule / manual dispatch)
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README_zh.md README_zh-TW.md README_ja-JP.md README_ko-KR.md README_es-ES.md README_fr-FR.md README_de-DE.md
+          if git diff --cached --quiet; then
+            echo "No README changes to commit."
+          else
+            git commit -m "docs: auto-update localized READMEs from data/"
+            git push
+          fi

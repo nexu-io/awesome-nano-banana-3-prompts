@@ -1,0 +1,212 @@
+[
+  {
+    "id": "precision-mask",
+    "index": 1,
+    "en": {
+      "name": "Precision Mask Editing",
+      "tagline": "Edit inside the mask while locking 100% of surrounding pixels.",
+      "description": "Modify products, faces, props, or UI screens strictly inside a binary mask region while preserving every pixel, grain structure, and lighting gradient outside the boundary with zero drift.",
+      "seoTitle": "Nano Banana 3 Precision Mask Editing Prompts | Banana3.live",
+      "seoDescription": "Copy-ready Nano Banana 3 precision mask editing prompts with strict outside-mask pixel locking for e-commerce retouching, UI mockups, and video keyframe repair."
+    },
+    "zh": {
+      "name": "精准蒙版编辑",
+      "tagline": "只改标记区域，选区外像素完全锁定不动。",
+      "description": "仅在指定蒙版区域内替换商品细节、修复手部或植入屏幕界面，严格锁定蒙版外 100% 的像素、胶片噪点与棚拍光影，彻底杜绝全局重绘漂移。",
+      "seoTitle": "Nano Banana 3 精准蒙版编辑提示词 | Banana3.live",
+      "seoDescription": "可直接复制的 Nano Banana 3 精准蒙版编辑提示词合集，强制锁定选区外像素，适用于电商精修、UI 样机替换与视频首帧修复。"
+    },
+    "badge": "PIXEL LOCK",
+    "image": "/images/prompts/cap-precision-mask.png",
+    "bestScenes": ["ecommerce-product", "video-keyframe", "ui-design-canvas"]
+  },
+  {
+    "id": "local-selection",
+    "index": 2,
+    "en": {
+      "name": "Local Object Selection",
+      "tagline": "Isolate a jacket, logo, or component by prompt, sketch, or click.",
+      "description": "Target individual garments, brand patches, packaging caps, or armor trim using semantic selection or rough strokes without disturbing adjacent textures, poses, or camera framing.",
+      "seoTitle": "Nano Banana 3 Local Object Selection Prompts | Banana3.live",
+      "seoDescription": "Production Nano Banana 3 prompts for local object selection—swap jacket fabrics, embroidered logos, and game armor trims while keeping the rest untouched."
+    },
+    "zh": {
+      "name": "局部抠选修改",
+      "tagline": "通过文字、涂鸦或点选隔离外套、Logo 或组件局部精改。",
+      "description": "用语义点选或粗略草图精准锁定单个服装部件、刺绣 Logo 或角色装备局部，仅替换材质、图案或配色，画面其余人物姿态与环境毫发无损。",
+      "seoTitle": "Nano Banana 3 局部抠选修改提示词 | Banana3.live",
+      "seoDescription": "实战级 Nano Banana 3 局部抠选提示词模板，精准替换服饰面料、帽檐刺绣 Logo 与游戏装备细节，其余区域零改动。"
+    },
+    "badge": "CLICK SELECT",
+    "image": "/images/prompts/cap-local-selection.png",
+    "bestScenes": ["ecommerce-product", "brand-poster", "game-assets"]
+  },
+  {
+    "id": "layer-decomposition",
+    "index": 3,
+    "en": {
+      "name": "Smart Layer Decomposition",
+      "tagline": "Split flat artwork into background, subject, and text layers with auto-inpainting.",
+      "description": "Decompose flattened posters, slides, or game backgrounds into cleanly separated editable layers while intelligently reconstructing every occluded area behind subjects and typography.",
+      "seoTitle": "Nano Banana 3 Smart Layer Decomposition Prompts | Banana3.live",
+      "seoDescription": "Split flattened posters, explainer slides, and game art into separate editable layers with occluded-background inpainting using Nano Banana 3."
+    },
+    "zh": {
+      "name": "图像智能分层",
+      "tagline": "一键拆解背景、主体与文字图层，并智能补全被遮挡区域。",
+      "description": "将扁平海报、PPT 配图或游戏原画拆分为独立可编辑的前景、主体、文字与纯背景图层，并自动无痕补全主体与标题背后的遮挡画面，直接进动效或设计软件复用。",
+      "seoTitle": "Nano Banana 3 图像智能分层提示词 | Banana3.live",
+      "seoDescription": "用 Nano Banana 3 将平面海报、解说配图与游戏场景拆分为独立图层并自动补全遮挡背景，直接适配剪辑与 Figma 二次编辑。"
+    },
+    "badge": "PSD LAYERS",
+    "image": "/images/prompts/cap-layer-decomposition.png",
+    "bestScenes": ["brand-poster", "explainer-ppt", "game-assets"]
+  },
+  {
+    "id": "hex-font-control",
+    "index": 4,
+    "en": {
+      "name": "HEX Color & Font Control",
+      "tagline": "Lock exact brand HEX codes and named font families without global redraws.",
+      "description": "Enforce strict brand guidelines by applying exact 6-digit HEX swatches and named typefaces directly onto products, campaign headlines, and data callouts while preserving layout geometry.",
+      "seoTitle": "Nano Banana 3 HEX Color & Font Control Prompts | Banana3.live",
+      "seoDescription": "Exact HEX color lock and named font family prompts for Nano Banana 3—recolor products, brand posters, and explainer decks to strict VI guidelines."
+    },
+    "zh": {
+      "name": "HEX 颜色与字体控制",
+      "tagline": "精准锁死品牌 HEX 色号与指定字体，无需全局重绘。",
+      "description": "直接输入 6 位 HEX 品牌色值与标准字体名称（如 Helvetica Neue Bold、Playfair Display），在不破坏构图和光影的前提下完成商品换色、海报换字与图表品牌化。",
+      "seoTitle": "Nano Banana 3 HEX 颜色与字体控制提示词 | Banana3.live",
+      "seoDescription": "严格执行品牌 VI 的 Nano Banana 3 提示词：精准指定 HEX 色号与商用字体家族，快速输出电商换色图、品牌海报与统一配色图表。"
+    },
+    "badge": "HEX + FONT",
+    "image": "/images/prompts/cap-hex-font-control.png",
+    "bestScenes": ["ecommerce-product", "brand-poster", "explainer-ppt"]
+  },
+  {
+    "id": "transparent-cutout",
+    "index": 5,
+    "en": {
+      "name": "Transparent PNG & Cutouts",
+      "tagline": "Generate razor-clean alpha-channel stickers, game icons, and UI assets.",
+      "description": "Output native RGBA transparent PNGs with anti-aliased edges, zero white haloing, and crisp silhouette separation ready for game engines, Figma canvases, and video overlays.",
+      "seoTitle": "Nano Banana 3 Transparent PNG & Cutout Prompts | Banana3.live",
+      "seoDescription": "Native alpha-channel transparent PNG prompts for Nano Banana 3: isometric game icons, 3D UI glass badges, and die-cut creator stickers with clean edges."
+    },
+    "zh": {
+      "name": "透明背景与贴纸素材",
+      "tagline": "原生 Alpha 通道输出透明底贴纸、游戏图标与 UI 徽章。",
+      "description": "直接生成边缘抗锯齿、无白边残留的原生 RGBA 透明底 PNG 素材，涵盖等距视角游戏道具、玻璃拟态 UI 徽章与播客贴纸，拖入画布或引擎即可使用。",
+      "seoTitle": "Nano Banana 3 透明背景与贴纸素材提示词 | Banana3.live",
+      "seoDescription": "原生 Alpha 透明通道 Nano Banana 3 提示词，一键生成无白边游戏图标、3D UI 徽章与创作者贴纸，即拖即用。"
+    },
+    "badge": "ALPHA PNG",
+    "image": "/images/prompts/cap-transparent-cutout.png",
+    "bestScenes": ["game-assets", "ui-design-canvas", "explainer-ppt"]
+  },
+  {
+    "id": "editable-svg-scene",
+    "index": 6,
+    "en": {
+      "name": "Editable SVG & Surface Wrap",
+      "tagline": "Editable vector layers, dynamic cast shadows, curved wraps, and water reflections.",
+      "description": "Create layered SVG diagrams with in-place editable text, wrap flat labels realistically around cylindrical bottles, and automatically recalculate cast shadows or water reflections when objects move.",
+      "seoTitle": "Nano Banana 3 Editable SVG & Surface Wrap Prompts | Banana3.live",
+      "seoDescription": "Nano Banana 3 prompts for layered editable SVG diagrams, cylindrical bottle label wrapping, moving cast shadows, and physically accurate water reflections."
+    },
+    "zh": {
+      "name": "可编辑文字与曲面贴合",
+      "tagline": "输出分层可编辑 SVG、动态跟随投影、瓶身曲面贴合与水面倒影。",
+      "description": "支持分层矢量 SVG 与原地文字编辑，可将平面包装精准贴合至弧形瓶身并同步生成物理光折射；移动画面物体时，地面投影与水面波纹倒影自动跟随更新。",
+      "seoTitle": "Nano Banana 3 可编辑 SVG 与曲面贴合提示词 | Banana3.live",
+      "seoDescription": "Nano Banana 3 进阶提示词：分层可编辑 SVG 图表、弧形瓶身包装贴合、动态跟随投影与真实水面倒影实战配方。"
+    },
+    "badge": "SVG + WRAP",
+    "image": "/images/prompts/cap-editable-svg-scene.png",
+    "bestScenes": ["ecommerce-product", "explainer-ppt", "brand-poster"]
+  },
+  {
+    "id": "depth-relighting",
+    "index": 7,
+    "en": {
+      "name": "Depth Map & Relighting",
+      "tagline": "Surface-normal aware relighting and physically grounded object insertion.",
+      "description": "Leverage internal depth maps and surface normals to transform studio lighting into golden hour rim light, neon noir, or torchlight—while grounding inserted objects with contact ambient occlusion.",
+      "seoTitle": "Nano Banana 3 Depth Map & Relighting Prompts | Banana3.live",
+      "seoDescription": "Physics-aware Nano Banana 3 relighting prompts using depth maps and surface normals for golden hour product staging, cinema keyframes, and game scenes."
+    },
+    "zh": {
+      "name": "深度映射与真实重打光",
+      "tagline": "基于深度图与表面法线的真实重打光与物理级物体植入。",
+      "description": "借助模型内置深度图与表面法线理解，将棚拍图无缝重打为黄金时刻逆光、赛博霓虹或火把点光源，并让新植入商品自带接触阴影与环境反射。",
+      "seoTitle": "Nano Banana 3 深度映射与重打光提示词 | Banana3.live",
+      "seoDescription": "基于深度与法线的 Nano Banana 3 重打光提示词，实现商品黄金时刻植入、视频首帧氛围重构与游戏角色动态光源烘焙。"
+    },
+    "badge": "3D RELIGHT",
+    "image": "/images/prompts/cap-depth-relighting.png",
+    "bestScenes": ["video-keyframe", "ecommerce-product", "game-assets"]
+  },
+  {
+    "id": "native-8k-upscale",
+    "index": 8,
+    "en": {
+      "name": "Native 8K & Upscaling",
+      "tagline": "Native 8K generation and 2K/4K→8K lossless upscaling without hallucinations.",
+      "description": "Render print-grade 8K hero visuals or upscale 2K/4K drafts to 8K while preserving micro-typography, fabric weaves, brushed metal grain, and exact facial identity without invented artifacts.",
+      "seoTitle": "Nano Banana 3 Native 8K & Lossless Upscale Prompts | Banana3.live",
+      "seoDescription": "Nano Banana 3 native 8K generation and 2K/4K-to-8K lossless upscaling prompts that preserve micro-text, luxury textures, and key art fidelity."
+    },
+    "zh": {
+      "name": "原生 8K 与无损上采样",
+      "tagline": "原生 8K 直出或 2K/4K 无损升至 8K，保留微纹理与小字不幻觉。",
+      "description": "直出户外大牌印刷级 8K 原图，或将 2K/4K 稿件无损上采样至 8K，严格锁定微小文字、皮革毛孔、拉丝金属与角色五官，拒绝多余纹理幻觉。",
+      "seoTitle": "Nano Banana 3 原生 8K 与无损放大提示词 | Banana3.live",
+      "seoDescription": "Nano Banana 3 原生 8K 出图与 2K/4K 无损升 8K 提示词，死锁微距细节与印刷小字，适合户外大牌、奢品微距与游戏原画。"
+    },
+    "badge": "NATIVE 8K",
+    "image": "/images/prompts/cap-native-8k-upscale.png",
+    "bestScenes": ["brand-poster", "ecommerce-product", "game-assets"]
+  },
+  {
+    "id": "multi-ref-consistency",
+    "index": 9,
+    "en": {
+      "name": "14-Ref Brand Consistency",
+      "tagline": "Bind 6–14 reference images to lock brand palette, mascots, and campaign suites.",
+      "description": "Feed up to 14 reference images simultaneously to enforce multi-angle character turnarounds, consistent product geometry, and cohesive omnichannel campaign visuals across an entire launch.",
+      "seoTitle": "Nano Banana 3 14-Reference Consistency Prompts | Banana3.live",
+      "seoDescription": "Lock brand identity, mascot turnarounds, and multi-slide explainer styles across 6–14 reference images with Nano Banana 3 consistency prompts."
+    },
+    "zh": {
+      "name": "14 图品牌与角色一致性",
+      "tagline": "同时绑定 6–14 张参考图，锁定品牌色板、IP 角色与全套战役物料。",
+      "description": "一次喂入 6 至 14 张品牌规范、产品多角度或角色设定图，稳定产出视觉高度统一的全渠道战役主图、游戏角色四视图与系列解说课件。",
+      "seoTitle": "Nano Banana 3 多图参考与品牌一致性提示词 | Banana3.live",
+      "seoDescription": "6–14 张参考图多维锁定的 Nano Banana 3 提示词：统一全渠道品牌海报、游戏 IP 四视图与连载解说视觉手册。"
+    },
+    "badge": "14-REF LOCK",
+    "image": "/images/prompts/cap-multi-ref-consistency.png",
+    "bestScenes": ["brand-poster", "game-assets", "explainer-ppt"]
+  },
+  {
+    "id": "batch-gcs-pipeline",
+    "index": 10,
+    "en": {
+      "name": "Batch GCS Pipeline",
+      "tagline": "Structured batch templates writing directly to Cloud Storage (gs://) URIs.",
+      "description": "Run deterministic JSON-driven batch jobs that generate localized ad matrices, multi-SKU e-commerce catalogs, or game skin rarity tiers and write output manifests directly to Google Cloud Storage buckets.",
+      "seoTitle": "Nano Banana 3 Batch GCS Pipeline Prompts | Banana3.live",
+      "seoDescription": "Production Nano Banana 3 batch prompt templates with gs:// Cloud Storage output specs for SKU matrices, localized ad campaigns, and game asset variants."
+    },
+    "zh": {
+      "name": "GCS 规模化流水线",
+      "tagline": "结构化批量模板直出至 Cloud Storage（gs://）存储桶。",
+      "description": "以结构化参数矩阵驱动批量生产，将多 SKU 商品图、多语言本地化广告或游戏武器稀有度变体按命名规范直接写入 Google Cloud Storage（gs://）目录。",
+      "seoTitle": "Nano Banana 3 GCS 规模化批量流水线提示词 | Banana3.live",
+      "seoDescription": "面向团队与工程化落地的 Nano Banana 3 批量提示词模板，直连 gs:// 云存储，一键量产 SKU 矩阵、多语种广告与游戏换皮资产。"
+    },
+    "badge": "GCS BATCH",
+    "image": "/images/prompts/cap-batch-gcs-pipeline.png",
+    "bestScenes": ["ecommerce-product", "brand-poster", "game-assets"]
+  }
+]
