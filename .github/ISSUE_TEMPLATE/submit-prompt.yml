@@ -15,6 +15,8 @@ body:
         2. Sync it to **[banana3.live/prompts](https://banana3.live/prompts)** with **permanent author attribution & profile backlink**.
         3. Reply here with your live share link (`https://banana3.live/prompts?prompt=<id>`).
 
+        > Prefer submitting a Pull Request directly? See [CONTRIBUTING.md](https://github.com/nexu-io/awesome-nano-banana-3-prompts/blob/main/docs/CONTRIBUTING.md).
+
   - type: input
     id: title_en
     attributes:
