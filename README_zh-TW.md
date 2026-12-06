@@ -12,7 +12,7 @@
 
 **[🌐 前往 OpenDesign Apps 視覺化畫廊](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch)** &nbsp;•&nbsp; **[⚡ 開啟 Nano3 Studio 一鍵執行](https://apps.open-design.ai?utm_source=github&utm_medium=readme_hero&utm_campaign=nb3_launch)**
 
-**100** 条去重精选提示词（100% 独立实图） · **10** 项 NB3 原生能力 · **6** 大商业场景 · **8** 种语言 · 更新于 `2026-12-05`
+**113** 条去重精选提示词（100% 独立实图） · **10** 项 NB3 原生能力 · **6** 大商业场景 · **8** 种语言 · 更新于 `2026-12-06`
 
 </div>
 
@@ -104,16 +104,16 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 | # | 核心能力 | 標籤 | 核心價值 | 提示詞數 |
 | :---: | :--- | :---: | :--- | :---: |
-| 01 | [**精准蒙版编辑**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) | `PIXEL LOCK` | 只改标记区域，选区外像素完全锁定不动。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) |
-| 02 | [**局部抠选修改**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) | `CLICK SELECT` | 通过文字、涂鸦或点选隔离外套、Logo 或组件局部精改。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) |
-| 03 | [**图像智能分层**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) | `PSD LAYERS` | 一键拆解背景、主体与文字图层，并智能补全被遮挡区域。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) |
-| 04 | [**HEX 颜色与字体控制**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) | `HEX + FONT` | 精准锁死品牌 HEX 色号与指定字体，无需全局重绘。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) |
-| 05 | [**透明背景与贴纸素材**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) | `ALPHA PNG` | 原生 Alpha 通道输出透明底贴纸、游戏图标与 UI 徽章。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) |
-| 06 | [**可编辑文字与曲面贴合**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) | `SVG + WRAP` | 输出分层可编辑 SVG、动态跟随投影、瓶身曲面贴合与水面倒影。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) |
-| 07 | [**深度映射与真实重打光**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) | `3D RELIGHT` | 基于深度图与表面法线的真实重打光与物理级物体植入。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) |
-| 08 | [**原生 8K 与无损上采样**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) | `NATIVE 8K` | 原生 8K 直出或 2K/4K 无损升至 8K，保留微纹理与小字不幻觉。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) |
-| 09 | [**14 图品牌与角色一致性**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) | `14-REF LOCK` | 同时绑定 6–14 张参考图，锁定品牌色板、IP 角色与全套战役物料。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) |
-| 10 | [**GCS 规模化流水线**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) | `GCS BATCH` | 结构化批量模板直出至 Cloud Storage（gs://）存储桶。 | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) |
+| 01 | [**精准蒙版编辑**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) | `PIXEL LOCK` | 只改标记区域，选区外像素完全锁定不动。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) |
+| 02 | [**局部抠选修改**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) | `CLICK SELECT` | 通过文字、涂鸦或点选隔离外套、Logo 或组件局部精改。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) |
+| 03 | [**图像智能分层**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) | `PSD LAYERS` | 一键拆解背景、主体与文字图层，并智能补全被遮挡区域。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) |
+| 04 | [**HEX 颜色与字体控制**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) | `HEX + FONT` | 精准锁死品牌 HEX 色号与指定字体，无需全局重绘。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) |
+| 05 | [**透明背景与贴纸素材**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) | `ALPHA PNG` | 原生 Alpha 通道输出透明底贴纸、游戏图标与 UI 徽章。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) |
+| 06 | [**可编辑文字与曲面贴合**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) | `SVG + WRAP` | 输出分层可编辑 SVG、动态跟随投影、瓶身曲面贴合与水面倒影。 | [12](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) |
+| 07 | [**深度映射与真实重打光**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) | `3D RELIGHT` | 基于深度图与表面法线的真实重打光与物理级物体植入。 | [12](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) |
+| 08 | [**原生 8K 与无损上采样**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) | `NATIVE 8K` | 原生 8K 直出或 2K/4K 无损升至 8K，保留微纹理与小字不幻觉。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) |
+| 09 | [**14 图品牌与角色一致性**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) | `14-REF LOCK` | 同时绑定 6–14 张参考图，锁定品牌色板、IP 角色与全套战役物料。 | [12](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) |
+| 10 | [**GCS 规模化流水线**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) | `GCS BATCH` | 结构化批量模板直出至 Cloud Storage（gs://）存储桶。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) |
 
 ## 🎯 按商業應用場景瀏覽
 
@@ -121,12 +121,12 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 | 商业场景 | 数量 | 核心价值与直达入口 |
 | :--- | :---: | :--- |
-| [**电商主图与商品精修**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ecommerce-product) | **32** | 面向跨境电商、独立站与品牌详情页的高转化主图方案：精准 HEX 换色、瓶身曲面贴标、深度感知场景重打光与 SKU 批量出图。 · [**打开电商出图场景 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ecommerce-product) |
-| [**品牌海报与可编辑物料**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=brand-poster) | **34** | 严守品牌 VI 的新品发布主视觉、8K 户外大牌、多图联动战役套图与可分层再编辑的商业活动海报。 · [**打开品牌海报画布 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=brand-poster) |
-| [**知识解说视频与 PPT 配图**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=explainer-ppt) | **27** | 适配知识类短视频、播客封面与汇报 PPT 的可编辑 SVG 架构图、视差动效分层图、统一风格章节页与透明底人物贴纸。 · [**打开解说配图工作台 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=explainer-ppt) |
-| [**透明底游戏资产与角色设定**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=game-assets) | **23** | 直接接入 Unity/Unreal/Godot 管线的原生透明底等距道具、多图锁定角色四视图、横版分层场景与批量武器稀有度皮肤。 · [**打开游戏资产工坊 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=game-assets) |
-| [**UI 与落地页设计画布**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ui-design-canvas) | **32** | 专为官网落地页与产品设计打造：像素级屏幕样机植入、透明底 3D 玻璃徽章、可编辑 SVG 示意图与品牌色同步视觉组件。 · [**打开 UI 视觉画布 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ui-design-canvas) |
-| [**视频首帧修复与商品替换**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=video-keyframe) | **27** | 面向 AI 视频首帧与商业短片的前期精修：锁定原画人物只换手中道具、深度图电影级重打光、动态倒影植入与连贯分镜控制。 · [**打开视频首帧精修台 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=video-keyframe) |
+| [**电商主图与商品精修**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ecommerce-product) | **38** | 面向跨境电商、独立站与品牌详情页的高转化主图方案：精准 HEX 换色、瓶身曲面贴标、深度感知场景重打光与 SKU 批量出图。 · [**打开电商出图场景 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ecommerce-product) |
+| [**品牌海报与可编辑物料**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=brand-poster) | **41** | 严守品牌 VI 的新品发布主视觉、8K 户外大牌、多图联动战役套图与可分层再编辑的商业活动海报。 · [**打开品牌海报画布 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=brand-poster) |
+| [**知识解说视频与 PPT 配图**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=explainer-ppt) | **28** | 适配知识类短视频、播客封面与汇报 PPT 的可编辑 SVG 架构图、视差动效分层图、统一风格章节页与透明底人物贴纸。 · [**打开解说配图工作台 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=explainer-ppt) |
+| [**透明底游戏资产与角色设定**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=game-assets) | **25** | 直接接入 Unity/Unreal/Godot 管线的原生透明底等距道具、多图锁定角色四视图、横版分层场景与批量武器稀有度皮肤。 · [**打开游戏资产工坊 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=game-assets) |
+| [**UI 与落地页设计画布**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ui-design-canvas) | **37** | 专为官网落地页与产品设计打造：像素级屏幕样机植入、透明底 3D 玻璃徽章、可编辑 SVG 示意图与品牌色同步视觉组件。 · [**打开 UI 视觉画布 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ui-design-canvas) |
+| [**视频首帧修复与商品替换**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=video-keyframe) | **32** | 面向 AI 视频首帧与商业短片的前期精修：锁定原画人物只换手中道具、深度图电影级重打光、动态倒影植入与连贯分镜控制。 · [**打开视频首帧精修台 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=video-keyframe) |
 
 ## 🌟 精選商業提示詞（Featured）
 
@@ -357,7 +357,7 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 點擊展開任一能力分類，即可複製完整提示詞或直接於 Nano3 Studio 執行。
 
 <details>
-<summary><strong>01. 精准蒙版编辑</strong> — <code>PIXEL LOCK</code> (10 則提示詞)</summary>
+<summary><strong>01. 精准蒙版编辑</strong> — <code>PIXEL LOCK</code> (11 則提示詞)</summary>
 
 > 仅在指定蒙版区域内替换商品细节、修复手部或植入屏幕界面，严格锁定蒙版外 100% 的像素、胶片噪点与棚拍光影，彻底杜绝全局重绘漂移。
 >
@@ -527,10 +527,26 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=split-face-typographic-clipping-mask-studio-portrait) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-082&capability=precision-mask&scene=brand-poster&prompt=%E5%B0%86%E4%B8%8A%E4%BC%A0%E7%9A%84%E4%BA%BA%E5%83%8F%E7%85%A7%E7%89%87%E8%BD%AC%E5%8C%96%E4%B8%BA%E7%8E%B0%E4%BB%A3%E6%9D%82%E5%BF%97%E9%A3%8E%E6%A3%9A%E6%8B%8D%E6%B5%B7%E6%8A%A5%EF%BC%8C%E4%B8%A5%E6%A0%BC%E4%BF%9D%E7%95%99%E4%BA%BA%E7%89%A9%E5%8E%9F%E6%9C%89%E7%9A%84%E4%BA%94%E5%AE%98%E7%89%B9%E5%BE%81%E3%80%81%E9%9B%80%E6%96%91%E3%80%81%E5%8F%91%E4%B8%9D%E4%B8%8E%E6%9C%8D%E8%A3%85%E7%BA%B9%E7%90%86%E3%80%82%E7%94%BB%E9%9D%A2%E5%B7%A6%E4%BE%A7%E5%86%99%E5%AE%9E%E5%91%88%E7%8E%B0%E5%B7%A6%E5%8D%8A%E5%BC%A0%E8%84%B8%EF%BC%9B%E5%8F%B3%E4%BE%A7%E5%B0%86%E3%80%8CAMELIA%E3%80%8D%E4%BB%A5%E7%B2%97%E4%BD%93%E5%87%A0%E4%BD%95%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%AD%97%E6%AF%8D%E8%87%AA%E4%B8%8A%E8%80%8C%E4%B8%8B%E7%AB%96%E6%8E%92%E5%A0%86%E5%8F%A0%EF%BC%8C%E5%B9%B6%E5%B0%86%E6%AF%8F%E4%B8%AA%E5%AD%97%E6%AF%8D%E4%BD%9C%E4%B8%BA%E7%B2%BE%E5%87%86%E5%89%AA%E5%88%87%E8%92%99%E7%89%88%EF%BC%8C%E5%86%85%E9%83%A8%E6%97%A0%E7%BC%9D%E5%A1%AB%E5%85%85%E8%A2%AB%E9%9A%90%E8%97%8F%E7%9A%84%E5%8F%B3%E5%8D%8A%E5%BC%A0%E8%84%B8%E5%AF%B9%E5%BA%94%E4%BD%8D%E7%BD%AE%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%BD%B1%E5%83%8F%E7%BB%86%E8%8A%82%E3%80%82%E8%83%8C%E6%99%AF%E9%87%87%E7%94%A8%E5%B9%B2%E5%87%80%E7%9A%84warm+cream+beige%E6%97%A0%E7%BC%9D%E5%BD%B1%E6%A3%9A%E5%BA%95%E8%89%B2%EF%BC%8C%E6%90%AD%E9%85%8D%E6%9F%94%E5%92%8C%E6%BC%AB%E5%B0%84%E8%87%AA%E7%84%B6%E5%85%89%EF%BC%8C%E4%B8%AD%E7%BA%BF%E5%AF%B9%E9%BD%90%E4%B8%A5%E4%B8%9D%E5%90%88%E7%BC%9D%E3%80%82) · *作者: [Emma (@Emmma___0)](https://x.com/Emmma___0) · [X / Twitter](https://x.com/Emmma___0/status/2108777847800426542) · 2026-12-05*
 
+#### NB3-101 · [保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-inpaint-retro-speaker-room)
+
+`4:3` · `2K` · `电商主图与商品精修` `UI 与落地页设计画布`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-inpaint-retro-speaker-room" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-101.jpg" alt="保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅" width="380" /></a>
+
+保持白色复古音箱本体与金色旋钮零像素变动，只把纯白摄影棚背景置入木桌与鼠尾草绿沙发客厅。
+
+```text
+保持白色复古音箱本体与金色旋钮 100% 像素锁定不变；仅将纯白摄影棚背景替换为阳光洒落的温润橡木桌与鼠尾草绿极简客厅，自然投影贴合桌面。
+```
+
+> 💡 **實戰工作流建議:** 上传棚拍白底商品图，将商品主体外区域设为蒙版即可零变形换景。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-inpaint-retro-speaker-room) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-101&capability=precision-mask&scene=ecommerce-product&prompt=%E4%BF%9D%E6%8C%81%E7%99%BD%E8%89%B2%E5%A4%8D%E5%8F%A4%E9%9F%B3%E7%AE%B1%E6%9C%AC%E4%BD%93%E4%B8%8E%E9%87%91%E8%89%B2%E6%97%8B%E9%92%AE+100%25+%E5%83%8F%E7%B4%A0%E9%94%81%E5%AE%9A%E4%B8%8D%E5%8F%98%EF%BC%9B%E4%BB%85%E5%B0%86%E7%BA%AF%E7%99%BD%E6%91%84%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%E6%9B%BF%E6%8D%A2%E4%B8%BA%E9%98%B3%E5%85%89%E6%B4%92%E8%90%BD%E7%9A%84%E6%B8%A9%E6%B6%A6%E6%A9%A1%E6%9C%A8%E6%A1%8C%E4%B8%8E%E9%BC%A0%E5%B0%BE%E8%8D%89%E7%BB%BF%E6%9E%81%E7%AE%80%E5%AE%A2%E5%8E%85%EF%BC%8C%E8%87%AA%E7%84%B6%E6%8A%95%E5%BD%B1%E8%B4%B4%E5%90%88%E6%A1%8C%E9%9D%A2%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>02. 局部抠选修改</strong> — <code>CLICK SELECT</code> (10 則提示詞)</summary>
+<summary><strong>02. 局部抠选修改</strong> — <code>CLICK SELECT</code> (11 則提示詞)</summary>
 
 > 用语义点选或粗略草图精准锁定单个服装部件、刺绣 Logo 或角色装备局部，仅替换材质、图案或配色，画面其余人物姿态与环境毫发无损。
 >
@@ -708,10 +724,26 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=subject-locked-interactive-hand-drawn-doodle-overlay) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-084&capability=local-selection&scene=brand-poster&prompt=%E5%88%86%E6%9E%90%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%AE%9E%E6%8B%8D%E7%85%A7%E7%89%87%EF%BC%8C%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E5%8E%9F%E5%9B%BE%E4%B8%BB%E4%BD%93%E3%80%81%E6%89%8B%E9%83%A8%E3%80%81%E8%83%8C%E6%99%AF%E6%8B%9B%E7%89%8C%E3%80%81%E6%9E%84%E5%9B%BE%E4%B8%8E%E8%87%AA%E7%84%B6%E5%85%89%E7%BA%BF%EF%BC%8C%E4%B8%8D%E4%BF%AE%E6%94%B9%E4%BB%BB%E4%BD%95%E5%BA%95%E5%9B%BE%E6%91%84%E5%BD%B1%E7%BB%86%E8%8A%82%E3%80%82%E5%9B%B4%E7%BB%95%E6%A0%B8%E5%BF%83%E7%89%A9%E4%BD%93%E7%9A%84%E8%BD%AE%E5%BB%93%E4%B8%8E%E6%8F%A1%E6%8C%81%E5%A7%BF%E6%80%81%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%8F%A0%E5%8A%A0%E5%AF%8C%E6%9C%89%E8%A1%A8%E7%8E%B0%E5%8A%9B%E7%9A%84%E6%89%8B%E7%BB%98%E6%B6%82%E9%B8%A6%E5%85%83%E7%B4%A0%EF%BC%88bold+white+chalk-marker+superhero+arms%2C+tiny+face%2C+star+emblem%2C+cape%2C+and+cartoon+boots%EF%BC%89%EF%BC%8C%E9%80%9A%E8%BF%87%E5%8B%BE%E8%BE%B9%E3%80%81%E5%8A%A8%E4%BD%9C%E6%94%BE%E5%B0%84%E7%BA%BF%E3%80%81%E6%98%9F%E5%85%89%E4%B8%8E%E6%8B%9F%E4%BA%BA%E5%9B%9B%E8%82%A2%E4%B8%8E%E5%AE%9E%E6%8B%8D%E7%89%A9%E4%BD%93%E5%BD%A2%E6%88%90%E7%94%9F%E5%8A%A8%E4%BA%92%E5%8A%A8%E3%80%82) · *作者: [Oogie (@oggii_0)](https://x.com/oggii_0) · [X / Twitter](https://x.com/oggii_0/status/2051000319078006954) · 2026-12-05*
 
+#### NB3-102 · [局部点选角色酒红马甲与袖口改材质（保留神态与火光）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-click-edit-crimson-vest)
+
+`4:3` · `2K` · `透明底游戏资产与角色设定` `视频首帧修复与商品替换`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-click-edit-crimson-vest" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-102.jpg" alt="局部点选角色酒红马甲与袖口改材质（保留神态与火光）" width="380" /></a>
+
+点选角色身上的酒红皮革马甲与白衬衫袖口调整材质纹理，保留人物神态、帽子与暖火粒子光效不变。
+
+```text
+使用局部点选仅锁定角色身上的酒红皮革马甲与白衬衫袖口，精细调整材质纹路与缝线细节，完全保留人物神态、巫师帽、发丝与暖火粒子光效不变。
+```
+
+> 💡 **實戰工作流建議:** 直接点击角色服装局部修改，无需担心人物五官与整体光影漂移。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-click-edit-crimson-vest) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-102&capability=local-selection&scene=game-assets&prompt=%E4%BD%BF%E7%94%A8%E5%B1%80%E9%83%A8%E7%82%B9%E9%80%89%E4%BB%85%E9%94%81%E5%AE%9A%E8%A7%92%E8%89%B2%E8%BA%AB%E4%B8%8A%E7%9A%84%E9%85%92%E7%BA%A2%E7%9A%AE%E9%9D%A9%E9%A9%AC%E7%94%B2%E4%B8%8E%E7%99%BD%E8%A1%AC%E8%A1%AB%E8%A2%96%E5%8F%A3%EF%BC%8C%E7%B2%BE%E7%BB%86%E8%B0%83%E6%95%B4%E6%9D%90%E8%B4%A8%E7%BA%B9%E8%B7%AF%E4%B8%8E%E7%BC%9D%E7%BA%BF%E7%BB%86%E8%8A%82%EF%BC%8C%E5%AE%8C%E5%85%A8%E4%BF%9D%E7%95%99%E4%BA%BA%E7%89%A9%E7%A5%9E%E6%80%81%E3%80%81%E5%B7%AB%E5%B8%88%E5%B8%BD%E3%80%81%E5%8F%91%E4%B8%9D%E4%B8%8E%E6%9A%96%E7%81%AB%E7%B2%92%E5%AD%90%E5%85%89%E6%95%88%E4%B8%8D%E5%8F%98%E3%80%82) · *作者: [David Revoy (CC BY 4.0) (@davidrevoy)](https://www.peppercarrot.com) · [banana3.live Studio](https://www.peppercarrot.com/en/viewer/artworks-src__2021-10-10_Pepper_by-David-Revoy.html) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>03. 图像智能分层</strong> — <code>PSD LAYERS</code> (10 則提示詞)</summary>
+<summary><strong>03. 图像智能分层</strong> — <code>PSD LAYERS</code> (11 則提示詞)</summary>
 
 > 将扁平海报、PPT 配图或游戏原画拆分为独立可编辑的前景、主体、文字与纯背景图层，并自动无痕补全主体与标题背后的遮挡画面，直接进动效或设计软件复用。
 >
@@ -877,10 +909,26 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=vertical-exploded-espresso-coffee-layer-infographic) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-086&capability=layer-decomposition&scene=ecommerce-product&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0%E8%B6%85%E5%86%99%E5%AE%9E%E5%9E%82%E7%9B%B4%E7%88%86%E7%82%B8%E7%BB%93%E6%9E%84%E4%BF%A1%E6%81%AF%E5%9B%BE%EF%BC%8C%E6%8B%86%E8%A7%A3a+morning+espresso+coffee%EF%BC%9A%E6%9C%80%E4%B8%8A%E6%96%B9%E6%98%AF%E5%AE%9A%E6%A0%BC%E5%9C%A8%E5%8D%8A%E7%A9%BA%E7%9A%84%E6%B5%93%E9%83%81%E9%87%91%E8%89%B2%E5%92%96%E5%95%A1%E6%B2%B9%E8%84%82%E9%A3%9E%E6%BA%85%E6%B0%B4%E8%8A%B1%EF%BC%8C%E5%B8%A6%E6%9C%89%E6%B8%85%E6%99%B0%E7%BB%86%E5%AF%86%E6%B0%94%E6%B3%A1%E4%B8%8E%E6%B0%B4%E7%8F%A0%EF%BC%9B%E5%85%B6%E4%B8%8B%E6%98%AF%E6%B7%B1%E9%82%83%E9%86%87%E5%8E%9A%E7%9A%84%E6%B5%93%E7%BC%A9%E5%92%96%E5%95%A1%E6%B6%B2%E5%B1%82%EF%BC%9B%E6%8E%A5%E7%9D%80%E6%98%AF%E9%A2%97%E7%B2%92%E7%BA%B9%E7%90%86%E4%B8%8E%E6%B2%B9%E8%84%82%E5%85%89%E6%B3%BD%E6%B8%85%E6%99%B0%E7%9A%84%E6%82%AC%E6%B5%AE%E7%83%98%E7%84%99%E5%92%96%E5%95%A1%E8%B1%86%EF%BC%9B%E5%86%8D%E5%BE%80%E4%B8%8B%E6%98%AF%E8%BD%BB%E7%9B%88%E6%BC%82%E6%B5%AE%E7%9A%84%E6%99%B6%E8%8E%B9%E7%B3%96%E7%B2%92%EF%BC%9B%E6%9C%80%E5%BA%95%E9%83%A8%E7%94%B1%E6%9E%81%E7%AE%80%E7%99%BD%E8%89%B2%E9%99%B6%E7%93%B7%E6%9D%AF%E6%89%98%E5%BA%95%E3%80%82%E7%BA%AF%E7%99%BD%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%EF%BC%8C%E6%9F%94%E5%92%8C%E5%95%86%E4%B8%9A%E5%B8%83%E5%85%89%E5%B9%B6%E5%9C%A8%E6%AF%8F%E5%B1%82%E4%B8%8B%E6%96%B9%E5%91%88%E7%8E%B0%E5%BE%AE%E5%A6%99%E9%98%B4%E5%BD%B1%EF%BC%8C%E5%8D%95%E5%8F%8D%E5%BE%AE%E8%B7%9D%E8%B6%85%E6%B8%85%E5%AF%B9%E7%84%A6%EF%BC%8C%E5%8F%B3%E4%BE%A7%E9%85%8D%E7%BA%A4%E7%BB%86%E6%B0%B4%E5%B9%B3%E5%BC%95%E7%BA%BF%E4%B8%8E%E6%9E%81%E7%AE%80%E6%97%A0%E8%A1%AC%E7%BA%BF%E8%8B%B1%E6%96%87%E5%8E%9F%E6%96%99%E6%A0%87%E6%B3%A8%EF%BC%8C8K+%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A%E8%B4%A8%E6%84%9F%E3%80%82) · *作者: [M-studioAi (@Strength04_X)](https://x.com/Strength04_X) · [X / Twitter](https://x.com/Strength04_X/status/2008566612266483822) · 2026-12-05*
 
+#### NB3-103 · [羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-layer-split-boucle-armchair)
+
+`4:3` · `2K` · `电商主图与商品精修` `UI 与落地页设计画布`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-layer-split-boucle-armchair" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-103.jpg" alt="羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景" width="380" /></a>
+
+将羊羔绒沙发从极简水泥空间拆成独立前景层，置入暖光木地板客厅并完整补全被遮挡的踢脚线与落地帘。
+
+```text
+将米色羊羔绒单人沙发从极简水泥空间拆分为独立可编辑前景图层，置入暖光木地板客厅，自动无痕补全沙发背后被遮挡的踢脚线与落地窗帘。
+```
+
+> 💡 **實戰工作流建議:** 适合家具电商主图拆分前景物体，方便在画布中自由拖拽适配不同横竖版尺寸。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-layer-split-boucle-armchair) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-103&capability=layer-decomposition&scene=ecommerce-product&prompt=%E5%B0%86%E7%B1%B3%E8%89%B2%E7%BE%8A%E7%BE%94%E7%BB%92%E5%8D%95%E4%BA%BA%E6%B2%99%E5%8F%91%E4%BB%8E%E6%9E%81%E7%AE%80%E6%B0%B4%E6%B3%A5%E7%A9%BA%E9%97%B4%E6%8B%86%E5%88%86%E4%B8%BA%E7%8B%AC%E7%AB%8B%E5%8F%AF%E7%BC%96%E8%BE%91%E5%89%8D%E6%99%AF%E5%9B%BE%E5%B1%82%EF%BC%8C%E7%BD%AE%E5%85%A5%E6%9A%96%E5%85%89%E6%9C%A8%E5%9C%B0%E6%9D%BF%E5%AE%A2%E5%8E%85%EF%BC%8C%E8%87%AA%E5%8A%A8%E6%97%A0%E7%97%95%E8%A1%A5%E5%85%A8%E6%B2%99%E5%8F%91%E8%83%8C%E5%90%8E%E8%A2%AB%E9%81%AE%E6%8C%A1%E7%9A%84%E8%B8%A2%E8%84%9A%E7%BA%BF%E4%B8%8E%E8%90%BD%E5%9C%B0%E7%AA%97%E5%B8%98%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>04. HEX 颜色与字体控制</strong> — <code>HEX + FONT</code> (10 則提示詞)</summary>
+<summary><strong>04. HEX 颜色与字体控制</strong> — <code>HEX + FONT</code> (11 則提示詞)</summary>
 
 > 直接输入 6 位 HEX 品牌色值与标准字体名称（如 Helvetica Neue Bold、Playfair Display），在不破坏构图和光影的前提下完成商品换色、海报换字与图表品牌化。
 >
@@ -1060,10 +1108,26 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=logo-driven-complete-brand-identity-guideline-board) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-088&capability=hex-font-control&scene=brand-poster&prompt=%E4%BB%A5%E5%8D%95%E5%BC%A0%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%93%81%E7%89%8C+Logo+%E4%BD%9C%E4%B8%BA%E5%94%AF%E4%B8%80%E8%A7%86%E8%A7%89%E5%9F%BA%E5%9B%A0%EF%BC%8C%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0+4%3A5+%E7%AB%96%E7%89%88%E9%AB%98%E5%AF%86%E5%BA%A6+4A+%E8%AE%BE%E8%AE%A1%E6%9C%BA%E6%9E%84%E7%BA%A7%E3%80%8C%E5%93%81%E7%89%8C%E8%A7%86%E8%A7%89%E8%AF%86%E5%88%AB%E7%B3%BB%E7%BB%9F%E6%80%BB%E8%A7%88%E6%9D%BF%E3%80%8D%EF%BC%8C%E6%95%B4%E4%BD%93%E8%B0%83%E6%80%A7%E5%9B%B4%E7%BB%95%E3%80%8CBold+%2F+Energetic+%2F+Iconic%E3%80%8D%E5%B1%95%E5%BC%80%E3%80%82%E9%87%87%E7%94%A8%E7%BC%96%E5%8F%B7%E6%A8%A1%E5%9D%97%E5%8C%96%E7%BD%91%E6%A0%BC%E4%B8%A5%E5%AF%86%E6%8E%92%E5%B8%83%EF%BC%9A%E9%A1%B6%E9%83%A8%E4%B8%BB%E8%A7%86%E8%A7%89%E5%8C%BA%EF%BC%88%E5%93%81%E7%89%8C%E5%AD%97%E6%A0%87+%2B+%E7%AE%80%E7%9F%AD%E5%AE%A3%E8%A8%80+%2B+%E4%B8%89%E8%AF%8D%E5%AE%9A%E4%BD%8D%EF%BC%89%EF%BC%9B01+%E8%89%B2%E5%BD%A9%E7%B3%BB%E7%BB%9F%EF%BC%88%E4%B8%BB%E8%89%B2%2F%E8%BE%85%E5%8A%A9%E8%89%B2%2F%E7%82%B9%E7%BC%80%E8%89%B2%E5%9D%97%E5%B9%B6%E6%B8%85%E6%99%B0%E6%A0%87%E6%B3%A8+HEX+%E8%89%B2%E5%8F%B7%E3%80%81%E6%B8%90%E5%8F%98%E7%B3%BB%E7%BB%9F%E4%B8%8E%E9%85%8D%E8%89%B2%E7%BB%84%E5%90%88%EF%BC%89%EF%BC%9B02+%E5%AD%97%E4%BD%93%E7%B3%BB%E7%BB%9F%EF%BC%88%E6%A0%87%E9%A2%98%2F%E5%89%AF%E6%A0%87%E9%A2%98%2F%E6%AD%A3%E6%96%87%E5%B1%82%E7%BA%A7%E4%B8%8E%E5%AE%9E%E6%8E%92%E6%A0%B7%E4%BE%8B%EF%BC%89%EF%BC%9B03+%E8%A7%86%E8%A7%89%E8%AF%AD%E8%A8%80%EF%BC%885+%E5%BC%A0%E9%A3%8E%E6%A0%BC%E7%BB%9F%E4%B8%80%E7%9A%84%E6%91%84%E5%BD%B1%E8%B4%A8%E6%84%9F%E5%88%87%E7%89%87%EF%BC%89%EF%BC%9B04+%E5%93%81%E7%89%8C%E8%90%BD%E5%9C%B0%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%A7%E5%93%81%E5%8C%85%E8%A3%85%E3%80%81%E5%AE%98%E7%BD%91%E9%A6%96%E5%B1%8F%E3%80%81%E7%A7%BB%E5%8A%A8+UI%E3%80%813+%E5%BC%A0%E7%A4%BE%E5%AA%92%E6%B5%B7%E6%8A%A5%E3%80%81%E5%90%8D%E7%89%87%E4%B8%8E%E6%88%B7%E5%A4%96%E5%A4%A7%E7%89%8C%EF%BC%89%EF%BC%9B05+%E6%A0%85%E6%A0%BC%E4%B8%8E%E6%8C%89%E9%92%AE%E7%BB%84%E4%BB%B6%E8%A7%84%E8%8C%83%EF%BC%9B06+%E5%93%81%E7%89%8C%E5%9B%BE%E6%A0%87%E5%BA%93%EF%BC%9B07+%E5%BB%B6%E5%B1%95%E8%BE%85%E5%8A%A9%E5%9B%BE%E5%BD%A2%E4%B8%8E%E6%9D%90%E8%B4%A8%E7%BA%B9%E7%90%86%EF%BC%9B08+%E5%B7%A5%E8%89%BA%E5%BE%AE%E8%B7%9D%E7%BB%86%E8%8A%82%E3%80%82) · *作者: [simeon-sanai (@Naiknelofar788)](https://x.com/Naiknelofar788) · [X / Twitter](https://x.com/Naiknelofar788/status/2050229191841620373) · 2026-12-05*
 
+#### NB3-104 · [高对比活动海报：精准锁定粗黑字体与前景霓虹线条色号](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-hex-font-campaign-poster)
+
+`16:9` · `2K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-hex-font-campaign-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-104.jpg" alt="高对比活动海报：精准锁定粗黑字体与前景霓虹线条色号" width="380" /></a>
+
+深墨黑高对比活动主海报，指定粗黑几何标题字体与前景霓虹粉手写装饰线条色号。
+
+```text
+生成深墨黑（#111111）高对比促销活动主海报，指定粗黑几何展示字体纯白（#FFFFFF）排版大标题，并叠加精准霓虹粉（#EC4899）立体手写装饰线条缠绕在字面上方。
+```
+
+> 💡 **實戰工作流建議:** 替换标题文案与霓虹线条色号即可在 1 分钟内复用至黑五、双十二及年终大促海报。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-hex-font-campaign-poster) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-104&capability=hex-font-control&scene=brand-poster&prompt=%E7%94%9F%E6%88%90%E6%B7%B1%E5%A2%A8%E9%BB%91%EF%BC%88%23111111%EF%BC%89%E9%AB%98%E5%AF%B9%E6%AF%94%E4%BF%83%E9%94%80%E6%B4%BB%E5%8A%A8%E4%B8%BB%E6%B5%B7%E6%8A%A5%EF%BC%8C%E6%8C%87%E5%AE%9A%E7%B2%97%E9%BB%91%E5%87%A0%E4%BD%95%E5%B1%95%E7%A4%BA%E5%AD%97%E4%BD%93%E7%BA%AF%E7%99%BD%EF%BC%88%23FFFFFF%EF%BC%89%E6%8E%92%E7%89%88%E5%A4%A7%E6%A0%87%E9%A2%98%EF%BC%8C%E5%B9%B6%E5%8F%A0%E5%8A%A0%E7%B2%BE%E5%87%86%E9%9C%93%E8%99%B9%E7%B2%89%EF%BC%88%23EC4899%EF%BC%89%E7%AB%8B%E4%BD%93%E6%89%8B%E5%86%99%E8%A3%85%E9%A5%B0%E7%BA%BF%E6%9D%A1%E7%BC%A0%E7%BB%95%E5%9C%A8%E5%AD%97%E9%9D%A2%E4%B8%8A%E6%96%B9%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>05. 透明背景与贴纸素材</strong> — <code>ALPHA PNG</code> (10 則提示詞)</summary>
+<summary><strong>05. 透明背景与贴纸素材</strong> — <code>ALPHA PNG</code> (11 則提示詞)</summary>
 
 > 直接生成边缘抗锯齿、无白边残留的原生 RGBA 透明底 PNG 素材，涵盖等距视角游戏道具、玻璃拟态 UI 徽章与播客贴纸，拖入画布或引擎即可使用。
 >
@@ -1233,10 +1297,26 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-kneaded-clay-3d-character-icon-cutout) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-090&capability=transparent-cutout&scene=game-assets&prompt=%E5%8F%AF%E7%88%B1%E7%9A%84+3D+%E5%93%91%E5%85%89%E6%89%8B%E6%8D%8F%E9%BB%8F%E5%9C%9F%E5%9B%BE%E6%A0%87%E9%A3%8E%E6%B8%B2%E6%9F%93%EF%BC%9Aa+streetwear+vinyl-toy+character+wearing+a+ribbed+purple+beanie%2C+teal+puffer+vest%2C+baggy+denim%2C+and+pink+sneakers%EF%BC%8C%E6%AD%A3%E5%9C%A8throwing+playful+rock-on+hand+signs+with+rosy+cheeks+and+cheerful+energy%E3%80%82%E5%9C%86%E6%B6%A6+Q+%E7%89%88%E6%BD%AE%E7%8E%A9%E6%AF%94%E4%BE%8B%EF%BC%8C%E6%9F%94%E5%92%8C%E9%9B%95%E5%A1%91%E8%A4%B6%E7%9A%B1%E7%BB%86%E8%8A%82%EF%BC%8C%E7%B2%BE%E7%BB%86%E5%91%88%E7%8E%B0%E6%AF%9B%E7%BA%BF%E5%B8%BD%E7%BB%87%E7%BA%B9%E4%B8%8E%E5%93%91%E5%85%89%E6%90%AA%E8%83%B6%E8%B4%A8%E6%84%9F%E5%AF%B9%E6%AF%94%EF%BC%8C%E7%82%B9%E7%BC%80%E8%96%B0%E8%A1%A3%E8%8D%89%E7%B4%AB%E3%80%81%E8%96%84%E8%8D%B7%E9%9D%92%E4%B8%8E%E6%B3%A1%E6%B3%A1%E7%B3%96%E7%B2%89%E9%AB%98%E9%A5%B1%E5%92%8C%E6%92%9E%E8%89%B2%E3%80%82%E4%B8%BB%E4%BD%93%E5%B1%85%E4%B8%AD%E5%AD%A4%E7%AB%8B%E4%BA%8E%E6%9E%81%E7%AE%80%E5%B9%B2%E5%87%80%E7%9A%84%E6%97%A0%E7%BC%9D%E7%BA%AF%E8%89%B2%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%EF%BC%8C%E6%9F%94%E5%92%8C%E6%BC%AB%E5%B0%84%E7%8E%AF%E5%A2%83%E5%85%89%E4%B8%8E%E7%BB%86%E8%85%BB%E8%84%9A%E5%BA%95%E6%8E%A5%E8%A7%A6%E9%98%B4%E5%BD%B1%EF%BC%8C%E7%9B%B2%E7%9B%92%E6%94%B6%E8%97%8F%E7%BA%A7%E7%8E%A9%E5%85%B7%E8%B4%A8%E6%84%9F%EF%BC%8C4...) · *作者: [Amira Zairi (@azed_ai)](https://x.com/azed_ai) · [X / Twitter](https://x.com/azed_ai/status/2128806280588669044) · 2026-12-05*
 
+#### NB3-105 · [米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-transparent-boucle-cutout)
+
+`4:3` · `2K` · `电商主图与商品精修` `UI 与落地页设计画布`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-transparent-boucle-cutout" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-105.jpg" alt="米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出" width="380" /></a>
+
+高精度提取米色羊羔绒单人沙发，输出纯正透明 Alpha 通道 PNG 主体素材，边缘细腻零白边。
+
+```text
+高精度提取米色纹理羊羔绒单人沙发，输出纯正透明 Alpha 通道 PNG 主体素材，完整保留织物毛绒边缘且零白边、零背景溢色。
+```
+
+> 💡 **實戰工作流建議:** 导出的透明 PNG 可直接拖进 OpenDesign 画布、PPT 或电商详情页模板复用。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-transparent-boucle-cutout) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-105&capability=transparent-cutout&scene=ecommerce-product&prompt=%E9%AB%98%E7%B2%BE%E5%BA%A6%E6%8F%90%E5%8F%96%E7%B1%B3%E8%89%B2%E7%BA%B9%E7%90%86%E7%BE%8A%E7%BE%94%E7%BB%92%E5%8D%95%E4%BA%BA%E6%B2%99%E5%8F%91%EF%BC%8C%E8%BE%93%E5%87%BA%E7%BA%AF%E6%AD%A3%E9%80%8F%E6%98%8E+Alpha+%E9%80%9A%E9%81%93+PNG+%E4%B8%BB%E4%BD%93%E7%B4%A0%E6%9D%90%EF%BC%8C%E5%AE%8C%E6%95%B4%E4%BF%9D%E7%95%99%E7%BB%87%E7%89%A9%E6%AF%9B%E7%BB%92%E8%BE%B9%E7%BC%98%E4%B8%94%E9%9B%B6%E7%99%BD%E8%BE%B9%E3%80%81%E9%9B%B6%E8%83%8C%E6%99%AF%E6%BA%A2%E8%89%B2%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>06. 可编辑文字与曲面贴合</strong> — <code>SVG + WRAP</code> (10 則提示詞)</summary>
+<summary><strong>06. 可编辑文字与曲面贴合</strong> — <code>SVG + WRAP</code> (12 則提示詞)</summary>
 
 > 支持分层矢量 SVG 与原地文字编辑，可将平面包装精准贴合至弧形瓶身并同步生成物理光折射；移动画面物体时，地面投影与水面波纹倒影自动跟随更新。
 >
@@ -1402,10 +1482,42 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=engraved-crystal-clear-holographic-acrylic-business-card) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-092&capability=editable-svg-scene&scene=brand-poster&prompt=%E8%B5%9B%E5%8D%9A%E6%9C%AA%E6%9D%A5%E7%BE%8E%E5%AD%A6%E8%B6%85%E5%86%99%E5%AE%9E%E5%BE%AE%E8%B7%9D%E6%91%84%E5%BD%B1%EF%BC%9A%E4%B8%80%E5%8F%AA%E5%B7%A6%E6%89%8B%E6%8D%8F%E6%8C%81%E7%9D%80%E4%B8%80%E5%BC%A0%E6%A8%AA%E5%90%91%E6%97%A0%E8%BE%B9%E6%A1%86%E6%B0%B4%E6%99%B6%E9%80%8F%E6%98%8E%E4%BA%9A%E5%85%8B%E5%8A%9B%E5%90%8D%E7%89%87%EF%BC%88%E6%A0%87%E5%87%86+3.5%C3%972+%E8%8B%B1%E5%AF%B8%E6%AF%94%E4%BE%8B%EF%BC%89%EF%BC%8C%E5%8D%A0%E6%8D%AE%E7%94%BB%E9%9D%A2%E4%B8%BB%E4%BD%93%E3%80%82%E5%90%8D%E7%89%87%E5%9C%86%E8%A7%92%E8%BE%B9%E7%BC%98%E9%80%8F%E5%87%BA%E6%9F%94%E5%92%8C%E7%9A%84%E7%94%B5%E5%85%89%E8%93%9D%E3%80%81%E5%93%81%E7%BA%A2%E4%B8%8E%E7%B4%AB%E7%BD%97%E5%85%B0%E6%B8%90%E5%8F%98%E9%9C%93%E8%99%B9%E5%85%89%E6%99%95%EF%BC%8C%E5%B9%B6%E5%9C%A8%E6%B7%B1%E8%89%B2%E8%99%9A%E5%8C%96%E7%A7%91%E6%8A%80%E8%83%8C%E6%99%AF%E8%A1%AC%E6%89%98%E4%B8%8B%E4%BA%8E%E6%8C%87%E5%B0%96%E6%8A%95%E5%B0%84%E5%87%BA%E7%9C%9F%E5%AE%9E%E5%BD%A9%E8%89%B2%E5%8F%8D%E5%85%89%E3%80%82%E5%90%8D%E7%89%87%E9%80%8F%E6%98%8E%E8%A1%A8%E9%9D%A2%E7%B2%BE%E5%AF%86%E6%BF%80%E5%85%89%E8%9A%80%E5%88%BB%E6%B8%85%E6%99%B0%E6%98%93%E8%AF%BB%E7%9A%84%E5%95%86%E4%B8%9A%E6%8E%92%E7%89%88%EF%BC%9A%E5%B7%A6%E4%B8%8A%E8%A7%92%E4%B8%BA%E5%93%81%E7%89%8C%E5%9B%BE%E6%A0%87%E4%B8%8E%E3%80%8COpenAI%E3%80%8D%EF%BC%8C%E4%B8%AD%E5%B7%A6%E4%B8%BA%E3%80%8CSam+Altman%E3%80%8D%E4%B8%8E%E8%81%8C%E4%BD%8D%E3%80%8CCEO%E3%80%8D%EF%BC%8C%E5%8F%B3%E4%BE%A7%E6%95%B4%E9%BD%90%E6%8E%92%E5%B8%83%E7%94%B5%E8%AF%9D%E3%80%81%E9%82%AE%E7%AE%B1%E3%80%81%E5%AE%98%E7%BD%91%E4%B8%8E+X+%E8%B4%A6%E5%8F%B7%E7%9F%A2%E9%87%8F%E5%9B%BE%E6%A0%87%E4%BF%A1%E6%81%AF%EF%BC%8C%E5%BA%95%E9%83%A8%E5%B1%85%E4%B8%AD%E5%88%BB%E6%9C%89%E6%A0%87%E8%AF%AD%E3%80%8CAdvancing+safe+AGI+for+humanity%E3%80%8D%E3%80%82) · *作者: [宝玉 (@dotey)](https://x.com/dotey) · [X / Twitter](https://x.com/dotey/status/1996091290509832533) · 2026-12-05*
 
+#### NB3-106 · [影棚创作者手持精华铝瓶：支持曲面贴标与可编辑 SVG 卖点层](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-svg-creator-serum-bottle)
+
+`16:9` · `2K` · `电商主图与商品精修` `视频首帧修复与商品替换`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-svg-creator-serum-bottle" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-106.jpg" alt="影棚创作者手持精华铝瓶：支持曲面贴标与可编辑 SVG 卖点层" width="380" /></a>
+
+专业影棚测评创作者手持银色精华铝瓶，支持瓶身曲面文字贴合与可编辑 SVG 卖点叠加层。
+
+```text
+专业暗调影棚测评创作者微笑手持银色拉丝铝瓶精华，柔光箱轮廓光打亮金属质感，瓶身支持曲面标签自然弯折贴合，画面左侧预留干净负空间用于叠加可编辑 SVG 卖点标题。
+```
+
+> 💡 **實戰工作流建議:** 极适合作为 YouTube 封面与信息流首图，文字层导出 SVG 后可随时做 A/B 卖点测试。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-svg-creator-serum-bottle) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-106&capability=editable-svg-scene&scene=ecommerce-product&prompt=%E4%B8%93%E4%B8%9A%E6%9A%97%E8%B0%83%E5%BD%B1%E6%A3%9A%E6%B5%8B%E8%AF%84%E5%88%9B%E4%BD%9C%E8%80%85%E5%BE%AE%E7%AC%91%E6%89%8B%E6%8C%81%E9%93%B6%E8%89%B2%E6%8B%89%E4%B8%9D%E9%93%9D%E7%93%B6%E7%B2%BE%E5%8D%8E%EF%BC%8C%E6%9F%94%E5%85%89%E7%AE%B1%E8%BD%AE%E5%BB%93%E5%85%89%E6%89%93%E4%BA%AE%E9%87%91%E5%B1%9E%E8%B4%A8%E6%84%9F%EF%BC%8C%E7%93%B6%E8%BA%AB%E6%94%AF%E6%8C%81%E6%9B%B2%E9%9D%A2%E6%A0%87%E7%AD%BE%E8%87%AA%E7%84%B6%E5%BC%AF%E6%8A%98%E8%B4%B4%E5%90%88%EF%BC%8C%E7%94%BB%E9%9D%A2%E5%B7%A6%E4%BE%A7%E9%A2%84%E7%95%99%E5%B9%B2%E5%87%80%E8%B4%9F%E7%A9%BA%E9%97%B4%E7%94%A8%E4%BA%8E%E5%8F%A0%E5%8A%A0%E5%8F%AF%E7%BC%96%E8%BE%91+SVG+%E5%8D%96%E7%82%B9%E6%A0%87%E9%A2%98%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
+#### NB3-111 · [琉璃质感高端香氛一句话整套电商上架图与 SVG 卖点卡](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-glass-fragrance-kit)
+
+`16:9` · `2K` · `电商主图与商品精修` `品牌海报与可编辑物料`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-glass-fragrance-kit" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-111.jpg" alt="琉璃质感高端香氛一句话整套电商上架图与 SVG 卖点卡" width="380" /></a>
+
+为琉璃质感高端香氛生成电商上架套图：透明底主图、桌面物理折射光影与可编辑 SVG 卖点卡。
+
+```text
+为琉璃质感手工吹制高端香氛生成整套电商上架视觉：桌面真实焦散折射光影、透明底主图以及配套极简排版的可编辑 SVG 商品卖点规格卡。
+```
+
+> 💡 **實戰工作流建議:** 搭配 Agent 套图模式一次出齐主图、卖点信息图与投放广告图，大幅压缩新品上架周期。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-glass-fragrance-kit) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-111&capability=editable-svg-scene&scene=ecommerce-product&prompt=%E4%B8%BA%E7%90%89%E7%92%83%E8%B4%A8%E6%84%9F%E6%89%8B%E5%B7%A5%E5%90%B9%E5%88%B6%E9%AB%98%E7%AB%AF%E9%A6%99%E6%B0%9B%E7%94%9F%E6%88%90%E6%95%B4%E5%A5%97%E7%94%B5%E5%95%86%E4%B8%8A%E6%9E%B6%E8%A7%86%E8%A7%89%EF%BC%9A%E6%A1%8C%E9%9D%A2%E7%9C%9F%E5%AE%9E%E7%84%A6%E6%95%A3%E6%8A%98%E5%B0%84%E5%85%89%E5%BD%B1%E3%80%81%E9%80%8F%E6%98%8E%E5%BA%95%E4%B8%BB%E5%9B%BE%E4%BB%A5%E5%8F%8A%E9%85%8D%E5%A5%97%E6%9E%81%E7%AE%80%E6%8E%92%E7%89%88%E7%9A%84%E5%8F%AF%E7%BC%96%E8%BE%91+SVG+%E5%95%86%E5%93%81%E5%8D%96%E7%82%B9%E8%A7%84%E6%A0%BC%E5%8D%A1%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>07. 深度映射与真实重打光</strong> — <code>3D RELIGHT</code> (10 則提示詞)</summary>
+<summary><strong>07. 深度映射与真实重打光</strong> — <code>3D RELIGHT</code> (12 則提示詞)</summary>
 
 > 借助模型内置深度图与表面法线理解，将棚拍图无缝重打为黄金时刻逆光、赛博霓虹或火把点光源，并让新植入商品自带接触阴影与环境反射。
 >
@@ -1571,10 +1683,42 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=low-key-charcoal-studio-rembrandt-rim-light-menswear) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-094&capability=depth-relighting&scene=ecommerce-product&prompt=%E9%AB%98%E7%AB%AF%E5%A5%A2%E4%BE%88%E5%93%81%E7%94%B7%E8%A3%85%E5%BD%B1%E6%A3%9A%E5%B9%BF%E5%91%8A%E5%A4%A7%E7%89%87%EF%BC%9A%E4%B8%80%E4%BD%8D%E5%B9%B4%E8%BD%BB%E6%AC%A7%E6%B4%B2%E7%94%B7%E6%A8%A1%E6%B2%89%E7%A8%B3%E6%8C%BA%E6%8B%94%E5%9C%B0%E7%AB%8B%E4%BA%8E%E6%97%A0%E7%BC%9D%E6%B7%B1%E7%82%AD%E7%81%B0%E5%93%91%E5%85%89%E8%83%8C%E6%99%AF%E5%89%8D%EF%BC%8C%E8%BA%AB%E7%A9%BFa+razor-sharp+bespoke+deep+black+wool+suit%2C+crisp+white+dress+shirt%2C+black+silk+tie+with+silver+tie+bar%2C+and+white+pocket+square%E3%80%82%E7%94%B5%E5%BD%B1%E7%BA%A7%E4%BD%8E%E8%B0%83%E5%B8%83%E5%85%89%EF%BC%9A%E5%8D%95%E7%9B%8F%E5%AE%9A%E5%90%91%E6%9F%94%E5%85%89%E7%AE%B1%E5%9C%A8%E9%A2%A7%E9%AA%A8%E4%B8%8E%E7%99%BD%E8%A1%AC%E8%A1%AB%E9%A2%86%E5%8F%A3%E5%A1%91%E5%87%BA%E7%B2%BE%E8%87%B4%E4%BC%A6%E5%8B%83%E6%9C%97%E9%AB%98%E5%85%89%EF%BC%8C%E8%BE%85%E4%BB%A5%E5%85%8B%E5%88%B6%E7%9A%84%E5%90%8E%E4%BE%A7%E8%BD%AE%E5%BB%93%E5%85%89%E5%B0%86%E7%BA%AF%E9%BB%91%E7%BE%8A%E6%AF%9B%E9%A9%B3%E9%A2%86%E4%B8%8E%E6%B7%B1%E6%9A%97%E8%83%8C%E6%99%AF%E6%B8%85%E6%99%B0%E5%88%86%E7%A6%BB%E3%80%8285mm+f%2F1.8+%E5%8D%95%E5%8F%8D%E6%8B%8D%E6%91%84%EF%BC%8C%E7%84%A6%E7%82%B9%E7%B2%BE%E5%87%86%E9%94%81%E5%AE%9A%E8%87%AA%E7%84%B6%E7%9A%AE%E8%82%A4%E6%AF%9B%E5%AD%94%E4%B8%8E%E8%A5%BF%E8%A3%85%E7%B2%BE%E7%BA%BA%E7%BB%87%E7%BA%B9%EF%BC%8C%E6%9A%97%E9%83%A8%E6%B2%89%E7%A8%B3%E5%AF%8C%E6%9C%89%E5%B1%82%E6%AC%A1%EF%BC%8C%E9%AB%98%E7%AB%AF%E6%9D%82%E5%BF%97%E5%B0%81%E9%9D%A2%E7%BA%A7%E8%B0%83%E8%89%B2%EF%BC%8CRAW+8K+%E8%B6%85%E5%86%99%E5%AE%9E%E7%94%BB%E8%B4%A8%E3%80%82) · *作者: [Johnn (@john_my07)](https://x.com/john_my07) · [X / Twitter](https://x.com/john_my07/status/2075071069073862733) · 2026-12-05*
 
+#### NB3-107 · [基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-depth-relight-golden-hour-sofa)
+
+`16:9` · `2K` · `电商主图与商品精修` `视频首帧修复与商品替换`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-depth-relight-golden-hour-sofa" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-107.jpg" alt="基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影" width="380" /></a>
+
+基于深度图与表面朝向重新打光：把冷灰漫反射光改为右侧低角度金黄日落长投影。
+
+```text
+基于深度图与表面朝向对羊羔绒沙发室内场景重新打光：将原本冷灰漫反射光线切换为右侧低角度金黄日落斜射光，呈现物理真实的暖色高光与拉长柔和投影。
+```
+
+> 💡 **實戰工作流建議:** 无需重新布光重拍，一张商品实拍图即可快速生成清晨、午后与日落多套氛围图。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-depth-relight-golden-hour-sofa) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-107&capability=depth-relighting&scene=ecommerce-product&prompt=%E5%9F%BA%E4%BA%8E%E6%B7%B1%E5%BA%A6%E5%9B%BE%E4%B8%8E%E8%A1%A8%E9%9D%A2%E6%9C%9D%E5%90%91%E5%AF%B9%E7%BE%8A%E7%BE%94%E7%BB%92%E6%B2%99%E5%8F%91%E5%AE%A4%E5%86%85%E5%9C%BA%E6%99%AF%E9%87%8D%E6%96%B0%E6%89%93%E5%85%89%EF%BC%9A%E5%B0%86%E5%8E%9F%E6%9C%AC%E5%86%B7%E7%81%B0%E6%BC%AB%E5%8F%8D%E5%B0%84%E5%85%89%E7%BA%BF%E5%88%87%E6%8D%A2%E4%B8%BA%E5%8F%B3%E4%BE%A7%E4%BD%8E%E8%A7%92%E5%BA%A6%E9%87%91%E9%BB%84%E6%97%A5%E8%90%BD%E6%96%9C%E5%B0%84%E5%85%89%EF%BC%8C%E5%91%88%E7%8E%B0%E7%89%A9%E7%90%86%E7%9C%9F%E5%AE%9E%E7%9A%84%E6%9A%96%E8%89%B2%E9%AB%98%E5%85%89%E4%B8%8E%E6%8B%89%E9%95%BF%E6%9F%94%E5%92%8C%E6%8A%95%E5%BD%B1%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
+#### NB3-113 · [科幻硬核实景大片多比例广告套组（1:1 / 9:16 / 16:9 一次出）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-scifi-editorial-campaign)
+
+`16:9` · `2K` · `品牌海报与可编辑物料` `视频首帧修复与商品替换`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-scifi-editorial-campaign" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-113.jpg" alt="科幻硬核实景大片多比例广告套组（1:1 / 9:16 / 16:9 一次出）" width="380" /></a>
+
+科幻硬核实景质感品牌大片套组：多比例自适应排版、金属头盔反光与严格品牌 HEX 色板锁定。
+
+```text
+打造硬核科幻电影实景质感品牌广告大片套组，呈现强烈方向性轮廓光、金属面罩真实反射与严格品牌 HEX 色板锁定，一次适配 1:1 社媒方图、9:16 竖屏短视频封面与 16:9 宽屏头图。
+```
+
+> 💡 **實戰工作流建議:** 一次生成三大主流投放比例，省去投流素材反复裁切补边的返工成本。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-scifi-editorial-campaign) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-113&capability=depth-relighting&scene=brand-poster&prompt=%E6%89%93%E9%80%A0%E7%A1%AC%E6%A0%B8%E7%A7%91%E5%B9%BB%E7%94%B5%E5%BD%B1%E5%AE%9E%E6%99%AF%E8%B4%A8%E6%84%9F%E5%93%81%E7%89%8C%E5%B9%BF%E5%91%8A%E5%A4%A7%E7%89%87%E5%A5%97%E7%BB%84%EF%BC%8C%E5%91%88%E7%8E%B0%E5%BC%BA%E7%83%88%E6%96%B9%E5%90%91%E6%80%A7%E8%BD%AE%E5%BB%93%E5%85%89%E3%80%81%E9%87%91%E5%B1%9E%E9%9D%A2%E7%BD%A9%E7%9C%9F%E5%AE%9E%E5%8F%8D%E5%B0%84%E4%B8%8E%E4%B8%A5%E6%A0%BC%E5%93%81%E7%89%8C+HEX+%E8%89%B2%E6%9D%BF%E9%94%81%E5%AE%9A%EF%BC%8C%E4%B8%80%E6%AC%A1%E9%80%82%E9%85%8D+1%3A1+%E7%A4%BE%E5%AA%92%E6%96%B9%E5%9B%BE%E3%80%819%3A16+%E7%AB%96%E5%B1%8F%E7%9F%AD%E8%A7%86%E9%A2%91%E5%B0%81%E9%9D%A2%E4%B8%8E+16%3A9+%E5%AE%BD%E5%B1%8F%E5%A4%B4%E5%9B%BE%E3%80%82) · *作者: [NASA / OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://images.nasa.gov/details/as11-40-5903) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>08. 原生 8K 与无损上采样</strong> — <code>NATIVE 8K</code> (10 則提示詞)</summary>
+<summary><strong>08. 原生 8K 与无损上采样</strong> — <code>NATIVE 8K</code> (11 則提示詞)</summary>
 
 > 直出户外大牌印刷级 8K 原图，或将 2K/4K 稿件无损上采样至 8K，严格锁定微小文字、皮革毛孔、拉丝金属与角色五官，拒绝多余纹理幻觉。
 >
@@ -1743,10 +1887,26 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=geographic-map-to-3d-miniature-city-relief-macro-diorama) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-096&capability=native-8k-upscale&scene=explainer-ppt&prompt=%E4%B8%80%E5%BC%A0%E6%9E%81%E5%85%B7%E7%BB%86%E8%8A%82%E7%9A%84%E8%B6%85%E5%86%99%E5%AE%9E%E4%BF%AF%E6%8B%8D%E5%BE%AE%E8%B7%9D%E6%91%84%E5%BD%B1%EF%BC%9A%E7%94%BB%E9%9D%A2%E9%93%BA%E5%B1%95%E7%9D%80%E4%B8%80%E5%BC%A0%E7%9C%9F%E5%AE%9E%E7%B2%BE%E5%87%86%E7%9A%84%E5%A4%8D%E5%8F%A4%E7%BA%B8%E8%B4%A8%E5%9C%B0%E7%90%86%E5%9C%B0%E5%9B%BE%EF%BC%8C%E6%B8%85%E6%99%B0%E7%BB%98%E5%88%B6%E7%9D%80California%2C+United+States%E7%9A%84%E6%B5%B7%E5%B2%B8%E7%BA%BF%E4%B8%8E%E5%9F%8E%E5%B8%82%E8%B7%AF%E7%BD%91%E3%80%82%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E5%AF%B9%E5%BA%94%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%9C%B0%E7%90%86%E5%9D%90%E6%A0%87%E5%A4%84%EF%BC%8C%E4%B8%80%E5%BA%A7%E7%B2%BE%E9%9B%95%E7%BB%86%E7%90%A2%E7%9A%84San+Francisco+3D+%E5%BE%AE%E7%BC%A9%E5%BB%BA%E7%AD%91%E6%99%AF%E8%A7%82%E4%BB%8E%E7%BA%B8%E9%9D%A2%E8%87%AA%E7%84%B6%E7%AB%8B%E4%BD%93%E5%8D%87%E8%B5%B7%EF%BC%8C%E7%B2%BE%E7%BB%86%E5%91%88%E7%8E%B0%E6%A0%87%E5%BF%97%E6%80%A7%E5%A4%A7%E6%A1%A5%E3%80%81%E6%91%A9%E5%A4%A9%E5%A1%94%E6%A5%BC%E3%80%81%E5%8E%86%E5%8F%B2%E8%81%94%E6%8E%92%E4%BD%8F%E5%AE%85%E3%80%81%E8%BF%B7%E4%BD%A0%E8%A1%97%E8%BD%A6%E3%80%81%E9%80%9A%E9%80%8F%E6%A0%91%E8%84%82%E6%B5%B7%E6%B9%BE%E4%B8%8E%E5%BE%AE%E7%BC%A9%E7%BB%BF%E6%A4%8D%E3%80%82%E9%80%BC%E7%9C%9F%E7%9A%84%E5%BB%BA%E7%AD%91%E6%A8%A1%E5%9E%8B%E6%89%8B%E5%B7%A5%E6%9D%90%E8%B4%A8%E3%80%81%E6%9E%81%E6%B8%85%E5%BE%AE%E7%BC%A9%E5%BB%BA%E7%AD%91%E7%BA%B9%E7%90%86%E3%80%81%E6%B5%85%E6%99%AF%E6%B7%B1%E5%BE%AE%E8%B7%9D%E8%99%9A%E5%8C%96%E3%80%81%E6%B8%A9%E6%9A%96%E5%AE%9A%E5%90%91%E5%BD%B1%E6%A3%9A%E6%97%A5%E5%85%89%E4%B8%8E%E6%9F%94%E5%92%8C%E6%8A%95%E5%BD%B1%EF%BC%8C1%3A1+%E6%96%B9%E5%BD%A2%E6%9E%84%E5%9B%BE%EF%BC%8C8K+%E9%94%90%E5%88%A9%E7%94%BB%E8%B4%A8%E3%80%82) · *作者: [Mo (@Kerroudjm)](https://x.com/Kerroudjm) · [X / Twitter](https://x.com/Kerroudjm/status/2008937653694013753) · 2026-12-05*
 
+#### NB3-108 · [黑白大三角钢琴琴弦与音锤原生 8K 微距无损上采样](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-8k-grand-piano-macro)
+
+`4:3` · `8K` · `品牌海报与可编辑物料` `视频首帧修复与商品替换`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-8k-grand-piano-macro" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-108.jpg" alt="黑白大三角钢琴琴弦与音锤原生 8K 微距无损上采样" width="380" /></a>
+
+黑白大三角钢琴金属琴弦、弦枕与阻尼音锤微距摄影，原生 8K 直接上采样呈现极高锐度且无伪影。
+
+```text
+黑白大三角钢琴金属缠绕琴弦、铸铁弦轴与毛毡阻尼音锤微距摄影，执行原生 8K 无损直接上采样，清晰呈现金属拉丝纹路与微米级毛毡质感，零畸变伪影。
+```
+
+> 💡 **實戰工作流建議:** 用高密度平行金属琴弦测试 8K 上采样，最能检验是否出现摩尔纹与纹理糊化。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-8k-grand-piano-macro) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-108&capability=native-8k-upscale&scene=brand-poster&prompt=%E9%BB%91%E7%99%BD%E5%A4%A7%E4%B8%89%E8%A7%92%E9%92%A2%E7%90%B4%E9%87%91%E5%B1%9E%E7%BC%A0%E7%BB%95%E7%90%B4%E5%BC%A6%E3%80%81%E9%93%B8%E9%93%81%E5%BC%A6%E8%BD%B4%E4%B8%8E%E6%AF%9B%E6%AF%A1%E9%98%BB%E5%B0%BC%E9%9F%B3%E9%94%A4%E5%BE%AE%E8%B7%9D%E6%91%84%E5%BD%B1%EF%BC%8C%E6%89%A7%E8%A1%8C%E5%8E%9F%E7%94%9F+8K+%E6%97%A0%E6%8D%9F%E7%9B%B4%E6%8E%A5%E4%B8%8A%E9%87%87%E6%A0%B7%EF%BC%8C%E6%B8%85%E6%99%B0%E5%91%88%E7%8E%B0%E9%87%91%E5%B1%9E%E6%8B%89%E4%B8%9D%E7%BA%B9%E8%B7%AF%E4%B8%8E%E5%BE%AE%E7%B1%B3%E7%BA%A7%E6%AF%9B%E6%AF%A1%E8%B4%A8%E6%84%9F%EF%BC%8C%E9%9B%B6%E7%95%B8%E5%8F%98%E4%BC%AA%E5%BD%B1%E3%80%82) · *作者: [Robert Cavlovic (Unsplash) (@robertcavlovic)](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · [banana3.live Studio](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>09. 14 图品牌与角色一致性</strong> — <code>14-REF LOCK</code> (10 則提示詞)</summary>
+<summary><strong>09. 14 图品牌与角色一致性</strong> — <code>14-REF LOCK</code> (12 則提示詞)</summary>
 
 > 一次喂入 6 至 14 张品牌规范、产品多角度或角色设定图，稳定产出视觉高度统一的全渠道战役主图、游戏角色四视图与系列解说课件。
 >
@@ -1944,10 +2104,42 @@ Nano Banana 3 全面邁向像素級精準蒙版編輯、原生 8K 商業輸出�
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=8-angle-360-degree-product-turnaround-sheet-2x4-grid) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-098&capability=multi-ref-consistency&scene=ecommerce-product&prompt=%E4%B8%BA%E4%B8%8A%E4%BC%A0%E5%8F%82%E8%80%83%E5%9B%BE%E4%B8%AD%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%95%86%E5%93%81%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0+360%C2%B0+%E5%85%A8%E8%A7%92%E5%BA%A6%E5%B7%A5%E4%B8%9A%E7%BA%A7%E4%BA%A7%E5%93%81%E6%97%8B%E8%BD%AC%E8%AE%BE%E5%AE%9A%E8%A1%A8%E3%80%82%E9%87%87%E7%94%A8%E5%B9%B2%E5%87%80%E7%9A%84+2%C3%974+%E7%BD%91%E6%A0%BC%E5%B1%95%E7%A4%BA+8+%E4%B8%AA%E5%AE%8C%E6%95%B4%E4%BA%A7%E5%93%81%E6%A3%9A%E6%8B%8D%E8%A7%86%E8%A7%92%EF%BC%8C%E6%8C%89%E9%A1%BA%E6%97%B6%E9%92%88%E6%AF%8F%E6%A0%BC%E7%B2%BE%E5%87%86%E6%97%8B%E8%BD%AC+45%C2%B0%EF%BC%9A%E6%AD%A3%E9%9D%A2%EF%BC%880%C2%B0%EF%BC%89%E3%80%81%E5%8F%B3%E5%89%8D%EF%BC%8845%C2%B0%EF%BC%89%E3%80%81%E5%8F%B3%E4%BE%A7%EF%BC%8890%C2%B0%EF%BC%89%E3%80%81%E5%8F%B3%E5%90%8E%EF%BC%88135%C2%B0%EF%BC%89%E3%80%81%E8%83%8C%E9%9D%A2%EF%BC%88180%C2%B0%EF%BC%89%E3%80%81%E5%B7%A6%E5%90%8E%EF%BC%88225%C2%B0%EF%BC%89%E3%80%81%E5%B7%A6%E4%BE%A7%EF%BC%88270%C2%B0%EF%BC%89%E3%80%81%E5%B7%A6%E5%89%8D%EF%BC%88315%C2%B0%EF%BC%89%E3%80%82%E5%9C%A8%E5%85%A8%E9%83%A8+8+%E4%B8%AA%E8%A7%86%E8%A7%92%E4%B8%AD%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E7%89%A9%E4%BD%93%E7%9A%84%E8%BD%AE%E5%BB%93%E6%AF%94%E4%BE%8B%E3%80%81%E5%93%81%E7%89%8C%E9%85%8D%E8%89%B2%E3%80%81%E9%87%91%E5%B1%9E%2F%E5%93%91%E5%85%89%E6%9D%90%E8%B4%A8%E3%80%81%E6%9B%B2%E9%9D%A2%E7%8E%AF%E7%BB%95+Logo%E3%80%81%E8%90%A5%E5%85%BB%E6%88%90%E5%88%86%E8%A1%A8%E3%80%81%E6%9D%A1%E5%BD%A2%E7%A0%81%E4%B8%8E%E5%BE%AE%E5%B0%8F%E5%8D%B0%E5%88%B7%E5%AD%97%E6%A0%B7%E3%80%82%E6%89%80%E6%9C%89%E7%94%BB%E9%9D%A2%E4%BF%9D%E6%8C%81%E5%AE%8C%E5%85%A8%E4%B8%80%E8%87%B4%E7%9A%84%E7%BC%A9%E6%94%BE%E6%AF%94%E4%BE%8B%E3%80%81%E6%9C%BA%E4%BD%8D%E9%AB%98%E5%BA%A6%E4%B8%8E%E5%B1%85%E4%B8%AD%E6%9E%84%E5%9B%BE%EF%BC%8C%E6%B5%85%E7%81%B0%E6%97%A0%E7%BC%9D%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%EF%BC%8C%E6%9F%94%E5%92%8C%E4%B8%80%E8%87%B4%E7%9A%84%E8%87%AA%E7%84%B6%E6%A3%9A%E6%8B%8D%E5%B8%83%E5%85%89%E4%B8%8E%E7%BB%86%E5%BE%AE%E5%BA%95%E5%BD%B1%EF%BC%8C%E4%B8%8D%E6%B7%BB%E5%8A%A0%E4%BB%BB%E4%BD%95%E9%A2%9D%E5%A4%96%E6%A0%87%E6%B3%A8%E6%96%87%E5%AD%97%E3%80%82) · *作者: [Simone Canc (@simonecanciello)](https://x.com/simonecanciello) · [X / Twitter](https://x.com/simonecanciello/status/2124527658172088468) · 2026-12-05*
 
+#### NB3-109 · [多图参考杂志大片：人像、暖黄雕塑与青灰建筑三联视觉统一](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-14ref-editorial-trio-campaign)
+
+`16:9` · `2K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-14ref-editorial-trio-campaign" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-109.jpg" alt="多图参考杂志大片：人像、暖黄雕塑与青灰建筑三联视觉统一" width="380" /></a>
+
+传入人物实拍、暖黄石雕质感与青灰混凝土台阶多张参考图，产出同体系杂志级三联大片。
+
+```text
+绑定多张品牌视觉参考图（暖调人像棚拍光影、哑光暖黄石雕质感与青灰极简混凝土建筑台阶），生成色彩分级、胶片颗粒与影调高度统一的三联杂志级品牌大片。
+```
+
+> 💡 **實戰工作流建議:** 一次传入品牌手册参考图，即可成套生成风格完全一致的官网头图与社媒轮播图。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-14ref-editorial-trio-campaign) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-109&capability=multi-ref-consistency&scene=brand-poster&prompt=%E7%BB%91%E5%AE%9A%E5%A4%9A%E5%BC%A0%E5%93%81%E7%89%8C%E8%A7%86%E8%A7%89%E5%8F%82%E8%80%83%E5%9B%BE%EF%BC%88%E6%9A%96%E8%B0%83%E4%BA%BA%E5%83%8F%E6%A3%9A%E6%8B%8D%E5%85%89%E5%BD%B1%E3%80%81%E5%93%91%E5%85%89%E6%9A%96%E9%BB%84%E7%9F%B3%E9%9B%95%E8%B4%A8%E6%84%9F%E4%B8%8E%E9%9D%92%E7%81%B0%E6%9E%81%E7%AE%80%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%BB%BA%E7%AD%91%E5%8F%B0%E9%98%B6%EF%BC%89%EF%BC%8C%E7%94%9F%E6%88%90%E8%89%B2%E5%BD%A9%E5%88%86%E7%BA%A7%E3%80%81%E8%83%B6%E7%89%87%E9%A2%97%E7%B2%92%E4%B8%8E%E5%BD%B1%E8%B0%83%E9%AB%98%E5%BA%A6%E7%BB%9F%E4%B8%80%E7%9A%84%E4%B8%89%E8%81%94%E6%9D%82%E5%BF%97%E7%BA%A7%E5%93%81%E7%89%8C%E5%A4%A7%E7%89%87%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
+#### NB3-112 · [日落浮空岛奇幻世界观连续分镜与中英日三语可编辑海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-floating-island-multilang)
+
+`16:9` · `2K` · `透明底游戏资产与角色设定` `品牌海报与可编辑物料`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-floating-island-multilang" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-112.jpg" alt="日落浮空岛奇幻世界观连续分镜与中英日三语可编辑海报" width="380" /></a>
+
+日落浮空岛奇幻世界观连续分镜海报，导出中英日三语对齐的可编辑文字层套图。
+
+```text
+创作史诗级厚涂日落浮空岛奇幻世界观主视觉分镜，暖金大气透视与飞艇剪影，保持画面构图 100% 锁定，同步导出中、英、日三语对齐的可编辑文字层宣发海报。
+```
+
+> 💡 **實戰工作流建議:** 非常适合独立游戏出海首发，一套主视觉同步产出多语种商店封面与宣发海报。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-floating-island-multilang) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-112&capability=multi-ref-consistency&scene=game-assets&prompt=%E5%88%9B%E4%BD%9C%E5%8F%B2%E8%AF%97%E7%BA%A7%E5%8E%9A%E6%B6%82%E6%97%A5%E8%90%BD%E6%B5%AE%E7%A9%BA%E5%B2%9B%E5%A5%87%E5%B9%BB%E4%B8%96%E7%95%8C%E8%A7%82%E4%B8%BB%E8%A7%86%E8%A7%89%E5%88%86%E9%95%9C%EF%BC%8C%E6%9A%96%E9%87%91%E5%A4%A7%E6%B0%94%E9%80%8F%E8%A7%86%E4%B8%8E%E9%A3%9E%E8%89%87%E5%89%AA%E5%BD%B1%EF%BC%8C%E4%BF%9D%E6%8C%81%E7%94%BB%E9%9D%A2%E6%9E%84%E5%9B%BE+100%25+%E9%94%81%E5%AE%9A%EF%BC%8C%E5%90%8C%E6%AD%A5%E5%AF%BC%E5%87%BA%E4%B8%AD%E3%80%81%E8%8B%B1%E3%80%81%E6%97%A5%E4%B8%89%E8%AF%AD%E5%AF%B9%E9%BD%90%E7%9A%84%E5%8F%AF%E7%BC%96%E8%BE%91%E6%96%87%E5%AD%97%E5%B1%82%E5%AE%A3%E5%8F%91%E6%B5%B7%E6%8A%A5%E3%80%82) · *作者: [David Revoy (CC BY 4.0) (@davidrevoy)](https://www.peppercarrot.com) · [banana3.live Studio](https://www.peppercarrot.com/en/wallpapers/index.html) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>10. GCS 规模化流水线</strong> — <code>GCS BATCH</code> (10 則提示詞)</summary>
+<summary><strong>10. GCS 规模化流水线</strong> — <code>GCS BATCH</code> (11 則提示詞)</summary>
 
 > 以结构化参数矩阵驱动批量生产，将多 SKU 商品图、多语言本地化广告或游戏武器稀有度变体按命名规范直接写入 Google Cloud Storage（gs://）目录。
 >
@@ -2153,6 +2345,22 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 > 💡 **實戰工作流建議:** 非常契合电商批量出图流水线：把店铺 SKU 逐一跑一遍此 3×3 模板，单次调用即可切出 9 张可直接投流与上详情页的商业套图。
 
 [🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-100&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84azure+glass+eau+de+parfum+bottle%E5%95%86%E5%93%81%E5%8F%82%E8%80%83%E5%9B%BE%EF%BC%8C%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0%E9%AB%98%E6%B8%85+3%C3%973+%E4%B9%9D%E5%AE%AB%E6%A0%BC%E5%95%86%E4%B8%9A%E6%91%84%E5%BD%B1%E5%90%88%E9%9B%86%EF%BC%8C%E5%9C%A8%E5%85%A8%E9%83%A8+9+%E4%B8%AA%E7%94%BB%E9%9D%A2%E4%B8%AD%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E5%95%86%E5%93%81%E7%9A%84%E7%9C%9F%E5%AE%9E%E7%93%B6%E8%BA%AB%E8%BD%AE%E5%BB%93%E3%80%81%E7%93%B6%E7%9B%96%E6%9D%90%E8%B4%A8%E3%80%81%E7%8E%BB%E7%92%83%E8%89%B2%E6%B3%BD%E4%B8%8E%E6%A0%87%E7%AD%BE%E6%96%87%E5%AD%97%E4%B8%8D%E5%8F%98%E3%80%829+%E4%B8%AA%E7%8B%AC%E7%AB%8B%E6%96%B9%E6%A0%BC%E4%BE%9D%E6%AC%A1%E6%B6%B5%E7%9B%96%EF%BC%9A1%EF%BC%89%E5%B1%85%E5%AE%B6%E6%B5%B4%E5%AE%A4%2F%E6%9C%A8%E6%9E%B6%E6%97%A5%E5%B8%B8%E6%91%86%E6%94%BE%EF%BC%9B2%EF%BC%89%E6%88%B7%E5%A4%96%E6%BA%AA%E6%B5%81%E8%87%AA%E7%84%B6%E5%AE%9E%E6%99%AF%EF%BC%9B3%EF%BC%89%E7%93%B6%E7%9B%96%E4%B8%8E%E6%A0%87%E7%AD%BE%E7%BA%B9%E7%90%86%E8%B6%85%E5%BE%AE%E8%B7%9D%E7%89%B9%E5%86%99%EF%BC%9B4%EF%BC%89%E7%9C%9F%E4%BA%BA%E6%89%8B%E6%8C%81%E5%96%B7%E6%B4%92%2F%E4%BD%BF%E7%94%A8%E7%9E%AC%E9%97%B4%EF%BC%9B5%EF%BC%89%E6%9E%81%E7%AE%80%E5%BB%BA%E7%AD%91%E6%84%9F%E7%BA%AF%E8%89%B2%E6%A3%9A%E6%8B%8D%E5%B1%95%E5%8F%B0%EF%BC%9B6%EF%BC%89%E7%83%AD%E5%B8%A6%E7%BB%BF%E6%A4%8D%E6%B0%B4%E6%B3%A2%E9%AB%98%E7%AB%AF%E5%B9%BF%E5%91%8A%E5%9C%BA%E6%99%AF%EF%BC%9B7%EF%BC%89%E6%97%A5%E5%B8%B8%E4%B9%A6%E6%A1%8C%E5%AE%9E%E7%94%A8%E6%90%AD%E9%85%8D%EF%BC%9B8%EF%BC%89%E5%88%9B%E6%84%8F%E4%BF%AF%E6%8B%8D%E5%87%A0%E4%BD%95%E6%9F%91%E6%A9%98%E5%B9%B3%E9%93%BA%E6%9E%84%E5%9B%BE%EF%BC%9B9%EF%BC%89%E5%BC%BA%E5%85%89%E5%BD%B1%E4%B8%BB%E8%A7%86%E8%A7%89+Hero+%E5%A4%A7%E7%89%87%E3%80%82%E6%B8%85%E6%99%B0%E6%96%B9%E6%A0%BC%E5%88%86%E9%9A%94%EF%BC%8C%E4%B8%93%E4%B8%9A%E5%95%86%E4%B8%9A%E5%8D%95%E5%8F%8D%E5%B8%83%E5%85%89%E4%B8%8E%E8%87%AA%E7%84%B6%E6%8A%95%E5%BD%B1%EF%BC%8C4K+%E5%B9%BF%E5%91%8A%E7%BA%A7%E8%B6%85%E5%86%99%E5%AE%9E%E7%94%BB%E8%B4%A8%E3%80%82) · *作者: [Ur Meer (@UrMeer289)](https://x.com/UrMeer289) · [X / Twitter](https://x.com/UrMeer289/status/2061456561034387618) · 2026-12-05*
+
+#### NB3-110 · [博物馆级科普与航天档案高精度视觉批量流水线直存 GCS](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-gcs-archival-apollo-batch)
+
+`1:1` · `4K` · `知识解说视频与 PPT 配图` `品牌海报与可编辑物料`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-gcs-archival-apollo-batch" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-110.jpg" alt="博物馆级科普与航天档案高精度视觉批量流水线直存 GCS" width="380" /></a>
+
+博物馆级高精度科普与太空档案可视化批量生成，结果直写 gs://brand-assets-bucket/nb3/ 便于长视频与课件流水线调用。
+
+```text
+生成博物馆级高精度航天与科普档案视觉图版，还原哈苏中画幅真实冷硬月面阴影与面罩反光细节，以批处理流水线直接写入 gs://brand-assets-bucket/nb3/archival-series/ 供纪录片与 PPT 批量调用。
+```
+
+> 💡 **實戰工作流建議:** 适合科普长视频与批量知识 PPT 制作团队直接对接云存储流水线自动出图。
+
+[🎨 在 OpenDesign Apps 線上調整變數](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-gcs-archival-apollo-batch) · [⚡ 在 Nano3 Studio 立即試用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-110&capability=batch-gcs-pipeline&scene=explainer-ppt&prompt=%E7%94%9F%E6%88%90%E5%8D%9A%E7%89%A9%E9%A6%86%E7%BA%A7%E9%AB%98%E7%B2%BE%E5%BA%A6%E8%88%AA%E5%A4%A9%E4%B8%8E%E7%A7%91%E6%99%AE%E6%A1%A3%E6%A1%88%E8%A7%86%E8%A7%89%E5%9B%BE%E7%89%88%EF%BC%8C%E8%BF%98%E5%8E%9F%E5%93%88%E8%8B%8F%E4%B8%AD%E7%94%BB%E5%B9%85%E7%9C%9F%E5%AE%9E%E5%86%B7%E7%A1%AC%E6%9C%88%E9%9D%A2%E9%98%B4%E5%BD%B1%E4%B8%8E%E9%9D%A2%E7%BD%A9%E5%8F%8D%E5%85%89%E7%BB%86%E8%8A%82%EF%BC%8C%E4%BB%A5%E6%89%B9%E5%A4%84%E7%90%86%E6%B5%81%E6%B0%B4%E7%BA%BF%E7%9B%B4%E6%8E%A5%E5%86%99%E5%85%A5+gs%3A%2F%2Fbrand-assets-bucket%2Fnb3%2Farchival-series%2F+%E4%BE%9B%E7%BA%AA%E5%BD%95%E7%89%87%E4%B8%8E+PPT+%E6%89%B9%E9%87%8F%E8%B0%83%E7%94%A8%E3%80%82) · *作者: [NASA (Public Domain) (@NASA)](https://images.nasa.gov/details/as11-40-5903) · [banana3.live Studio](https://images.nasa.gov/details/as11-40-5903) · 2026-12-06*
 
 </details>
 

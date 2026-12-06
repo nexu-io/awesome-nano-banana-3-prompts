@@ -4618,5 +4618,551 @@
       "prompt": "基于上传的{argument name=\"product_name\" default=\"azure glass eau de parfum bottle\"}商品参考图，生成一张高清 3×3 九宫格商业摄影合集，在全部 9 个画面中严格锁定商品的真实瓶身轮廓、瓶盖材质、玻璃色泽与标签文字不变。9 个独立方格依次涵盖：1）居家浴室/木架日常摆放；2）户外溪流自然实景；3）瓶盖与标签纹理超微距特写；4）真人手持喷洒/使用瞬间；5）极简建筑感纯色棚拍展台；6）热带绿植水波高端广告场景；7）日常书桌实用搭配；8）创意俯拍几何柑橘平铺构图；9）强光影主视觉 Hero 大片。清晰方格分隔，专业商业单反布光与自然投影，4K 广告级超写实画质。",
       "workflowTip": "非常契合电商批量出图流水线：把店铺 SKU 逐一跑一遍此 3×3 模板，单次调用即可切出 9 张可直接投流与上详情页的商业套图。"
     }
+  },
+  {
+    "id": "nb3-101",
+    "slug": "studio-inpaint-retro-speaker-room",
+    "featured": false,
+    "capability": "precision-mask",
+    "scenes": [
+      "ecommerce-product",
+      "ui-design-canvas"
+    ],
+    "tags": [
+      "banana3-studio",
+      "precision-mask",
+      "ecommerce-product"
+    ],
+    "modelBadge": "NB3 · Pixel Lock",
+    "aspectRatio": "4:3",
+    "resolution": "2K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Studio",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-101.jpg",
+    "variables": [],
+    "en": {
+      "title": "Pixel-Locked Retro Speaker Scene Swap",
+      "summary": "Keep the white retro speaker pixel-locked while replacing the studio sweep with a sunlit oak table living room.",
+      "prompt": "Keep the white retro speaker body and brass dial 100% pixel-locked; replace only the plain white studio sweep with a sunlit warm oak table inside a sage-green minimalist living room with soft natural shadows.",
+      "workflowTip": "Upload a studio cutout product shot and mask everything outside the product silhouette."
+    },
+    "zh": {
+      "title": "保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅",
+      "summary": "保持白色复古音箱本体与金色旋钮零像素变动，只把纯白摄影棚背景置入木桌与鼠尾草绿沙发客厅。",
+      "prompt": "保持白色复古音箱本体与金色旋钮 100% 像素锁定不变；仅将纯白摄影棚背景替换为阳光洒落的温润橡木桌与鼠尾草绿极简客厅，自然投影贴合桌面。",
+      "workflowTip": "上传棚拍白底商品图，将商品主体外区域设为蒙版即可零变形换景。"
+    }
+  },
+  {
+    "id": "nb3-102",
+    "slug": "studio-click-edit-crimson-vest",
+    "featured": false,
+    "capability": "local-selection",
+    "scenes": [
+      "game-assets",
+      "video-keyframe"
+    ],
+    "tags": [
+      "banana3-studio",
+      "local-selection",
+      "game-assets"
+    ],
+    "modelBadge": "NB3 · Click Select",
+    "aspectRatio": "4:3",
+    "resolution": "2K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "David Revoy (CC BY 4.0)",
+      "handle": "@davidrevoy",
+      "url": "https://www.peppercarrot.com"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://www.peppercarrot.com/en/viewer/artworks-src__2021-10-10_Pepper_by-David-Revoy.html",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-102.jpg",
+    "variables": [],
+    "en": {
+      "title": "Click-to-Edit Character Vest Texture Swap",
+      "summary": "Select only the crimson vest and cuffs to restyle fabric texture while keeping face, hat, and firelight untouched.",
+      "prompt": "Use local click selection to isolate ONLY the character's crimson leather vest and white shirt cuffs; refine fabric grain and stitched trim while keeping facial expression, wizard hat, hair strands, and warm firelight embers 100% unchanged.",
+      "workflowTip": "Click directly on the garment to avoid re-rolling character identity across edits."
+    },
+    "zh": {
+      "title": "局部点选角色酒红马甲与袖口改材质（保留神态与火光）",
+      "summary": "点选角色身上的酒红皮革马甲与白衬衫袖口调整材质纹理，保留人物神态、帽子与暖火粒子光效不变。",
+      "prompt": "使用局部点选仅锁定角色身上的酒红皮革马甲与白衬衫袖口，精细调整材质纹路与缝线细节，完全保留人物神态、巫师帽、发丝与暖火粒子光效不变。",
+      "workflowTip": "直接点击角色服装局部修改，无需担心人物五官与整体光影漂移。"
+    }
+  },
+  {
+    "id": "nb3-103",
+    "slug": "studio-layer-split-boucle-armchair",
+    "featured": false,
+    "capability": "layer-decomposition",
+    "scenes": [
+      "ecommerce-product",
+      "ui-design-canvas"
+    ],
+    "tags": [
+      "banana3-studio",
+      "layer-decomposition",
+      "ecommerce-product"
+    ],
+    "modelBadge": "NB3 · Layer Split",
+    "aspectRatio": "4:3",
+    "resolution": "2K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Studio",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-103.jpg",
+    "variables": [],
+    "en": {
+      "title": "Boucle Armchair Layer Decomposition & Living Room Inpaint",
+      "summary": "Split the armchair into an editable foreground layer and auto-inpaint a warm wood-floor living room backdrop.",
+      "prompt": "Decompose the boucle armchair from the minimalist concrete studio into an independent foreground RGBA layer and place it onto a sunlit warm wood-floor living room, seamlessly auto-inpainting occluded baseboards and floor-to-ceiling curtains behind the chair.",
+      "workflowTip": "Ideal for e-commerce furniture listings that need separate movable foregrounds for banners."
+    },
+    "zh": {
+      "title": "羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景",
+      "summary": "将羊羔绒沙发从极简水泥空间拆成独立前景层，置入暖光木地板客厅并完整补全被遮挡的踢脚线与落地帘。",
+      "prompt": "将米色羊羔绒单人沙发从极简水泥空间拆分为独立可编辑前景图层，置入暖光木地板客厅，自动无痕补全沙发背后被遮挡的踢脚线与落地窗帘。",
+      "workflowTip": "适合家具电商主图拆分前景物体，方便在画布中自由拖拽适配不同横竖版尺寸。"
+    }
+  },
+  {
+    "id": "nb3-104",
+    "slug": "studio-hex-font-campaign-poster",
+    "featured": false,
+    "capability": "hex-font-control",
+    "scenes": [
+      "brand-poster",
+      "ui-design-canvas"
+    ],
+    "tags": [
+      "banana3-studio",
+      "hex-font-control",
+      "brand-poster"
+    ],
+    "modelBadge": "NB3 · HEX + Font",
+    "aspectRatio": "16:9",
+    "resolution": "2K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "OpenDesign Studio",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-104.jpg",
+    "variables": [],
+    "en": {
+      "title": "High-Contrast Black Friday Poster With Exact HEX Neon Ribbon",
+      "summary": "Pin exact campaign HEX ribbon accents and bold geometric display typography over matte obsidian black.",
+      "prompt": "Create a high-contrast matte obsidian (#111111) retail campaign poster pinning bold condensed geometric display typography 'BLACK FRIDAY' in crisp pure white (#FFFFFF) layered with a glowing neon magenta (#EC4899) script ribbon wrapping cleanly across the upper letters.",
+      "workflowTip": "Swap the headline copy and ribbon HEX to localize one promotional visual across seasonal sales."
+    },
+    "zh": {
+      "title": "高对比活动海报：精准锁定粗黑字体与前景霓虹线条色号",
+      "summary": "深墨黑高对比活动主海报，指定粗黑几何标题字体与前景霓虹粉手写装饰线条色号。",
+      "prompt": "生成深墨黑（#111111）高对比促销活动主海报，指定粗黑几何展示字体纯白（#FFFFFF）排版大标题，并叠加精准霓虹粉（#EC4899）立体手写装饰线条缠绕在字面上方。",
+      "workflowTip": "替换标题文案与霓虹线条色号即可在 1 分钟内复用至黑五、双十二及年终大促海报。"
+    }
+  },
+  {
+    "id": "nb3-105",
+    "slug": "studio-transparent-boucle-cutout",
+    "featured": false,
+    "capability": "transparent-cutout",
+    "scenes": [
+      "ecommerce-product",
+      "ui-design-canvas"
+    ],
+    "tags": [
+      "banana3-studio",
+      "transparent-cutout",
+      "ecommerce-product"
+    ],
+    "modelBadge": "NB3 · Alpha PNG",
+    "aspectRatio": "4:3",
+    "resolution": "2K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "OpenDesign Studio",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-105.jpg",
+    "variables": [],
+    "en": {
+      "title": "Zero-Halo Transparent Cutout of Textured Boucle Armchair",
+      "summary": "Extract the textured boucle armchair onto a clean alpha-transparent PNG canvas with crisp fabric edges.",
+      "prompt": "Extract the textured cream boucle armchair from the studio photograph onto a true alpha-transparent RGBA PNG canvas, preserving soft woven wool edge fibers with zero white halo or background color spill.",
+      "workflowTip": "Drag the exported transparent PNG straight into Figma, slides, or marketplace listing templates."
+    },
+    "zh": {
+      "title": "米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出",
+      "summary": "高精度提取米色羊羔绒单人沙发，输出纯正透明 Alpha 通道 PNG 主体素材，边缘细腻零白边。",
+      "prompt": "高精度提取米色纹理羊羔绒单人沙发，输出纯正透明 Alpha 通道 PNG 主体素材，完整保留织物毛绒边缘且零白边、零背景溢色。",
+      "workflowTip": "导出的透明 PNG 可直接拖进 OpenDesign 画布、PPT 或电商详情页模板复用。"
+    }
+  },
+  {
+    "id": "nb3-106",
+    "slug": "studio-svg-creator-serum-bottle",
+    "featured": false,
+    "capability": "editable-svg-scene",
+    "scenes": [
+      "ecommerce-product",
+      "video-keyframe"
+    ],
+    "tags": [
+      "banana3-studio",
+      "editable-svg-scene",
+      "ecommerce-product"
+    ],
+    "modelBadge": "NB3 · SVG + Wrap",
+    "aspectRatio": "16:9",
+    "resolution": "2K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "OpenDesign Studio",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-106.jpg",
+    "variables": [],
+    "en": {
+      "title": "Creator Holding Metallic Serum Bottle With Editable SVG Callouts",
+      "summary": "Studio product review frame with realistic curved cylindrical bottle label wrap and editable SVG overlay headlines.",
+      "prompt": "Photorealistic dark-studio product review frame of a smiling tech/skincare creator holding a brushed silver cylindrical serum bottle under crisp softbox rim light, with realistic curved label wrap along the metallic bottle surface and clean negative space on the left for editable SVG headline callouts.",
+      "workflowTip": "Use this layout for YouTube thumbnails and paid social hooks where copy needs frequent A/B swaps."
+    },
+    "zh": {
+      "title": "影棚创作者手持精华铝瓶：支持曲面贴标与可编辑 SVG 卖点层",
+      "summary": "专业影棚测评创作者手持银色精华铝瓶，支持瓶身曲面文字贴合与可编辑 SVG 卖点叠加层。",
+      "prompt": "专业暗调影棚测评创作者微笑手持银色拉丝铝瓶精华，柔光箱轮廓光打亮金属质感，瓶身支持曲面标签自然弯折贴合，画面左侧预留干净负空间用于叠加可编辑 SVG 卖点标题。",
+      "workflowTip": "极适合作为 YouTube 封面与信息流首图，文字层导出 SVG 后可随时做 A/B 卖点测试。"
+    }
+  },
+  {
+    "id": "nb3-107",
+    "slug": "studio-depth-relight-golden-hour-sofa",
+    "featured": false,
+    "capability": "depth-relighting",
+    "scenes": [
+      "ecommerce-product",
+      "video-keyframe"
+    ],
+    "tags": [
+      "banana3-studio",
+      "depth-relighting",
+      "ecommerce-product"
+    ],
+    "modelBadge": "NB3 · 3D Relight",
+    "aspectRatio": "16:9",
+    "resolution": "2K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "OpenDesign Studio",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-107.jpg",
+    "variables": [],
+    "en": {
+      "title": "Depth-Normal Relighting From Cool Studio to Golden-Hour Sidelight",
+      "summary": "Relight the armchair scene using inferred depth normals from overcast cool gray to warm golden-hour sidelight.",
+      "prompt": "Infer depth map and surface normals of the boucle armchair interior and relight the scene from cool overcast diffuse light into dramatic low-angle golden-hour sunset sidelight entering from the right, casting physically accurate warm specular highlights and elongated soft shadows across the wall and floor.",
+      "workflowTip": "Flip product photography mood from morning to sunset without reshooting a single frame."
+    },
+    "zh": {
+      "title": "基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影",
+      "summary": "基于深度图与表面朝向重新打光：把冷灰漫反射光改为右侧低角度金黄日落长投影。",
+      "prompt": "基于深度图与表面朝向对羊羔绒沙发室内场景重新打光：将原本冷灰漫反射光线切换为右侧低角度金黄日落斜射光，呈现物理真实的暖色高光与拉长柔和投影。",
+      "workflowTip": "无需重新布光重拍，一张商品实拍图即可快速生成清晨、午后与日落多套氛围图。"
+    }
+  },
+  {
+    "id": "nb3-108",
+    "slug": "studio-8k-grand-piano-macro",
+    "featured": false,
+    "capability": "native-8k-upscale",
+    "scenes": [
+      "brand-poster",
+      "video-keyframe"
+    ],
+    "tags": [
+      "banana3-studio",
+      "native-8k-upscale",
+      "brand-poster"
+    ],
+    "modelBadge": "NB3 · Native 8K",
+    "aspectRatio": "4:3",
+    "resolution": "8K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "Robert Cavlovic (Unsplash)",
+      "handle": "@robertcavlovic",
+      "url": "https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-108.jpg",
+    "variables": [],
+    "en": {
+      "title": "Native 8K Monochrome Macro Study of Grand Piano Strings",
+      "summary": "Black-and-white macro study of concert grand piano metallic strings and felt hammers upscaled to native 8K sharpness.",
+      "prompt": "Black-and-white architectural macro photograph of concert grand piano wound copper-steel strings, cast-iron harp pins, and felt damper hammers; perform lossless native 8K upscaling preserving razor-sharp metallic ridges, brushed grain, and shallow optical depth of field with zero hallucinated artifacts.",
+      "workflowTip": "Stress-test 8K upscaling on dense parallel metallic lines where older upscalers produce moiré."
+    },
+    "zh": {
+      "title": "黑白大三角钢琴琴弦与音锤原生 8K 微距无损上采样",
+      "summary": "黑白大三角钢琴金属琴弦、弦枕与阻尼音锤微距摄影，原生 8K 直接上采样呈现极高锐度且无伪影。",
+      "prompt": "黑白大三角钢琴金属缠绕琴弦、铸铁弦轴与毛毡阻尼音锤微距摄影，执行原生 8K 无损直接上采样，清晰呈现金属拉丝纹路与微米级毛毡质感，零畸变伪影。",
+      "workflowTip": "用高密度平行金属琴弦测试 8K 上采样，最能检验是否出现摩尔纹与纹理糊化。"
+    }
+  },
+  {
+    "id": "nb3-109",
+    "slug": "studio-14ref-editorial-trio-campaign",
+    "featured": false,
+    "capability": "multi-ref-consistency",
+    "scenes": [
+      "brand-poster",
+      "ui-design-canvas"
+    ],
+    "tags": [
+      "banana3-studio",
+      "multi-ref-consistency",
+      "brand-poster"
+    ],
+    "modelBadge": "NB3 · 14-Ref Lock",
+    "aspectRatio": "16:9",
+    "resolution": "2K",
+    "requiresReferenceImage": true,
+    "referenceCount": 6,
+    "author": {
+      "name": "OpenDesign Studio",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-109.jpg",
+    "variables": [],
+    "en": {
+      "title": "14-Reference Cohesive Portrait, Sculpture & Architecture Trio",
+      "summary": "Blend portrait, sculptural texture, and architectural references into one visually unified editorial campaign suite.",
+      "prompt": "Bind up to 14 brand art-direction references (warm editorial portrait lighting, matte ochre sculptural ceramic surfaces, and cool architectural slate-concrete steps) to generate a cohesive 3-panel luxury campaign showcase with unified color grading, grain structure, and tonal balance.",
+      "workflowTip": "Feed your brand lookbook references once to spin out consistent hero banners and social carousels."
+    },
+    "zh": {
+      "title": "多图参考杂志大片：人像、暖黄雕塑与青灰建筑三联视觉统一",
+      "summary": "传入人物实拍、暖黄石雕质感与青灰混凝土台阶多张参考图，产出同体系杂志级三联大片。",
+      "prompt": "绑定多张品牌视觉参考图（暖调人像棚拍光影、哑光暖黄石雕质感与青灰极简混凝土建筑台阶），生成色彩分级、胶片颗粒与影调高度统一的三联杂志级品牌大片。",
+      "workflowTip": "一次传入品牌手册参考图，即可成套生成风格完全一致的官网头图与社媒轮播图。"
+    }
+  },
+  {
+    "id": "nb3-110",
+    "slug": "studio-gcs-archival-apollo-batch",
+    "featured": false,
+    "capability": "batch-gcs-pipeline",
+    "scenes": [
+      "explainer-ppt",
+      "brand-poster"
+    ],
+    "tags": [
+      "banana3-studio",
+      "batch-gcs-pipeline",
+      "explainer-ppt"
+    ],
+    "modelBadge": "NB3 · GCS Batch",
+    "aspectRatio": "1:1",
+    "resolution": "4K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "NASA (Public Domain)",
+      "handle": "@NASA",
+      "url": "https://images.nasa.gov/details/as11-40-5903"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://images.nasa.gov/details/as11-40-5903",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-110.jpg",
+    "variables": [],
+    "en": {
+      "title": "Archival Science & Space Documentary Macro Plate Batch",
+      "summary": "Museum-grade archival science visualization batch written directly to Cloud Storage GCS URIs for documentary decks.",
+      "prompt": "Generate museum-grade archival space and science documentary visual plates inspired by Apollo 11 Hasselblad medium-format photography with authentic crisp lunar shadows and visor reflections; run as a structured batch job exporting directly to gs://brand-assets-bucket/nb3/archival-series/.",
+      "workflowTip": "Great for automated documentary explainers and educational slide decks needing consistent archival plates."
+    },
+    "zh": {
+      "title": "博物馆级科普与航天档案高精度视觉批量流水线直存 GCS",
+      "summary": "博物馆级高精度科普与太空档案可视化批量生成，结果直写 gs://brand-assets-bucket/nb3/ 便于长视频与课件流水线调用。",
+      "prompt": "生成博物馆级高精度航天与科普档案视觉图版，还原哈苏中画幅真实冷硬月面阴影与面罩反光细节，以批处理流水线直接写入 gs://brand-assets-bucket/nb3/archival-series/ 供纪录片与 PPT 批量调用。",
+      "workflowTip": "适合科普长视频与批量知识 PPT 制作团队直接对接云存储流水线自动出图。"
+    }
+  },
+  {
+    "id": "nb3-111",
+    "slug": "studio-agent-glass-fragrance-kit",
+    "featured": false,
+    "capability": "editable-svg-scene",
+    "scenes": [
+      "ecommerce-product",
+      "brand-poster"
+    ],
+    "tags": [
+      "banana3-studio",
+      "editable-svg-scene",
+      "ecommerce-product"
+    ],
+    "modelBadge": "NB3 · Agent Suite",
+    "aspectRatio": "16:9",
+    "resolution": "2K",
+    "requiresReferenceImage": false,
+    "referenceCount": 0,
+    "author": {
+      "name": "OpenDesign Studio",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://github.com/nexu-io/awesome-nano-banana-3-prompts",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-111.jpg",
+    "variables": [],
+    "en": {
+      "title": "Sculptural Glass Fragrance E-Commerce Launch Kit",
+      "summary": "Create a complete luxury sculptural glass product kit: cutout hero, tabletop refraction light, and editable SVG spec card.",
+      "prompt": "Generate a cohesive luxury e-commerce launch kit for a translucent hand-blown sculptural glass fragrance object: dramatic caustic tabletop light reflections, clean alpha hero cutout, and matching minimalist layout with editable SVG product specification callouts.",
+      "workflowTip": "Pair with Agent Suite mode to output listing hero, detail infographic, and ad banner in one pass."
+    },
+    "zh": {
+      "title": "琉璃质感高端香氛一句话整套电商上架图与 SVG 卖点卡",
+      "summary": "为琉璃质感高端香氛生成电商上架套图：透明底主图、桌面物理折射光影与可编辑 SVG 卖点卡。",
+      "prompt": "为琉璃质感手工吹制高端香氛生成整套电商上架视觉：桌面真实焦散折射光影、透明底主图以及配套极简排版的可编辑 SVG 商品卖点规格卡。",
+      "workflowTip": "搭配 Agent 套图模式一次出齐主图、卖点信息图与投放广告图，大幅压缩新品上架周期。"
+    }
+  },
+  {
+    "id": "nb3-112",
+    "slug": "studio-agent-floating-island-multilang",
+    "featured": false,
+    "capability": "multi-ref-consistency",
+    "scenes": [
+      "game-assets",
+      "brand-poster"
+    ],
+    "tags": [
+      "banana3-studio",
+      "multi-ref-consistency",
+      "game-assets"
+    ],
+    "modelBadge": "NB3 · Agent Suite",
+    "aspectRatio": "16:9",
+    "resolution": "2K",
+    "requiresReferenceImage": true,
+    "referenceCount": 6,
+    "author": {
+      "name": "David Revoy (CC BY 4.0)",
+      "handle": "@davidrevoy",
+      "url": "https://www.peppercarrot.com"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://www.peppercarrot.com/en/wallpapers/index.html",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-112.jpg",
+    "variables": [],
+    "en": {
+      "title": "Fantasy Sunset Sky-Island Storyboard & Multilingual Posters",
+      "summary": "Generate consistent fantasy world-building sunset keyframes localized into EN/ZH/JA editable poster layers.",
+      "prompt": "Create an epic painterly sunset floating sky-island fantasy landscape keyframe with warm golden atmospheric haze, cascading waterfalls, and silhouetted airships; preserve identical composition across 3 localized campaign poster variants (EN / ZH / JA) with clean editable typography layers.",
+      "workflowTip": "Essential for indie game launches needing synchronized Steam capsules and multi-region promo banners."
+    },
+    "zh": {
+      "title": "日落浮空岛奇幻世界观连续分镜与中英日三语可编辑海报",
+      "summary": "日落浮空岛奇幻世界观连续分镜海报，导出中英日三语对齐的可编辑文字层套图。",
+      "prompt": "创作史诗级厚涂日落浮空岛奇幻世界观主视觉分镜，暖金大气透视与飞艇剪影，保持画面构图 100% 锁定，同步导出中、英、日三语对齐的可编辑文字层宣发海报。",
+      "workflowTip": "非常适合独立游戏出海首发，一套主视觉同步产出多语种商店封面与宣发海报。"
+    }
+  },
+  {
+    "id": "nb3-113",
+    "slug": "studio-agent-scifi-editorial-campaign",
+    "featured": false,
+    "capability": "depth-relighting",
+    "scenes": [
+      "brand-poster",
+      "video-keyframe"
+    ],
+    "tags": [
+      "banana3-studio",
+      "depth-relighting",
+      "brand-poster"
+    ],
+    "modelBadge": "NB3 · Agent Suite",
+    "aspectRatio": "16:9",
+    "resolution": "2K",
+    "requiresReferenceImage": true,
+    "referenceCount": 1,
+    "author": {
+      "name": "NASA / OpenDesign Studio",
+      "handle": "@opendesign_ai",
+      "url": "https://open-design.ai"
+    },
+    "sourceRepo": "banana3.live Studio",
+    "sourceUrl": "https://images.nasa.gov/details/as11-40-5903",
+    "createdAt": "2026-12-06",
+    "image": "/images/prompts/nb3-113.jpg",
+    "variables": [],
+    "en": {
+      "title": "Multi-Aspect Sci-Fi Editorial Ad Campaign Suite (1:1 / 9:16 / 16:9)",
+      "summary": "High-detail sci-fi editorial campaign adapted across 1:1, 9:16, and 16:9 formats with metallic reflections and locked HEX.",
+      "prompt": "Produce a high-detail cinematic sci-fi editorial ad campaign featuring dramatic directional rim lighting, reflective metallic visor surfaces, and crisp brand HEX color locking, adapted cleanly across 1:1 social square, 9:16 vertical story, and 16:9 widescreen hero compositions.",
+      "workflowTip": "Cut paid-media creative resizing time by generating all three aspect ratios from one locked keyframe."
+    },
+    "zh": {
+      "title": "科幻硬核实景大片多比例广告套组（1:1 / 9:16 / 16:9 一次出）",
+      "summary": "科幻硬核实景质感品牌大片套组：多比例自适应排版、金属头盔反光与严格品牌 HEX 色板锁定。",
+      "prompt": "打造硬核科幻电影实景质感品牌广告大片套组，呈现强烈方向性轮廓光、金属面罩真实反射与严格品牌 HEX 色板锁定，一次适配 1:1 社媒方图、9:16 竖屏短视频封面与 16:9 宽屏头图。",
+      "workflowTip": "一次生成三大主流投放比例，省去投流素材反复裁切补边的返工成本。"
+    }
   }
 ]

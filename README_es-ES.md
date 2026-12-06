@@ -12,7 +12,7 @@ Prompts listos para producción diseñados para las **10 capacidades clave de Na
 
 **[🌐 Explorar galería visual en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch)** &nbsp;•&nbsp; **[⚡ Abrir Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_hero&utm_campaign=nb3_launch)**
 
-**100** Curated Prompts (100% Unique Visuals) · **10** Native NB3 Capabilities · **6** Commercial Scenes · **8** Languages · Updated `2026-12-05`
+**113** Curated Prompts (100% Unique Visuals) · **10** Native NB3 Capabilities · **6** Commercial Scenes · **8** Languages · Updated `2026-12-06`
 
 </div>
 
@@ -104,16 +104,16 @@ Nano Banana 3 da el salto a la edición con bloqueo de píxeles, salida nativa 8
 
 | # | Capacidad | Insignia | Qué desbloquea | Prompts |
 | :---: | :--- | :---: | :--- | :---: |
-| 01 | [**Precision Mask Editing**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) | `PIXEL LOCK` | Edit inside the mask while locking 100% of surrounding pixels. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) |
-| 02 | [**Local Object Selection**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) | `CLICK SELECT` | Isolate a jacket, logo, or component by prompt, sketch, or click. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) |
-| 03 | [**Smart Layer Decomposition**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) | `PSD LAYERS` | Split flat artwork into background, subject, and text layers with auto-inpainting. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) |
-| 04 | [**HEX Color & Font Control**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) | `HEX + FONT` | Lock exact brand HEX codes and named font families without global redraws. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) |
-| 05 | [**Transparent PNG & Cutouts**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) | `ALPHA PNG` | Generate razor-clean alpha-channel stickers, game icons, and UI assets. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) |
-| 06 | [**Editable SVG & Surface Wrap**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) | `SVG + WRAP` | Editable vector layers, dynamic cast shadows, curved wraps, and water reflections. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) |
-| 07 | [**Depth Map & Relighting**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) | `3D RELIGHT` | Surface-normal aware relighting and physically grounded object insertion. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) |
-| 08 | [**Native 8K & Upscaling**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) | `NATIVE 8K` | Native 8K generation and 2K/4K→8K lossless upscaling without hallucinations. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) |
-| 09 | [**14-Ref Brand Consistency**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) | `14-REF LOCK` | Bind 6–14 reference images to lock brand palette, mascots, and campaign suites. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) |
-| 10 | [**Batch GCS Pipeline**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) | `GCS BATCH` | Structured batch templates writing directly to Cloud Storage (gs://) URIs. | [10](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) |
+| 01 | [**Precision Mask Editing**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) | `PIXEL LOCK` | Edit inside the mask while locking 100% of surrounding pixels. | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) |
+| 02 | [**Local Object Selection**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) | `CLICK SELECT` | Isolate a jacket, logo, or component by prompt, sketch, or click. | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) |
+| 03 | [**Smart Layer Decomposition**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) | `PSD LAYERS` | Split flat artwork into background, subject, and text layers with auto-inpainting. | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) |
+| 04 | [**HEX Color & Font Control**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) | `HEX + FONT` | Lock exact brand HEX codes and named font families without global redraws. | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) |
+| 05 | [**Transparent PNG & Cutouts**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) | `ALPHA PNG` | Generate razor-clean alpha-channel stickers, game icons, and UI assets. | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) |
+| 06 | [**Editable SVG & Surface Wrap**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) | `SVG + WRAP` | Editable vector layers, dynamic cast shadows, curved wraps, and water reflections. | [12](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) |
+| 07 | [**Depth Map & Relighting**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) | `3D RELIGHT` | Surface-normal aware relighting and physically grounded object insertion. | [12](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) |
+| 08 | [**Native 8K & Upscaling**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) | `NATIVE 8K` | Native 8K generation and 2K/4K→8K lossless upscaling without hallucinations. | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) |
+| 09 | [**14-Ref Brand Consistency**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) | `14-REF LOCK` | Bind 6–14 reference images to lock brand palette, mascots, and campaign suites. | [12](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) |
+| 10 | [**Batch GCS Pipeline**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) | `GCS BATCH` | Structured batch templates writing directly to Cloud Storage (gs://) URIs. | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) |
 
 ## 🎯 Explorar por escenario comercial
 
@@ -121,12 +121,12 @@ Flujos de trabajo organizados según casos de producción reales:
 
 | Commercial Scene | Count | Best For & Studio Launch |
 | :--- | :---: | :--- |
-| [**E-Commerce & Product**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ecommerce-product) | **32** | High-converting product hero shots, exact-HEX SKU colorways, curved packaging mockups, and studio-to-lifestyle relighting built for Shopify, Amazon, and DTC brands. · [**Open E-Commerce Studio →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ecommerce-product) |
-| [**Brand Posters & Campaigns**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=brand-poster) | **34** | Launch key visuals, print-ready 8K billboards, multi-reference campaign suites, and layered editable posters that strictly follow brand HEX codes and typography. · [**Open Brand Poster Canvas →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=brand-poster) |
-| [**Explainer Slides & Podcasts**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=explainer-ppt) | **27** | Clean editable SVG diagrams, parallax-ready layered visuals, consistent chapter covers, and die-cut creator stickers for YouTube explainers, podcasts, and executive decks. · [**Open Explainer Slide Maker →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=explainer-ppt) |
-| [**Game Assets & Sprites**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=game-assets) | **23** | Alpha-transparent isometric items, 10-ref character turnarounds, parallax environment splits, torchlight relighting, and batch rarity-tier weapon skins for indie and AAA pipelines. · [**Open Game Asset Forge →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=game-assets) |
-| [**UI & Landing Visuals**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ui-design-canvas) | **32** | Crisp laptop mockup injections, glassmorphic 3D transparent UI badges, editable SVG hero diagrams, and HEX-matched SaaS graphics ready for Figma and web production. · [**Open UI Visual Canvas →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ui-design-canvas) |
-| [**Video Keyframes & Relighting**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=video-keyframe) | **27** | Pixel-locked start-frame prop swaps, depth-map cinematic relighting, parallax foreground splits, and consistent storyboard frames for AI video generators and commercial edits. · [**Open Video Keyframe Lab →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=video-keyframe) |
+| [**E-Commerce & Product**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ecommerce-product) | **38** | High-converting product hero shots, exact-HEX SKU colorways, curved packaging mockups, and studio-to-lifestyle relighting built for Shopify, Amazon, and DTC brands. · [**Open E-Commerce Studio →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ecommerce-product) |
+| [**Brand Posters & Campaigns**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=brand-poster) | **41** | Launch key visuals, print-ready 8K billboards, multi-reference campaign suites, and layered editable posters that strictly follow brand HEX codes and typography. · [**Open Brand Poster Canvas →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=brand-poster) |
+| [**Explainer Slides & Podcasts**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=explainer-ppt) | **28** | Clean editable SVG diagrams, parallax-ready layered visuals, consistent chapter covers, and die-cut creator stickers for YouTube explainers, podcasts, and executive decks. · [**Open Explainer Slide Maker →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=explainer-ppt) |
+| [**Game Assets & Sprites**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=game-assets) | **25** | Alpha-transparent isometric items, 10-ref character turnarounds, parallax environment splits, torchlight relighting, and batch rarity-tier weapon skins for indie and AAA pipelines. · [**Open Game Asset Forge →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=game-assets) |
+| [**UI & Landing Visuals**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ui-design-canvas) | **37** | Crisp laptop mockup injections, glassmorphic 3D transparent UI badges, editable SVG hero diagrams, and HEX-matched SaaS graphics ready for Figma and web production. · [**Open UI Visual Canvas →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ui-design-canvas) |
+| [**Video Keyframes & Relighting**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=video-keyframe) | **32** | Pixel-locked start-frame prop swaps, depth-map cinematic relighting, parallax foreground splits, and consistent storyboard frames for AI video generators and commercial edits. · [**Open Video Keyframe Lab →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=video-keyframe) |
 
 ## 🌟 Prompts destacados
 
@@ -357,7 +357,7 @@ Execute a deterministic Nano Banana 3 batch generation job from the uploaded bas
 Despliega cualquier capacidad para copiar el prompt completo o probarlo al instante en Nano3 Studio.
 
 <details>
-<summary><strong>01. Precision Mask Editing</strong> — <code>PIXEL LOCK</code> (10 prompts)</summary>
+<summary><strong>01. Precision Mask Editing</strong> — <code>PIXEL LOCK</code> (11 prompts)</summary>
 
 > Modify products, faces, props, or UI screens strictly inside a binary mask region while preserving every pixel, grain structure, and lighting gradient outside the boundary with zero drift.
 >
@@ -566,10 +566,26 @@ Transform the uploaded portrait into a modern editorial studio poster while stri
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=split-face-typographic-clipping-mask-studio-portrait) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-082&capability=precision-mask&scene=brand-poster&prompt=Transform+the+uploaded+portrait+into+a+modern+editorial+studio+poster+while+strictly+preserving+the+subject%27s+exact+facial+identity%2C+freckles%2C+hair+strands%2C+and+knitwear+texture.+Show+the+left+half+of+the+face+photorealistically+on+the+left+side+of+the+frame%3B+on+the+right+half%2C+stack+the+letters+of+%22AMELIA%22+vertical...) · *Autor: [Emma (@Emmma___0)](https://x.com/Emmma___0) · [X / Twitter](https://x.com/Emmma___0/status/2108777847800426542) · 2026-12-05*
 
+#### NB3-101 · [Pixel-Locked Retro Speaker Scene Swap](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-inpaint-retro-speaker-room)
+
+`4:3` · `2K` · `E-Commerce & Product` `UI & Landing Visuals`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-inpaint-retro-speaker-room" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-101.jpg" alt="Pixel-Locked Retro Speaker Scene Swap" width="380" /></a>
+
+Keep the white retro speaker pixel-locked while replacing the studio sweep with a sunlit oak table living room.
+
+```text
+Keep the white retro speaker body and brass dial 100% pixel-locked; replace only the plain white studio sweep with a sunlit warm oak table inside a sage-green minimalist living room with soft natural shadows.
+```
+
+> 💡 **Consejo de flujo:** Upload a studio cutout product shot and mask everything outside the product silhouette.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-inpaint-retro-speaker-room) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-101&capability=precision-mask&scene=ecommerce-product&prompt=Keep+the+white+retro+speaker+body+and+brass+dial+100%25+pixel-locked%3B+replace+only+the+plain+white+studio+sweep+with+a+sunlit+warm+oak+table+inside+a+sage-green+minimalist+living+room+with+soft+natural+shadows.) · *Autor: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>02. Local Object Selection</strong> — <code>CLICK SELECT</code> (10 prompts)</summary>
+<summary><strong>02. Local Object Selection</strong> — <code>CLICK SELECT</code> (11 prompts)</summary>
 
 > Target individual garments, brand patches, packaging caps, or armor trim using semantic selection or rough strokes without disturbing adjacent textures, poses, or camera framing.
 >
@@ -746,10 +762,26 @@ Analyze the uploaded photograph and strictly preserve the original subject, hand
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=subject-locked-interactive-hand-drawn-doodle-overlay) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-084&capability=local-selection&scene=brand-poster&prompt=Analyze+the+uploaded+photograph+and+strictly+preserve+the+original+subject%2C+hands%2C+background+signage%2C+composition%2C+and+natural+lighting+without+altering+a+single+underlying+photographic+detail.+Layer+playful%2C+expressive+hand-drawn+doodles+%28bold+white+chalk-marker+superhero+arms%2C+tiny+face%2C+star+emblem%2C+cape%2C+and+ca...) · *Autor: [Oogie (@oggii_0)](https://x.com/oggii_0) · [X / Twitter](https://x.com/oggii_0/status/2051000319078006954) · 2026-12-05*
 
+#### NB3-102 · [Click-to-Edit Character Vest Texture Swap](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-click-edit-crimson-vest)
+
+`4:3` · `2K` · `Game Assets & Sprites` `Video Keyframes & Relighting`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-click-edit-crimson-vest" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-102.jpg" alt="Click-to-Edit Character Vest Texture Swap" width="380" /></a>
+
+Select only the crimson vest and cuffs to restyle fabric texture while keeping face, hat, and firelight untouched.
+
+```text
+Use local click selection to isolate ONLY the character's crimson leather vest and white shirt cuffs; refine fabric grain and stitched trim while keeping facial expression, wizard hat, hair strands, and warm firelight embers 100% unchanged.
+```
+
+> 💡 **Consejo de flujo:** Click directly on the garment to avoid re-rolling character identity across edits.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-click-edit-crimson-vest) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-102&capability=local-selection&scene=game-assets&prompt=Use+local+click+selection+to+isolate+ONLY+the+character%27s+crimson+leather+vest+and+white+shirt+cuffs%3B+refine+fabric+grain+and+stitched+trim+while+keeping+facial+expression%2C+wizard+hat%2C+hair+strands%2C+and+warm+firelight+embers+100%25+unchanged.) · *Autor: [David Revoy (CC BY 4.0) (@davidrevoy)](https://www.peppercarrot.com) · [banana3.live Studio](https://www.peppercarrot.com/en/viewer/artworks-src__2021-10-10_Pepper_by-David-Revoy.html) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>03. Smart Layer Decomposition</strong> — <code>PSD LAYERS</code> (10 prompts)</summary>
+<summary><strong>03. Smart Layer Decomposition</strong> — <code>PSD LAYERS</code> (11 prompts)</summary>
 
 > Decompose flattened posters, slides, or game backgrounds into cleanly separated editable layers while intelligently reconstructing every occluded area behind subjects and typography.
 >
@@ -999,10 +1031,26 @@ Create a hyper-realistic vertical exploded infographic composition of {argument 
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=vertical-exploded-espresso-coffee-layer-infographic) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-086&capability=layer-decomposition&scene=ecommerce-product&prompt=Create+a+hyper-realistic+vertical+exploded+infographic+composition+of+a+morning+espresso+coffee.+At+the+top%2C+a+glossy+golden+coffee+crema+splash+frozen+mid-air+with+crisp+micro-bubbles+and+droplets.+Below+it%2C+a+rich+dark+espresso+liquid+layer%2C+followed+by+floating+roasted+coffee+beans+with+visible+oil+sheen+and+roas...) · *Autor: [M-studioAi (@Strength04_X)](https://x.com/Strength04_X) · [X / Twitter](https://x.com/Strength04_X/status/2008566612266483822) · 2026-12-05*
 
+#### NB3-103 · [Boucle Armchair Layer Decomposition & Living Room Inpaint](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-layer-split-boucle-armchair)
+
+`4:3` · `2K` · `E-Commerce & Product` `UI & Landing Visuals`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-layer-split-boucle-armchair" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-103.jpg" alt="Boucle Armchair Layer Decomposition &amp; Living Room Inpaint" width="380" /></a>
+
+Split the armchair into an editable foreground layer and auto-inpaint a warm wood-floor living room backdrop.
+
+```text
+Decompose the boucle armchair from the minimalist concrete studio into an independent foreground RGBA layer and place it onto a sunlit warm wood-floor living room, seamlessly auto-inpainting occluded baseboards and floor-to-ceiling curtains behind the chair.
+```
+
+> 💡 **Consejo de flujo:** Ideal for e-commerce furniture listings that need separate movable foregrounds for banners.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-layer-split-boucle-armchair) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-103&capability=layer-decomposition&scene=ecommerce-product&prompt=Decompose+the+boucle+armchair+from+the+minimalist+concrete+studio+into+an+independent+foreground+RGBA+layer+and+place+it+onto+a+sunlit+warm+wood-floor+living+room%2C+seamlessly+auto-inpainting+occluded+baseboards+and+floor-to-ceiling+curtains+behind+the+chair.) · *Autor: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>04. HEX Color &amp; Font Control</strong> — <code>HEX + FONT</code> (10 prompts)</summary>
+<summary><strong>04. HEX Color &amp; Font Control</strong> — <code>HEX + FONT</code> (11 prompts)</summary>
 
 > Enforce strict brand guidelines by applying exact 6-digit HEX swatches and named typefaces directly onto products, campaign headlines, and data callouts while preserving layout geometry.
 >
@@ -1218,10 +1266,26 @@ Using the uploaded logo as the sole DNA source, generate a dense, agency-grade 4
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=logo-driven-complete-brand-identity-guideline-board) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-088&capability=hex-font-control&scene=brand-poster&prompt=Using+the+uploaded+logo+as+the+sole+DNA+source%2C+generate+a+dense%2C+agency-grade+4%3A5+vertical+Brand+Identity+System+poster+that+feels+like+a+top+Behance+client+guideline+board.+Derive+every+color%2C+gradient%2C+texture%2C+and+personality+trait+%28Bold+%2F+Energetic+%2F+Iconic%29+directly+from+the+logo.+Organize+into+numbered+modula...) · *Autor: [simeon-sanai (@Naiknelofar788)](https://x.com/Naiknelofar788) · [X / Twitter](https://x.com/Naiknelofar788/status/2050229191841620373) · 2026-12-05*
 
+#### NB3-104 · [High-Contrast Black Friday Poster With Exact HEX Neon Ribbon](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-hex-font-campaign-poster)
+
+`16:9` · `2K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-hex-font-campaign-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-104.jpg" alt="High-Contrast Black Friday Poster With Exact HEX Neon Ribbon" width="380" /></a>
+
+Pin exact campaign HEX ribbon accents and bold geometric display typography over matte obsidian black.
+
+```text
+Create a high-contrast matte obsidian (#111111) retail campaign poster pinning bold condensed geometric display typography 'BLACK FRIDAY' in crisp pure white (#FFFFFF) layered with a glowing neon magenta (#EC4899) script ribbon wrapping cleanly across the upper letters.
+```
+
+> 💡 **Consejo de flujo:** Swap the headline copy and ribbon HEX to localize one promotional visual across seasonal sales.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-hex-font-campaign-poster) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-104&capability=hex-font-control&scene=brand-poster&prompt=Create+a+high-contrast+matte+obsidian+%28%23111111%29+retail+campaign+poster+pinning+bold+condensed+geometric+display+typography+%27BLACK+FRIDAY%27+in+crisp+pure+white+%28%23FFFFFF%29+layered+with+a+glowing+neon+magenta+%28%23EC4899%29+script+ribbon+wrapping+cleanly+across+the+upper+letters.) · *Autor: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>05. Transparent PNG &amp; Cutouts</strong> — <code>ALPHA PNG</code> (10 prompts)</summary>
+<summary><strong>05. Transparent PNG &amp; Cutouts</strong> — <code>ALPHA PNG</code> (11 prompts)</summary>
 
 > Output native RGBA transparent PNGs with anti-aliased edges, zero white haloing, and crisp silhouette separation ready for game engines, Figma canvases, and video overlays.
 >
@@ -1401,10 +1465,26 @@ Cute 3D render of {argument name="subject" default="a streetwear vinyl-toy chara
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-kneaded-clay-3d-character-icon-cutout) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-090&capability=transparent-cutout&scene=game-assets&prompt=Cute+3D+render+of+a+streetwear+vinyl-toy+character+wearing+a+ribbed+purple+beanie%2C+teal+puffer+vest%2C+baggy+denim%2C+and+pink+sneakers%2C+throwing+playful+rock-on+hand+signs+with+rosy+cheeks+and+cheerful+energy.+Matte+kneaded-clay+icon+aesthetic+with+rounded+designer-toy+proportions%2C+soft+sculpted+folds%2C+tactile+knitted...) · *Autor: [Amira Zairi (@azed_ai)](https://x.com/azed_ai) · [X / Twitter](https://x.com/azed_ai/status/2128806280588669044) · 2026-12-05*
 
+#### NB3-105 · [Zero-Halo Transparent Cutout of Textured Boucle Armchair](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-transparent-boucle-cutout)
+
+`4:3` · `2K` · `E-Commerce & Product` `UI & Landing Visuals`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-transparent-boucle-cutout" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-105.jpg" alt="Zero-Halo Transparent Cutout of Textured Boucle Armchair" width="380" /></a>
+
+Extract the textured boucle armchair onto a clean alpha-transparent PNG canvas with crisp fabric edges.
+
+```text
+Extract the textured cream boucle armchair from the studio photograph onto a true alpha-transparent RGBA PNG canvas, preserving soft woven wool edge fibers with zero white halo or background color spill.
+```
+
+> 💡 **Consejo de flujo:** Drag the exported transparent PNG straight into Figma, slides, or marketplace listing templates.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-transparent-boucle-cutout) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-105&capability=transparent-cutout&scene=ecommerce-product&prompt=Extract+the+textured+cream+boucle+armchair+from+the+studio+photograph+onto+a+true+alpha-transparent+RGBA+PNG+canvas%2C+preserving+soft+woven+wool+edge+fibers+with+zero+white+halo+or+background+color+spill.) · *Autor: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>06. Editable SVG &amp; Surface Wrap</strong> — <code>SVG + WRAP</code> (10 prompts)</summary>
+<summary><strong>06. Editable SVG &amp; Surface Wrap</strong> — <code>SVG + WRAP</code> (12 prompts)</summary>
 
 > Create layered SVG diagrams with in-place editable text, wrap flat labels realistically around cylindrical bottles, and automatically recalculate cast shadows or water reflections when objects move.
 >
@@ -1608,10 +1688,42 @@ A photorealistic macro cyber-aesthetic photograph of a left hand holding a horiz
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=engraved-crystal-clear-holographic-acrylic-business-card) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-092&capability=editable-svg-scene&scene=brand-poster&prompt=A+photorealistic+macro+cyber-aesthetic+photograph+of+a+left+hand+holding+a+horizontal%2C+crystal-clear+borderless+acrylic+business+card+%283.5%22+%C3%97+2%22+ratio%29+filling+most+of+the+frame.+The+card+features+smooth+rounded+edges+glowing+with+soft+cyan-blue%2C+pink%2C+and+violet+neon+edge+gradients+against+a+dark+bokeh+tech+backgro...) · *Autor: [宝玉 (@dotey)](https://x.com/dotey) · [X / Twitter](https://x.com/dotey/status/1996091290509832533) · 2026-12-05*
 
+#### NB3-106 · [Creator Holding Metallic Serum Bottle With Editable SVG Callouts](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-svg-creator-serum-bottle)
+
+`16:9` · `2K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-svg-creator-serum-bottle" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-106.jpg" alt="Creator Holding Metallic Serum Bottle With Editable SVG Callouts" width="380" /></a>
+
+Studio product review frame with realistic curved cylindrical bottle label wrap and editable SVG overlay headlines.
+
+```text
+Photorealistic dark-studio product review frame of a smiling tech/skincare creator holding a brushed silver cylindrical serum bottle under crisp softbox rim light, with realistic curved label wrap along the metallic bottle surface and clean negative space on the left for editable SVG headline callouts.
+```
+
+> 💡 **Consejo de flujo:** Use this layout for YouTube thumbnails and paid social hooks where copy needs frequent A/B swaps.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-svg-creator-serum-bottle) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-106&capability=editable-svg-scene&scene=ecommerce-product&prompt=Photorealistic+dark-studio+product+review+frame+of+a+smiling+tech%2Fskincare+creator+holding+a+brushed+silver+cylindrical+serum+bottle+under+crisp+softbox+rim+light%2C+with+realistic+curved+label+wrap+along+the+metallic+bottle+surface+and+clean+negative+space+on+the+left+for+editable+SVG+headline+callouts.) · *Autor: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
+#### NB3-111 · [Sculptural Glass Fragrance E-Commerce Launch Kit](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-glass-fragrance-kit)
+
+`16:9` · `2K` · `E-Commerce & Product` `Brand Posters & Campaigns`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-glass-fragrance-kit" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-111.jpg" alt="Sculptural Glass Fragrance E-Commerce Launch Kit" width="380" /></a>
+
+Create a complete luxury sculptural glass product kit: cutout hero, tabletop refraction light, and editable SVG spec card.
+
+```text
+Generate a cohesive luxury e-commerce launch kit for a translucent hand-blown sculptural glass fragrance object: dramatic caustic tabletop light reflections, clean alpha hero cutout, and matching minimalist layout with editable SVG product specification callouts.
+```
+
+> 💡 **Consejo de flujo:** Pair with Agent Suite mode to output listing hero, detail infographic, and ad banner in one pass.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-glass-fragrance-kit) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-111&capability=editable-svg-scene&scene=ecommerce-product&prompt=Generate+a+cohesive+luxury+e-commerce+launch+kit+for+a+translucent+hand-blown+sculptural+glass+fragrance+object%3A+dramatic+caustic+tabletop+light+reflections%2C+clean+alpha+hero+cutout%2C+and+matching+minimalist+layout+with+editable+SVG+product+specification+callouts.) · *Autor: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>07. Depth Map &amp; Relighting</strong> — <code>3D RELIGHT</code> (10 prompts)</summary>
+<summary><strong>07. Depth Map &amp; Relighting</strong> — <code>3D RELIGHT</code> (12 prompts)</summary>
 
 > Leverage internal depth maps and surface normals to transform studio lighting into golden hour rim light, neon noir, or torchlight—while grounding inserted objects with contact ambient occlusion.
 >
@@ -1779,10 +1891,42 @@ A high-end luxury menswear studio campaign portrait of a young European male mod
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=low-key-charcoal-studio-rembrandt-rim-light-menswear) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-094&capability=depth-relighting&scene=ecommerce-product&prompt=A+high-end+luxury+menswear+studio+campaign+portrait+of+a+young+European+male+model+standing+with+calm+authority+against+a+seamless+dark+matte+charcoal+backdrop.+He+wears+a+razor-sharp+bespoke+deep+black+wool+suit%2C+crisp+white+dress+shirt%2C+black+silk+tie+with+silver+tie+bar%2C+and+white+pocket+square.+Cinematic+low-key...) · *Autor: [Johnn (@john_my07)](https://x.com/john_my07) · [X / Twitter](https://x.com/john_my07/status/2075071069073862733) · 2026-12-05*
 
+#### NB3-107 · [Depth-Normal Relighting From Cool Studio to Golden-Hour Sidelight](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-depth-relight-golden-hour-sofa)
+
+`16:9` · `2K` · `E-Commerce & Product` `Video Keyframes & Relighting`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-depth-relight-golden-hour-sofa" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-107.jpg" alt="Depth-Normal Relighting From Cool Studio to Golden-Hour Sidelight" width="380" /></a>
+
+Relight the armchair scene using inferred depth normals from overcast cool gray to warm golden-hour sidelight.
+
+```text
+Infer depth map and surface normals of the boucle armchair interior and relight the scene from cool overcast diffuse light into dramatic low-angle golden-hour sunset sidelight entering from the right, casting physically accurate warm specular highlights and elongated soft shadows across the wall and floor.
+```
+
+> 💡 **Consejo de flujo:** Flip product photography mood from morning to sunset without reshooting a single frame.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-depth-relight-golden-hour-sofa) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-107&capability=depth-relighting&scene=ecommerce-product&prompt=Infer+depth+map+and+surface+normals+of+the+boucle+armchair+interior+and+relight+the+scene+from+cool+overcast+diffuse+light+into+dramatic+low-angle+golden-hour+sunset+sidelight+entering+from+the+right%2C+casting+physically+accurate+warm+specular+highlights+and+elongated+soft+shadows+across+the+wall+and+floor.) · *Autor: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
+#### NB3-113 · [Multi-Aspect Sci-Fi Editorial Ad Campaign Suite (1:1 / 9:16 / 16:9)](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-scifi-editorial-campaign)
+
+`16:9` · `2K` · `Brand Posters & Campaigns` `Video Keyframes & Relighting`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-scifi-editorial-campaign" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-113.jpg" alt="Multi-Aspect Sci-Fi Editorial Ad Campaign Suite (1:1 / 9:16 / 16:9)" width="380" /></a>
+
+High-detail sci-fi editorial campaign adapted across 1:1, 9:16, and 16:9 formats with metallic reflections and locked HEX.
+
+```text
+Produce a high-detail cinematic sci-fi editorial ad campaign featuring dramatic directional rim lighting, reflective metallic visor surfaces, and crisp brand HEX color locking, adapted cleanly across 1:1 social square, 9:16 vertical story, and 16:9 widescreen hero compositions.
+```
+
+> 💡 **Consejo de flujo:** Cut paid-media creative resizing time by generating all three aspect ratios from one locked keyframe.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-scifi-editorial-campaign) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-113&capability=depth-relighting&scene=brand-poster&prompt=Produce+a+high-detail+cinematic+sci-fi+editorial+ad+campaign+featuring+dramatic+directional+rim+lighting%2C+reflective+metallic+visor+surfaces%2C+and+crisp+brand+HEX+color+locking%2C+adapted+cleanly+across+1%3A1+social+square%2C+9%3A16+vertical+story%2C+and+16%3A9+widescreen+hero+compositions.) · *Autor: [NASA / OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://images.nasa.gov/details/as11-40-5903) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>08. Native 8K &amp; Upscaling</strong> — <code>NATIVE 8K</code> (10 prompts)</summary>
+<summary><strong>08. Native 8K &amp; Upscaling</strong> — <code>NATIVE 8K</code> (11 prompts)</summary>
 
 > Render print-grade 8K hero visuals or upscale 2K/4K drafts to 8K while preserving micro-typography, fabric weaves, brushed metal grain, and exact facial identity without invented artifacts.
 >
@@ -1967,10 +2111,26 @@ A realistic, ultra-detailed macro photograph of a vintage printed geographic map
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=geographic-map-to-3d-miniature-city-relief-macro-diorama) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-096&capability=native-8k-upscale&scene=explainer-ppt&prompt=A+realistic%2C+ultra-detailed+macro+photograph+of+a+vintage+printed+geographic+map+viewed+from+an+elevated+oblique+angle%2C+accurately+depicting+the+coastline+and+street+grid+of+California%2C+United+States.+Rising+seamlessly+out+of+the+paper+map+surface+at+its+true+geographic+coordinates+is+an+intricately+sculpted+3D+mini...) · *Autor: [Mo (@Kerroudjm)](https://x.com/Kerroudjm) · [X / Twitter](https://x.com/Kerroudjm/status/2008937653694013753) · 2026-12-05*
 
+#### NB3-108 · [Native 8K Monochrome Macro Study of Grand Piano Strings](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-8k-grand-piano-macro)
+
+`4:3` · `8K` · `Brand Posters & Campaigns` `Video Keyframes & Relighting`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-8k-grand-piano-macro" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-108.jpg" alt="Native 8K Monochrome Macro Study of Grand Piano Strings" width="380" /></a>
+
+Black-and-white macro study of concert grand piano metallic strings and felt hammers upscaled to native 8K sharpness.
+
+```text
+Black-and-white architectural macro photograph of concert grand piano wound copper-steel strings, cast-iron harp pins, and felt damper hammers; perform lossless native 8K upscaling preserving razor-sharp metallic ridges, brushed grain, and shallow optical depth of field with zero hallucinated artifacts.
+```
+
+> 💡 **Consejo de flujo:** Stress-test 8K upscaling on dense parallel metallic lines where older upscalers produce moiré.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-8k-grand-piano-macro) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-108&capability=native-8k-upscale&scene=brand-poster&prompt=Black-and-white+architectural+macro+photograph+of+concert+grand+piano+wound+copper-steel+strings%2C+cast-iron+harp+pins%2C+and+felt+damper+hammers%3B+perform+lossless+native+8K+upscaling+preserving+razor-sharp+metallic+ridges%2C+brushed+grain%2C+and+shallow+optical+depth+of+field+with+zero+hallucinated+artifacts.) · *Autor: [Robert Cavlovic (Unsplash) (@robertcavlovic)](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · [banana3.live Studio](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>09. 14-Ref Brand Consistency</strong> — <code>14-REF LOCK</code> (10 prompts)</summary>
+<summary><strong>09. 14-Ref Brand Consistency</strong> — <code>14-REF LOCK</code> (12 prompts)</summary>
 
 > Feed up to 14 reference images simultaneously to enforce multi-angle character turnarounds, consistent product geometry, and cohesive omnichannel campaign visuals across an entire launch.
 >
@@ -2172,10 +2332,42 @@ Create a 360° product turnaround reference sheet of the exact physical object i
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=8-angle-360-degree-product-turnaround-sheet-2x4-grid) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-098&capability=multi-ref-consistency&scene=ecommerce-product&prompt=Create+a+360%C2%B0+product+turnaround+reference+sheet+of+the+exact+physical+object+in+the+uploaded+reference+image.+Show+eight+full-object+studio+views+arranged+in+a+clean+2+%C3%97+4+grid%2C+rotating+the+exact+same+object+45%C2%B0+clockwise+per+view%3A+front+%280%C2%B0%29%2C+front-right+%2845%C2%B0%29%2C+right+side+%2890%C2%B0%29%2C+rear-right+%28135%C2%B0%29%2C+back+%28180%C2%B0%29%2C+re...) · *Autor: [Simone Canc (@simonecanciello)](https://x.com/simonecanciello) · [X / Twitter](https://x.com/simonecanciello/status/2124527658172088468) · 2026-12-05*
 
+#### NB3-109 · [14-Reference Cohesive Portrait, Sculpture & Architecture Trio](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-14ref-editorial-trio-campaign)
+
+`16:9` · `2K` · `Brand Posters & Campaigns` `UI & Landing Visuals`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-14ref-editorial-trio-campaign" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-109.jpg" alt="14-Reference Cohesive Portrait, Sculpture &amp; Architecture Trio" width="380" /></a>
+
+Blend portrait, sculptural texture, and architectural references into one visually unified editorial campaign suite.
+
+```text
+Bind up to 14 brand art-direction references (warm editorial portrait lighting, matte ochre sculptural ceramic surfaces, and cool architectural slate-concrete steps) to generate a cohesive 3-panel luxury campaign showcase with unified color grading, grain structure, and tonal balance.
+```
+
+> 💡 **Consejo de flujo:** Feed your brand lookbook references once to spin out consistent hero banners and social carousels.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-14ref-editorial-trio-campaign) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-109&capability=multi-ref-consistency&scene=brand-poster&prompt=Bind+up+to+14+brand+art-direction+references+%28warm+editorial+portrait+lighting%2C+matte+ochre+sculptural+ceramic+surfaces%2C+and+cool+architectural+slate-concrete+steps%29+to+generate+a+cohesive+3-panel+luxury+campaign+showcase+with+unified+color+grading%2C+grain+structure%2C+and+tonal+balance.) · *Autor: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+
+#### NB3-112 · [Fantasy Sunset Sky-Island Storyboard & Multilingual Posters](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-floating-island-multilang)
+
+`16:9` · `2K` · `Game Assets & Sprites` `Brand Posters & Campaigns`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-floating-island-multilang" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-112.jpg" alt="Fantasy Sunset Sky-Island Storyboard &amp; Multilingual Posters" width="380" /></a>
+
+Generate consistent fantasy world-building sunset keyframes localized into EN/ZH/JA editable poster layers.
+
+```text
+Create an epic painterly sunset floating sky-island fantasy landscape keyframe with warm golden atmospheric haze, cascading waterfalls, and silhouetted airships; preserve identical composition across 3 localized campaign poster variants (EN / ZH / JA) with clean editable typography layers.
+```
+
+> 💡 **Consejo de flujo:** Essential for indie game launches needing synchronized Steam capsules and multi-region promo banners.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-floating-island-multilang) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-112&capability=multi-ref-consistency&scene=game-assets&prompt=Create+an+epic+painterly+sunset+floating+sky-island+fantasy+landscape+keyframe+with+warm+golden+atmospheric+haze%2C+cascading+waterfalls%2C+and+silhouetted+airships%3B+preserve+identical+composition+across+3+localized+campaign+poster+variants+%28EN+%2F+ZH+%2F+JA%29+with+clean+editable+typography+layers.) · *Autor: [David Revoy (CC BY 4.0) (@davidrevoy)](https://www.peppercarrot.com) · [banana3.live Studio](https://www.peppercarrot.com/en/wallpapers/index.html) · 2026-12-06*
+
 </details>
 
 <details>
-<summary><strong>10. Batch GCS Pipeline</strong> — <code>GCS BATCH</code> (10 prompts)</summary>
+<summary><strong>10. Batch GCS Pipeline</strong> — <code>GCS BATCH</code> (11 prompts)</summary>
 
 > Run deterministic JSON-driven batch jobs that generate localized ad matrices, multi-SKU e-commerce catalogs, or game skin rarity tiers and write output manifests directly to Google Cloud Storage buckets.
 >
@@ -2451,6 +2643,22 @@ Using the uploaded reference photo of this {argument name="product_name" default
 > 💡 **Consejo de flujo:** Feed an entire Shopify catalog one SKU at a time through this 3×3 template to produce 9 ready-to-crop detail-page and paid-social ad creatives per API call.
 
 [🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-100&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=Using+the+uploaded+reference+photo+of+this+azure+glass+eau+de+parfum+bottle%2C+generate+a+crisp+3%C3%973+grid+collage+displaying+9+distinct%2C+photorealistic+commercial+product+photography+scenes+while+strictly+locking+the+exact+bottle+shape%2C+cap+finish%2C+glass+color%2C+and+label+typography+across+every+frame.+Include+these+nin...) · *Autor: [Ur Meer (@UrMeer289)](https://x.com/UrMeer289) · [X / Twitter](https://x.com/UrMeer289/status/2061456561034387618) · 2026-12-05*
+
+#### NB3-110 · [Archival Science & Space Documentary Macro Plate Batch](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-gcs-archival-apollo-batch)
+
+`1:1` · `4K` · `Explainer Slides & Podcasts` `Brand Posters & Campaigns`
+
+<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-gcs-archival-apollo-batch" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-110.jpg" alt="Archival Science &amp; Space Documentary Macro Plate Batch" width="380" /></a>
+
+Museum-grade archival science visualization batch written directly to Cloud Storage GCS URIs for documentary decks.
+
+```text
+Generate museum-grade archival space and science documentary visual plates inspired by Apollo 11 Hasselblad medium-format photography with authentic crisp lunar shadows and visor reflections; run as a structured batch job exporting directly to gs://brand-assets-bucket/nb3/archival-series/.
+```
+
+> 💡 **Consejo de flujo:** Great for automated documentary explainers and educational slide decks needing consistent archival plates.
+
+[🎨 Personalizar y ejecutar en OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-gcs-archival-apollo-batch) · [⚡ Probar en Nano3 Studio](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-110&capability=batch-gcs-pipeline&scene=explainer-ppt&prompt=Generate+museum-grade+archival+space+and+science+documentary+visual+plates+inspired+by+Apollo+11+Hasselblad+medium-format+photography+with+authentic+crisp+lunar+shadows+and+visor+reflections%3B+run+as+a+structured+batch+job+exporting+directly+to+gs%3A%2F%2Fbrand-assets-bucket%2Fnb3%2Farchival-series%2F.) · *Autor: [NASA (Public Domain) (@NASA)](https://images.nasa.gov/details/as11-40-5903) · [banana3.live Studio](https://images.nasa.gov/details/as11-40-5903) · 2026-12-06*
 
 </details>
 
