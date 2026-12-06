@@ -1,18 +1,18 @@
 <div align="center">
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch" target="_blank" rel="noopener noreferrer"><img src="public/images/og-cover.png" alt="Awesome Nano Banana 3 Prompts — 在 OpenDesign Apps 可视化浏览与在线运行" width="100%" /></a>
+<a href="https://banana3.live/zh/prompts" target="_blank" rel="noopener noreferrer"><img src="public/images/og-cover.png" alt="Awesome Nano Banana 3 Prompts — 在 banana3.live 免费领 100 张额度在线生图" width="100%" /></a>
 
 # 🍌 Awesome Nano Banana 3 Prompts（简体中文）
 
-专为 **Nano Banana 3 全部 10 项核心能力** 与 **6 大商业落地场景** 打造的生产级提示词库 —— 驱动 **[OpenDesign Apps](https://apps.open-design.ai)** 可视化画廊与 **[Nano3 Studio](https://apps.open-design.ai)** 一键出图工作流。
+专为 **Nano Banana 3 全部 10 项核心能力** 打造的开源提示词与模板仓 —— 与 **[banana3.live](https://banana3.live/zh)** 双向实时打通（**免费 100 张生图** · **直接在线使用** · **通过 MCP/API 接入任意 AI Agent**）。
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![GitHub stars](https://img.shields.io/github/stars/nexu-io/awesome-nano-banana-3-prompts?style=flat&logo=github&color=F5D033)](https://github.com/nexu-io/awesome-nano-banana-3-prompts/stargazers) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Auto-Update](https://github.com/nexu-io/awesome-nano-banana-3-prompts/actions/workflows/update-readme.yml/badge.svg)](https://github.com/nexu-io/awesome-nano-banana-3-prompts/actions/workflows/update-readme.yml) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](docs/CONTRIBUTING.md)
 
 [![English](https://img.shields.io/badge/English-334155?style=flat-square)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-F5D033?style=flat-square)](README_zh.md) [![繁體中文](https://img.shields.io/badge/%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-334155?style=flat-square)](README_zh-TW.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-334155?style=flat-square)](README_ja-JP.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-334155?style=flat-square)](README_ko-KR.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-334155?style=flat-square)](README_es-ES.md) [![Français](https://img.shields.io/badge/Fran%C3%A7ais-334155?style=flat-square)](README_fr-FR.md) [![Deutsch](https://img.shields.io/badge/Deutsch-334155?style=flat-square)](README_de-DE.md)
 
-**[🌐 前往 OpenDesign Apps 可视化画廊](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch)** &nbsp;•&nbsp; **[⚡ 打开 Nano3 Studio 一键运行](https://apps.open-design.ai?utm_source=github&utm_medium=readme_hero&utm_campaign=nb3_launch)**
+**[🌐 浏览 banana3.live 34,000+ 提示词库](https://banana3.live/zh/prompts)** &nbsp;•&nbsp; **[⚡ 免费领 100 张额度在线生图](https://banana3.live/zh/create)** &nbsp;•&nbsp; **[🤖 接入任意 Agent (MCP/API)](https://banana3.live/zh/api)**
 
-**113** 条去重精选提示词（100% 独立实图） · **10** 项 NB3 原生能力 · **6** 大商业场景 · **8** 种语言 · 更新于 `2026-12-06`
+**113** 条去重精选模板（100% 独立实图） · 同步至 **34,000+** 全量词库 · **10** 项 NB3 原生能力 · **8** 种语言 · 更新于 `2026-12-06`
 
 </div>
 
@@ -20,83 +20,88 @@
 
 ## 🖼️ 十大原生能力视觉速览
 
-点击任意卡片即可前往 **[OpenDesign Apps](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch)** 在线体验、复制完整提示词或一键运行。
+点击任意卡片直达 **[banana3.live/zh/prompts](https://banana3.live/zh/prompts)**，免费领 100 张额度在线生图、实时调参或接入自己的 Agent。
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=precision-mask-watch-dial-bezel-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-001" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）" width="100%" /></a><br />
       <strong>精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）</strong><br />
-      <code>PIXEL LOCK</code> · 精准蒙版编辑 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=precision-mask-watch-dial-bezel-swap">查看 / 改变量 →</a>
+      <code>PIXEL LOCK</code> · 精准蒙版编辑 · <a href="https://banana3.live/zh/prompts?prompt=nb3-001">前往 banana3.live 免费试玩 →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=local-selection-jacket-fabric-texture-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="局部点选外套面料替换（保留内搭、发型与自然褶皱）" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-002" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="局部点选外套面料替换（保留内搭、发型与自然褶皱）" width="100%" /></a><br />
       <strong>局部点选外套面料替换（保留内搭、发型与自然褶皱）</strong><br />
-      <code>CLICK SELECT</code> · 局部抠选修改 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=local-selection-jacket-fabric-texture-swap">查看 / 改变量 →</a>
+      <code>CLICK SELECT</code> · 局部抠选修改 · <a href="https://banana3.live/zh/prompts?prompt=nb3-002">前往 banana3.live 免费试玩 →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=layer-decomp-campaign-poster-psd-split" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-003" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）" width="100%" /></a><br />
       <strong>扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）</strong><br />
-      <code>PSD LAYERS</code> · 图像智能分层 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=layer-decomp-campaign-poster-psd-split">查看 / 改变量 →</a>
+      <code>PSD LAYERS</code> · 图像智能分层 · <a href="https://banana3.live/zh/prompts?prompt=nb3-003">前往 banana3.live 免费试玩 →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hex-font-sneaker-colorway-brand-lock" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="精准 HEX 运动鞋换色 + 指定字体规格海报" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-004" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="精准 HEX 运动鞋换色 + 指定字体规格海报" width="100%" /></a><br />
       <strong>精准 HEX 运动鞋换色 + 指定字体规格海报</strong><br />
-      <code>HEX + FONT</code> · HEX 颜色与字体控制 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hex-font-sneaker-colorway-brand-lock">查看 / 改变量 →</a>
+      <code>HEX + FONT</code> · HEX 颜色与字体控制 · <a href="https://banana3.live/zh/prompts?prompt=nb3-004">前往 banana3.live 免费试玩 →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-cutout-isometric-rpg-relic-icon" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="原生透明底等距视角 RPG 道具图标（零白边直进引擎）" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-005" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="原生透明底等距视角 RPG 道具图标（零白边直进引擎）" width="100%" /></a><br />
       <strong>原生透明底等距视角 RPG 道具图标（零白边直进引擎）</strong><br />
-      <code>ALPHA PNG</code> · 透明背景与贴纸素材 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-cutout-isometric-rpg-relic-icon">查看 / 改变量 →</a>
+      <code>ALPHA PNG</code> · 透明背景与贴纸素材 · <a href="https://banana3.live/zh/prompts?prompt=nb3-005">前往 banana3.live 免费试玩 →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=editable-svg-curved-bottle-label-wrap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="弧形瓶身包装精准曲面贴合 + 物理联动焦散投影" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-006" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="弧形瓶身包装精准曲面贴合 + 物理联动焦散投影" width="100%" /></a><br />
       <strong>弧形瓶身包装精准曲面贴合 + 物理联动焦散投影</strong><br />
-      <code>SVG + WRAP</code> · 可编辑文字与曲面贴合 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=editable-svg-curved-bottle-label-wrap">查看 / 改变量 →</a>
+      <code>SVG + WRAP</code> · 可编辑文字与曲面贴合 · <a href="https://banana3.live/zh/prompts?prompt=nb3-006">前往 banana3.live 免费试玩 →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=depth-relighting-golden-hour-skincare-insertion" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="深度图感知黄金时刻重打光 + 大理石台面物理植入" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-007" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="深度图感知黄金时刻重打光 + 大理石台面物理植入" width="100%" /></a><br />
       <strong>深度图感知黄金时刻重打光 + 大理石台面物理植入</strong><br />
-      <code>3D RELIGHT</code> · 深度映射与真实重打光 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=depth-relighting-golden-hour-skincare-insertion">查看 / 改变量 →</a>
+      <code>3D RELIGHT</code> · 深度映射与真实重打光 · <a href="https://banana3.live/zh/prompts?prompt=nb3-007">前往 banana3.live 免费试玩 →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=native-8k-billboard-hero-lossless-upscale" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-008" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）" width="100%" /></a><br />
       <strong>2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）</strong><br />
-      <code>NATIVE 8K</code> · 原生 8K 与无损上采样 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=native-8k-billboard-hero-lossless-upscale">查看 / 改变量 →</a>
+      <code>NATIVE 8K</code> · 原生 8K 与无损上采样 · <a href="https://banana3.live/zh/prompts?prompt=nb3-008">前往 banana3.live 免费试玩 →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-ref-12img-brand-campaign-suite" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-009" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）" width="100%" /></a><br />
       <strong>12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）</strong><br />
-      <code>14-REF LOCK</code> · 14 图品牌与角色一致性 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-ref-12img-brand-campaign-suite">查看 / 改变量 →</a>
+      <code>14-REF LOCK</code> · 14 图品牌与角色一致性 · <a href="https://banana3.live/zh/prompts?prompt=nb3-009">前往 banana3.live 免费试玩 →</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=batch-gcs-ecommerce-sku-colorway-matrix" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线" width="100%" /></a><br />
+      <a href="https://banana3.live/zh/prompts?prompt=nb3-010" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线" width="100%" /></a><br />
       <strong>GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线</strong><br />
-      <code>GCS BATCH</code> · GCS 规模化流水线 · <a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=batch-gcs-ecommerce-sku-colorway-matrix">查看 / 改变量 →</a>
+      <code>GCS BATCH</code> · GCS 规模化流水线 · <a href="https://banana3.live/zh/prompts?prompt=nb3-010">前往 banana3.live 免费试玩 →</a>
     </td>
   </tr>
 </table>
 
-## 🌐 在 OpenDesign Apps 网页画廊浏览（强烈推荐）
+## 🌐 在 banana3.live 网页模板库浏览（强烈推荐）
 
-GitHub README 适合开源协作与版本管理；而在 **[apps.open-design.ai](https://apps.open-design.ai)** 网页端，你可以按 10 大能力与商业场景实时筛选，在线修改变量参数，并一键带入 Nano3 Studio 直接出图。
+GitHub README 适合开源协作与版本管理；而在 **[banana3.live/zh/prompts](https://banana3.live/zh/prompts)**，你可以检索 **34,000+ 全量统一词库**，在线修改变量参数，**免费领 100 张额度一键直出生图**，并一键接入 Claude Code / Codex / Cursor 等任意 Agent。
 
-| 功能对比 | GitHub README | apps.open-design.ai 网页画廊 |
+| 功能对比 | GitHub README | banana3.live/zh/prompts 网页库 |
 | :--- | :--- | :--- |
-| **可视化瀑布流预览** | 纯线性文档排版 | ✅ 高清视觉网格与效果对比预览 |
-| **动态变量实时定制** | 手动查找替换文本 | ✅ `{argument}` 参数可视化表单实时生成 |
-| **10 项 NB3 能力筛选** | 手动搜索或章节跳转 | ✅ 10 大核心能力多维标签秒级筛选 |
-| **一键在 Nano3 Studio 运行** | 静态跳转链接 | ✅ 自动带入替换后的完整提示词直达画布 |
-| **一键复制** | 代码块复制按钮 | ✅ 自动填入当前变量值，一键复制即用 |
-| **商业场景专题** | 静态目录链接 | ✅ 电商、品牌海报、知识解说、游戏、UI 专属合集 |
+| **可视化瀑布流与词库规模** | 精选 113 条（线性阅读） | ✅ 34,000+ 全量提示词 · 瀑布流 / 网格 / 紧凑三视图 |
+| **动态变量实时定制** | 手动查找替换文本 | ✅ `{argument}` 参数可视化表单实时替换 |
+| **多维搜索与筛选** | 仅支持 Ctrl+F | ✅ 全文秒级检索 · 按用途 / 风格 / 主体 / 10 大能力筛选 |
+| **一键免费在线生图** | 静态跳转链接 | ✅ 免费 100 张额度，点击任意卡片直接带入工作台出图 |
+| **接入任意 Agent / MCP** | 需手动复制粘贴 | ✅ 支持 MCP & 统一 API，直连 Claude Code / Codex / Cursor |
+| **商业场景套图** | 静态目录链接 | ✅ 电商主图、品牌海报、知识解说、游戏资产、UI 专属合集 |
+
+### 🏷️ 按分类直达 banana3.live 提示词库
+
+- **应用场景 (Use Cases):** [电商主图](https://banana3.live/zh/prompts?useCase=ecommerce-hero) · [产品营销](https://banana3.live/zh/prompts?useCase=product-marketing) · [海报 / 传单](https://banana3.live/zh/prompts?useCase=poster-flyer) · [App / 网页设计](https://banana3.live/zh/prompts?useCase=app-web-design) · [信息图 / 知识解说](https://banana3.live/zh/prompts?useCase=infographic-edu-visual) · [游戏素材](https://banana3.live/zh/prompts?useCase=game-asset) · [社交媒体配图](https://banana3.live/zh/prompts?useCase=social-media-post) · [YouTube 封面](https://banana3.live/zh/prompts?useCase=youtube-thumbnail) · [漫画 / 分镜](https://banana3.live/zh/prompts?useCase=comic-storyboard) · [头像 / 人像](https://banana3.live/zh/prompts?useCase=profile-avatar)
+- **核心能力 (Capabilities):** [精准蒙版编辑](https://banana3.live/zh/prompts?cap=mask-edit) · [局部抠选修改](https://banana3.live/zh/prompts?cap=local-select) · [图像智能分层](https://banana3.live/zh/prompts?cap=layer-split) · [HEX 颜色与字体控制](https://banana3.live/zh/prompts?cap=hex-font-control) · [透明背景与贴纸素材](https://banana3.live/zh/prompts?cap=transparent-background) · [可编辑文字与曲面贴合](https://banana3.live/zh/prompts?cap=svg-text-editor) · [深度映射与真实重打光](https://banana3.live/zh/prompts?cap=depth-relight) · [原生 8K 与无损上采样](https://banana3.live/zh/prompts?cap=8k-upscaler) · [14 图品牌与角色一致性](https://banana3.live/zh/prompts?cap=brand-consistency) · [GCS 规模化流水线](https://banana3.live/zh/prompts?cap=gcs-batch-api)
 
 ## ✨ Nano Banana 3 核心升级（10 大突破能力）
 
@@ -104,16 +109,16 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 | # | 核心能力 | 标签 | 核心价值 | 提示词数 |
 | :---: | :--- | :---: | :--- | :---: |
-| 01 | [**精准蒙版编辑**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) | `PIXEL LOCK` | 只改标记区域，选区外像素完全锁定不动。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) |
-| 02 | [**局部抠选修改**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) | `CLICK SELECT` | 通过文字、涂鸦或点选隔离外套、Logo 或组件局部精改。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) |
-| 03 | [**图像智能分层**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) | `PSD LAYERS` | 一键拆解背景、主体与文字图层，并智能补全被遮挡区域。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) |
-| 04 | [**HEX 颜色与字体控制**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) | `HEX + FONT` | 精准锁死品牌 HEX 色号与指定字体，无需全局重绘。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) |
-| 05 | [**透明背景与贴纸素材**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) | `ALPHA PNG` | 原生 Alpha 通道输出透明底贴纸、游戏图标与 UI 徽章。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) |
-| 06 | [**可编辑文字与曲面贴合**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) | `SVG + WRAP` | 输出分层可编辑 SVG、动态跟随投影、瓶身曲面贴合与水面倒影。 | [12](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) |
-| 07 | [**深度映射与真实重打光**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) | `3D RELIGHT` | 基于深度图与表面法线的真实重打光与物理级物体植入。 | [12](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) |
-| 08 | [**原生 8K 与无损上采样**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) | `NATIVE 8K` | 原生 8K 直出或 2K/4K 无损升至 8K，保留微纹理与小字不幻觉。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) |
-| 09 | [**14 图品牌与角色一致性**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) | `14-REF LOCK` | 同时绑定 6–14 张参考图，锁定品牌色板、IP 角色与全套战役物料。 | [12](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) |
-| 10 | [**GCS 规模化流水线**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) | `GCS BATCH` | 结构化批量模板直出至 Cloud Storage（gs://）存储桶。 | [11](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) |
+| 01 | [**精准蒙版编辑**](https://banana3.live/zh/features/mask-edit) | `PIXEL LOCK` | 只改标记区域，选区外像素完全锁定不动。 | [11](https://banana3.live/zh/prompts?cap=mask-edit) |
+| 02 | [**局部抠选修改**](https://banana3.live/zh/features/local-select) | `CLICK SELECT` | 通过文字、涂鸦或点选隔离外套、Logo 或组件局部精改。 | [11](https://banana3.live/zh/prompts?cap=local-select) |
+| 03 | [**图像智能分层**](https://banana3.live/zh/features/layer-split) | `PSD LAYERS` | 一键拆解背景、主体与文字图层，并智能补全被遮挡区域。 | [11](https://banana3.live/zh/prompts?cap=layer-split) |
+| 04 | [**HEX 颜色与字体控制**](https://banana3.live/zh/features/hex-font-control) | `HEX + FONT` | 精准锁死品牌 HEX 色号与指定字体，无需全局重绘。 | [11](https://banana3.live/zh/prompts?cap=hex-font-control) |
+| 05 | [**透明背景与贴纸素材**](https://banana3.live/zh/features/transparent-background) | `ALPHA PNG` | 原生 Alpha 通道输出透明底贴纸、游戏图标与 UI 徽章。 | [11](https://banana3.live/zh/prompts?cap=transparent-background) |
+| 06 | [**可编辑文字与曲面贴合**](https://banana3.live/zh/features/svg-text-editor) | `SVG + WRAP` | 输出分层可编辑 SVG、动态跟随投影、瓶身曲面贴合与水面倒影。 | [12](https://banana3.live/zh/prompts?cap=svg-text-editor) |
+| 07 | [**深度映射与真实重打光**](https://banana3.live/zh/features/depth-relight) | `3D RELIGHT` | 基于深度图与表面法线的真实重打光与物理级物体植入。 | [12](https://banana3.live/zh/prompts?cap=depth-relight) |
+| 08 | [**原生 8K 与无损上采样**](https://banana3.live/zh/features/8k-upscaler) | `NATIVE 8K` | 原生 8K 直出或 2K/4K 无损升至 8K，保留微纹理与小字不幻觉。 | [11](https://banana3.live/zh/prompts?cap=8k-upscaler) |
+| 09 | [**14 图品牌与角色一致性**](https://banana3.live/zh/features/brand-consistency) | `14-REF LOCK` | 同时绑定 6–14 张参考图，锁定品牌色板、IP 角色与全套战役物料。 | [12](https://banana3.live/zh/prompts?cap=brand-consistency) |
+| 10 | [**GCS 规模化流水线**](https://banana3.live/zh/features/gcs-batch-api) | `GCS BATCH` | 结构化批量模板直出至 Cloud Storage（gs://）存储桶。 | [11](https://banana3.live/zh/prompts?cap=gcs-batch-api) |
 
 ## 🎯 按商业应用场景浏览
 
@@ -121,12 +126,12 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 | 商业场景 | 数量 | 核心价值与直达入口 |
 | :--- | :---: | :--- |
-| [**电商主图与商品精修**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ecommerce-product) | **38** | 面向跨境电商、独立站与品牌详情页的高转化主图方案：精准 HEX 换色、瓶身曲面贴标、深度感知场景重打光与 SKU 批量出图。 · [**打开电商出图场景 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ecommerce-product) |
-| [**品牌海报与可编辑物料**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=brand-poster) | **41** | 严守品牌 VI 的新品发布主视觉、8K 户外大牌、多图联动战役套图与可分层再编辑的商业活动海报。 · [**打开品牌海报画布 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=brand-poster) |
-| [**知识解说视频与 PPT 配图**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=explainer-ppt) | **28** | 适配知识类短视频、播客封面与汇报 PPT 的可编辑 SVG 架构图、视差动效分层图、统一风格章节页与透明底人物贴纸。 · [**打开解说配图工作台 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=explainer-ppt) |
-| [**透明底游戏资产与角色设定**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=game-assets) | **25** | 直接接入 Unity/Unreal/Godot 管线的原生透明底等距道具、多图锁定角色四视图、横版分层场景与批量武器稀有度皮肤。 · [**打开游戏资产工坊 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=game-assets) |
-| [**UI 与落地页设计画布**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=ui-design-canvas) | **37** | 专为官网落地页与产品设计打造：像素级屏幕样机植入、透明底 3D 玻璃徽章、可编辑 SVG 示意图与品牌色同步视觉组件。 · [**打开 UI 视觉画布 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=ui-design-canvas) |
-| [**视频首帧修复与商品替换**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&scene=video-keyframe) | **32** | 面向 AI 视频首帧与商业短片的前期精修：锁定原画人物只换手中道具、深度图电影级重打光、动态倒影植入与连贯分镜控制。 · [**打开视频首帧精修台 →**](https://apps.open-design.ai?utm_source=github&utm_medium=readme_scene&utm_campaign=nb3_launch&scene=video-keyframe) |
+| [**电商主图与商品精修**](https://banana3.live/zh/prompts?useCase=ecommerce-hero) | **38** | 面向跨境电商、独立站与品牌详情页的高转化主图方案：精准 HEX 换色、瓶身曲面贴标、深度感知场景重打光与 SKU 批量出图。 · [**打开电商出图场景 →**](https://banana3.live/zh/create) |
+| [**品牌海报与可编辑物料**](https://banana3.live/zh/prompts?useCase=poster-flyer) | **41** | 严守品牌 VI 的新品发布主视觉、8K 户外大牌、多图联动战役套图与可分层再编辑的商业活动海报。 · [**打开品牌海报画布 →**](https://banana3.live/zh/create) |
+| [**知识解说视频与 PPT 配图**](https://banana3.live/zh/prompts?useCase=infographic-edu-visual) | **28** | 适配知识类短视频、播客封面与汇报 PPT 的可编辑 SVG 架构图、视差动效分层图、统一风格章节页与透明底人物贴纸。 · [**打开解说配图工作台 →**](https://banana3.live/zh/create) |
+| [**透明底游戏资产与角色设定**](https://banana3.live/zh/prompts?useCase=game-asset) | **25** | 直接接入 Unity/Unreal/Godot 管线的原生透明底等距道具、多图锁定角色四视图、横版分层场景与批量武器稀有度皮肤。 · [**打开游戏资产工坊 →**](https://banana3.live/zh/create) |
+| [**UI 与落地页设计画布**](https://banana3.live/zh/prompts?useCase=app-web-design) | **37** | 专为官网落地页与产品设计打造：像素级屏幕样机植入、透明底 3D 玻璃徽章、可编辑 SVG 示意图与品牌色同步视觉组件。 · [**打开 UI 视觉画布 →**](https://banana3.live/zh/create) |
+| [**视频首帧修复与商品替换**](https://banana3.live/zh/prompts?useCase=comic-storyboard) | **32** | 面向 AI 视频首帧与商业短片的前期精修：锁定原画人物只换手中道具、深度图电影级重打光、动态倒影植入与连贯分镜控制。 · [**打开视频首帧精修台 →**](https://banana3.live/zh/create) |
 
 ## 🌟 精选商业提示词（Featured）
 
@@ -134,9 +139,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-001 · 精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）
 
-[**精准蒙版编辑**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask) · `4:5` · `4K` · `参考图: 1` · 电商主图与商品精修 / 品牌海报与可编辑物料
+[**精准蒙版编辑**](https://banana3.live/zh/features/mask-edit) · `4:5` · `4K` · `参考图: 1` · 电商主图与商品精修 / 品牌海报与可编辑物料
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=precision-mask-watch-dial-bezel-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-001" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）" width="540" /></a>
 
 仅在表盘蒙版内替换纹路与指针材质，蒙版外的精钢表带、皮肤毛孔与柔和反光 100% 像素锁定。
 
@@ -148,7 +153,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 只需紧贴表镜内圈涂抹蒙版，一次棚拍底图即可在 3 分钟内衍生出 5 款不同表盘 SKU 主图。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=precision-mask-watch-dial-bezel-swap)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-001&capability=precision-mask&scene=ecommerce-product&prompt=%E5%90%AF%E7%94%A8%E7%B2%BE%E5%87%86%E8%92%99%E7%89%88%E7%BC%96%E8%BE%91%EF%BC%8C%E4%BB%85%E5%9C%A8%E4%B8%8A%E4%BC%A0%E7%9A%84%E8%A1%A8%E7%9B%98%E5%86%85%E9%83%A8%E4%BA%8C%E5%80%BC%E8%92%99%E7%89%88%E5%8C%BA%E5%9F%9F%E5%86%85%E4%BF%AE%E6%94%B9%EF%BC%9A%E5%B0%86%E8%A1%A8%E7%9B%98%E5%BA%95%E7%BA%B9%E6%9B%BF%E6%8D%A2%E4%B8%BA+sunburst+emerald+guilloch%C3%A9%EF%BC%8C%E5%B9%B6%E5%B0%86%E7%AB%8B%E4%BD%93%E6%9D%A1%E5%BD%A2%E5%88%BB%E5%BA%A6%E4%B8%8E%E5%A4%AA%E5%A6%83%E9%92%88%E6%9D%90%E8%B4%A8%E6%94%B9%E4%B8%BA+brushed+18k+rose+gold%EF%BC%8C%E4%B8%A5%E6%A0%BC%E4%BF%9D%E7%95%99%E5%8E%9F%E8%93%9D%E5%AE%9D%E7%9F%B3%E8%A1%A8%E9%95%9C%E7%9A%84%E6%96%9C%E5%90%91%E5%8F%8D%E5%85%89%E8%A7%92%E5%BA%A6%E3%80%82%E8%92%99%E7%89%88%E5%A4%96+100%25+%E5%83%8F%E7%B4%A0%E5%BC%BA%E5%88%B6%E9%94%81%E5%AE%9A%EF%BC%9A%E8%A1%A8%E5%A3%B3%E6%8B%89%E4%B8%9D%E7%BA%B9%E3%80%81%E8%A1%A8%E5%86%A0%E9%98%B2%E6%BB%91%E9%BD%BF%E3%80%81%E9%92%A2%E5%B8%A6%E9%93%BE%E8%8A%82%E3%80%81%E6%89%8B%E8%85%95%E7%9A%AE%E8%82%A4%E8%B4%A8%E6%84%9F%E4%B8%8E%E5%91%A8%E5%9B%B4%E6%A3%9A%E6%8B%8D%E5%85%89%E5%BD%B1%E9%9B%B6%E6%BC%82%E7%A7%BB%E3%80%81%E9%9B%B6%E9%87%8D%E7%BB%98%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-001)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -156,9 +161,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-002 · 局部点选外套面料替换（保留内搭、发型与自然褶皱）
 
-[**局部抠选修改**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection) · `3:4` · `4K` · `参考图: 1` · 电商主图与商品精修 / 视频首帧修复与商品替换
+[**局部抠选修改**](https://banana3.live/zh/features/local-select) · `3:4` · `4K` · `参考图: 1` · 电商主图与商品精修 / 视频首帧修复与商品替换
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=local-selection-jacket-fabric-texture-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="局部点选外套面料替换（保留内搭、发型与自然褶皱）" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-002" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="局部点选外套面料替换（保留内搭、发型与自然褶皱）" width="540" /></a>
 
 仅语义抠选模特外穿夹克，替换面料克重、蜡质光泽与明线五金，内搭 T 恤、头发丝与背景建筑毫发无损。
 
@@ -170,7 +175,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 服装电商拍一套版型图即可快速延展灯芯绒、油蜡帆布、麂皮绒等多面料详情页，大幅压缩样衣拍摄成本。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=local-selection-jacket-fabric-texture-swap)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-002&capability=local-selection&scene=ecommerce-product&prompt=%E4%BD%BF%E7%94%A8%E5%B1%80%E9%83%A8%E6%8A%A0%E9%80%89%E8%83%BD%E5%8A%9B%EF%BC%8C%E4%BB%85%E7%B2%BE%E5%87%86%E9%9A%94%E7%A6%BB%E6%A8%A1%E7%89%B9%E8%BA%AB%E4%B8%8A%E5%A4%96%E7%A9%BF%E7%9A%84%E5%B7%A5%E8%A3%85%E5%A4%B9%E5%85%8B%E4%B8%BB%E4%BD%93%EF%BC%8C%E4%B8%A5%E6%A0%BC%E6%8E%92%E9%99%A4%E5%86%85%E6%90%AD%E7%99%BD%E8%89%B2%E5%9C%86%E9%A2%86+T+%E6%81%A4%E3%80%81%E7%89%9B%E4%BB%94%E8%A3%A4%E3%80%81%E6%89%8B%E9%83%A8%E3%80%81%E5%9E%82%E8%90%BD%E5%8F%91%E4%B8%9D%E4%B8%8E%E6%B0%B4%E6%B3%A5%E8%83%8C%E6%99%AF%E5%A2%99%E3%80%82%E5%B0%86%E9%80%89%E4%B8%AD%E5%A4%96%E5%A5%97%E7%9A%84%E9%9D%A2%E6%96%99%E6%9B%BF%E6%8D%A2%E4%B8%BA+heavyweight+olive+waxed+canvas%EF%BC%8C%E5%B9%B6%E6%90%AD%E9%85%8D+matte+antique+brass+snaps+with+tobacco+contrast+stitching%EF%BC%8C%E5%AE%8C%E6%95%B4%E6%89%BF%E6%8E%A5%E5%8E%9F%E5%9B%BE%E8%A2%96%E5%8F%A3%E6%8A%98%E7%97%95%E3%80%81%E8%82%A9%E9%83%A8%E5%9E%82%E5%9D%A0%E6%84%9F%E4%B8%8E%E9%98%B4%E5%A4%A9%E6%95%A3%E5%B0%84%E5%85%89%E5%BD%B1%E3%80%82%E6%9C%AA%E9%80%89%E4%B8%AD%E7%9A%84%E4%BA%BA%E7%89%A9%E4%BA%94%E5%AE%98%E3%80%81%E9%85%8D%E9%A5%B0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%83%8F%E7%B4%A0%E4%BF%9D%E6%8C%81%E9%9B%B6%E4%BF%AE%E6%94%B9%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-002)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -178,9 +183,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-003 · 扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）
 
-[**图像智能分层**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition) · `4:5` · `4K` · `参考图: 1` · 品牌海报与可编辑物料 / UI 与落地页设计画布
+[**图像智能分层**](https://banana3.live/zh/features/layer-split) · `4:5` · `4K` · `参考图: 1` · 品牌海报与可编辑物料 / UI 与落地页设计画布
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=layer-decomp-campaign-poster-psd-split" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-003" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）" width="540" /></a>
 
 将成稿海报一键拆分为纯净背景、主商品、前景装饰与标题文字 4 层，并自动补全商品和字样背后的完整背景。
 
@@ -192,7 +197,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 拆出的图层可直接做 4:5 → 16:9 / 9:16 全渠道尺寸适配，或加简单入场动画变成信息流视频广告。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=layer-decomp-campaign-poster-psd-split)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-003&capability=layer-decomposition&scene=brand-poster&prompt=%E5%AF%B9%E4%B8%8A%E4%BC%A0%E7%9A%84%E6%89%81%E5%B9%B3%E5%95%86%E4%B8%9A%E6%B5%B7%E6%8A%A5%E6%89%A7%E8%A1%8C%E5%9B%BE%E5%83%8F%E6%99%BA%E8%83%BD%E5%88%86%E5%B1%82%EF%BC%8C%E5%B0%86%E5%85%B6%E6%8B%86%E8%A7%A3%E4%B8%BA+4+layers+%28clean+background%2C+hero+product%2C+foreground+botanicals%2C+headline+typography%29%EF%BC%8C%E8%BE%93%E5%87%BA%E4%B8%BA%E4%B8%A5%E6%A0%BC%E5%AF%B9%E9%BD%90%E7%9A%84+aligned+RGBA+PNG+stack+with+alpha+mattes%E3%80%82%E8%87%AA%E5%8A%A8%E6%99%BA%E8%83%BD%E8%A1%A5%E5%85%A8%E5%95%86%E5%93%81%E4%B8%BB%E4%BD%93%E3%80%81%E6%8A%95%E5%BD%B1%E5%8F%8A%E5%A4%A7%E5%AD%97%E6%A0%87%E9%A2%98%E8%83%8C%E5%90%8E%E7%9A%84%E6%89%80%E6%9C%89%E8%A2%AB%E9%81%AE%E6%8C%A1%E8%83%8C%E6%99%AF%E7%BA%B9%E7%90%86%EF%BC%8C%E7%A1%AE%E4%BF%9D%E5%BA%95%E5%9B%BE+100%25+%E8%BF%9E%E7%BB%AD%E6%97%A0%E6%AE%8B%E5%BD%B1%EF%BC%8C%E6%96%B9%E4%BE%BF%E5%AF%BC%E5%85%A5+Figma+%E6%88%96%E5%89%AA%E6%98%A0%E8%87%AA%E7%94%B1%E6%8C%AA%E4%BD%8D%E4%B8%8E%E5%BB%B6%E5%B1%95%E5%A4%9A%E5%B0%BA%E5%AF%B8%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-003)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -200,9 +205,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-004 · 精准 HEX 运动鞋换色 + 指定字体规格海报
 
-[**HEX 颜色与字体控制**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control) · `16:9` · `4K` · `参考图: 1` · 电商主图与商品精修 / 品牌海报与可编辑物料
+[**HEX 颜色与字体控制**](https://banana3.live/zh/features/hex-font-control) · `16:9` · `4K` · `参考图: 1` · 电商主图与商品精修 / 品牌海报与可编辑物料
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hex-font-sneaker-colorway-brand-lock" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="精准 HEX 运动鞋换色 + 指定字体规格海报" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-004" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="精准 HEX 运动鞋换色 + 指定字体规格海报" width="540" /></a>
 
 仅将编织鞋面与后跟稳定片精准改为品牌 HEX 色号，锁定鞋底光影不重绘，并在留白区以指定字体排布规格文案。
 
@@ -214,7 +219,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 直接套用品牌色卡 HEX 值，一张白底或棚拍图 2 分钟产出全套 6 色 SKU 电商主图与社媒发售预告。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hex-font-sneaker-colorway-brand-lock)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-004&capability=hex-font-control&scene=ecommerce-product&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84%E6%A3%9A%E6%8B%8D%E8%BF%90%E5%8A%A8%E9%9E%8B%E4%B8%BB%E5%9B%BE%EF%BC%8C%E4%BB%85%E5%B0%86%E7%BC%96%E7%BB%87%E9%9E%8B%E9%9D%A2%E7%B2%BE%E5%87%86%E6%94%B9%E8%89%B2%E4%B8%BA%E6%8C%87%E5%AE%9A%E8%89%B2%E5%8F%B7+%23E63946%EF%BC%8C%E5%90%8E%E8%B7%9F%E7%A8%B3%E5%AE%9A%E7%89%87%E6%94%B9%E4%B8%BA+%230B2545%EF%BC%8C%E7%BB%9D%E5%AF%B9%E4%BF%9D%E7%95%99%E5%8E%9F%E5%A7%8B%E7%BB%87%E7%89%A9%E5%AD%94%E6%B4%9E%E3%80%81%E7%99%BD%E8%89%B2%E5%8F%91%E6%B3%A1%E4%B8%AD%E5%BA%95%E7%BA%B9%E7%90%86%E3%80%81%E9%9E%8B%E5%B8%A6%E9%98%B4%E5%BD%B1%E4%B8%8E%E6%A3%9A%E6%8B%8D%E9%AB%98%E5%85%89%EF%BC%8C%E4%B8%8D%E9%87%8D%E7%BB%98%E9%9E%8B%E5%9E%8B%E8%BD%AE%E5%BB%93%E3%80%82%E5%9C%A8%E7%94%BB%E9%9D%A2%E5%B7%A6%E4%B8%8A%E8%A7%92%E7%95%99%E7%99%BD%E5%8C%BA%EF%BC%8C%E4%B8%A5%E6%A0%BC%E4%BD%BF%E7%94%A8+Helvetica+Neue+Bold+%E5%AD%97%E4%BD%93%E4%B8%8E%E5%93%91%E5%85%89%E9%BB%91+%23111111+%E6%8E%92%E7%89%88%E8%A7%84%E6%A0%BC%E6%96%87%E5%AD%97+%22EDITION+04+%2F+AERO+KNIT%22%EF%BC%8C%E5%AD%97%E8%B7%9D%E7%B4%A7%E5%87%91%E9%94%90%E5%88%A9%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-004)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -222,9 +227,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-005 · 原生透明底等距视角 RPG 道具图标（零白边直进引擎）
 
-[**透明背景与贴纸素材**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout) · `1:1` · `4K` · `纯文本生成（无需参考图）` · 透明底游戏资产与角色设定 / UI 与落地页设计画布
+[**透明背景与贴纸素材**](https://banana3.live/zh/features/transparent-background) · `1:1` · `4K` · `纯文本生成（无需参考图）` · 透明底游戏资产与角色设定 / UI 与落地页设计画布
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-cutout-isometric-rpg-relic-icon" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="原生透明底等距视角 RPG 道具图标（零白边直进引擎）" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-005" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="原生透明底等距视角 RPG 道具图标（零白边直进引擎）" width="540" /></a>
 
 直接输出带真实 Alpha 透明通道的等距游戏背包道具，玻璃半透明过渡自然，64px 小图依然轮廓清晰。
 
@@ -236,7 +241,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 出图后无需抠图去底，直接拖入 Unity、Godot 或游戏 UI 原型就能作为正式背包图标测试。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-cutout-isometric-rpg-relic-icon)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-005&capability=transparent-cutout&scene=game-assets&prompt=%E7%94%9F%E6%88%90%E4%B8%80%E4%B8%AA%E5%B1%85%E4%B8%AD%E7%9A%84%E7%AD%89%E8%B7%9D%E8%A7%86%E8%A7%92%EF%BC%88Isometric%EF%BC%89RPG+%E8%83%8C%E5%8C%85%E9%81%93%E5%85%B7%E5%9B%BE%E6%A0%87%EF%BC%9A%E4%B8%BB%E4%BD%93%E4%B8%BA+crystal+mana+elixir+flask+wrapped+in+filigree+gold%EF%BC%8C%E9%87%87%E7%94%A8+hand-painted+stylized+PBR+with+crisp+rim+highlight+%E8%B4%A8%E6%84%9F%E8%A1%A8%E7%8E%B0%E3%80%82%E7%9B%B4%E6%8E%A5%E4%BB%A5%E5%8E%9F%E7%94%9F+100%25+%E9%80%8F%E6%98%8E+Alpha+%E9%80%9A%E9%81%93+PNG+%E8%BE%93%E5%87%BA%EF%BC%88%E4%B8%A5%E7%A6%81%E5%87%BA%E7%8E%B0%E6%A3%8B%E7%9B%98%E6%A0%BC%E4%BC%AA%E9%80%8F%E6%98%8E%E5%BA%95%E3%80%81%E4%B8%A5%E7%A6%81%E5%9C%B0%E9%9D%A2%E6%8A%95%E5%BD%B1%E3%80%81%E4%B8%A5%E7%A6%81%E7%99%BD%E8%BE%B9%E6%AE%8B%E7%95%99%EF%BC%89%EF%BC%8C%E4%BF%9D%E7%95%99%E7%93%B6%E8%BA%AB%E7%8E%BB%E7%92%83%E7%9C%9F%E5%AE%9E%E5%8D%8A%E9%80%8F%E6%98%8E%E8%BE%B9%E7%BC%98%EF%BC%8C%E7%A1%AE%E4%BF%9D%E7%BC%A9%E5%B0%8F%E8%87%B3+64x64+%E6%A0%BC%E5%AD%90%E5%9B%BE%E6%A0%87%E6%97%B6%E8%BE%A8%E8%AF%86%E5%BA%A6%E6%8B%89%E6%BB%A1%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-005)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -244,9 +249,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-006 · 弧形瓶身包装精准曲面贴合 + 物理联动焦散投影
 
-[**可编辑文字与曲面贴合**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene) · `4:5` · `4K` · `参考图: 2` · 电商主图与商品精修 / 品牌海报与可编辑物料
+[**可编辑文字与曲面贴合**](https://banana3.live/zh/features/svg-text-editor) · `4:5` · `4K` · `参考图: 2` · 电商主图与商品精修 / 品牌海报与可编辑物料
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=editable-svg-curved-bottle-label-wrap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="弧形瓶身包装精准曲面贴合 + 物理联动焦散投影" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-006" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="弧形瓶身包装精准曲面贴合 + 物理联动焦散投影" width="540" /></a>
 
 将平面标签按圆柱透视无缝包裹到磨砂玻璃瓶身，保留水珠折射与烫金压纹，且投影与光斑随瓶位动态跟随。
 
@@ -258,7 +263,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 设计师导出平面刀版 PNG 即可直接看立体包装实拍效果，免去 C4D 展 UV 和漫长渲染等待。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=editable-svg-curved-bottle-label-wrap)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-006&capability=editable-svg-scene&scene=ecommerce-product&prompt=%E5%B0%86%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%B9%B3%E9%9D%A2%E5%8C%85%E8%A3%85%E6%A0%87%E7%AD%BE%E6%97%A0%E7%95%B8%E5%8F%98%E6%9B%B2%E9%9D%A2%E8%B4%B4%E5%90%88%E8%87%B3+frosted+amber+apothecary+glass+bottle+with+condensation+beads+%E7%9A%84%E5%9C%86%E6%9F%B1%E7%93%B6%E8%BA%AB%EF%BC%8C%E6%A0%87%E7%AD%BE%E8%B4%A8%E6%84%9F%E8%A1%A8%E7%8E%B0%E4%B8%BA+textured+cotton+paper+stock+with+embossed+gold+foil+border%EF%BC%8C%E7%A1%AE%E4%BF%9D%E6%89%80%E6%9C%89%E5%B0%8F%E5%AD%97%E3%80%81%E6%9D%A1%E5%BD%A2%E7%A0%81%E4%B8%8E%E7%BB%86%E7%BA%BF%E6%9D%A1%E4%B8%A5%E6%A0%BC%E9%81%B5%E5%BE%AA%E5%9C%86%E6%9F%B1%E9%80%8F%E8%A7%86%E5%BC%A7%E5%BA%A6%E4%B8%8E%E8%BE%B9%E7%BC%98%E6%98%8E%E6%9A%97%E8%A1%B0%E5%87%8F%E3%80%82%E5%B0%86%E7%93%B6%E4%BD%93%E7%BD%AE%E4%BA%8E%E6%9A%96%E8%89%B2%E6%B4%9E%E7%9F%B3%E5%8F%B0%E9%9D%A2%EF%BC%8C%E5%90%AF%E7%94%A8+low+25-degree+morning+sun+casting+long+amber+caustic+shadow+to+the+right%EF%BC%8C%E4%BD%BF%E5%9C%B0%E9%9D%A2%E9%95%BF%E6%8A%95%E5%BD%B1%E4%B8%8E%E7%90%A5%E7%8F%80%E8%89%B2%E7%8E%BB%E7%92%83%E7%84%A6%E6%95%A3%E5%85%89%E6%96%91%E4%B8%8E%E7%93%B6%E8%BA%AB%E4%BD%8D%E7%BD%AE%E5%AE%9E%E6%97%B6%E7%89%A9%E7%90%86%E8%81%94%E5%8A%A8%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-006)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -266,9 +271,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-007 · 深度图感知黄金时刻重打光 + 大理石台面物理植入
 
-[**深度映射与真实重打光**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting) · `4:5` · `4K` · `参考图: 2` · 电商主图与商品精修 / 视频首帧修复与商品替换
+[**深度映射与真实重打光**](https://banana3.live/zh/features/depth-relight) · `4:5` · `4K` · `参考图: 2` · 电商主图与商品精修 / 视频首帧修复与商品替换
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=depth-relighting-golden-hour-skincare-insertion" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="深度图感知黄金时刻重打光 + 大理石台面物理植入" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-007" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="深度图感知黄金时刻重打光 + 大理石台面物理植入" width="540" /></a>
 
 剥离原白底棚拍平光，依据深度图与表面法线给精华瓶重打百叶窗暖阳逆光，自动生成接触阴影与瓶液透光。
 
@@ -280,7 +285,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 只需 1 张普通白底 SKU 图 + 1 张环境图，即可替代高价外景实拍，细节真实到看不出合成痕迹。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=depth-relighting-golden-hour-skincare-insertion)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-007&capability=depth-relighting&scene=ecommerce-product&prompt=%E5%90%AF%E7%94%A8%E6%B7%B1%E5%BA%A6%E6%98%A0%E5%B0%84%E4%B8%8E%E8%A1%A8%E9%9D%A2%E6%B3%95%E7%BA%BF%E9%87%8D%E6%89%93%E5%85%89%EF%BC%9A%E5%B0%86%E4%B8%8A%E4%BC%A0%E7%9A%84%E7%99%BD%E5%BA%95%E6%A3%9A%E6%8B%8D%E7%B2%BE%E5%8D%8E%E7%93%B6%E7%89%A9%E7%90%86%E6%A4%8D%E5%85%A5%E5%88%B0+wet+honed+travertine+bathroom+vanity+beside+a+linen+towel%E3%80%82%E5%BD%BB%E5%BA%95%E5%89%A5%E7%A6%BB%E5%8E%9F%E5%9B%BE%E5%B9%B3%E6%B7%A1%E6%9F%94%E5%85%89%E7%AE%B1%E7%85%A7%E6%98%8E%EF%BC%8C%E6%94%B9%E7%94%A8+3200K+golden+hour+rim+light+streaming+through+Venetian+blinds+%E6%B2%BF%E7%93%B6%E8%BA%AB%E6%9B%B2%E9%9D%A2%E4%B8%8E%E6%BB%B4%E7%AE%A1%E9%87%91%E5%B1%9E%E5%9C%88%E9%87%8D%E5%A1%91%E9%AB%98%E5%85%89%E8%BD%AE%E5%BB%93%EF%BC%9B%E5%9C%A8%E7%93%B6%E5%BA%95%E7%B2%BE%E7%A1%AE%E7%94%9F%E6%88%90%E6%8E%A5%E8%A7%A6%E7%8E%AF%E5%A2%83%E5%85%89%E9%81%AE%E8%94%BD%EF%BC%88Contact+AO%EF%BC%89%E3%80%81%E8%B4%B4%E5%90%88%E7%93%B6%E8%BA%AB%E5%BC%A7%E5%BA%A6%E7%9A%84%E7%99%BE%E5%8F%B6%E7%AA%97%E6%9D%A1%E7%BA%B9%E9%98%B4%E5%BD%B1%EF%BC%8C%E4%BB%A5%E5%8F%8A%E7%90%A5%E7%8F%80%E8%89%B2%E6%B6%B2%E4%BD%93%E5%86%85%E9%83%A8%E7%9A%84%E6%9A%96%E8%B0%83%E6%AC%A1%E8%A1%A8%E9%9D%A2%E9%80%8F%E5%B0%84%E5%85%89%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-007)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -288,9 +293,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-008 · 2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）
 
-[**原生 8K 与无损上采样**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale) · `16:9` · `8K` · `参考图: 1` · 品牌海报与可编辑物料 / 电商主图与商品精修
+[**原生 8K 与无损上采样**](https://banana3.live/zh/features/8k-upscaler) · `16:9` · `8K` · `参考图: 1` · 品牌海报与可编辑物料 / 电商主图与商品精修
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=native-8k-billboard-hero-lossless-upscale" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-008" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）" width="540" /></a>
 
 将定稿 2K 战役图无损放大至 8K 印刷精度，拉丝金属与极小免责声明文字纤毫毕现，零额外幻觉涂改。
 
@@ -302,7 +307,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 前期用 2K 快速出方案确认创意，过稿后临送印前跑一遍无损 8K 放大，兼顾算力成本与印刷清晰度。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=native-8k-billboard-hero-lossless-upscale)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-008&capability=native-8k-upscale&scene=brand-poster&prompt=%E5%AF%B9%E4%B8%8A%E4%BC%A0%E7%9A%84+2K+approved+campaign+draft+%E6%89%A7%E8%A1%8C%E6%97%A0%E6%8D%9F+2K%E2%86%928K+%E8%B6%85%E5%88%86%E4%B8%8A%E9%87%87%E6%A0%B7%EF%BC%8C%E7%9B%B4%E6%8E%A5%E6%BB%A1%E8%B6%B3%E5%A4%A7%E5%9E%8B%E6%88%B7%E5%A4%96%E5%B9%BF%E5%91%8A%E7%89%8C+300+DPI+%E5%8D%B0%E5%88%B7%E6%A0%87%E5%87%86%E3%80%82%E4%BB%A5%E5%8E%9F%E7%94%9F+8K+%E9%94%90%E5%BA%A6%EF%BC%887680x4320%EF%BC%89%E6%B8%85%E6%99%B0%E8%BF%98%E5%8E%9F+fine+legal+disclaimer+micro-text%2C+brushed+aluminum+grain%2C+and+subtle+film+grain%E3%80%82%E4%B8%A5%E6%A0%BC%E9%81%B5%E5%AE%88%E9%9B%B6%E5%B9%BB%E8%A7%89%E7%BA%A6%E6%9D%9F%EF%BC%9A%E4%B8%A5%E7%A6%81%E6%94%B9%E5%8A%A8%E4%BA%BA%E7%89%A9%E9%95%BF%E7%9B%B8%E3%80%81%E4%B8%A5%E7%A6%81%E5%87%AD%E7%A9%BA%E6%96%B0%E5%A2%9E%E8%83%8C%E6%99%AF%E6%9D%82%E7%89%A9%E3%80%81%E4%B8%A5%E7%A6%81%E6%89%AD%E6%9B%B2%E4%BB%BB%E4%BD%95%E5%93%81%E7%89%8C+Logo+%E6%88%96%E7%BB%86%E5%B0%8F%E5%AD%97%E6%AF%8D%E7%AC%94%E7%94%BB%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-008)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -310,9 +315,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-009 · 12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）
 
-[**14 图品牌与角色一致性**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency) · `16:9` · `4K` · `参考图: 12` · 品牌海报与可编辑物料 / 电商主图与商品精修
+[**14 图品牌与角色一致性**](https://banana3.live/zh/features/brand-consistency) · `16:9` · `4K` · `参考图: 12` · 品牌海报与可编辑物料 / 电商主图与商品精修
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-ref-12img-brand-campaign-suite" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-009" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）" width="540" /></a>
 
 一次绑定 12 张产品多角度、品牌色板与美术参考图，确保整套新品发布海报与陈列图零 Logo 漂移。
 
@@ -324,7 +329,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 把 12 张参考槽分成 3 组（4 张产品多角度 + 4 张色板材质 + 4 张光影构图），是团队批量控品牌的最佳实践。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-ref-12img-brand-campaign-suite)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-009&capability=multi-ref-consistency&scene=brand-poster&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%85%A8%E9%83%A8+12+%E5%BC%A0%E5%93%81%E7%89%8C%E5%8F%82%E8%80%83%E5%9B%BE%EF%BC%8C%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0%E4%BD%8D%E4%BA%8E+sunlit+architectural+pop-up+flagship+display+table+%E7%9A%84%E5%95%86%E4%B8%9A%E6%88%98%E5%BD%B9%E4%B8%BB%E8%A7%86%E8%A7%89%EF%BC%9A%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A+Ref+1-4+packaging+geometry%2C+Ref+5-8+terracotta+%26+sage+color+board%2C+Ref+9-12+Swiss+typography+%26+prop+styling%E3%80%82%E7%A1%AE%E4%BF%9D%E9%99%88%E5%88%97%E6%A1%8C%E4%B8%8A%E6%AF%8F%E4%B8%80%E4%BB%B6+SKU+%E7%9A%84%E7%93%B6%E8%BA%AB%E6%AF%94%E4%BE%8B%E3%80%81%E6%B5%AE%E9%9B%95%E6%A0%87%E8%AF%AD%E3%80%81%E7%93%B6%E7%9B%96%E6%9D%90%E8%B4%A8%E4%B8%8E%E6%95%B4%E4%BD%93%E5%85%89%E5%BD%B1%E8%89%B2%E6%B8%A9+100%25+%E5%BF%A0%E4%BA%8E%E5%8F%82%E8%80%83%E8%A7%84%E8%8C%83%EF%BC%8C%E4%B8%8E%E5%90%8C%E5%AD%A3%E5%BA%A6%E5%85%B6%E4%BB%96%E6%B8%A0%E9%81%93%E6%B5%B7%E6%8A%A5%E6%97%A0%E7%BC%9D%E6%88%90%E5%A5%97%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-009)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -332,9 +337,9 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 ### NB3-010 · GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线
 
-[**GCS 规模化流水线**](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline) · `1:1` · `4K` · `参考图: 2` · 电商主图与商品精修 / UI 与落地页设计画布
+[**GCS 规模化流水线**](https://banana3.live/zh/features/gcs-batch-api) · `1:1` · `4K` · `参考图: 2` · 电商主图与商品精修 / UI 与落地页设计画布
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=batch-gcs-ecommerce-sku-colorway-matrix" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线" width="540" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-010" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线" width="540" /></a>
 
 按配色表与机位矩阵自动展开批量生成，锁定统一棚拍光影并按规范命名直写 Google Cloud Storage（gs://）。
 
@@ -346,7 +351,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 将该 GCS 存储桶绑定 Shopify 或企业 DAM 回调，新品换季上新时全套 SKU 主图可自动入库上架。
 
-**[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=batch-gcs-ecommerce-sku-colorway-matrix)** &nbsp;|&nbsp; **[⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-010&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84%E6%A0%87%E5%87%86%E6%A3%9A%E6%8B%8D%E5%BA%95%E5%9B%BE%E4%B8%8E%E5%85%89%E5%BD%B1%E5%8F%82%E8%80%83%EF%BC%8C%E5%90%AF%E5%8A%A8%E7%A1%AE%E5%AE%9A%E6%80%A7+Nano+Banana+3+%E6%89%B9%E9%87%8F%E7%94%9F%E6%88%90%E4%BB%BB%E5%8A%A1%EF%BC%9A%E6%8C%89%E7%AC%9B%E5%8D%A1%E5%B0%94%E7%A7%AF%E5%B1%95%E5%BC%80%E9%85%8D%E8%89%B2%E7%9F%A9%E9%98%B5+%5BSKU-01%3A%231D3557%2C+SKU-02%3A%232A9D8F%2C+SKU-03%3A%23E76F51%2C+SKU-04%3A%23264653%5D+%E4%B8%8E%E9%95%9C%E5%A4%B4%E8%A7%86%E8%A7%92+%5Bfront-hero%2C+45-degree-left%2C+top-flatlay%5D%EF%BC%8C%E5%85%A8%E7%A8%8B%E6%AD%BB%E9%94%81%E4%BA%A7%E5%93%81%E6%AF%94%E4%BE%8B%E3%80%81%E6%9F%94%E5%85%89%E7%AE%B1%E5%8F%8D%E5%85%89%E4%BD%8D%E4%B8%8E+%23F8F9FA+%E7%BA%AF%E5%87%80%E8%83%8C%E6%99%AF%E3%80%82%E6%89%80%E6%9C%89+4K+PNG+%E6%88%90%E5%93%81%E6%8C%89+%60%7Bsku%7D_%7Bangle%7D_4k.png%60+%E5%91%BD%E5%90%8D%E8%A7%84%E8%8C%83%E7%9B%B4%E5%86%99%E8%87%B3%E4%BA%91%E5%AD%98%E5%82%A8%E7%9B%AE%E5%BD%95+gs%3A%2F%2Fcommerce-assets-prod%2Fnb3%2Fsku-matrix%2F2026-q4%2F%EF%BC%8C%E5%B9%B6%E5%90%8C%E6%AD%A5%E8%BE%93%E5%87%BA+JSON+%E6%B8%85%E5%8D%95%E6%96%87%E4%BB%B6%E3%80%82)**
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-010)** &nbsp;|&nbsp; **[⚡ 在线出图（送 100 张）](https://banana3.live/zh/create)**
 
 *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
@@ -361,13 +366,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 仅在指定蒙版区域内替换商品细节、修复手部或植入屏幕界面，严格锁定蒙版外 100% 的像素、胶片噪点与棚拍光影，彻底杜绝全局重绘漂移。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=precision-mask)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=mask-edit)** · [能力详解页](https://banana3.live/zh/features/mask-edit)
 
-#### NB3-001 · [精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=precision-mask-watch-dial-bezel-swap)
+#### NB3-001 · [精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）](https://banana3.live/zh/prompts?prompt=nb3-001)
 
 `4:5` · `4K` · `电商主图与商品精修` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=precision-mask-watch-dial-bezel-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-001" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-precision-mask.png" alt="精准蒙版奢表换表盘（死锁表壳、表带与棚拍反光）" width="380" /></a>
 
 仅在表盘蒙版内替换纹路与指针材质，蒙版外的精钢表带、皮肤毛孔与柔和反光 100% 像素锁定。
 
@@ -377,13 +382,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 只需紧贴表镜内圈涂抹蒙版，一次棚拍底图即可在 3 分钟内衍生出 5 款不同表盘 SKU 主图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=precision-mask-watch-dial-bezel-swap) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-001&capability=precision-mask&scene=ecommerce-product&prompt=%E5%90%AF%E7%94%A8%E7%B2%BE%E5%87%86%E8%92%99%E7%89%88%E7%BC%96%E8%BE%91%EF%BC%8C%E4%BB%85%E5%9C%A8%E4%B8%8A%E4%BC%A0%E7%9A%84%E8%A1%A8%E7%9B%98%E5%86%85%E9%83%A8%E4%BA%8C%E5%80%BC%E8%92%99%E7%89%88%E5%8C%BA%E5%9F%9F%E5%86%85%E4%BF%AE%E6%94%B9%EF%BC%9A%E5%B0%86%E8%A1%A8%E7%9B%98%E5%BA%95%E7%BA%B9%E6%9B%BF%E6%8D%A2%E4%B8%BA+sunburst+emerald+guilloch%C3%A9%EF%BC%8C%E5%B9%B6%E5%B0%86%E7%AB%8B%E4%BD%93%E6%9D%A1%E5%BD%A2%E5%88%BB%E5%BA%A6%E4%B8%8E%E5%A4%AA%E5%A6%83%E9%92%88%E6%9D%90%E8%B4%A8%E6%94%B9%E4%B8%BA+brushed+18k+rose+gold%EF%BC%8C%E4%B8%A5%E6%A0%BC%E4%BF%9D%E7%95%99%E5%8E%9F%E8%93%9D%E5%AE%9D%E7%9F%B3%E8%A1%A8%E9%95%9C%E7%9A%84%E6%96%9C%E5%90%91%E5%8F%8D%E5%85%89%E8%A7%92%E5%BA%A6%E3%80%82%E8%92%99%E7%89%88%E5%A4%96+100%25+%E5%83%8F%E7%B4%A0%E5%BC%BA%E5%88%B6%E9%94%81%E5%AE%9A%EF%BC%9A%E8%A1%A8%E5%A3%B3%E6%8B%89%E4%B8%9D%E7%BA%B9%E3%80%81%E8%A1%A8%E5%86%A0%E9%98%B2%E6%BB%91%E9%BD%BF%E3%80%81%E9%92%A2%E5%B8%A6%E9%93%BE%E8%8A%82%E3%80%81%E6%89%8B%E8%85%95%E7%9A%AE%E8%82%A4%E8%B4%A8%E6%84%9F%E4%B8%8E%E5%91%A8%E5%9B%B4%E6%A3%9A%E6%8B%8D%E5%85%89%E5%BD%B1%E9%9B%B6%E6%BC%82%E7%A7%BB%E3%80%81%E9%9B%B6%E9%87%8D%E7%BB%98%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-001)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-011 · [一键商业级自动修图（提亮光影、增强对比与构图裁剪）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=auto-photo-color-contrast-retouch)
+#### NB3-011 · [一键商业级自动修图（提亮光影、增强对比与构图裁剪）](https://banana3.live/zh/prompts?prompt=nb3-011)
 
 `3:4` · `4K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=auto-photo-color-contrast-retouch" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-011.jpg" alt="一键商业级自动修图（提亮光影、增强对比与构图裁剪）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-011" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-011.jpg" alt="一键商业级自动修图（提亮光影、增强对比与构图裁剪）" width="380" /></a>
 
 对平淡灰暗的原片执行对比度、色彩层次与光影重构，并自动裁除干扰构图的背景杂物。
 
@@ -393,13 +398,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合把手机直出或平光商品图快速拉升至商业成片质感，一步搞定调色与二次构图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=auto-photo-color-contrast-retouch) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-011&capability=precision-mask&scene=ecommerce-product&prompt=%E8%BF%99%E5%BC%A0%E7%85%A7%E7%89%87%E5%BE%88%E6%97%A0%E8%81%8A%E5%BE%88%E5%B9%B3%E6%B7%A1%E3%80%82%E5%A2%9E%E5%BC%BA%E5%AE%83%EF%BC%81%E5%A2%9E%E5%8A%A0%E5%AF%B9%E6%AF%94%E5%BA%A6%EF%BC%8C%E6%8F%90%E5%8D%87%E8%89%B2%E5%BD%A9%EF%BC%8C%E6%94%B9%E5%96%84%E5%85%89%E7%BA%BF%E4%BD%BF%E5%85%B6%E6%9B%B4%E4%B8%B0%E5%AF%8C%EF%BC%8C%E4%BD%A0%E5%8F%AF%E4%BB%A5%E8%A3%81%E5%89%AA%E5%92%8C%E5%88%A0%E9%99%A4%E5%BD%B1%E5%93%8D%E6%9E%84%E5%9B%BE%E7%9A%84%E7%BB%86%E8%8A%82) · *作者: [op7418 (@op7418)](https://x.com/op7418) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/op7418/status/1960528616573558864) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-011)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [op7418 (@op7418)](https://x.com/op7418) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/op7418/status/1960528616573558864) · 2026-12-05*
 
-#### NB3-012 · [精准锁脸 2 寸蓝底职业证件照精修（自动换正装）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-two-inch-id-portrait-mask)
+#### NB3-012 · [精准锁脸 2 寸蓝底职业证件照精修（自动换正装）](https://banana3.live/zh/prompts?prompt=nb3-012)
 
 `1:1` · `4K` · `电商主图与商品精修` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-two-inch-id-portrait-mask" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-012.jpg" alt="精准锁脸 2 寸蓝底职业证件照精修（自动换正装）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-012" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-012.jpg" alt="精准锁脸 2 寸蓝底职业证件照精修（自动换正装）" width="380" /></a>
 
 严格保留原图人物五官辨识度，将服装无痕替换为剪裁利落的职业正装并切换纯净蓝底棚拍背景。
 
@@ -413,13 +418,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传普通生活正面照即可秒出标准证件照或企业官网团队头像，发丝边缘过渡干净自然。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-two-inch-id-portrait-mask) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-012&capability=precision-mask&scene=ecommerce-product&prompt=%E6%88%AA%E5%8F%96%E5%9B%BE%E7%89%87%E4%BA%BA%E5%83%8F%E5%A4%B4%E9%83%A8%EF%BC%8C%E5%B8%AE%E6%88%91%E5%81%9A%E6%88%902%E5%AF%B8%E8%AF%81%E4%BB%B6%E7%85%A7%EF%BC%8C%E8%A6%81%E6%B1%82%3A%0A++1%E3%80%81%E8%93%9D%E5%BA%95%0A++2%E3%80%81%E8%81%8C%E4%B8%9A%E6%AD%A3%E8%A3%85%0A++3%E3%80%81%E6%AD%A3%E8%84%B8%0A++4%E3%80%81%E5%BE%AE%E7%AC%91) · *作者: [songguoxiansen (@songguoxiansen)](https://x.com/songguoxiansen) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/songguoxiansen/status/1963602241610551609) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-012)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [songguoxiansen (@songguoxiansen)](https://x.com/songguoxiansen) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/songguoxiansen/status/1963602241610551609) · 2026-12-05*
 
-#### NB3-013 · [美妆与人像精修红笔批注分析图（锁底图画标注）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=red-pen-makeup-retouch-critique-overlay)
+#### NB3-013 · [美妆与人像精修红笔批注分析图（锁底图画标注）](https://banana3.live/zh/prompts?prompt=nb3-013)
 
 `9:16` · `4K` · `UI 与落地页设计画布` `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=red-pen-makeup-retouch-critique-overlay" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-013.jpg" alt="美妆与人像精修红笔批注分析图（锁底图画标注）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-013" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-013.jpg" alt="美妆与人像精修红笔批注分析图（锁底图画标注）" width="380" /></a>
 
 在完全锁定原人像底图的前提下，用醒目红笔圈注与箭头标出妆容、眉形及光影可优化细节。
 
@@ -429,13 +434,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合美妆品牌、修图团队或美妆博主做前后对比教学与视觉审片批注。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=red-pen-makeup-retouch-critique-overlay) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-013&capability=precision-mask&scene=ui-design-canvas&prompt=%E5%88%86%E6%9E%90%E4%B8%8A%E4%BC%A0%E7%9A%84%E4%BA%BA%E5%83%8F%E7%85%A7%E7%89%87%E5%B9%B6+100%25+%E9%94%81%E5%AE%9A%E5%8E%9F%E5%9B%BE%E4%BA%BA%E7%89%A9%E4%BA%94%E5%AE%98%E3%80%81%E8%82%A4%E8%B4%A8%E4%B8%8E%E5%85%89%E5%BD%B1%E5%BA%95%E5%9B%BE%E4%B8%8D%E5%8F%98%EF%BC%8C%E5%9C%A8%E7%94%BB%E9%9D%A2%E4%B8%8A%E5%8F%A0%E5%8A%A0%E6%B8%85%E6%99%B0%E7%9A%84%E7%BA%A2%E7%AC%94%E6%89%8B%E5%86%99%E6%89%B9%E6%B3%A8%E3%80%81%E8%BD%AE%E5%BB%93%E7%AE%AD%E5%A4%B4%E4%B8%8E%E7%B2%BE%E7%82%BC%E8%A6%81%E7%82%B9%EF%BC%8C%E7%B2%BE%E5%87%86%E6%A0%87%E5%87%BA%E5%A6%86%E5%AE%B9%E5%B9%B3%E8%A1%A1%E3%80%81%E7%9C%89%E7%9C%BC%E5%AF%B9%E7%A7%B0%E3%80%81%E5%94%87%E8%89%B2%E6%88%96%E4%BF%AE%E5%9B%BE%E6%89%93%E5%85%89%E5%8F%AF%E4%BB%A5%E8%BF%9B%E4%B8%80%E6%AD%A5%E6%8F%90%E5%8D%87%E7%9A%84%E5%8C%BA%E5%9F%9F%E3%80%82) · *作者: [ZHO_ZHO_ZHO (@ZHO_ZHO_ZHO)](https://x.com/ZHO_ZHO_ZHO) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZHO_ZHO_ZHO/status/1962784384693739621) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-013)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [ZHO_ZHO_ZHO (@ZHO_ZHO_ZHO)](https://x.com/ZHO_ZHO_ZHO) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZHO_ZHO_ZHO/status/1962784384693739621) · 2026-12-05*
 
-#### NB3-014 · [实拍城市天际线蒙版植入巨型霓虹插画生物](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=giant-neon-creature-city-skyline-mask)
+#### NB3-014 · [实拍城市天际线蒙版植入巨型霓虹插画生物](https://banana3.live/zh/prompts?prompt=nb3-014)
 
 `3:4` · `4K` · `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=giant-neon-creature-city-skyline-mask" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-014.jpg" alt="实拍城市天际线蒙版植入巨型霓虹插画生物" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-014" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-014.jpg" alt="实拍城市天际线蒙版植入巨型霓虹插画生物" width="380" /></a>
 
 严格锁死原城市照片中的真实建筑、街道与行人，仅在楼宇后方的天空区域精准合成扁平霓虹风巨型奇幻生物。
 
@@ -445,13 +450,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传任意街拍底图即可做出潮牌海报或音乐节视觉，建筑边缘遮挡关系严丝合缝。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=giant-neon-creature-city-skyline-mask) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-014&capability=precision-mask&scene=video-keyframe&prompt=%E4%BD%BF%E7%94%A8%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%9F%8E%E5%B8%82%E7%85%A7%E7%89%87%E4%BD%9C%E4%B8%BA%E5%BA%95%E5%9B%BE%E3%80%82%E8%AF%B7%E5%8B%BF%E6%9B%B4%E6%94%B9%E7%85%A7%E7%89%87%E4%B8%AD%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%BB%BA%E7%AD%91%E3%80%81%E8%A1%97%E9%81%93%E3%80%81%E8%BD%A6%E8%BE%86%E6%88%96%E4%BA%BA%E7%89%A9%E3%80%82%E4%BF%9D%E6%8C%81%E7%85%A7%E7%89%87%E7%9A%84%E7%9C%9F%E5%AE%9E%E6%80%A7%E3%80%82%E5%9C%A8%E5%BB%BA%E7%AD%91%E7%89%A9%E4%B8%8A%E6%96%B9%E5%92%8C%E5%90%8E%E6%96%B9%E7%9A%84%E5%A4%A9%E7%A9%BA%E4%B8%AD%E6%B7%BB%E5%8A%A0%E4%B8%80%E4%B8%AA%E9%9D%9E%E5%B8%B8%E5%B7%A8%E5%A4%A7%E3%80%81%E9%A3%8E%E6%A0%BC%E5%8C%96%E7%9A%84%E6%8F%92%E7%94%BB%E7%94%9F%E7%89%A9%EF%BC%8C%E4%BB%BF%E4%BD%9B%E5%AE%83%E4%BF%AF%E7%9E%B0%E7%9D%80%E6%95%B4%E5%BA%A7%E5%9F%8E%E5%B8%82%E3%80%82%E8%AF%A5%E7%94%9F%E7%89%A9%E5%BA%94%E9%87%87%E7%94%A8%E6%89%81%E5%B9%B3%E5%8C%96%E7%9A%84%E5%9B%BE%E5%BD%A2%E9%A3%8E%E6%A0%BC%E7%BB%98%E5%88%B6%EF%BC%8C%E8%BD%AE%E5%BB%93%E6%B8%85%E6%99%B0%EF%BC%8C%E5%B9%B6%E4%BD%BF%E7%94%A8%E6%9C%89%E9%99%90%E7%9A%84%E9%9C%93%E8%99%B9%E8%89%B2%EF%BC%88%E4%BE%8B%E5%A6%82%E6%9F%94%E5%92%8C%E7%9A%84%E9%9C%93%E8%99%B9%E7%BB%BF%E3%80%81%E9%9C%93%E8%99%B9%E9%BB%84%E5%92%8C%E6%9F%A0%E6%AA%AC%E7%BB%BF%EF%BC%89%EF%BC%8C%E7%B1%BB%E4%BC%BC%E4%BA%8E%E5%A3%81%E7%94%BB%E6%88%96%E6%B5%B7%E6%8A%A5%E6%8F%92%E5%9B%BE%E3%80%82%E7%94%9F%E7%89%A9%E8%AE%BE%E8%AE%A1%EF%BC%9A+-+%E5%A5%87%E5%B9%BB%E7%9A%84%E5%BC%82%E6%83%B3%E4%B8%96%E7%95%8C%EF%BC%8C%E8%80%8C%E9%9D%9E%E6%81%90%E6%80%96%E6%88%96%E6%9A%B4%E5%8A%9B+-+%E7%94%B1%E5%B1%82%E5%8F%A0%E7%9A%84%E5%BD%A2%E7%8A%B6%E3%80%81%E9%B3%9E%E7%89%87%E3%80%81%E6%AF%9B%E5%8F%91%E6%88%96%E8%8A%B1%E5%8D%89%E5%9B%BE%E6%A1%88%E6%9E%84%E6%88%90+-+%E9%95%BF%E9%95%BF%E7%9A%84%E6%89%8B%E8%87%82%E6%88%96%E5%A4%B4%E5%8F%91%E5%9E%82%E6%8C%82%E5%9C%A8%E5%BB%BA%E7%AD%91%E7%89%A9%E6%97%81+-+%E5%B7%A8%E5%A4%A7%E7%9A%84%E8%A7%92%E6%88%96%E5%85%B6%E4%BB%96%E5%A5%87%E7%89%B9%E7%9A%84%E7%89%B9%E5%BE%81%E5%9C%A8%E5%A4%A9%E7%A9%BA%E7%9A%84%E6%98%A0%E8%A1%AC%E4%B8%8B%E6%B8%85%E6%99%B0%E5%8F%AF%E8%A7%81+%E4%B8%8E%E7%85%A7%E7%89%87%E7%9A%84%E8%9E%8D%E5%90%88%EF%BC%9A+-+%E5%B0%86%E7%94%9F%E7%89%A9%E6%94%BE%E7%BD%AE%E5%9C%A8%E5%BB%BA%E7%AD%91%E7%89%A9%E8%BE%B9%E7%BC%98%E5%90%8E%E6%96%B9%EF%BC%8C%E4%BD%BF%E5%85%B6%E9%83%A8%E5%88%86%E8%BA%AB%E4%BD%93%E5%87%BA%E7%8E%B0%E5%9C%A8%E5%BB%BA%E7%AD%91%E7%89%A9%E8%BE%B9%E7%BC%98%E4%B9%8B%E5%90%8E%EF%BC%8C%E6%B3%A8%E6%84%8F%E9%80%8F%E8%A7%86%E5%85%B3%E7%B3%BB+-+%E4%BD%BF%E7%94%A8%E6%AD%A3%E7%A1%AE%E7%9A%84%E9%87%8D%E5%8F%A0%E6%96%B9%E5%BC%8F%EF%BC%9A%E5%BB%BA%E7%AD%91%E7%89%A9%E8%BE%B9%E7%BC%98%E5%9C%A8%E5%89%8D%EF%BC%8C%E7%94%9F%E7%89%A9%E5%9C%A8%E5%90%8E%EF%BC%8C%E4%BD%BF%E5%85%B6%E8%9E%8D%E5%85%A5%E5%9C%BA%E6%99%AF...) · *作者: [AI_GIRL_DESIGN (@AI_GIRL_DESIGN)](https://x.com/AI_GIRL_DESIGN) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AI_GIRL_DESIGN/status/1993244246225392089?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-014)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [AI_GIRL_DESIGN (@AI_GIRL_DESIGN)](https://x.com/AI_GIRL_DESIGN) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AI_GIRL_DESIGN/status/1993244246225392089?s=20) · 2026-12-05*
 
-#### NB3-015 · [3D 面部激光扫描网格与护肤科技指标叠加图](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=clinical-facial-age-scan-infographic-overlay)
+#### NB3-015 · [3D 面部激光扫描网格与护肤科技指标叠加图](https://banana3.live/zh/prompts?prompt=nb3-015)
 
 `4:5` · `4K` · `UI 与落地页设计画布` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=clinical-facial-age-scan-infographic-overlay" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-015.jpg" alt="3D 面部激光扫描网格与护肤科技指标叠加图" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-015" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-015.jpg" alt="3D 面部激光扫描网格与护肤科技指标叠加图" width="380" /></a>
 
 保持上传人像身份与自然肤质完全不变，在面部精准贴合半透明 3D 扫描网格、红色激光线与 5 项医美数据标注。
 
@@ -461,13 +466,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合护肤仪器、医美科技 App 或抗衰品牌详情页，轻松呈现高可信度的可视化肤质诊断界面。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=clinical-facial-age-scan-infographic-overlay) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-015&capability=precision-mask&scene=ui-design-canvas&prompt=%E6%A0%B9%E6%8D%AE%EF%BC%88%E6%82%A8%E7%9A%84%E7%85%A7%E7%89%87%EF%BC%89%E5%88%B6%E4%BD%9C%E4%B8%80%E5%BC%A0%E8%B6%85%E9%80%BC%E7%9C%9F%E3%80%81%E9%AB%98%E5%88%86%E8%BE%A8%E7%8E%87%E7%9A%84%E8%82%96%E5%83%8F%E4%BF%A1%E6%81%AF%E5%9B%BE%E3%80%82%E4%BF%9D%E6%8C%81%EF%BC%88%E6%82%A8%E7%9A%84%E7%85%A7%E7%89%87%EF%BC%89%E4%B8%AD%E4%BA%BA%E7%89%A9%E7%9A%84%E8%BA%AB%E4%BB%BD%E3%80%81%E5%8F%91%E5%9E%8B%E3%80%81%E6%9C%8D%E8%A3%85%E5%92%8C%E8%87%AA%E7%84%B6%E8%82%A4%E8%89%B2%E4%B8%8D%E5%8F%98%EF%BC%8C%E5%B9%B6%E4%BD%BF%E7%94%A8%E4%B8%AD%E6%80%A7%E6%91%84%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%E3%80%82%E5%9C%A8%E6%95%B4%E5%BC%A0%E8%84%B8%E4%B8%8A%E5%8F%A0%E5%8A%A0%E4%B8%80%E4%B8%AA%E5%BE%AE%E5%A6%99%E7%9A%84%E5%8D%8A%E9%80%8F%E6%98%8E%E9%9D%A2%E9%83%A8%E5%88%86%E6%9E%90%E7%BD%91%E6%A0%BC%EF%BC%8C%E7%B1%BB%E4%BC%BC%E4%BA%8E3D%E9%9D%A2%E9%83%A8%E6%89%AB%E6%8F%8F%E7%BD%91%E6%A0%BC%EF%BC%9A%E7%BA%A4%E7%BB%86%E6%9F%94%E5%92%8C%E7%9A%84%E7%99%BD%E8%89%B2%E7%BA%BF%E6%9D%A1%E6%B2%BF%E7%9D%80%E9%9D%A2%E9%83%A8%E8%BD%AE%E5%BB%93%E5%BB%B6%E4%BC%B8%EF%BC%8C%E7%95%A5%E5%B8%A6%E5%85%89%E6%B3%BD%E4%BD%86%E4%B8%8D%E9%81%AE%E7%9B%96%E7%9A%AE%E8%82%A4%E7%BB%86%E8%8A%82%E3%80%82%E5%9C%A8%E8%84%B8%E9%83%A8%E4%B8%80%E4%BE%A7%E6%B7%BB%E5%8A%A0%E4%B8%80%E6%9D%A1%E6%B8%85%E6%99%B0%E7%9A%84%E5%9E%82%E7%9B%B4%E7%BA%A2%E8%89%B2%E6%BF%80%E5%85%89%E7%BA%BF%EF%BC%8C%E5%A6%82%E5%90%8C%E6%9C%AA%E6%9D%A5%E4%B8%BB%E4%B9%89%E7%9A%84%E6%89%AB%E6%8F%8F%E6%95%88%E6%9E%9C%E3%80%82%E6%89%80%E6%9C%89%E5%88%86%E6%9E%90%E7%BA%BF%E9%83%BD%E5%BF%85%E9%A1%BB%E6%9F%94%E5%92%8C%E3%80%81%E7%AE%80%E6%B4%81%E3%80%81%E4%BC%98%E9%9B%85%EF%BC%8C%E5%A6%82%E5%90%8C%E7%BE%8E%E5%AE%B9%E7%A7%91%E6%8A%80%E5%B9%BF%E5%91%8A%E4%B8%80%E8%88%AC%E3%80%82%E5%88%B6%E4%BD%9C%E4%B8%80%E5%BC%A0%E7%AE%80%E6%B4%81%E7%9A%84%E5%8C%BB%E5%AD%A6%E7%BE%8E%E5%AE%B9%E4%BF%A1%E6%81%AF%E5%9B%BE%EF%BC%8C%E4%BD%BF%E7%94%A8%E5%85%A8%E5%B1%80%E6%95%B0%E6%8D%AE%E7%99%BE%E5%88%86%E6%AF%94%E8%AF%84%E4%BC%B05%E4%B8%AA%E8%A1%B0%E8%80%81%E5%9B%A0%E7%B4%A0%EF%BC%9A1.+%E7%BB%86%E7%BA%B9%E5%92%8C%E7%9A%B1%E7%BA%B9%EF%BC%9B2.+%E7%9A%AE%E8%82%A4%E7%BA%B9%E7%90%86%E5%92%8C%E5%BC%B9%E6%80%A7%EF%BC%9B3.+%E9%9D%A2%E9%83%A8%E5%AE%B9%E9%87%8F%E5%92%8C%E4%B8%8B%E5%9E%82%EF%BC%9B4.+%E7%9C%BC%E5%91%A8%E8%A1%B0%E8%80%81%E8%BF%B9%E8%B1%A1%EF%BC%9B5.%E8%82%A4%E8%89%B2%E5%92%8C%E8%89%B2%E7%B4%A0%E6%B2%89%E7%9D%80%EF%BC%9A%E9%92%88%E5%AF%B9%E6%AF%8F%E4%B8%AA%E5%9B%A0%E7%B4%A0%EF%BC%8C%E6%94%BE%E7%BD%AE%E4%B8%80%E4%B8%AA%E5%B8%A6%E6%9C%89%E7%BB%86%E7%BA%BF%E6%8C%87%E5%90%91%E7%9B%B8%E5%BA%94%E9%9D%A2%E9%83%A8%E5%8C%BA%E5%9F%9F%E7%9A%84%E5%B0%8F%E6%A0%87%E7%AD%BE%EF%BC%8C%E5%B9%B6%E5%9C%A8%E6%97%81%E8%BE%B9%E5%86%99%E4%B8%8A%E7%AE%80%E7%9F%AD%E7%9A%84%E6%A0%87%E9%A2%98%E5%92%8C%E4%B8%80%E4%B8%AA...) · *作者: [Samann_ai (@Samann_ai)](https://x.com/Samann_ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/Samann_ai/status/1992901987805835279?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-015)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Samann_ai (@Samann_ai)](https://x.com/Samann_ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/Samann_ai/status/1992901987805835279?s=20) · 2026-12-05*
 
-#### NB3-016 · [复古棕褐双重曝光高定杂志时尚肖像](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=double-exposure-editorial-fashion-portrait)
+#### NB3-016 · [复古棕褐双重曝光高定杂志时尚肖像](https://banana3.live/zh/prompts?prompt=nb3-016)
 
 `3:4` · `4K` · `品牌海报与可编辑物料` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=double-exposure-editorial-fashion-portrait" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-016.jpg" alt="复古棕褐双重曝光高定杂志时尚肖像" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-016" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-016.jpg" alt="复古棕褐双重曝光高定杂志时尚肖像" width="380" /></a>
 
 100% 锁定上传人物面部特征，将左侧半透明特写侧颜与右侧全身酷飒站姿无缝叠合，配胶片暖棕调与右上角金色漏光。
 
@@ -477,13 +482,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传 1 张正脸清晰人像即可直接出杂志封面或时尚短片片头定格帧。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=double-exposure-editorial-fashion-portrait) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-016&capability=precision-mask&scene=brand-poster&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0%E7%94%B5%E5%BD%B1%E6%84%9F%E5%8F%8C%E9%87%8D%E6%9B%9D%E5%85%89%E6%97%B6%E5%B0%9A%E4%BA%BA%E5%83%8F%E5%A4%A7%E7%89%87%EF%BC%8C100%25+%E4%B8%A5%E6%A0%BC%E5%8F%82%E8%80%83%E4%B8%8A%E4%BC%A0%E4%BA%BA%E7%89%A9%E9%9D%A2%E9%83%A8%E7%89%B9%E5%BE%81%EF%BC%8C%E4%BD%A9%E6%88%B4%E8%B4%A8%E6%84%9F%E9%87%91%E5%B1%9E%E9%A3%9E%E8%A1%8C%E5%91%98%E5%A2%A8%E9%95%9C%E3%80%82%E7%94%BB%E9%9D%A2%E5%B7%A7%E5%A6%99%E8%9E%8D%E5%90%88%E5%B7%A6%E4%BE%A7%E5%A4%A7%E6%AF%94%E4%BE%8B%E5%8D%8A%E9%80%8F%E6%98%8E%E4%BE%A7%E9%A2%9C%E7%89%B9%E5%86%99%E4%B8%8E%E5%8F%B3%E4%BE%A7%E8%87%AA%E4%BF%A1%E6%8C%BA%E7%AB%8B%E7%9A%84%E5%85%A8%E8%BA%AB%E4%BA%BA%E5%83%8F%EF%BC%9A%E8%BA%AB%E7%A9%BF%E6%95%9E%E5%BC%80%E7%9A%84%E6%B5%85%E7%81%B0%E8%89%B2%E7%B2%97%E7%81%AF%E8%8A%AF%E7%BB%92%E8%A1%AC%E8%A1%AB%E3%80%81%E5%86%85%E6%90%AD%E6%B7%B1%E7%81%B0%E4%BF%AE%E8%BA%AB+T+%E6%81%A4%E4%B8%8E%E6%B7%B1%E8%89%B2%E7%89%9B%E4%BB%94%E8%A3%A4%EF%BC%8C%E5%8F%8C%E6%89%8B%E8%87%AA%E7%84%B6%E6%8F%92%E5%85%9C%EF%BC%8C%E9%95%BF%E5%8F%91%E9%A3%98%E9%80%B8%EF%BC%8C%E7%A5%9E%E6%80%81%E4%BC%98%E9%9B%85%E7%AC%83%E5%AE%9A%E3%80%82%E8%83%8C%E6%99%AF%E4%B8%BA%E6%9E%81%E7%AE%80%E4%B8%AD%E6%80%A7%E5%BD%B1%E6%A3%9A%EF%BC%8C%E6%95%B4%E4%BD%93%E9%87%87%E7%94%A8%E9%AB%98%E7%BA%A7%E4%BD%8E%E9%A5%B1%E5%92%8C%E6%9A%96%E6%A3%95%E8%A4%90%E4%B8%8E%E7%82%AD%E7%81%B0%E7%94%B5%E5%BD%B1%E8%B0%83%E8%89%B2%EF%BC%8C%E5%8F%B3%E4%B8%8A%E8%A7%92%E7%82%B9%E7%BC%80%E6%9F%94%E5%92%8C%E9%87%91%E6%A9%99%E8%89%B2%E6%BC%8F%E5%85%89%E5%85%89%E6%99%95%E3%80%8285mm+%E9%95%9C%E5%A4%B4%E4%B8%93%E4%B8%9A%E5%95%86%E4%B8%9A%E6%A3%9A%E6%8B%8D%E8%B4%A8%E6%84%9F%EF%BC%8C%E7%9A%AE%E8%82%A4%E6%AF%9B%E5%AD%94%E4%B8%8E%E7%81%AF%E8%8A%AF%E7%BB%92%E7%BB%87%E7%89%A9%E7%BB%86%E8%8A%82%E7%BA%A4%E6%AF%AB%E6%AF%95%E7%8E%B0%EF%BC%8C%E5%85%BC%E5%85%B7%E6%9D%82%E5%BF%97%E5%B0%81%E9%9D%A2%E7%BA%A7%E6%9E%84%E5%9B%BE%E4%B8%8E%E7%BB%86%E8%85%BB%E8%83%B6%E7%89%87%E9%A2%97%E7%B2%92%E3%80%82) · *作者: [Anaya_Ai12 (@Anaya_Ai12)](https://x.com/Anaya_Ai12) · [freestylefly/awesome-gpt-image-2](https://x.com/Anaya_Ai12/status/2062191518975508678) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-016)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Anaya_Ai12 (@Anaya_Ai12)](https://x.com/Anaya_Ai12) · [freestylefly/awesome-gpt-image-2](https://x.com/Anaya_Ai12/status/2062191518975508678) · 2026-12-05*
 
-#### NB3-017 · [极简黑白奢品级面部美学分析仪表盘报告](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=monochrome-luxury-facial-aesthetics-dashboard)
+#### NB3-017 · [极简黑白奢品级面部美学分析仪表盘报告](https://banana3.live/zh/prompts?prompt=nb3-017)
 
 `3:4` · `4K` · `UI 与落地页设计画布` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=monochrome-luxury-facial-aesthetics-dashboard" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-017.jpg" alt="极简黑白奢品级面部美学分析仪表盘报告" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-017" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-017.jpg" alt="极简黑白奢品级面部美学分析仪表盘报告" width="380" /></a>
 
 基于上传人像生成苹果风格黑白极简美学评估报告，涵盖面部轮廓线稿、三庭五眼比例分析与客观造型建议。
 
@@ -493,13 +498,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合美妆 AI 产品 UI 展示页、医美顾问提案或高质感社媒测评卡片。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=monochrome-luxury-facial-aesthetics-dashboard) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-017&capability=precision-mask&scene=ui-design-canvas&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84%E4%BA%BA%E5%83%8F%E7%85%A7%E7%89%87%EF%BC%8C%E7%94%9F%E6%88%90%E4%B8%80%E4%BB%BD%E6%9E%81%E7%AE%80%E5%A5%A2%E5%8D%8E%E9%A3%8E%E6%A0%BC%E7%9A%84%E9%BB%91%E7%99%BD%E9%9D%A2%E9%83%A8%E7%BE%8E%E5%AD%A6%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A%E7%95%8C%E9%9D%A2%E3%80%82%E8%AE%BE%E8%AE%A1%E8%A7%84%E8%8C%83%EF%BC%9A%E8%B6%85%E7%8E%B0%E4%BB%A3%E9%BB%91%E7%99%BD%E6%9E%81%E7%AE%80+UI%E3%80%81%E9%AB%98%E7%AB%AF%E6%97%B6%E5%B0%9A%E6%9D%82%E5%BF%97%E7%BC%96%E8%BE%91%E6%8E%92%E7%89%88%E3%80%81%E7%BA%A4%E7%BB%86%E4%BC%98%E9%9B%85%E5%88%86%E9%9A%94%E7%BA%BF%E3%80%81%E6%9F%94%E5%92%8C%E5%9C%86%E8%A7%92%E5%8D%A1%E7%89%87%E3%80%81%E7%95%99%E7%99%BD%E5%85%8B%E5%88%B6%E3%80%81%E8%8B%B9%E6%9E%9C%E7%BA%A7%E7%95%8C%E9%9D%A2%E7%B2%BE%E4%BF%AE%E8%B4%A8%E6%84%9F%E3%80%82%E9%A1%B5%E9%9D%A2%E6%A8%A1%E5%9D%97%E5%8C%85%E5%90%AB%EF%BC%9A%E5%9F%BA%E4%BA%8E%E4%BA%BA%E7%89%A9%E7%BB%98%E5%88%B6%E7%9A%84%E6%9E%81%E7%AE%80%E9%9D%A2%E9%83%A8%E8%BD%AE%E5%BB%93%E7%BA%BF%E7%A8%BF%E3%80%81%E9%9D%A2%E9%83%A8%E5%AF%B9%E7%A7%B0%E5%BA%A6%E5%88%86%E6%9E%90%E3%80%81%E8%84%B8%E5%9E%8B%E5%88%A4%E5%AE%9A%E3%80%81%E4%BA%94%E5%AE%98%E6%AF%94%E4%BE%8B%E6%8B%86%E8%A7%A3%EF%BC%88%E7%9C%BC%E3%80%81%E9%BC%BB%E3%80%81%E4%B8%8B%E9%A2%8C%E7%BA%BF%E3%80%81%E5%94%87%E3%80%81%E9%A2%9D%E5%A4%B4%EF%BC%89%E3%80%81%E8%82%A4%E8%B4%A8%E8%A7%82%E5%AF%9F%E3%80%81%E5%8F%91%E5%9E%8B%E9%80%82%E9%85%8D%E5%BB%BA%E8%AE%AE%E3%80%81%E7%A9%BF%E6%90%AD%E9%80%A0%E5%9E%8B%E5%BB%BA%E8%AE%AE%E3%80%81%E5%AE%A2%E8%A7%82%E5%B9%B3%E8%A1%A1%E7%9A%84%E4%BC%98%E5%8A%A3%E5%8A%BF%E8%AF%84%E4%BB%B7%E3%80%81%E5%8F%AF%E6%89%A7%E8%A1%8C%E6%8F%90%E5%8D%87%E5%BB%BA%E8%AE%AE%EF%BC%8C%E4%BB%A5%E5%8F%8A%E9%85%8D%E4%BB%A5%E7%B2%BE%E8%87%B4%E5%9B%BE%E8%A1%A8%E7%9A%84%E9%9D%A2%E9%83%A8%E5%92%8C%E8%B0%90%E5%BA%A6%E4%B8%8E%E8%87%AA%E4%BF%A1%E5%BA%A6%E8%AF%84%E5%88%86%E3%80%82%E6%95%B4%E4%BD%93%E4%BF%9D%E6%8C%81%E6%95%B0%E6%8D%AE%E9%A9%B1%E5%8A%A8%E3%80%81%E5%85%8B%E5%88%B6%E7%9C%9F%E5%AE%9E%E3%80%814K+%E9%94%90%E5%88%A9%E6%8E%92%E7%89%88%E3%80%82) · *作者: [saniaspeaks_ (@saniaspeaks_)](https://x.com/saniaspeaks_) · [freestylefly/awesome-gpt-image-2](https://x.com/saniaspeaks_/status/2055857787637522908) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-017)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [saniaspeaks_ (@saniaspeaks_)](https://x.com/saniaspeaks_) · [freestylefly/awesome-gpt-image-2](https://x.com/saniaspeaks_/status/2055857787637522908) · 2026-12-05*
 
-#### NB3-081 · [网页截图精准贴屏与桌面环境定向替换 Mockup](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=website-screen-mockup-and-desk-environment-replacement)
+#### NB3-081 · [网页截图精准贴屏与桌面环境定向替换 Mockup](https://banana3.live/zh/prompts?prompt=nb3-081)
 
 `16:9` · `4K` · `UI 与落地页设计画布` `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=website-screen-mockup-and-desk-environment-replacement" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-081.jpg" alt="网页截图精准贴屏与桌面环境定向替换 Mockup" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-081" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-081.jpg" alt="网页截图精准贴屏与桌面环境定向替换 Mockup" width="380" /></a>
 
 将第二张图中的网站界面精准映射到显示器屏幕内，同时定向替换窗外场景与桌面材质，使整套样机氛围与网站视觉统一。
 
@@ -509,13 +514,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传 1 张显示器实拍底图 + 1 张高清 16:9 官网截图即可直出商业级作品集样机，适合 Product Hunt 首发与官网 Hero 展示。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=website-screen-mockup-and-desk-environment-replacement) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-081&capability=precision-mask&scene=ui-design-canvas&prompt=%E5%B0%86%E7%AC%AC%E4%BA%8C%E5%BC%A0%E4%B8%8A%E4%BC%A0%E5%9B%BE%E7%89%87%E4%B8%AD%E7%9A%84%E7%BD%91%E7%AB%99%E7%95%8C%E9%9D%A2%E7%B2%BE%E5%87%86%E7%BD%AE%E5%85%A5%E7%AC%AC%E4%B8%80%E5%BC%A0%E5%9B%BE%E7%89%87%E7%9A%84%E7%94%B5%E8%84%91%E6%98%BE%E7%A4%BA%E5%99%A8%E5%B1%8F%E5%B9%95%E5%86%85%EF%BC%8C%E4%BF%9D%E6%8C%81%E7%9C%9F%E5%AE%9E%E7%9A%84%E5%B1%8F%E5%B9%95%E9%80%8F%E8%A7%86%E3%80%81%E7%8E%BB%E7%92%83%E5%8F%8D%E5%85%89%E4%B8%8E%E8%BE%B9%E6%A1%86%E7%BB%86%E8%8A%82%E3%80%82%E4%BB%85%E5%B0%86%E5%91%A8%E5%9B%B4%E8%83%8C%E6%99%AF%E6%9B%BF%E6%8D%A2%E4%B8%BA%E4%B8%8E%E7%BD%91%E7%AB%99%E8%B0%83%E6%80%A7%E5%A5%91%E5%90%88%E7%9A%84a+quiet+architectural+office+looking+out+at+moonlit+grassy+mountains+and+hills%EF%BC%8C%E5%B9%B6%E5%B0%86%E6%A1%8C%E9%9D%A2%E6%9D%90%E8%B4%A8%E6%9B%B4%E6%8D%A2%E4%B8%BAwarm+white+oak+and+brushed+aluminum%EF%BC%8C%E5%90%8C%E6%97%B6%E9%94%81%E5%AE%9A%E6%98%BE%E7%A4%BA%E5%99%A8%E7%BB%93%E6%9E%84%E3%80%81%E9%94%AE%E7%9B%98%E6%91%86%E6%94%BE%E4%B8%8E%E6%95%B4%E4%BD%93%E5%85%89%E5%BD%B1%E4%B8%80%E8%87%B4%E6%80%A7%E3%80%82) · *作者: [Tanzim (@tanzim31)](https://x.com/tanzim31) · [X / Twitter](https://x.com/tanzim31/status/1997620825332363714) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-081)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Tanzim (@tanzim31)](https://x.com/tanzim31) · [X / Twitter](https://x.com/tanzim31/status/1997620825332363714) · 2026-12-05*
 
-#### NB3-082 · [半脸实景 + 竖排字母剪切蒙版杂志人像海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=split-face-typographic-clipping-mask-studio-portrait)
+#### NB3-082 · [半脸实景 + 竖排字母剪切蒙版杂志人像海报](https://banana3.live/zh/prompts?prompt=nb3-082)
 
 `3:4` · `4K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=split-face-typographic-clipping-mask-studio-portrait" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-082.jpg" alt="半脸实景 + 竖排字母剪切蒙版杂志人像海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-082" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-082.jpg" alt="半脸实景 + 竖排字母剪切蒙版杂志人像海报" width="380" /></a>
 
 精准锁定人物真实五官，左侧完整保留半张写实肖像，右侧将竖排粗体字母作为剪切蒙版无缝透出另一半面部细节。
 
@@ -525,13 +530,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传正面平视、光线均匀的高清人像效果最佳；4–7 个大写英文字母最容易获得清晰有力的排版与精准五官对齐。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=split-face-typographic-clipping-mask-studio-portrait) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-082&capability=precision-mask&scene=brand-poster&prompt=%E5%B0%86%E4%B8%8A%E4%BC%A0%E7%9A%84%E4%BA%BA%E5%83%8F%E7%85%A7%E7%89%87%E8%BD%AC%E5%8C%96%E4%B8%BA%E7%8E%B0%E4%BB%A3%E6%9D%82%E5%BF%97%E9%A3%8E%E6%A3%9A%E6%8B%8D%E6%B5%B7%E6%8A%A5%EF%BC%8C%E4%B8%A5%E6%A0%BC%E4%BF%9D%E7%95%99%E4%BA%BA%E7%89%A9%E5%8E%9F%E6%9C%89%E7%9A%84%E4%BA%94%E5%AE%98%E7%89%B9%E5%BE%81%E3%80%81%E9%9B%80%E6%96%91%E3%80%81%E5%8F%91%E4%B8%9D%E4%B8%8E%E6%9C%8D%E8%A3%85%E7%BA%B9%E7%90%86%E3%80%82%E7%94%BB%E9%9D%A2%E5%B7%A6%E4%BE%A7%E5%86%99%E5%AE%9E%E5%91%88%E7%8E%B0%E5%B7%A6%E5%8D%8A%E5%BC%A0%E8%84%B8%EF%BC%9B%E5%8F%B3%E4%BE%A7%E5%B0%86%E3%80%8CAMELIA%E3%80%8D%E4%BB%A5%E7%B2%97%E4%BD%93%E5%87%A0%E4%BD%95%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%AD%97%E6%AF%8D%E8%87%AA%E4%B8%8A%E8%80%8C%E4%B8%8B%E7%AB%96%E6%8E%92%E5%A0%86%E5%8F%A0%EF%BC%8C%E5%B9%B6%E5%B0%86%E6%AF%8F%E4%B8%AA%E5%AD%97%E6%AF%8D%E4%BD%9C%E4%B8%BA%E7%B2%BE%E5%87%86%E5%89%AA%E5%88%87%E8%92%99%E7%89%88%EF%BC%8C%E5%86%85%E9%83%A8%E6%97%A0%E7%BC%9D%E5%A1%AB%E5%85%85%E8%A2%AB%E9%9A%90%E8%97%8F%E7%9A%84%E5%8F%B3%E5%8D%8A%E5%BC%A0%E8%84%B8%E5%AF%B9%E5%BA%94%E4%BD%8D%E7%BD%AE%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%BD%B1%E5%83%8F%E7%BB%86%E8%8A%82%E3%80%82%E8%83%8C%E6%99%AF%E9%87%87%E7%94%A8%E5%B9%B2%E5%87%80%E7%9A%84warm+cream+beige%E6%97%A0%E7%BC%9D%E5%BD%B1%E6%A3%9A%E5%BA%95%E8%89%B2%EF%BC%8C%E6%90%AD%E9%85%8D%E6%9F%94%E5%92%8C%E6%BC%AB%E5%B0%84%E8%87%AA%E7%84%B6%E5%85%89%EF%BC%8C%E4%B8%AD%E7%BA%BF%E5%AF%B9%E9%BD%90%E4%B8%A5%E4%B8%9D%E5%90%88%E7%BC%9D%E3%80%82) · *作者: [Emma (@Emmma___0)](https://x.com/Emmma___0) · [X / Twitter](https://x.com/Emmma___0/status/2108777847800426542) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-082)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Emma (@Emmma___0)](https://x.com/Emmma___0) · [X / Twitter](https://x.com/Emmma___0/status/2108777847800426542) · 2026-12-05*
 
-#### NB3-101 · [保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-inpaint-retro-speaker-room)
+#### NB3-101 · [保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅](https://banana3.live/zh/prompts?prompt=tile-mask-speaker)
 
 `4:3` · `2K` · `电商主图与商品精修` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-inpaint-retro-speaker-room" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-101.jpg" alt="保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-mask-speaker" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-101.jpg" alt="保持白色复古音箱主体与金色旋钮零像素变动，置入暖木桌客厅" width="380" /></a>
 
 保持白色复古音箱本体与金色旋钮零像素变动，只把纯白摄影棚背景置入木桌与鼠尾草绿沙发客厅。
 
@@ -541,7 +546,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传棚拍白底商品图，将商品主体外区域设为蒙版即可零变形换景。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-inpaint-retro-speaker-room) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-101&capability=precision-mask&scene=ecommerce-product&prompt=%E4%BF%9D%E6%8C%81%E7%99%BD%E8%89%B2%E5%A4%8D%E5%8F%A4%E9%9F%B3%E7%AE%B1%E6%9C%AC%E4%BD%93%E4%B8%8E%E9%87%91%E8%89%B2%E6%97%8B%E9%92%AE+100%25+%E5%83%8F%E7%B4%A0%E9%94%81%E5%AE%9A%E4%B8%8D%E5%8F%98%EF%BC%9B%E4%BB%85%E5%B0%86%E7%BA%AF%E7%99%BD%E6%91%84%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%E6%9B%BF%E6%8D%A2%E4%B8%BA%E9%98%B3%E5%85%89%E6%B4%92%E8%90%BD%E7%9A%84%E6%B8%A9%E6%B6%A6%E6%A9%A1%E6%9C%A8%E6%A1%8C%E4%B8%8E%E9%BC%A0%E5%B0%BE%E8%8D%89%E7%BB%BF%E6%9E%81%E7%AE%80%E5%AE%A2%E5%8E%85%EF%BC%8C%E8%87%AA%E7%84%B6%E6%8A%95%E5%BD%B1%E8%B4%B4%E5%90%88%E6%A1%8C%E9%9D%A2%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-mask-speaker)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
 
 </details>
 
@@ -550,13 +555,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 用语义点选或粗略草图精准锁定单个服装部件、刺绣 Logo 或角色装备局部，仅替换材质、图案或配色，画面其余人物姿态与环境毫发无损。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=local-selection)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=local-select)** · [能力详解页](https://banana3.live/zh/features/local-select)
 
-#### NB3-002 · [局部点选外套面料替换（保留内搭、发型与自然褶皱）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=local-selection-jacket-fabric-texture-swap)
+#### NB3-002 · [局部点选外套面料替换（保留内搭、发型与自然褶皱）](https://banana3.live/zh/prompts?prompt=nb3-002)
 
 `3:4` · `4K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=local-selection-jacket-fabric-texture-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="局部点选外套面料替换（保留内搭、发型与自然褶皱）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-002" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-local-selection.png" alt="局部点选外套面料替换（保留内搭、发型与自然褶皱）" width="380" /></a>
 
 仅语义抠选模特外穿夹克，替换面料克重、蜡质光泽与明线五金，内搭 T 恤、头发丝与背景建筑毫发无损。
 
@@ -566,13 +571,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 服装电商拍一套版型图即可快速延展灯芯绒、油蜡帆布、麂皮绒等多面料详情页，大幅压缩样衣拍摄成本。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=local-selection-jacket-fabric-texture-swap) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-002&capability=local-selection&scene=ecommerce-product&prompt=%E4%BD%BF%E7%94%A8%E5%B1%80%E9%83%A8%E6%8A%A0%E9%80%89%E8%83%BD%E5%8A%9B%EF%BC%8C%E4%BB%85%E7%B2%BE%E5%87%86%E9%9A%94%E7%A6%BB%E6%A8%A1%E7%89%B9%E8%BA%AB%E4%B8%8A%E5%A4%96%E7%A9%BF%E7%9A%84%E5%B7%A5%E8%A3%85%E5%A4%B9%E5%85%8B%E4%B8%BB%E4%BD%93%EF%BC%8C%E4%B8%A5%E6%A0%BC%E6%8E%92%E9%99%A4%E5%86%85%E6%90%AD%E7%99%BD%E8%89%B2%E5%9C%86%E9%A2%86+T+%E6%81%A4%E3%80%81%E7%89%9B%E4%BB%94%E8%A3%A4%E3%80%81%E6%89%8B%E9%83%A8%E3%80%81%E5%9E%82%E8%90%BD%E5%8F%91%E4%B8%9D%E4%B8%8E%E6%B0%B4%E6%B3%A5%E8%83%8C%E6%99%AF%E5%A2%99%E3%80%82%E5%B0%86%E9%80%89%E4%B8%AD%E5%A4%96%E5%A5%97%E7%9A%84%E9%9D%A2%E6%96%99%E6%9B%BF%E6%8D%A2%E4%B8%BA+heavyweight+olive+waxed+canvas%EF%BC%8C%E5%B9%B6%E6%90%AD%E9%85%8D+matte+antique+brass+snaps+with+tobacco+contrast+stitching%EF%BC%8C%E5%AE%8C%E6%95%B4%E6%89%BF%E6%8E%A5%E5%8E%9F%E5%9B%BE%E8%A2%96%E5%8F%A3%E6%8A%98%E7%97%95%E3%80%81%E8%82%A9%E9%83%A8%E5%9E%82%E5%9D%A0%E6%84%9F%E4%B8%8E%E9%98%B4%E5%A4%A9%E6%95%A3%E5%B0%84%E5%85%89%E5%BD%B1%E3%80%82%E6%9C%AA%E9%80%89%E4%B8%AD%E7%9A%84%E4%BA%BA%E7%89%A9%E4%BA%94%E5%AE%98%E3%80%81%E9%85%8D%E9%A5%B0%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%83%8F%E7%B4%A0%E4%BF%9D%E6%8C%81%E9%9B%B6%E4%BF%AE%E6%94%B9%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-002)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-018 · [局部点选客厅扶手椅换面料（墨绿丝绒 + 胡桃木实木腿）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=velvet-armchair-living-room-local-restyle)
+#### NB3-018 · [局部点选客厅扶手椅换面料（墨绿丝绒 + 胡桃木实木腿）](https://banana3.live/zh/prompts?prompt=nb3-018)
 
 `4:3` · `4K` · `电商主图与商品精修` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=velvet-armchair-living-room-local-restyle" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-018.jpg" alt="局部点选客厅扶手椅换面料（墨绿丝绒 + 胡桃木实木腿）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-018" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-018.jpg" alt="局部点选客厅扶手椅换面料（墨绿丝绒 + 胡桃木实木腿）" width="380" /></a>
 
 仅语义选中阳光客厅中央的中古扶手椅，将面料替换为深墨绿丝绒与胡桃木脚，窗影、地板与右侧画册堆叠完全不变。
 
@@ -582,13 +587,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 家居电商与室内软装方案必备：一套样板间底图即可快速切换 10 种沙发/单椅面料配色。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=velvet-armchair-living-room-local-restyle) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-018&capability=local-selection&scene=ecommerce-product&prompt=%E4%BD%BF%E7%94%A8%E5%B1%80%E9%83%A8%E6%8A%A0%E9%80%89%E8%83%BD%E5%8A%9B%EF%BC%8C%E4%BB%85%E7%B2%BE%E5%87%86%E9%9A%94%E7%A6%BB%E9%98%B3%E5%85%89%E5%AE%A2%E5%8E%85%E4%B8%AD%E5%A4%AE%E7%9A%84%E4%B8%AD%E5%8F%A4%E4%BC%91%E9%97%B2%E6%89%B6%E6%89%8B%E6%A4%85%EF%BC%9A%E5%B0%86%E5%9D%90%E5%9E%AB%E4%B8%8E%E6%89%B6%E6%89%8B%E9%9D%A2%E6%96%99%E9%87%8D%E5%A1%91%E4%B8%BA%E9%AB%98%E7%BA%A7%E6%B7%B1%E5%A2%A8%E7%BB%BF%E6%A3%89%E8%B4%A8%E4%B8%9D%E7%BB%92%EF%BC%8C%E6%90%AD%E9%85%8D%E6%B8%A9%E6%B6%A6%E9%94%A5%E5%BD%A2%E8%83%A1%E6%A1%83%E6%9C%A8%E5%AE%9E%E6%9C%A8%E6%A4%85%E8%85%BF%EF%BC%8C%E7%B2%BE%E5%87%86%E6%89%BF%E6%8E%A5%E5%B7%A6%E4%BE%A7%E7%AA%97%E6%88%B7%E6%96%9C%E5%B0%84%E5%9C%A8%E4%B8%9D%E7%BB%92%E7%BB%92%E9%9D%A2%E4%B8%8A%E7%9A%84%E6%9A%96%E9%98%B3%E9%AB%98%E5%85%89%E4%B8%8E%E6%B5%85%E6%A9%A1%E6%9C%A8%E5%9C%B0%E6%9D%BF%E6%8E%A5%E8%A7%A6%E6%8A%95%E5%BD%B1%E3%80%82%E5%A2%99%E9%9D%A2%E8%82%8C%E7%90%86%E3%80%81%E6%8C%82%E7%94%BB%E3%80%81%E7%AA%97%E5%8F%B0%E7%BB%BF%E6%A4%8D%E3%80%81%E5%B7%A6%E4%B8%8B%E8%A7%92%E7%BC%96%E7%BB%87%E5%9C%B0%E6%AF%AF%E4%B8%8E%E5%8F%B3%E4%BE%A7%E5%8F%A0%E6%94%BE%E7%9A%84%E8%AE%BE%E8%AE%A1%E4%B9%A6%E7%B1%8D+100%25+%E9%94%81%E5%AE%9A%E4%B8%8D%E5%8A%A8%E3%80%82) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-018)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
 
-#### NB3-019 · [高精度人物局部换装（锁死姿势、五官与环境光影）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=character-clothing-outfit-swap-lock)
+#### NB3-019 · [高精度人物局部换装（锁死姿势、五官与环境光影）](https://banana3.live/zh/prompts?prompt=nb3-019)
 
 `4:5` · `4K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=character-clothing-outfit-swap-lock" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-019.jpg" alt="高精度人物局部换装（锁死姿势、五官与环境光影）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-019" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-019.jpg" alt="高精度人物局部换装（锁死姿势、五官与环境光影）" width="380" /></a>
 
 仅将输入人像身上的服装替换为参考图同款穿搭，人物五官、站姿、背景与自然褶皱阴影保持高度一致。
 
@@ -598,13 +603,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传 1 张模特实拍图 + 1 张平铺服装图，即可低成本产出自然合身的电商上身效果图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=character-clothing-outfit-swap-lock) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-019&capability=local-selection&scene=ecommerce-product&prompt=%E5%B0%86%E8%BE%93%E5%85%A5%E5%9B%BE%E5%83%8F%E4%B8%AD%E4%BA%BA%E7%89%A9%E7%9A%84%E6%9C%8D%E8%A3%85%E6%9B%BF%E6%8D%A2%E4%B8%BA%E5%8F%82%E8%80%83%E5%9B%BE%E5%83%8F%E4%B8%AD%E6%98%BE%E7%A4%BA%E7%9A%84%E7%9B%AE%E6%A0%87%E6%9C%8D%E8%A3%85%E3%80%82%E4%BF%9D%E6%8C%81%E4%BA%BA%E7%89%A9%E7%9A%84%E5%A7%BF%E5%8A%BF%E3%80%81%E9%9D%A2%E9%83%A8%E8%A1%A8%E6%83%85%E3%80%81%E8%83%8C%E6%99%AF%E5%92%8C%E6%95%B4%E4%BD%93%E7%9C%9F%E5%AE%9E%E6%84%9F%E4%B8%8D%E5%8F%98%E3%80%82%E8%AE%A9%E6%96%B0%E6%9C%8D%E8%A3%85%E7%9C%8B%E8%B5%B7%E6%9D%A5%E8%87%AA%E7%84%B6%E3%80%81%E5%90%88%E8%BA%AB%EF%BC%8C%E5%B9%B6%E4%B8%8E%E5%85%89%E7%BA%BF%E5%92%8C%E9%98%B4%E5%BD%B1%E4%BF%9D%E6%8C%81%E4%B8%80%E8%87%B4%E3%80%82%E4%B8%8D%E8%A6%81%E6%94%B9%E5%8F%98%E4%BA%BA%E7%89%A9%E7%9A%84%E8%BA%AB%E4%BB%BD%E6%88%96%E7%8E%AF%E5%A2%83%E2%80%94%E2%80%94%E5%8F%AA%E6%94%B9%E5%8F%98%E8%A1%A3%E6%9C%8D) · *作者: [skirano (@skirano)](https://x.com/skirano) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/skirano/status/1960343968320737397) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-019)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [skirano (@skirano)](https://x.com/skirano) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/skirano/status/1960343968320737397) · 2026-12-05*
 
-#### NB3-020 · [整套 OOTD 穿搭与配饰一键上身（自然街拍全身照）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=street-style-ootd-full-outfit-transfer)
+#### NB3-020 · [整套 OOTD 穿搭与配饰一键上身（自然街拍全身照）](https://banana3.live/zh/prompts?prompt=nb3-020)
 
 `9:16` · `4K` · `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=street-style-ootd-full-outfit-transfer" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-020.jpg" alt="整套 OOTD 穿搭与配饰一键上身（自然街拍全身照）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-020" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-020.jpg" alt="整套 OOTD 穿搭与配饰一键上身（自然街拍全身照）" width="380" /></a>
 
 把图 2 的全套衣服与配饰完整迁移到图 1 模特身上，在自然光户外街拍场景中保持人物身份与姿态统一。
 
@@ -614,13 +619,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合小红书穿搭图文与品牌换季 Lookbook 批量试穿出片。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=street-style-ootd-full-outfit-transfer) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-020&capability=local-selection&scene=ecommerce-product&prompt=%E9%80%89%E6%8B%A9%E5%9B%BE1%E4%B8%AD%E7%9A%84%E4%BA%BA%EF%BC%8C%E8%AE%A9%E4%BB%96%E4%BB%AC%E7%A9%BF%E4%B8%8A%E5%9B%BE2%E4%B8%AD%E7%9A%84%E6%89%80%E6%9C%89%E6%9C%8D%E8%A3%85%E5%92%8C%E9%85%8D%E9%A5%B0%E3%80%82%E5%9C%A8%E6%88%B7%E5%A4%96%E6%8B%8D%E6%91%84%E4%B8%80%E7%B3%BB%E5%88%97%E5%86%99%E5%AE%9E%E7%9A%84OOTD%E9%A3%8E%E6%A0%BC%E7%85%A7%E7%89%87%EF%BC%8C%E4%BD%BF%E7%94%A8%E8%87%AA%E7%84%B6%E5%85%89%E7%BA%BF%EF%BC%8C%E6%97%B6%E5%B0%9A%E7%9A%84%E8%A1%97%E5%A4%B4%E9%A3%8E%E6%A0%BC%EF%BC%8C%E6%B8%85%E6%99%B0%E7%9A%84%E5%85%A8%E8%BA%AB%E9%95%9C%E5%A4%B4%E3%80%82%E4%BF%9D%E6%8C%81%E5%9B%BE1%E4%B8%AD%E4%BA%BA%E7%89%A9%E7%9A%84%E8%BA%AB%E4%BB%BD%E5%92%8C%E5%A7%BF%E5%8A%BF%EF%BC%8C%E4%BD%86%E4%BB%A5%E8%BF%9E%E8%B4%AF%E6%97%B6%E5%B0%9A%E7%9A%84%E6%96%B9%E5%BC%8F%E5%B1%95%E7%A4%BA%E5%9B%BE2%E4%B8%AD%E7%9A%84%E5%AE%8C%E6%95%B4%E6%9C%8D%E8%A3%85%E5%92%8C%E9%85%8D%E9%A5%B0) · *作者: [302.AI (@302.AI)](https://medium.com/@302.AI) · [PicoTrex/Awesome-Nano-Banana-images](https://medium.com/%40302.AI/google-nano-banana-vs-qwen-gpt-flux-topping-the-image-editing-leaderboard-96038b01bdcd) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-020)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [302.AI (@302.AI)](https://medium.com/@302.AI) · [PicoTrex/Awesome-Nano-Banana-images](https://medium.com/%40302.AI/google-nano-banana-vs-qwen-gpt-flux-topping-the-image-editing-leaderboard-96038b01bdcd) · 2026-12-05*
 
-#### NB3-021 · [IP 吉祥物定制毛绒玩偶植入日式抓娃娃机实景](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=japanese-arcade-claw-machine-plush-swap)
+#### NB3-021 · [IP 吉祥物定制毛绒玩偶植入日式抓娃娃机实景](https://banana3.live/zh/prompts?prompt=nb3-021)
 
 `3:4` · `4K` · `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=japanese-arcade-claw-machine-plush-swap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-021.jpg" alt="IP 吉祥物定制毛绒玩偶植入日式抓娃娃机实景" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-021" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-021.jpg" alt="IP 吉祥物定制毛绒玩偶植入日式抓娃娃机实景" width="380" /></a>
 
 将上传的宠物或 IP 形象转化为短绒针织毛绒公仔并塞满明亮的日式电玩城娃娃机，画面干净无多余文字。
 
@@ -636,13 +641,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传品牌吉祥物或游戏萌宠即可一键生成吸睛的周边预热图或粉丝抽奖海报。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=japanese-arcade-claw-machine-plush-swap) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-021&capability=local-selection&scene=game-assets&prompt=%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0%E5%9B%BE%E5%83%8F%EF%BC%8C%E5%B1%95%E7%A4%BA%E8%AF%A5%E5%8A%A8%E7%89%A9%E8%A2%AB%E7%AE%80%E5%8C%96%E5%B9%B6%E5%8F%98%E5%BD%A2%E4%B8%BA%E5%8A%A8%E6%BC%AB%E9%A3%8E%E6%A0%BC%E7%9A%84%E6%AF%9B%E7%BB%92%E7%8E%A9%E5%85%B7%EF%BC%88%E6%9D%90%E8%B4%A8%E4%B8%BA%E7%9F%AD%E7%BB%92%E3%80%81%E8%A7%A6%E6%84%9F%E6%9F%94%E8%BD%AF%E7%9A%84%E8%81%9A%E9%85%AF%E9%92%88%E7%BB%87%E5%B8%83%EF%BC%89%EF%BC%8C%E6%94%BE%E7%BD%AE%E5%9C%A8+UFO+%E6%8D%9E%E5%A8%83%E5%A8%83%E6%9C%BA%E4%B8%AD%E3%80%82%0A%0A%E4%B8%A4%E4%BE%A7%E5%90%84%E6%9C%89%E4%B8%80%E5%8F%B0%E9%A2%9D%E5%A4%96%E7%9A%84+UFO+%E6%8D%9E%E5%A8%83%E5%A8%83%E6%9C%BA%EF%BC%8C%E9%87%8C%E9%9D%A2%E6%91%86%E6%94%BE%E7%9D%80%E4%B8%8D%E5%90%8C%E5%8A%A8%E7%89%A9%E7%9A%84%E6%AF%9B%E7%BB%92%E7%8E%A9%E5%85%B7%EF%BC%8C%E4%B8%8E%E4%B8%BB%E5%9B%BE%E5%83%8F%E7%9A%84%E5%8A%A8%E7%89%A9%E4%B8%8D%E5%90%8C%E3%80%82%0A%0A%E5%9C%BA%E6%99%AF%E8%AE%BE%E5%AE%9A%E5%9C%A8%E6%97%A5%E6%9C%AC%E6%B8%B8%E6%88%8F%E4%B8%AD%E5%BF%83%EF%BC%8C%E6%95%B4%E4%BD%93%E6%98%8E%E4%BA%AE%E3%80%82UFO+%E6%8D%9E%E5%A8%83%E5%A8%83%E6%9C%BA%E7%9A%84%E4%B8%8A%E9%83%A8%E6%B6%82%E6%9C%89%E9%B2%9C%E8%89%B3%E9%A2%9C%E8%89%B2%EF%BC%8C%E4%B8%8B%E9%83%A8%E6%B6%82%E4%B8%BA%E7%99%BD%E8%89%B2%E3%80%82%E8%83%8C%E6%99%AF%E4%B8%BA%E5%A2%99%E9%9D%A2%EF%BC%8CUFO+%E6%8D%9E%E5%A8%83%E5%A8%83%E6%9C%BA%E8%83%8C%E5%90%8E%E7%9A%84%E5%8C%BA%E5%9F%9F%E6%A8%A1%E7%B3%8A%E5%A4%84%E7%90%86%E3%80%82%E5%9C%B0%E9%9D%A2%E9%93%BA%E6%9C%89%E5%9C%B0%E6%AF%AF%E3%80%82%0A%0A%E6%8B%8D%E6%91%84%E8%A7%92%E5%BA%A6%E4%B8%BA%E6%AD%A3%E9%9D%A2%E3%80%82%E6%9C%80%E9%87%8D%E8%A6%81%E7%9A%84%E6%98%AF%EF%BC%8C%E5%9B%BE%E5%83%8F%E4%B8%AD%E7%BB%9D%E5%AF%B9%E4%B8%8D%E8%A6%81%E5%87%BA%E7%8E%B0%E4%BB%BB%E4%BD%95%E6%96%87%E5%AD%97%E6%88%96%E6%A0%87%E5%BF%97%E3%80%82) · *作者: [googlejapan (@googlejapan)](https://x.com/googlejapan) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/googlejapan/status/1969733348852433316) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-021)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [googlejapan (@googlejapan)](https://x.com/googlejapan) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/googlejapan/status/1969733348852433316) · 2026-12-05*
 
-#### NB3-022 · [动漫角色定制跑车痛车涂装实拍（自然曲面反光）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=custom-anime-itasha-sports-car-wrap)
+#### NB3-022 · [动漫角色定制跑车痛车涂装实拍（自然曲面反光）](https://banana3.live/zh/prompts?prompt=nb3-022)
 
 `16:9` · `4K` · `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=custom-anime-itasha-sports-car-wrap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-022.jpg" alt="动漫角色定制跑车痛车涂装实拍（自然曲面反光）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-022" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-022.jpg" alt="动漫角色定制跑车痛车涂装实拍（自然曲面反光）" width="380" /></a>
 
 将上传的动漫角色插画精准贴合为跑车车身痛车涂装，真实保留车漆高光、门缝折线与自然景点光影。
 
@@ -652,13 +657,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 二次元游戏线下快闪车、联动宣传物料或赛车涂装预览的绝佳工具。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=custom-anime-itasha-sports-car-wrap) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-022&capability=local-selection&scene=game-assets&prompt=%E6%89%93%E9%80%A0%E4%B8%80%E5%BC%A0%E4%B8%93%E4%B8%9A%E7%9A%84%E8%B7%91%E8%BD%A6%E7%85%A7%E7%89%87%EF%BC%8C%E4%BB%A5%E5%8A%A8%E6%BC%AB%E9%A3%8E%E6%A0%BC%E7%9A%84%E4%BA%BA%E7%89%A9%E5%9B%BE%E6%A1%88%E4%BD%9C%E4%B8%BA%E2%80%9C%E7%97%9B%E8%BD%A6%E2%80%9D%EF%BC%88%E5%BD%A9%E7%BB%98%E6%B1%BD%E8%BD%A6%EF%BC%89%E7%9A%84%E8%AE%BE%E8%AE%A1%EF%BC%8C%E6%8B%8D%E6%91%84%E5%9C%B0%E7%82%B9%E4%B8%BA%E8%91%97%E5%90%8D%E7%9A%84%E6%97%85%E6%B8%B8%E6%99%AF%E7%82%B9%E6%88%96%E5%9C%B0%E6%A0%87%E3%80%82%E6%B1%BD%E8%BD%A6%E4%B8%8A%E9%86%92%E7%9B%AE%E7%9A%84%E5%A4%A7%E5%9E%8B%E5%8A%A8%E6%BC%AB%E4%BA%BA%E7%89%A9%E6%8F%92%E5%9B%BE%EF%BC%8C%E6%9E%84%E5%9B%BE%E7%AE%80%E6%B4%81%E5%B9%B2%E5%87%80%E3%80%82%E4%BA%BA%E7%89%A9%E5%9B%BE%E6%A1%88%E5%BA%94%E9%87%87%E7%94%A8%E9%B2%9C%E8%89%B3%E7%9A%84%E5%8A%A8%E6%BC%AB%E8%89%BA%E6%9C%AF%E9%A3%8E%E6%A0%BC%EF%BC%8C%E8%89%B2%E5%BD%A9%E5%A4%A7%E8%83%86%EF%BC%8C%E7%BB%86%E8%8A%82%E6%B8%85%E6%99%B0%E3%80%82%E5%B0%86%E8%BD%A6%E8%BE%86%E6%94%BE%E7%BD%AE%E5%9C%A8%E8%87%AA%E7%84%B6%E5%85%89%E7%BA%BF%E5%85%85%E8%B6%B3%E7%9A%84%E7%9F%A5%E5%90%8D%E6%97%85%E6%B8%B8%E6%99%AF%E7%82%B9%E6%88%96%E9%A3%8E%E6%99%AF%E5%8C%BA%EF%BC%8C%E4%BB%A5%E5%B1%95%E7%8E%B0%E8%BD%A6%E8%BE%86%E7%9A%84%E8%BF%90%E5%8A%A8%E5%A4%96%E8%A7%82%E5%92%8C%E4%BA%BA%E7%89%A9%E5%9B%BE%E6%A1%88%E3%80%82%E8%BF%90%E7%94%A8%E4%B8%93%E4%B8%9A%E7%9A%84%E6%B1%BD%E8%BD%A6%E6%91%84%E5%BD%B1%E6%8A%80%E5%B7%A7%EF%BC%8C%E5%B9%B6%E7%BB%93%E5%90%88%E9%80%82%E5%BD%93%E7%9A%84%E6%99%AF%E6%B7%B1%EF%BC%8C%E7%AA%81%E5%87%BA%E2%80%9C%E7%97%9B%E8%BD%A6%E2%80%9D%E5%9B%BE%E6%A1%88%EF%BC%8C%E5%90%8C%E6%97%B6%E8%9E%8D%E5%85%A5%E9%A3%8E%E6%99%AF%E8%83%8C%E6%99%AF%EF%BC%8C%E6%8F%90%E5%8D%87%E6%97%85%E6%B8%B8%E5%90%B8%E5%BC%95%E5%8A%9B%EF%BC%8C%E9%80%82%E5%90%88%E7%94%A8%E4%BA%8E%E4%BF%83%E9%94%80%E6%88%96%E7%88%B1%E5%A5%BD%E8%80%85%E8%90%A5%E9%94%80%E6%9D%90%E6%96%99%E3%80%82) · *作者: [riddi0908 (@riddi0908)](https://x.com/riddi0908) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/riddi0908/status/1963422536819249239) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-022)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [riddi0908 (@riddi0908)](https://x.com/riddi0908) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/riddi0908/status/1963422536819249239) · 2026-12-05*
 
-#### NB3-023 · [悬浮物体拦腰切开 + 卡通核爆特效创意广告](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=sliced-object-cartoon-explosion-cutaway)
+#### NB3-023 · [悬浮物体拦腰切开 + 卡通核爆特效创意广告](https://banana3.live/zh/prompts?prompt=nb3-023)
 
 `1:1` · `4K` · `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=sliced-object-cartoon-explosion-cutaway" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-023.jpg" alt="悬浮物体拦腰切开 + 卡通核爆特效创意广告" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-023" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-023.jpg" alt="悬浮物体拦腰切开 + 卡通核爆特效创意广告" width="380" /></a>
 
 将任意商品或日常物体从中部凌空切分，在上下分离缝隙中注入极具视觉冲击力的黄橙色卡通蘑菇云与冲击波。
 
@@ -670,13 +675,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 将提示词中的 [物体] 替换为饮料罐、运动鞋或耳机，轻松产出高点击率信息流首图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=sliced-object-cartoon-explosion-cutaway) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-023&capability=local-selection&scene=video-keyframe&prompt=%E5%B0%86+%5BOBJECT%5D+%E4%BB%8E%E4%B8%AD%E9%97%B4%E5%B9%B2%E5%87%80%E5%88%A9%E8%90%BD%E5%9C%B0%E5%88%87%E5%BC%80%EF%BC%8C%E4%B8%8A%E4%B8%8B%E4%B8%A4%E5%8D%8A%E7%95%A5%E5%BE%AE%E5%88%86%E7%A6%BB%E5%B9%B6%E6%82%AC%E6%B5%AE%E3%80%82%0A%E5%9C%A8%E4%B8%A4%E5%8D%8A%E4%B9%8B%E9%97%B4%EF%BC%8C%E4%B8%8D%E6%98%AF%E8%87%AA%E7%84%B6%E7%9A%84%E5%86%85%E9%83%A8%EF%BC%8C%E8%80%8C%E6%98%AF%E4%B8%80%E4%B8%AA%E9%A3%8E%E6%A0%BC%E5%8C%96%E7%9A%84%E5%8D%A1%E9%80%9A%E6%A0%B8%E7%88%86%E6%95%88%E6%9E%9C%EF%BC%9A%E4%B8%AD%E5%BF%83%E6%9C%89%E4%B8%80%E6%A0%B9%E5%9E%82%E7%9B%B4%E7%9A%84%E5%8F%91%E5%85%89%E9%BB%84%E6%A9%99%E8%89%B2%E6%B0%94%E6%B3%A1%E7%83%9F%E6%9F%B1%EF%BC%8C%E6%B0%B4%E5%B9%B3%E4%B8%8A%E6%9C%89%E4%B8%80%E5%9C%88%E5%AE%BD%E9%98%94%E7%9A%84%E5%9C%86%E5%BD%A2%E6%B0%94%E6%B3%A1%E4%BA%91%E5%86%B2%E5%87%BB%E6%B3%A2%E5%90%91%E4%B8%A4%E4%BE%A7%E6%89%A9%E6%95%A3%EF%BC%8C%E5%86%B2%E5%87%BB%E6%B3%A2%E4%B8%8A%E4%B8%8B%E5%B8%A6%E6%9C%89%E7%82%BD%E7%83%AD%E5%8F%91%E5%85%89%E7%9A%84%E9%AB%98%E5%85%89%EF%BC%8C%E8%90%A5%E9%80%A0%E5%87%BA%E5%BC%BA%E7%83%88%E7%9A%84%E7%83%AD%E9%87%8F%E5%92%8C%E8%83%BD%E9%87%8F%E6%84%9F%E3%80%82%0A%5BOBJECT%5D+%E7%9A%84%E5%A4%96%E9%83%A8%E4%BF%9D%E6%8C%81%E9%80%BC%E7%9C%9F%E7%9A%84%E6%9D%90%E8%B4%A8%E5%92%8C%E5%85%89%E7%85%A7%E7%BB%86%E8%8A%82%EF%BC%8C%E8%80%8C%E5%86%85%E9%83%A8%E6%95%88%E6%9E%9C%E9%AB%98%E5%BA%A6%E5%A4%B8%E5%BC%A0%E5%8D%A1%E9%80%9A%EF%BC%8C%E5%BD%A2%E6%88%90%E7%8E%B0%E5%AE%9E%E4%B8%8E%E5%8D%A1%E9%80%9A%E7%9A%84%E5%BC%BA%E7%83%88%E5%AF%B9%E6%AF%94%E3%80%82%E5%B7%A5%E4%BD%9C%E5%AE%A4%E7%81%AF%E5%85%89%EF%BC%8C%E4%B8%AD%E7%BD%AE%E6%9E%84%E5%9B%BE%E3%80%82) · *作者: [Arminn_Ai (@Arminn_Ai)](https://x.com/Arminn_Ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/Arminn_Ai/status/1968375201739177984) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-023)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Arminn_Ai (@Arminn_Ai)](https://x.com/Arminn_Ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/Arminn_Ai/status/1968375201739177984) · 2026-12-05*
 
-#### NB3-024 · [「品牌包络」四步法：把任意商品图无缝植入统一品牌世界](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=brand-envelope-world-product-wrapper)
+#### NB3-024 · [「品牌包络」四步法：把任意商品图无缝植入统一品牌世界](https://banana3.live/zh/prompts?prompt=nb3-024)
 
 `1:1` · `4K` · `电商主图与商品精修` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=brand-envelope-world-product-wrapper" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-024.jpg" alt="「品牌包络」四步法：把任意商品图无缝植入统一品牌世界" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-024" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-024.jpg" alt="「品牌包络」四步法：把任意商品图无缝植入统一品牌世界" width="380" /></a>
 
 先锚定品牌色板、肌理与标志性光影基调，再将不同单品注入同一视觉世界，确保全线商品广告调性高度统一。
 
@@ -690,13 +695,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 固定第一与第四阶段的 brand 规范，仅替换 [PRODUCT]，即可让全店不同类目 SKU 拍出同一家 4A 广告公司的统一质感。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=brand-envelope-world-product-wrapper) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-024&capability=local-selection&scene=ecommerce-product&prompt=%E5%93%81%E7%89%8C%E5%8C%85%E7%BB%9C%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A%E7%94%9F%E6%88%90%E6%B5%81%E7%A8%8B%EF%BC%88%E5%9B%9B%E6%AD%A5%E6%B3%95%EF%BC%89%EF%BC%9A%0A%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5+%2F+%E5%93%81%E7%89%8C%E9%94%9A%E5%AE%9A%EF%BC%9A%E7%94%A8%E4%B8%A4%E5%8F%A5%E8%AF%9D%E5%AE%9A%E4%B9%89+%5BBRAND+IDENTITY%5D+%E7%9A%84%E6%A0%B8%E5%BF%83%E8%89%B2%E6%9D%BF%E3%80%81%E6%9D%90%E8%B4%A8%E8%82%8C%E7%90%86%E4%B8%8E%E6%95%B4%E4%BD%93%E6%83%85%E7%BB%AA%E6%B0%9B%E5%9B%B4%E3%80%82%0A%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5+%2F+%E5%95%86%E5%93%81%E6%B3%A8%E5%85%A5%EF%BC%9A%E5%B0%86%E4%B8%8A%E4%BC%A0%E7%9A%84+%5BPRODUCT%5D+%E7%89%A9%E7%90%86%E6%A4%8D%E5%85%A5%E4%B8%8A%E8%BF%B0%E5%93%81%E7%89%8C%E4%B8%96%E7%95%8C%E4%B9%8B%E4%B8%AD%EF%BC%8C%E7%94%B1%E7%8E%AF%E5%A2%83%E5%85%89%E5%BD%B1%E4%B8%8E%E6%9D%90%E8%B4%A8%E8%87%AA%E7%84%B6%E5%8C%85%E8%A3%B9%E5%95%86%E5%93%81%EF%BC%8C%E8%80%8C%E9%9D%9E%E7%94%9F%E7%A1%AC%E6%8A%A0%E5%9B%BE%E6%8B%BC%E6%8E%A5%E3%80%82%0A%E7%AC%AC%E4%B8%89%E9%98%B6%E6%AE%B5+%2F+%E7%94%BB%E5%B9%85%E8%A7%84%E8%8C%83%EF%BC%9A%E8%AE%BE%E5%AE%9A%E8%BE%93%E5%87%BA%E7%94%BB%E5%B9%85%E4%B8%BA+%5BOUTPUT+FORMAT%5D%EF%BC%88%E9%A6%96%E5%B1%8F%E6%A8%AA%E5%B9%85%E3%80%811%3A1+%E4%BF%A1%E6%81%AF%E6%B5%81%E5%B9%BF%E5%91%8A%E6%88%96+9%3A16+%E7%AB%96%E5%B1%8F%E6%95%85%E4%BA%8B%EF%BC%89%E3%80%82%0A%E7%AC%AC%E5%9B%9B%E9%98%B6%E6%AE%B5+%2F+%E6%A0%87%E5%BF%97%E6%80%A7%E5%8D%B0%E8%AE%B0%EF%BC%9A%E6%96%BD%E5%8A%A0%E7%BB%9F%E4%B8%80%E7%9A%84%E5%93%81%E7%89%8C%E8%A7%86%E8%A7%89%E7%89%B9%E5%BE%81+%5BBRAND+ELEMENT%5D%EF%BC%88%E5%A6%82%E7%BB%86%E5%BE%AE%E8%83%B6%E7%89%87%E9%A2%97%E7%B2%92%E3%80%81%E6%96%9C%E5%90%91%E7%99%BE%E5%8F%B6%E7%AA%97%E6%8A%95%E5%BD%B1%E6%88%96%E6%9E%81%E7%AE%80%E8%BE%B9%E7%BC%98%E5%8F%A0%E5%B1%82%EF%BC%89%E3%80%82) · *作者: [SRKDAN (@SRKDAN)](https://x.com/SRKDAN) · [freestylefly/awesome-gpt-image-2](https://x.com/SRKDAN/status/2051482047248560393) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-024)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [SRKDAN (@SRKDAN)](https://x.com/SRKDAN) · [freestylefly/awesome-gpt-image-2](https://x.com/SRKDAN/status/2051482047248560393) · 2026-12-05*
 
-#### NB3-083 · [手持发光物体定向替换品牌 Logo（手指握姿自然重塑）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=in-hand-object-and-brand-logo-swap-natural-grip)
+#### NB3-083 · [手持发光物体定向替换品牌 Logo（手指握姿自然重塑）](https://banana3.live/zh/prompts?prompt=nb3-083)
 
 `16:9` · `4K` · `电商主图与商品精修` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=in-hand-object-and-brand-logo-swap-natural-grip" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-083.jpg" alt="手持发光物体定向替换品牌 Logo（手指握姿自然重塑）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-083" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-083.jpg" alt="手持发光物体定向替换品牌 Logo（手指握姿自然重塑）" width="380" /></a>
 
 仅抠选画面中手持的原始图标并替换为上传的品牌标志，同时自然微调手指握持姿态与指尖反光，锁定暗调氛围底色不变。
 
@@ -706,13 +711,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传 1 张暗调手持底图 + 1 张高对比度白底/黑底 Logo 图；可按原作者两步法先替换图形，再微调握姿与高光溢色。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=in-hand-object-and-brand-logo-swap-natural-grip) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-083&capability=local-selection&scene=ecommerce-product&prompt=%E7%BB%93%E5%90%88%E7%AC%AC%E4%B8%80%E5%BC%A0%E6%89%8B%E6%8C%81%E5%AE%9E%E6%8B%8D%E5%9B%BE%E4%B8%8E%E7%AC%AC%E4%BA%8C%E5%BC%A0%E5%93%81%E7%89%8C%E6%A0%87%E5%BF%97%E5%8F%82%E8%80%83%E5%9B%BE%EF%BC%8C%E4%BB%85%E5%B0%86%E6%89%8B%E4%B8%AD%E6%8D%8F%E6%8C%81%E7%9A%84the+glowing+Wi-Fi+icon%E6%9B%BF%E6%8D%A2%E4%B8%BA%E7%AC%AC%E4%BA%8C%E5%BC%A0%E5%9B%BE%E4%B8%AD%E7%9A%84%E5%8F%91%E5%85%89%E5%93%81%E7%89%8C+Logo%E3%80%82%E5%BE%AE%E8%B0%83%E6%8B%8D%E6%91%84%E8%A7%92%E5%BA%A6%E4%B8%8E%E6%89%8B%E6%8C%87%E5%A7%BF%E6%80%81%EF%BC%8C%E4%BD%BF%E6%89%8B%E6%8C%87%E4%BB%A5%E8%87%AA%E7%84%B6%E3%80%81%E7%A8%B3%E5%9B%BA%E7%9A%84%E6%96%B9%E5%BC%8F%E6%89%98%E6%8F%A1%E6%96%B0%E6%A0%87%E5%BF%97%EF%BC%8C%E5%B9%B6%E5%9C%A8%E6%8C%87%E8%85%B9%E5%92%8C%E6%8E%8C%E5%BF%83%E8%BE%B9%E7%BC%98%E6%8A%95%E5%B0%84%E5%87%BA%E7%9C%9F%E5%AE%9E%E7%9A%84%E6%9A%96%E7%99%BD%E5%85%89%E6%99%95%E5%8F%8D%E5%B0%84%EF%BC%8C%E5%90%8C%E6%97%B6%E5%AE%8C%E5%85%A8%E4%BF%9D%E7%95%99%E5%8E%9F%E5%9B%BE%E6%B7%B1%E8%93%9D%E6%9A%97%E8%B0%83%E8%83%8C%E6%99%AF%E6%B0%9B%E5%9B%B4%E4%B8%8E%E8%83%B6%E7%89%87%E9%A2%97%E7%B2%92%E6%84%9F%E3%80%82) · *作者: [Tatiana Tsiguleva (@ciguleva)](https://x.com/ciguleva) · [X / Twitter](https://x.com/ciguleva/status/1993729993495740675) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-083)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Tatiana Tsiguleva (@ciguleva)](https://x.com/ciguleva) · [X / Twitter](https://x.com/ciguleva/status/1993729993495740675) · 2026-12-05*
 
-#### NB3-084 · [锁定实拍主体叠加互动感手绘涂鸦创意贴层](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=subject-locked-interactive-hand-drawn-doodle-overlay)
+#### NB3-084 · [锁定实拍主体叠加互动感手绘涂鸦创意贴层](https://banana3.live/zh/prompts?prompt=nb3-084)
 
 `3:4` · `4K` · `品牌海报与可编辑物料` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=subject-locked-interactive-hand-drawn-doodle-overlay" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-084.jpg" alt="锁定实拍主体叠加互动感手绘涂鸦创意贴层" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-084" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-084.jpg" alt="锁定实拍主体叠加互动感手绘涂鸦创意贴层" width="380" /></a>
 
 完全保留原图商品、手部与背景环境像素不变，围绕核心主体轮廓叠加俏皮的白色手绘涂鸦角色与动效线条。
 
@@ -722,13 +727,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合茶饮/零食社媒种草图、小红书封面与短视频首帧；直接上传手机随手拍即可获得高传播度混合媒介创意。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=subject-locked-interactive-hand-drawn-doodle-overlay) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-084&capability=local-selection&scene=brand-poster&prompt=%E5%88%86%E6%9E%90%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%AE%9E%E6%8B%8D%E7%85%A7%E7%89%87%EF%BC%8C%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E5%8E%9F%E5%9B%BE%E4%B8%BB%E4%BD%93%E3%80%81%E6%89%8B%E9%83%A8%E3%80%81%E8%83%8C%E6%99%AF%E6%8B%9B%E7%89%8C%E3%80%81%E6%9E%84%E5%9B%BE%E4%B8%8E%E8%87%AA%E7%84%B6%E5%85%89%E7%BA%BF%EF%BC%8C%E4%B8%8D%E4%BF%AE%E6%94%B9%E4%BB%BB%E4%BD%95%E5%BA%95%E5%9B%BE%E6%91%84%E5%BD%B1%E7%BB%86%E8%8A%82%E3%80%82%E5%9B%B4%E7%BB%95%E6%A0%B8%E5%BF%83%E7%89%A9%E4%BD%93%E7%9A%84%E8%BD%AE%E5%BB%93%E4%B8%8E%E6%8F%A1%E6%8C%81%E5%A7%BF%E6%80%81%EF%BC%8C%E7%9B%B4%E6%8E%A5%E5%8F%A0%E5%8A%A0%E5%AF%8C%E6%9C%89%E8%A1%A8%E7%8E%B0%E5%8A%9B%E7%9A%84%E6%89%8B%E7%BB%98%E6%B6%82%E9%B8%A6%E5%85%83%E7%B4%A0%EF%BC%88bold+white+chalk-marker+superhero+arms%2C+tiny+face%2C+star+emblem%2C+cape%2C+and+cartoon+boots%EF%BC%89%EF%BC%8C%E9%80%9A%E8%BF%87%E5%8B%BE%E8%BE%B9%E3%80%81%E5%8A%A8%E4%BD%9C%E6%94%BE%E5%B0%84%E7%BA%BF%E3%80%81%E6%98%9F%E5%85%89%E4%B8%8E%E6%8B%9F%E4%BA%BA%E5%9B%9B%E8%82%A2%E4%B8%8E%E5%AE%9E%E6%8B%8D%E7%89%A9%E4%BD%93%E5%BD%A2%E6%88%90%E7%94%9F%E5%8A%A8%E4%BA%92%E5%8A%A8%E3%80%82) · *作者: [Oogie (@oggii_0)](https://x.com/oggii_0) · [X / Twitter](https://x.com/oggii_0/status/2051000319078006954) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-084)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Oogie (@oggii_0)](https://x.com/oggii_0) · [X / Twitter](https://x.com/oggii_0/status/2051000319078006954) · 2026-12-05*
 
-#### NB3-102 · [局部点选角色酒红马甲与袖口改材质（保留神态与火光）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-click-edit-crimson-vest)
+#### NB3-102 · [局部点选角色酒红马甲与袖口改材质（保留神态与火光）](https://banana3.live/zh/prompts?prompt=tile-local-pepper)
 
 `4:3` · `2K` · `透明底游戏资产与角色设定` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-click-edit-crimson-vest" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-102.jpg" alt="局部点选角色酒红马甲与袖口改材质（保留神态与火光）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-local-pepper" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-102.jpg" alt="局部点选角色酒红马甲与袖口改材质（保留神态与火光）" width="380" /></a>
 
 点选角色身上的酒红皮革马甲与白衬衫袖口调整材质纹理，保留人物神态、帽子与暖火粒子光效不变。
 
@@ -738,7 +743,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 直接点击角色服装局部修改，无需担心人物五官与整体光影漂移。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-click-edit-crimson-vest) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-102&capability=local-selection&scene=game-assets&prompt=%E4%BD%BF%E7%94%A8%E5%B1%80%E9%83%A8%E7%82%B9%E9%80%89%E4%BB%85%E9%94%81%E5%AE%9A%E8%A7%92%E8%89%B2%E8%BA%AB%E4%B8%8A%E7%9A%84%E9%85%92%E7%BA%A2%E7%9A%AE%E9%9D%A9%E9%A9%AC%E7%94%B2%E4%B8%8E%E7%99%BD%E8%A1%AC%E8%A1%AB%E8%A2%96%E5%8F%A3%EF%BC%8C%E7%B2%BE%E7%BB%86%E8%B0%83%E6%95%B4%E6%9D%90%E8%B4%A8%E7%BA%B9%E8%B7%AF%E4%B8%8E%E7%BC%9D%E7%BA%BF%E7%BB%86%E8%8A%82%EF%BC%8C%E5%AE%8C%E5%85%A8%E4%BF%9D%E7%95%99%E4%BA%BA%E7%89%A9%E7%A5%9E%E6%80%81%E3%80%81%E5%B7%AB%E5%B8%88%E5%B8%BD%E3%80%81%E5%8F%91%E4%B8%9D%E4%B8%8E%E6%9A%96%E7%81%AB%E7%B2%92%E5%AD%90%E5%85%89%E6%95%88%E4%B8%8D%E5%8F%98%E3%80%82) · *作者: [David Revoy (CC BY 4.0) (@davidrevoy)](https://www.peppercarrot.com) · [banana3.live Studio](https://www.peppercarrot.com/en/viewer/artworks-src__2021-10-10_Pepper_by-David-Revoy.html) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-local-pepper)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [David Revoy (CC BY 4.0) (@davidrevoy)](https://www.peppercarrot.com) · [banana3.live Studio](https://www.peppercarrot.com/en/viewer/artworks-src__2021-10-10_Pepper_by-David-Revoy.html) · 2026-12-06*
 
 </details>
 
@@ -747,13 +752,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 将扁平海报、PPT 配图或游戏原画拆分为独立可编辑的前景、主体、文字与纯背景图层，并自动无痕补全主体与标题背后的遮挡画面，直接进动效或设计软件复用。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=layer-decomposition)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=layer-split)** · [能力详解页](https://banana3.live/zh/features/layer-split)
 
-#### NB3-003 · [扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=layer-decomp-campaign-poster-psd-split)
+#### NB3-003 · [扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）](https://banana3.live/zh/prompts?prompt=nb3-003)
 
 `4:5` · `4K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=layer-decomp-campaign-poster-psd-split" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-003" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-layer-decomposition.png" alt="扁平活动海报 4 层智能拆解（自动无痕补全遮挡背景）" width="380" /></a>
 
 将成稿海报一键拆分为纯净背景、主商品、前景装饰与标题文字 4 层，并自动补全商品和字样背后的完整背景。
 
@@ -763,13 +768,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 拆出的图层可直接做 4:5 → 16:9 / 9:16 全渠道尺寸适配，或加简单入场动画变成信息流视频广告。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=layer-decomp-campaign-poster-psd-split) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-003&capability=layer-decomposition&scene=brand-poster&prompt=%E5%AF%B9%E4%B8%8A%E4%BC%A0%E7%9A%84%E6%89%81%E5%B9%B3%E5%95%86%E4%B8%9A%E6%B5%B7%E6%8A%A5%E6%89%A7%E8%A1%8C%E5%9B%BE%E5%83%8F%E6%99%BA%E8%83%BD%E5%88%86%E5%B1%82%EF%BC%8C%E5%B0%86%E5%85%B6%E6%8B%86%E8%A7%A3%E4%B8%BA+4+layers+%28clean+background%2C+hero+product%2C+foreground+botanicals%2C+headline+typography%29%EF%BC%8C%E8%BE%93%E5%87%BA%E4%B8%BA%E4%B8%A5%E6%A0%BC%E5%AF%B9%E9%BD%90%E7%9A%84+aligned+RGBA+PNG+stack+with+alpha+mattes%E3%80%82%E8%87%AA%E5%8A%A8%E6%99%BA%E8%83%BD%E8%A1%A5%E5%85%A8%E5%95%86%E5%93%81%E4%B8%BB%E4%BD%93%E3%80%81%E6%8A%95%E5%BD%B1%E5%8F%8A%E5%A4%A7%E5%AD%97%E6%A0%87%E9%A2%98%E8%83%8C%E5%90%8E%E7%9A%84%E6%89%80%E6%9C%89%E8%A2%AB%E9%81%AE%E6%8C%A1%E8%83%8C%E6%99%AF%E7%BA%B9%E7%90%86%EF%BC%8C%E7%A1%AE%E4%BF%9D%E5%BA%95%E5%9B%BE+100%25+%E8%BF%9E%E7%BB%AD%E6%97%A0%E6%AE%8B%E5%BD%B1%EF%BC%8C%E6%96%B9%E4%BE%BF%E5%AF%BC%E5%85%A5+Figma+%E6%88%96%E5%89%AA%E6%98%A0%E8%87%AA%E7%94%B1%E6%8C%AA%E4%BD%8D%E4%B8%8E%E5%BB%B6%E5%B1%95%E5%A4%9A%E5%B0%BA%E5%AF%B8%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-003)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-025 · [纯净白底 3D 产品内部结构爆炸拆解演示图](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=exploded-product-internal-components-slide)
+#### NB3-025 · [纯净白底 3D 产品内部结构爆炸拆解演示图](https://banana3.live/zh/prompts?prompt=nb3-025)
 
 `16:9` · `4K` · `知识解说视频与 PPT 配图` `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=exploded-product-internal-components-slide" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-025.jpg" alt="纯净白底 3D 产品内部结构爆炸拆解演示图" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-025" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-025.jpg" alt="纯净白底 3D 产品内部结构爆炸拆解演示图" width="380" /></a>
 
 以棚拍商业摄影质感将工业硬件或载具的内部精密组件分层悬浮拆解，纯净白底方便直接放进发布会 PPT。
 
@@ -779,13 +784,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合硬件发布会 PPT、众筹页面核心卖点拆解与工业设计作品集展示。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=exploded-product-internal-components-slide) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-025&capability=layer-decomposition&scene=explainer-ppt&prompt=%E5%B7%A5%E4%B8%9A%E4%BA%A7%E5%93%81%E8%AE%BE%E8%AE%A1%E7%88%86%E7%82%B8%E6%8B%86%E8%A7%A3%E5%9B%BE%EF%BC%8C%E5%B1%95%E7%A4%BA%E5%B8%A6%E7%B2%BE%E8%87%B4%E6%9D%90%E8%B4%A8%E7%82%B9%E7%BC%80%E7%9A%84%E7%A1%AC%E4%BB%B6%E6%88%96%E8%BD%BD%E5%85%B7%E4%B8%BB%E4%BD%93%EF%BC%8C%E7%BA%AF%E7%99%BD%E6%97%A0%E7%BC%9D%E6%A3%9A%E6%8B%8D%E8%83%8C%E6%99%AF%EF%BC%8C%E4%B8%89%E7%BB%B4%E7%AB%8B%E4%BD%93%E6%82%AC%E6%B5%AE%E5%88%86%E5%B1%82%E5%91%88%E7%8E%B0%E9%AB%98%E5%BA%A6%E7%B2%BE%E7%BB%86%E7%9A%84%E5%86%85%E9%83%A8%E5%85%83%E5%99%A8%E4%BB%B6%E7%BB%93%E6%9E%84%EF%BC%8C%E6%9F%94%E5%92%8C%E4%B8%93%E4%B8%9A%E5%BD%B1%E6%A3%9A%E5%B8%83%E5%85%89%EF%BC%8C%E5%95%86%E4%B8%9A%E7%BA%A7%E4%BA%A7%E5%93%81%E6%91%84%E5%BD%B1%E8%B4%A8%E6%84%9F%EF%BC%8C%E6%9E%81%E8%87%B4%E6%B8%85%E6%99%B0%E5%BA%A6%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/product-detailed-internal-components) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-025)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/product-detailed-internal-components) · 2026-12-05*
 
-#### NB3-026 · [宣纸厚涂微缩景观墨迹 3D 浮雕学术海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=impasto-micro-landscape-pen-stroke-poster)
+#### NB3-026 · [宣纸厚涂微缩景观墨迹 3D 浮雕学术海报](https://banana3.live/zh/prompts?prompt=nb3-026)
 
 `16:9` · `4K` · `品牌海报与可编辑物料` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=impasto-micro-landscape-pen-stroke-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-026.jpg" alt="宣纸厚涂微缩景观墨迹 3D 浮雕学术海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-026" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-026.jpg" alt="宣纸厚涂微缩景观墨迹 3D 浮雕学术海报" width="380" /></a>
 
 在浅灰肌理宣纸大留白中，用一笔曲线墨迹承载厚涂 3D 霓虹紫微缩山水景观，搭配大师级书法主标与衬线排布。
 
@@ -795,13 +800,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合文化展览主视觉、年度报告封面与艺术类科普长文头图，笔触外纯灰底极易二次分层排版。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=impasto-micro-landscape-pen-stroke-poster) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-026&capability=layer-decomposition&scene=brand-poster&prompt=%E4%B8%80%E6%94%AF%E6%AD%A3%E5%9C%A8%E4%B9%A6%E5%86%99%E7%9A%84%E7%94%BB%E7%AC%94%E5%8B%BE%E5%8B%92%E5%87%BA%E6%B5%81%E7%95%85%E5%BC%AF%E6%9B%B2%E7%9A%84%E5%A2%A8%E8%BF%B9%E8%BD%A8%E8%BF%B9%EF%BC%8C%E7%AC%94%E8%A7%A6%E5%86%85%E9%83%A8%E6%89%BF%E8%BD%BD%E7%9D%80%E4%B8%80%E5%BA%A7%E5%BE%AE%E8%A7%82%E7%AB%8B%E4%BD%93%E6%99%AF%E8%A7%82%E3%80%82%E5%8E%9A%E6%B6%82%E6%B2%B9%E7%94%BB%E4%B8%8E%E5%AD%A6%E6%9C%AF%E6%B5%B7%E6%8A%A5%E6%8E%92%E7%89%88%E8%9E%8D%E5%90%88%EF%BC%8C%E9%80%9A%E8%BF%87%E6%B2%B9%E5%BD%A9%E5%A0%86%E5%8F%A0%E5%8E%9A%E8%96%84%E5%8F%98%E5%8C%96%E5%91%88%E7%8E%B0%E5%BC%BA%E7%83%88+3D+%E6%B5%AE%E9%9B%95%E7%AB%8B%E4%BD%93%E6%84%9F%EF%BC%9B%E9%85%8D%E8%89%B2%E4%BB%A5%E7%92%80%E7%92%A8%E9%9C%93%E8%99%B9%E7%B4%AB%E4%B8%BA%E4%B8%BB%E8%B0%83%EF%BC%8C%E6%9E%81%E7%AE%80%E4%BF%AF%E6%8B%8D%E8%A7%86%E8%A7%92%EF%BC%8C%E7%94%BB%E9%9D%A2%E5%85%B6%E4%BD%99%E5%8C%BA%E5%9F%9F%E4%B8%BA%E5%A4%A7%E9%9D%A2%E7%A7%AF%E6%B5%85%E7%81%B0%E8%82%8C%E7%90%86%E5%AE%A3%E7%BA%B8%E7%95%99%E7%99%BD%E3%80%82%E4%B8%BB%E6%A0%87%E9%A2%98%E9%87%87%E7%94%A8%E6%9E%81%E5%85%B7%E5%BC%A0%E5%8A%9B%E7%9A%84%E8%89%BA%E6%9C%AF%E4%B9%A6%E6%B3%95%E4%BD%93%EF%BC%8C%E5%89%AF%E6%A0%87%E9%A2%98%E4%B8%8E%E8%A1%AC%E7%BA%BF%E4%BD%93%E8%A3%85%E9%A5%B0%E6%96%87%E6%A1%88%E4%B8%A5%E8%B0%A8%E6%88%90%E7%BB%84%E6%8E%92%E5%B8%83%E5%B9%B6%E4%B8%8E%E7%94%BB%E9%9D%A2%E7%82%B9%E7%BC%80%E5%85%83%E7%B4%A0%E5%92%8C%E8%B0%90%E5%91%BC%E5%BA%94%EF%BC%8C%E7%AC%94%E5%B0%96%E5%AE%9A%E6%A0%BC%E5%9C%A8%E5%A2%A8%E8%BF%B9%E6%9C%AB%E7%AB%AF%EF%BC%8C%E8%9E%8D%E5%90%88%E4%B8%9C%E6%96%B9%E6%84%8F%E5%A2%83%E4%B8%8E%E7%8E%B0%E4%BB%A3%E5%B9%B3%E9%9D%A2%E8%AE%BE%E8%AE%A1%EF%BC%8C%E8%B6%85%E9%AB%98%E7%BB%86%E8%8A%82+HDR+%E5%91%88%E7%8E%B0%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/3d-impasto-micro-landscape-poster-oil-painting-pen-stroke-on-xuan-paper) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-026)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/3d-impasto-micro-landscape-poster-oil-painting-pen-stroke-on-xuan-paper) · 2026-12-05*
 
-#### NB3-027 · [混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=mixed-media-travel-journal-collage-slide)
+#### NB3-027 · [混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）](https://banana3.live/zh/prompts?prompt=nb3-027)
 
 `16:9` · `4K` · `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=mixed-media-travel-journal-collage-slide" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-027.jpg" alt="混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-027" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-027.jpg" alt="混合媒介旅行手账拼贴幻灯片（拍立得 + 撕裂地图 + 胶带）" width="380" /></a>
 
 将拍立得相纸框、手写马克笔批注、和纸胶带、撕边地图与户外摄影分层叠贴，打造松弛艺术感叙事页。
 
@@ -811,13 +816,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合旅行 Vlog 封面、生活方式品牌故事页以及团队年度回顾 PPT，自带丰富前景/底图分层感。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=mixed-media-travel-journal-collage-slide) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-027&capability=layer-decomposition&scene=explainer-ppt&prompt=%E6%B7%B7%E5%90%88%E5%AA%92%E4%BB%8B%E6%97%85%E8%A1%8C%E6%89%8B%E8%B4%A6%E6%8B%BC%E8%B4%B4%E8%AE%BE%E8%AE%A1%EF%BC%8C%E5%8C%85%E5%90%AB%E9%94%99%E8%90%BD%E5%8F%A0%E6%94%BE%E7%9A%84%E6%8B%8D%E7%AB%8B%E5%BE%97%E7%85%A7%E7%89%87%E7%9B%B8%E6%A1%86%E3%80%81%E6%89%8B%E5%86%99%E9%A9%AC%E5%85%8B%E7%AC%94%E7%AC%94%E8%AE%B0%E3%80%81%E5%8D%8A%E9%80%8F%E6%98%8E%E5%92%8C%E7%BA%B8%E8%83%B6%E5%B8%A6%E6%9D%A1%E3%80%81%E6%92%95%E8%A3%82%E5%A4%8D%E5%8F%A4%E5%9C%B0%E5%9B%BE%E7%A2%8E%E7%89%87%E4%B8%8E%E6%88%B7%E5%A4%96%E5%BE%92%E6%AD%A5%E7%BA%AA%E5%AE%9E%E6%91%84%E5%BD%B1%EF%BC%8C%E5%91%88%E7%8E%B0%E5%85%85%E6%BB%A1%E5%86%92%E9%99%A9%E6%84%9F%E7%9A%84%E5%85%AC%E8%B7%AF%E6%97%85%E8%A1%8C%E5%8F%99%E4%BA%8B%E6%B0%9B%E5%9B%B4%EF%BC%8C%E5%87%8C%E4%B9%B1%E5%8D%B4%E6%9E%81%E5%85%B7%E6%9D%82%E5%BF%97%E8%89%BA%E6%9C%AF%E6%8E%92%E7%89%88%E5%B1%82%E6%AC%A1%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/travel-journal-collage) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-027)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/travel-journal-collage) · 2026-12-05*
 
-#### NB3-028 · [70 年代复古波普瑞士网格高密度信息海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=retro-pop-swiss-grid-infographic-poster)
+#### NB3-028 · [70 年代复古波普瑞士网格高密度信息海报](https://banana3.live/zh/prompts?prompt=nb3-028)
 
 `16:9` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=retro-pop-swiss-grid-infographic-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-028.jpg" alt="70 年代复古波普瑞士网格高密度信息海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-028" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-028.jpg" alt="70 年代复古波普瑞士网格高密度信息海报" width="380" /></a>
 
 以粗黑瑞士网格将暖米底色（#F5F0E6）划分为 6–7 个纯色波普功能模块，兼顾高信息密度与黑底白字警示对比。
 
@@ -827,13 +832,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合小红书/X 爆款干货一图流、品类选购指南与高密度产品对比页。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=retro-pop-swiss-grid-infographic-poster) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-028&capability=layer-decomposition&scene=explainer-ppt&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0+1970+%E5%B9%B4%E4%BB%A3%E5%A4%8D%E5%8F%A4%E6%B3%A2%E6%99%AE%E8%89%BA%E6%9C%AF%E4%B8%8E%E5%9C%B0%E4%B8%8B%E6%BC%AB%E7%94%BB%E9%A3%8E%E6%A0%BC%E7%9A%84%E7%91%9E%E5%A3%AB%E5%9B%BD%E9%99%85%E7%BD%91%E6%A0%BC%E9%AB%98%E5%AF%86%E5%BA%A6%E4%BF%A1%E6%81%AF%E6%B5%B7%E6%8A%A5%EF%BC%9A%E7%BA%AF+2D+%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E8%B4%A8%E6%84%9F%E5%8F%A0%E5%8A%A0%E8%BD%BB%E5%BE%AE%E4%B8%9D%E7%BD%91%E5%8D%B0%E5%88%B7%E8%82%8C%E7%90%86%EF%BC%8C%E6%89%80%E6%9C%89%E6%8F%92%E7%94%BB%E3%80%81%E6%96%87%E6%9C%AC%E6%A1%86%E4%B8%8E%E7%BD%91%E6%A0%BC%E7%BA%BF%E5%9D%87%E9%87%87%E7%94%A8%E7%BB%9F%E4%B8%80%E7%B2%97%E9%BB%91%E6%8F%8F%E8%BE%B9%EF%BC%8C%E4%B8%A5%E7%A6%81%E6%B8%90%E5%8F%98%E3%80%81%E9%98%B4%E5%BD%B1%E6%88%96+3D+%E6%95%88%E6%9E%9C%E3%80%82%E9%85%8D%E8%89%B2%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E6%9A%96%E5%A4%8D%E5%8F%A4%E7%B1%B3%E8%89%B2%E7%94%BB%E5%B8%83%EF%BC%88%23F5F0E6%EF%BC%89%E3%80%81%E4%B8%89%E6%96%87%E9%B1%BC%E7%B2%89%E3%80%81%E5%A4%A9%E8%93%9D%E3%80%81%E8%8A%A5%E6%9C%AB%E9%BB%84%E4%B8%8E%E8%96%84%E8%8D%B7%E7%BB%BF%E5%B9%B3%E6%B6%82%E8%89%B2%E5%9D%97%EF%BC%8C%E5%B9%B6%E7%94%A8%E7%BA%AF%E9%BB%91%EF%BC%88%23000000%EF%BC%89%E4%B8%8E%E7%BA%AF%E7%99%BD%EF%BC%88%23FFFFFF%EF%BC%89%E5%88%B6%E9%80%A0%E5%BC%BA%E5%AF%B9%E6%AF%94%E3%80%82%E9%A1%B6%E9%83%A8%E7%BD%91%E6%A0%BC%E6%8E%92%E5%B8%83%E7%B2%97%E7%8A%B7%E5%A4%8D%E5%8F%A4%E5%A4%A7%E6%A0%87%E9%A2%98%E4%B8%8E%E7%AE%80%E6%B4%81%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%89%AF%E6%A0%87%EF%BC%9B%E4%B8%BB%E4%BD%93%E5%88%92%E5%88%86%E4%B8%BA+6%E2%80%937+%E4%B8%AA%E7%8B%AC%E7%AB%8B%E6%A8%A1%E5%9D%97%EF%BC%88%E5%93%81%E7%89%8C%E9%80%89%E5%9E%8B%E3%80%81%E8%A7%84%E6%A0%BC%E6%95%B0%E6%8D%AE%E6%9D%A1%E3%80%81%E5%9C%BA%E6%99%AF%E5%AF%B9%E6%AF%94%E3%80%81%E4%BA%A7%E5%93%81%E7%BB%93%E6%9E%84%E5%89%96%E9%9D%A2%E3%80%81%E5%8B%BE%E9%80%89%E5%B0%8F%E8%B4%B4%E5%A3%AB%E3%80%81%E7%BA%AF%E9%BB%91%E5%BA%95%E7%99%BD%E5%AD%97%E8%AD%A6%E7%A4%BA%E5%8C%BA%E4%B8%8E%E6%80%BB%E7%BB%93%E6%A0%BC%EF%BC%89%EF%BC%8C%E7%A9%BF%E6%8F%92%E6%9E%81%E7%AE%80%E6%89%81%E5%B9%B3%E6%B3%A2%E6%99%AE%E5%9B%BE%E6%A0%87%E4%B8%8E%E5%87%A0%E4%BD%95%E8%A3%85%E9%A5%B0%EF%BC%8C%E8%8A%82%E5%A5%8F%E7%B4%A7%E5%87%91%E9%80%8F%E6%B0%94%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/retro-pop-grid-high-density-information-poster) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-028)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/retro-pop-grid-high-density-information-poster) · 2026-12-05*
 
-#### NB3-029 · [专业单反相机精密硬件爆炸拆解结构图](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=dslr-camera-hardware-exploded-view)
+#### NB3-029 · [专业单反相机精密硬件爆炸拆解结构图](https://banana3.live/zh/prompts?prompt=nb3-029)
 
 `16:9` · `4K` · `电商主图与商品精修` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=dslr-camera-hardware-exploded-view" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-029.jpg" alt="专业单反相机精密硬件爆炸拆解结构图" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-029" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-029.jpg" alt="专业单反相机精密硬件爆炸拆解结构图" width="380" /></a>
 
 沿光轴清晰展开单反相机镜片组、滤镜、传感器、电路板、取景器外壳与微距螺丝，保留经典红圈细节。
 
@@ -843,13 +848,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 把单反替换成降噪耳机、无人机或智能手表，即可秒出消费电子发布会级精密拆机主图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=dslr-camera-hardware-exploded-view) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-029&capability=layer-decomposition&scene=ecommerce-product&prompt=%E6%95%B0%E7%A0%81%E5%8D%95%E5%8F%8D%E7%9B%B8%E6%9C%BA%E7%9A%84%E5%88%86%E8%A7%A3%E5%9B%BE%EF%BC%8C%E5%B1%95%E7%A4%BA%E4%BA%86%E5%85%B6%E6%89%80%E6%9C%89%E9%85%8D%E4%BB%B6%E5%92%8C%E5%86%85%E9%83%A8%E7%BB%84%E4%BB%B6%EF%BC%8C%E4%BE%8B%E5%A6%82%E9%95%9C%E5%A4%B4%E3%80%81%E6%BB%A4%E9%95%9C%E3%80%81%E5%86%85%E9%83%A8%E7%BB%84%E4%BB%B6%E3%80%81%E9%95%9C%E5%A4%B4%E3%80%81%E4%BC%A0%E6%84%9F%E5%99%A8%E3%80%81%E8%9E%BA%E4%B8%9D%E3%80%81%E6%8C%89%E9%92%AE%E3%80%81%E5%8F%96%E6%99%AF%E5%99%A8%E3%80%81%E5%A4%96%E5%A3%B3%E5%92%8C%E7%94%B5%E8%B7%AF%E6%9D%BF%E3%80%82%E4%BF%9D%E7%95%99%E4%BA%86%E6%95%B0%E7%A0%81%E5%8D%95%E5%8F%8D%E7%9B%B8%E6%9C%BA%E7%9A%84%E7%BA%A2%E8%89%B2%E8%A3%85%E9%A5%B0%E3%80%82) · *作者: [AIimagined (@AIimagined)](https://x.com/AIimagined) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AIimagined/status/1961431851245211958) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-029)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [AIimagined (@AIimagined)](https://x.com/AIimagined) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AIimagined/status/1961431851245211958) · 2026-12-05*
 
-#### NB3-030 · [半透明潮玩盲盒手办解剖拆解展示图](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=half-transparent-collectible-toy-disassembly)
+#### NB3-030 · [半透明潮玩盲盒手办解剖拆解展示图](https://banana3.live/zh/prompts?prompt=nb3-030)
 
 `16:9` · `4K` · `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=half-transparent-collectible-toy-disassembly" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-030.jpg" alt="半透明潮玩盲盒手办解剖拆解展示图" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-030" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-030.jpg" alt="半透明潮玩盲盒手办解剖拆解展示图" width="380" /></a>
 
 将桌面潮玩手办左右对半分层展示：左侧保留完整涂装外观，右侧切换透明外壳露出精密机械内构并配白色引线标注。
 
@@ -859,13 +864,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 将提示词中的 [阿童木] 替换成自家 IP 或机甲角色，直接产出限定版潮玩概念图与包装视觉。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=half-transparent-collectible-toy-disassembly) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-030&capability=layer-decomposition&scene=game-assets&prompt=%E6%A1%8C%E5%AD%90%E4%B8%8A%E5%8F%AA%E6%9C%89%E4%B8%80%E4%B8%AA%5B%E9%98%BF%E7%AB%A5%E6%9C%A8%5D%E7%9A%84%E7%8E%A9%E5%85%B7%EF%BC%8C%E7%8E%A9%E5%85%B7%E8%A2%AB%E5%AF%B9%E5%8D%8A%E5%88%86%E4%B8%BA%E5%B7%A6%E5%8F%B3%E4%B8%A4%E9%83%A8%E5%88%86%E5%B1%95%E7%A4%BA%EF%BC%8C%E7%8E%A9%E5%85%B7%E5%B7%A6%E5%8D%8A%E8%BE%B9%E6%98%AF%E6%AD%A3%E5%B8%B8%E7%9A%84%E7%8E%A9%E5%85%B7%E5%BD%A2%E8%B1%A1%EF%BC%8C%E5%8F%B3%E5%8D%8A%E8%BE%B9%E6%98%AF%E9%80%8F%E6%98%8E%E7%9A%84%E5%A4%96%E5%A3%B3%EF%BC%8C%E5%8F%AF%E4%BB%A5%E6%B8%85%E6%99%B0%E7%9A%84%E7%9C%8B%E5%88%B0%E9%87%8C%E9%9D%A2%E7%9A%84%E5%86%85%E9%83%A8%E6%9E%84%E9%80%A0%EF%BC%8C%E5%B9%B6%E6%9C%89%E7%99%BD%E8%89%B2%E7%9A%84%E7%BA%BF%E6%8C%87%E5%87%BA%E6%AF%8F%E4%B8%80%E4%B8%AA%E9%83%A8%E5%88%86%E6%98%AF%E5%81%9A%E4%BB%80%E4%B9%88%E7%9A%84%EF%BC%8C%E5%9C%A8%E6%A1%8C%E9%9D%A2%E4%B8%8A%EF%BC%8C%E6%98%8E%E4%BA%AE%E7%9A%84%E8%83%8C%E6%99%AF%EF%BC%8C%E8%99%9A%E5%8C%96%E7%9A%84%E6%A1%8C%E5%AD%90%E3%80%82%E5%B7%A6%E8%BE%B9%E5%B1%95%E7%A4%BA%E8%BF%99%E4%B8%AA%E4%B8%80%E5%8D%8A%E9%80%8F%E6%98%8E%E4%B8%80%E5%8D%8A%E5%AE%9E%E4%BD%93%E7%9A%84%E7%8E%A9%E5%85%B7%EF%BC%8C%E7%94%BB%E9%9D%A2%E7%9A%84%E5%8F%B3%E8%BE%B9%E5%B1%95%E7%A4%BA%E5%90%84%E7%B1%BB%E7%BA%BF%E6%9D%A1%E6%8C%87%E5%87%BA%E7%9A%84%E5%8F%82%E6%95%B0%E6%8C%87) · *作者: [ZeroZ_JQ (@ZeroZ_JQ)](https://x.com/ZeroZ_JQ) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZeroZ_JQ/status/1992881685978059235?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-030)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [ZeroZ_JQ (@ZeroZ_JQ)](https://x.com/ZeroZ_JQ) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZeroZ_JQ/status/1992881685978059235?s=20) · 2026-12-05*
 
-#### NB3-031 · [超写实食物分层悬浮爆炸信息图（带细线文字标注）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hyper-realistic-exploded-taco-vertical-infographic)
+#### NB3-031 · [超写实食物分层悬浮爆炸信息图（带细线文字标注）](https://banana3.live/zh/prompts?prompt=nb3-031)
 
 `1:1` · `4K` · `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hyper-realistic-exploded-taco-vertical-infographic" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-031.jpg" alt="超写实食物分层悬浮爆炸信息图（带细线文字标注）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-031" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-031.jpg" alt="超写实食物分层悬浮爆炸信息图（带细线文字标注）" width="380" /></a>
 
 将生菜、番茄莎莎、融化芝士、烤肉馅与金黄玉米脆壳自上而下垂直悬浮分层，配纤细引线标注与真实软阴影。
 
@@ -875,13 +880,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 替换 5 层原料即可延展到汉堡、三明治、甜品甚至护肤品成分拆解图，餐饮与快消详情页通吃。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hyper-realistic-exploded-taco-vertical-infographic) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-031&capability=layer-decomposition&scene=explainer-ppt&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0%E8%B6%85%E5%86%99%E5%AE%9E%E5%A1%94%E5%8F%AF%EF%BC%88Taco%EF%BC%89%E5%9E%82%E7%9B%B4%E7%88%86%E7%82%B8%E6%8B%86%E8%A7%A3%E5%95%86%E4%B8%9A%E4%BF%A1%E6%81%AF%E5%9B%BE%EF%BC%8C%E8%87%AA%E4%B8%8A%E8%80%8C%E4%B8%8B%E4%B8%A5%E6%A0%BC%E5%9E%82%E7%9B%B4%E5%AF%B9%E9%BD%90%E6%82%AC%E6%B5%AE%E5%B1%95%E7%A4%BA%E4%BA%94%E5%B1%82%E9%A3%9F%E6%9D%90%EF%BC%9A%E6%96%B0%E9%B2%9C%E8%84%86%E7%94%9F%E8%8F%9C%EF%BC%88%E8%87%AA%E7%84%B6%E5%8F%B6%E7%89%87%E8%A4%B6%E7%9A%B1%EF%BC%89%E2%86%92+%E7%95%AA%E8%8C%84%E8%8E%8E%E8%8E%8E%E9%85%B1%E5%B1%82%EF%BC%88%E5%A4%9A%E6%B1%81%E5%88%87%E4%B8%81%E9%A2%97%E7%B2%92%EF%BC%89%E2%86%92+%E9%A1%BA%E6%BB%91%E5%88%87%E8%BE%BE%E8%8A%9D%E5%A3%AB%E5%B1%82+%E2%86%92+%E9%B2%9C%E5%AB%A9%E7%83%A4%E8%82%89%E9%A6%85%E6%96%99+%E2%86%92+%E9%87%91%E9%BB%84%E9%85%A5%E8%84%86%E7%8E%89%E7%B1%B3%E5%A3%B3%E5%BA%95%E5%BA%A7%E3%80%82%E8%83%8C%E6%99%AF%E4%B8%BA%E8%B4%A8%E6%9C%B4%E6%B7%B1%E6%9A%96%E8%89%B2%E8%B0%83%EF%BC%8C%E6%9F%94%E5%92%8C%E5%BD%B1%E6%A3%9A%E5%B8%83%E5%85%89%E5%B9%B6%E5%9C%A8%E6%AF%8F%E5%B1%82%E6%82%AC%E6%B5%AE%E9%A3%9F%E6%9D%90%E4%B8%8B%E6%96%B9%E6%8A%95%E5%B0%84%E8%87%AA%E7%84%B6%E6%9F%94%E5%92%8C%E9%98%B4%E5%BD%B1%E3%80%82%E5%9C%A8%E6%AF%8F%E5%B1%82%E6%97%81%E6%B7%BB%E5%8A%A0%E7%BA%A4%E7%BB%86%E6%8C%87%E7%A4%BA%E7%BA%BF%E4%B8%8E%E6%9E%81%E7%AE%80%E4%BF%A1%E6%81%AF%E5%9B%BE%E8%8B%B1%E6%96%87%E6%A0%87%E6%B3%A8%EF%BC%9A%E2%80%9CLettuce%E2%80%9D%E3%80%81%E2%80%9CSalsa%E2%80%9D%E3%80%81%E2%80%9CCheese%E2%80%9D%E3%80%81%E2%80%9CMeat%E2%80%9D%E3%80%81%E2%80%9CShell%E2%80%9D%EF%BC%8C%E5%91%88%E7%8E%B0+8K+%E5%95%86%E4%B8%9A%E7%BE%8E%E9%A3%9F%E5%A4%A7%E7%89%87%E7%BA%A7%E8%82%8C%E7%90%86%E3%80%82) · *作者: [Strength04_X (@Strength04_X)](https://x.com/Strength04_X) · [freestylefly/awesome-gpt-image-2](https://x.com/Strength04_X/status/2056018963084226866) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-031)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Strength04_X (@Strength04_X)](https://x.com/Strength04_X) · [freestylefly/awesome-gpt-image-2](https://x.com/Strength04_X/status/2056018963084226866) · 2026-12-05*
 
-#### NB3-085 · [工业级硬件/整车 3D 爆炸视图与内部精密结构拆解](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=industrial-product-exploded-view-component-disassembly)
+#### NB3-085 · [工业级硬件/整车 3D 爆炸视图与内部精密结构拆解](https://banana3.live/zh/prompts?prompt=nb3-085)
 
 `16:9` · `4K` · `电商主图与商品精修` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=industrial-product-exploded-view-component-disassembly" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-085.jpg" alt="工业级硬件/整车 3D 爆炸视图与内部精密结构拆解" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-085" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-085.jpg" alt="工业级硬件/整车 3D 爆炸视图与内部精密结构拆解" width="380" /></a>
 
 将复杂工业产品或新能源超跑沿统一透视轴精准分层拆解，清晰展示内部核心总成与干净的工程引线标注。
 
@@ -891,13 +896,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 替换变量即可拆解耳机、咖啡机、无人机或新能源整车，非常适合硬件发布会 Keynote、融资 BP 与科普演示页。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=industrial-product-exploded-view-component-disassembly) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-085&capability=layer-decomposition&scene=ecommerce-product&prompt=an+aero-EV+carbon-fiber+sports+coupe+with+matte+orange+trim+accents+%E7%9A%84%E5%B7%A5%E4%B8%9A%E4%BA%A7%E5%93%81%E8%AE%BE%E8%AE%A1+3D+%E7%88%86%E7%82%B8%E8%A7%86%E5%9B%BE%E6%8A%80%E6%9C%AF%E6%8B%86%E8%A7%A3%E5%9B%BE%EF%BC%8C%E6%89%80%E6%9C%89%E5%86%85%E5%A4%96%E6%80%BB%E6%88%90%EF%BC%88%E8%BD%A6%E8%BA%AB%E5%A4%96%E5%A3%B3%E3%80%81%E5%BA%95%E7%9B%98%E5%89%AF%E8%BD%A6%E6%9E%B6%E3%80%81%E7%94%B5%E6%B1%A0%E6%A8%A1%E7%BB%84%E3%80%81%E7%94%B5%E6%9C%BA%E3%80%81%E6%82%AC%E6%9E%B6%E4%B8%8E%E5%BA%A7%E8%88%B1%E7%AD%89%EF%BC%89%E6%B2%BF%E7%BB%9F%E4%B8%80%E7%AD%89%E8%BD%B4%E6%B5%8B%E9%80%8F%E8%A7%86%E6%96%B9%E5%90%91%E6%95%B4%E9%BD%90%E6%82%AC%E6%B5%AE%E5%88%86%E7%A6%BB%E3%80%82%E6%90%AD%E9%85%8D%E7%BA%A4%E7%BB%86%E5%88%A9%E8%90%BD%E7%9A%84%E9%BB%91%E8%89%B2%E5%B7%A5%E7%A8%8B%E5%BC%95%E7%BA%BF%E4%B8%8E%E7%AE%80%E6%B4%81%E6%B8%85%E6%99%B0%E7%9A%84%E5%A4%A7%E5%86%99%E9%83%A8%E4%BB%B6%E6%A0%87%E6%B3%A8%EF%BC%8C%E7%BA%AF%E7%99%BD%E6%97%A0%E7%BC%9D%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%EF%BC%8C%E6%9F%94%E5%92%8C%E5%95%86%E4%B8%9A%E6%A3%9A%E6%8B%8D%E5%B8%83%E5%85%89%EF%BC%8C%E7%85%A7%E7%89%87%E7%BA%A7+CAD+%E4%BA%A7%E5%93%81%E6%B8%B2%E6%9F%93%E8%B4%A8%E6%84%9F%EF%BC%8C4K+%E9%94%90%E5%88%A9%E7%94%BB%E8%B4%A8%E3%80%82) · *作者: [Pierrick Chevallier | IA (@CharaspowerAI)](https://x.com/CharaspowerAI) · [X / Twitter](https://x.com/CharaspowerAI/status/2028145757174276584) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-085)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Pierrick Chevallier | IA (@CharaspowerAI)](https://x.com/CharaspowerAI) · [X / Twitter](https://x.com/CharaspowerAI/status/2028145757174276584) · 2026-12-05*
 
-#### NB3-086 · [意式浓缩咖啡垂直分层爆炸图（广告级原料拆解海报）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=vertical-exploded-espresso-coffee-layer-infographic)
+#### NB3-086 · [意式浓缩咖啡垂直分层爆炸图（广告级原料拆解海报）](https://banana3.live/zh/prompts?prompt=nb3-086)
 
 `2:3` · `8K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=vertical-exploded-espresso-coffee-layer-infographic" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-086.jpg" alt="意式浓缩咖啡垂直分层爆炸图（广告级原料拆解海报）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-086" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-086.jpg" alt="意式浓缩咖啡垂直分层爆炸图（广告级原料拆解海报）" width="380" /></a>
 
 将一杯咖啡按垂直序列悬浮拆解为油脂水花、浓缩液层、烘焙咖啡豆、糖粒与白瓷杯五层，右侧配极简引线标注。
 
@@ -907,13 +912,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合搭配一张完整的成品杯实拍图作为首尾帧，在视频模型中生成丝滑的旋转分层拆解广告短片。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=vertical-exploded-espresso-coffee-layer-infographic) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-086&capability=layer-decomposition&scene=ecommerce-product&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0%E8%B6%85%E5%86%99%E5%AE%9E%E5%9E%82%E7%9B%B4%E7%88%86%E7%82%B8%E7%BB%93%E6%9E%84%E4%BF%A1%E6%81%AF%E5%9B%BE%EF%BC%8C%E6%8B%86%E8%A7%A3a+morning+espresso+coffee%EF%BC%9A%E6%9C%80%E4%B8%8A%E6%96%B9%E6%98%AF%E5%AE%9A%E6%A0%BC%E5%9C%A8%E5%8D%8A%E7%A9%BA%E7%9A%84%E6%B5%93%E9%83%81%E9%87%91%E8%89%B2%E5%92%96%E5%95%A1%E6%B2%B9%E8%84%82%E9%A3%9E%E6%BA%85%E6%B0%B4%E8%8A%B1%EF%BC%8C%E5%B8%A6%E6%9C%89%E6%B8%85%E6%99%B0%E7%BB%86%E5%AF%86%E6%B0%94%E6%B3%A1%E4%B8%8E%E6%B0%B4%E7%8F%A0%EF%BC%9B%E5%85%B6%E4%B8%8B%E6%98%AF%E6%B7%B1%E9%82%83%E9%86%87%E5%8E%9A%E7%9A%84%E6%B5%93%E7%BC%A9%E5%92%96%E5%95%A1%E6%B6%B2%E5%B1%82%EF%BC%9B%E6%8E%A5%E7%9D%80%E6%98%AF%E9%A2%97%E7%B2%92%E7%BA%B9%E7%90%86%E4%B8%8E%E6%B2%B9%E8%84%82%E5%85%89%E6%B3%BD%E6%B8%85%E6%99%B0%E7%9A%84%E6%82%AC%E6%B5%AE%E7%83%98%E7%84%99%E5%92%96%E5%95%A1%E8%B1%86%EF%BC%9B%E5%86%8D%E5%BE%80%E4%B8%8B%E6%98%AF%E8%BD%BB%E7%9B%88%E6%BC%82%E6%B5%AE%E7%9A%84%E6%99%B6%E8%8E%B9%E7%B3%96%E7%B2%92%EF%BC%9B%E6%9C%80%E5%BA%95%E9%83%A8%E7%94%B1%E6%9E%81%E7%AE%80%E7%99%BD%E8%89%B2%E9%99%B6%E7%93%B7%E6%9D%AF%E6%89%98%E5%BA%95%E3%80%82%E7%BA%AF%E7%99%BD%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%EF%BC%8C%E6%9F%94%E5%92%8C%E5%95%86%E4%B8%9A%E5%B8%83%E5%85%89%E5%B9%B6%E5%9C%A8%E6%AF%8F%E5%B1%82%E4%B8%8B%E6%96%B9%E5%91%88%E7%8E%B0%E5%BE%AE%E5%A6%99%E9%98%B4%E5%BD%B1%EF%BC%8C%E5%8D%95%E5%8F%8D%E5%BE%AE%E8%B7%9D%E8%B6%85%E6%B8%85%E5%AF%B9%E7%84%A6%EF%BC%8C%E5%8F%B3%E4%BE%A7%E9%85%8D%E7%BA%A4%E7%BB%86%E6%B0%B4%E5%B9%B3%E5%BC%95%E7%BA%BF%E4%B8%8E%E6%9E%81%E7%AE%80%E6%97%A0%E8%A1%AC%E7%BA%BF%E8%8B%B1%E6%96%87%E5%8E%9F%E6%96%99%E6%A0%87%E6%B3%A8%EF%BC%8C8K+%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A%E8%B4%A8%E6%84%9F%E3%80%82) · *作者: [M-studioAi (@Strength04_X)](https://x.com/Strength04_X) · [X / Twitter](https://x.com/Strength04_X/status/2008566612266483822) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-086)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [M-studioAi (@Strength04_X)](https://x.com/Strength04_X) · [X / Twitter](https://x.com/Strength04_X/status/2008566612266483822) · 2026-12-05*
 
-#### NB3-103 · [羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-layer-split-boucle-armchair)
+#### NB3-103 · [羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景](https://banana3.live/zh/prompts?prompt=tile-layer-sofa)
 
 `4:3` · `2K` · `电商主图与商品精修` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-layer-split-boucle-armchair" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-103.jpg" alt="羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-layer-sofa" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-103.jpg" alt="羊羔绒沙发智能拆层并自动补全暖光木地板客厅背景" width="380" /></a>
 
 将羊羔绒沙发从极简水泥空间拆成独立前景层，置入暖光木地板客厅并完整补全被遮挡的踢脚线与落地帘。
 
@@ -923,7 +928,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合家具电商主图拆分前景物体，方便在画布中自由拖拽适配不同横竖版尺寸。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-layer-split-boucle-armchair) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-103&capability=layer-decomposition&scene=ecommerce-product&prompt=%E5%B0%86%E7%B1%B3%E8%89%B2%E7%BE%8A%E7%BE%94%E7%BB%92%E5%8D%95%E4%BA%BA%E6%B2%99%E5%8F%91%E4%BB%8E%E6%9E%81%E7%AE%80%E6%B0%B4%E6%B3%A5%E7%A9%BA%E9%97%B4%E6%8B%86%E5%88%86%E4%B8%BA%E7%8B%AC%E7%AB%8B%E5%8F%AF%E7%BC%96%E8%BE%91%E5%89%8D%E6%99%AF%E5%9B%BE%E5%B1%82%EF%BC%8C%E7%BD%AE%E5%85%A5%E6%9A%96%E5%85%89%E6%9C%A8%E5%9C%B0%E6%9D%BF%E5%AE%A2%E5%8E%85%EF%BC%8C%E8%87%AA%E5%8A%A8%E6%97%A0%E7%97%95%E8%A1%A5%E5%85%A8%E6%B2%99%E5%8F%91%E8%83%8C%E5%90%8E%E8%A2%AB%E9%81%AE%E6%8C%A1%E7%9A%84%E8%B8%A2%E8%84%9A%E7%BA%BF%E4%B8%8E%E8%90%BD%E5%9C%B0%E7%AA%97%E5%B8%98%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-layer-sofa)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
 
 </details>
 
@@ -932,13 +937,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 直接输入 6 位 HEX 品牌色值与标准字体名称（如 Helvetica Neue Bold、Playfair Display），在不破坏构图和光影的前提下完成商品换色、海报换字与图表品牌化。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=hex-font-control)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=hex-font-control)** · [能力详解页](https://banana3.live/zh/features/hex-font-control)
 
-#### NB3-004 · [精准 HEX 运动鞋换色 + 指定字体规格海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hex-font-sneaker-colorway-brand-lock)
+#### NB3-004 · [精准 HEX 运动鞋换色 + 指定字体规格海报](https://banana3.live/zh/prompts?prompt=nb3-004)
 
 `16:9` · `4K` · `电商主图与商品精修` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hex-font-sneaker-colorway-brand-lock" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="精准 HEX 运动鞋换色 + 指定字体规格海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-004" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-hex-font-control.png" alt="精准 HEX 运动鞋换色 + 指定字体规格海报" width="380" /></a>
 
 仅将编织鞋面与后跟稳定片精准改为品牌 HEX 色号，锁定鞋底光影不重绘，并在留白区以指定字体排布规格文案。
 
@@ -948,13 +953,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 直接套用品牌色卡 HEX 值，一张白底或棚拍图 2 分钟产出全套 6 色 SKU 电商主图与社媒发售预告。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hex-font-sneaker-colorway-brand-lock) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-004&capability=hex-font-control&scene=ecommerce-product&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84%E6%A3%9A%E6%8B%8D%E8%BF%90%E5%8A%A8%E9%9E%8B%E4%B8%BB%E5%9B%BE%EF%BC%8C%E4%BB%85%E5%B0%86%E7%BC%96%E7%BB%87%E9%9E%8B%E9%9D%A2%E7%B2%BE%E5%87%86%E6%94%B9%E8%89%B2%E4%B8%BA%E6%8C%87%E5%AE%9A%E8%89%B2%E5%8F%B7+%23E63946%EF%BC%8C%E5%90%8E%E8%B7%9F%E7%A8%B3%E5%AE%9A%E7%89%87%E6%94%B9%E4%B8%BA+%230B2545%EF%BC%8C%E7%BB%9D%E5%AF%B9%E4%BF%9D%E7%95%99%E5%8E%9F%E5%A7%8B%E7%BB%87%E7%89%A9%E5%AD%94%E6%B4%9E%E3%80%81%E7%99%BD%E8%89%B2%E5%8F%91%E6%B3%A1%E4%B8%AD%E5%BA%95%E7%BA%B9%E7%90%86%E3%80%81%E9%9E%8B%E5%B8%A6%E9%98%B4%E5%BD%B1%E4%B8%8E%E6%A3%9A%E6%8B%8D%E9%AB%98%E5%85%89%EF%BC%8C%E4%B8%8D%E9%87%8D%E7%BB%98%E9%9E%8B%E5%9E%8B%E8%BD%AE%E5%BB%93%E3%80%82%E5%9C%A8%E7%94%BB%E9%9D%A2%E5%B7%A6%E4%B8%8A%E8%A7%92%E7%95%99%E7%99%BD%E5%8C%BA%EF%BC%8C%E4%B8%A5%E6%A0%BC%E4%BD%BF%E7%94%A8+Helvetica+Neue+Bold+%E5%AD%97%E4%BD%93%E4%B8%8E%E5%93%91%E5%85%89%E9%BB%91+%23111111+%E6%8E%92%E7%89%88%E8%A7%84%E6%A0%BC%E6%96%87%E5%AD%97+%22EDITION+04+%2F+AERO+KNIT%22%EF%BC%8C%E5%AD%97%E8%B7%9D%E7%B4%A7%E5%87%91%E9%94%90%E5%88%A9%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-004)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-032 · [双色丝网印刷黑胶市集复古字体海报（锁定三色印墨）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=crate-diggers-vintage-screenprint-poster)
+#### NB3-032 · [双色丝网印刷黑胶市集复古字体海报（锁定三色印墨）](https://banana3.live/zh/prompts?prompt=nb3-032)
 
 `3:4` · `4K` · `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=crate-diggers-vintage-screenprint-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-032.jpg" alt="双色丝网印刷黑胶市集复古字体海报（锁定三色印墨）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-032" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-032.jpg" alt="双色丝网印刷黑胶市集复古字体海报（锁定三色印墨）" width="380" /></a>
 
 严格锁定焦橙 #C84B1E、深孔雀蓝 #133C4B 与暖米纸 #F2E8D5 三色套印，配 70 年代波浪大字与网点插画。
 
@@ -964,13 +969,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 只需修改主标文案与两枚主印墨 HEX 色号，即可批量生成音乐节、快闪店与周末市集同系列海报。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=crate-diggers-vintage-screenprint-poster) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-032&capability=hex-font-control&scene=brand-poster&prompt=%E8%AE%BE%E8%AE%A1%E4%B8%80%E5%BC%A0%E7%AB%96%E7%89%88%E5%8F%8C%E8%89%B2%E5%A4%8D%E5%8F%A4%E4%B8%9D%E7%BD%91%E5%8D%B0%E5%88%B7%E6%B4%BB%E5%8A%A8%E6%B5%B7%E6%8A%A5%EF%BC%9A%E4%B8%8A%E5%8D%8A%E9%83%A8%E4%BB%A5%E5%85%85%E6%BB%A1%E5%BC%A0%E5%8A%9B%E7%9A%84+1970+%E5%B9%B4%E4%BB%A3%E6%B3%A2%E6%B5%AA%E5%A4%8D%E5%8F%A4%E5%B1%95%E7%A4%BA%E5%AD%97%E4%BD%93%E6%8E%92%E7%89%88%E5%B7%A8%E5%9E%8B%E4%B8%BB%E6%A0%87%E9%A2%98+%22CRATE+DIGGERS%22%EF%BC%8C%E4%B8%AD%E6%AE%B5%E9%85%8D%E7%B2%97%E4%BD%93%E7%AA%84%E6%97%A0%E8%A1%AC%E7%BA%BF%E6%B4%BB%E5%8A%A8%E6%97%B6%E9%97%B4%E5%9C%B0%E7%82%B9+%22SAT+14+SEPT+%2F+RIVERSIDE+YARD%22%EF%BC%8C%E5%BA%95%E9%83%A8%E4%BF%A1%E6%81%AF%E6%9D%A1%E6%B8%85%E6%99%B0%E6%8E%92%E5%B8%83+%22RECORDS+%C2%B7+DJS+%C2%B7+FOOD+%26+DRINK+%C2%B7+ALL+VINYL+%C2%B7+10AM+-+6PM+%C2%B7+FREE+ENTRY%22%E3%80%82%E4%B8%A5%E6%A0%BC%E9%94%81%E6%AD%BB%E4%B8%89%E8%89%B2%E5%AD%94%E7%89%88%E5%A5%97%E5%8D%B0%E8%89%B2%E6%9D%BF%EF%BC%9A%E7%84%A6%E9%99%B6%E6%A9%99+%23C84B1E%E3%80%81%E6%B7%B1%E7%9F%B3%E6%B2%B9%E8%93%9D+%23133C4B+%E4%B8%8E%E5%A4%8D%E5%8F%A4%E7%B1%B3%E7%99%BD%E7%BA%B8%E5%BA%95+%23F2E8D5%E3%80%82%E4%B8%8B%E5%8D%8A%E9%83%A8%E4%BB%A5%E5%8F%8C%E8%89%B2%E8%B0%83%E7%BD%91%E7%82%B9%E8%82%8C%E7%90%86%E6%8F%8F%E7%BB%98%E6%B2%B3%E7%95%94%E9%9B%86%E5%B8%82%E6%88%90%E6%8E%92%E6%9C%A8%E7%AE%B1%E9%BB%91%E8%83%B6%E5%94%B1%E7%89%87%E4%B8%8E%E6%A1%A5%E6%A2%81%E5%89%AA%E5%BD%B1%EF%BC%8C%E4%BF%9D%E7%95%99%E7%9C%9F%E5%AE%9E%E6%B2%B9%E5%A2%A8%E9%A2%97%E7%B2%92%E4%B8%8E%E7%BA%B8%E5%BC%A0%E8%B4%A8%E6%84%9F%E3%80%82) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-032)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
 
-#### NB3-033 · [精准五色 HEX「工程蓝图 × 荧光标注」实验手册风 PPT](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=blueprint-pop-logic-hex-slide-system)
+#### NB3-033 · [精准五色 HEX「工程蓝图 × 荧光标注」实验手册风 PPT](https://banana3.live/zh/prompts?prompt=nb3-033)
 
 `16:9` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=blueprint-pop-logic-hex-slide-system" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-033.jpg" alt="精准五色 HEX「工程蓝图 × 荧光标注」实验手册风 PPT" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-033" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-033.jpg" alt="精准五色 HEX「工程蓝图 × 荧光标注」实验手册风 PPT" width="380" /></a>
 
 严格锁死 #F2F2F2 网格底、#B8D8BE 鼠尾草绿、#E91E63 警示粉、#FFF200 荧光黄与 #2D2926 炭棕细线，打造极客级高密度图解页。
 
@@ -980,13 +985,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 技术架构拆解、产品评测报告或 AI 行业研报直接套用这套 5 色 HEX 规范，信息层级与辨识度拉满。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=blueprint-pop-logic-hex-slide-system) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-033&capability=hex-font-control&scene=explainer-ppt&prompt=%E8%AE%BE%E8%AE%A1%E4%B8%80%E5%BC%A0%E3%80%8C%E5%B7%A5%E7%A8%8B%E8%93%9D%E5%9B%BE+%C3%97+%E6%B3%A2%E6%99%AE%E9%80%BB%E8%BE%91%E3%80%8D%E5%AE%9E%E9%AA%8C%E6%89%8B%E5%86%8C%E9%A3%8E%E9%AB%98%E5%AF%86%E5%BA%A6%E6%BC%94%E7%A4%BA%E5%9B%BE%EF%BC%8C%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E4%BA%94%E6%9E%9A+HEX+%E8%89%B2%E5%80%BC%EF%BC%9A%E8%83%8C%E6%99%AF%E9%87%87%E7%94%A8%E6%B5%85%E7%81%B0%E8%93%9D%E5%9B%BE%E7%BB%86%E7%BD%91%E6%A0%BC%EF%BC%88%23F2F2F2%EF%BC%89%E3%80%81%E4%B8%BB%E8%A6%81%E5%8A%9F%E8%83%BD%E6%A8%A1%E5%9D%97%E9%87%87%E7%94%A8%E4%BD%8E%E9%A5%B1%E5%92%8C%E9%BC%A0%E5%B0%BE%E8%8D%89%E7%BB%BF%EF%BC%88%23B8D8BE%EF%BC%89%E3%80%81%E5%85%B3%E9%94%AE%E8%B8%A9%E5%9D%91%E8%AD%A6%E7%A4%BA%E4%B8%8E%E6%A0%B8%E5%BF%83%E8%83%9C%E5%87%BA%E6%8C%87%E6%A0%87%E4%B8%93%E7%94%A8%E9%AB%98%E9%A5%B1%E5%92%8C%E8%8D%A7%E5%85%89%E7%B2%89%EF%BC%88%23E91E63%EF%BC%89%E3%80%81%E5%85%B3%E9%94%AE%E8%AF%8D%E9%AB%98%E4%BA%AE%E9%87%87%E7%94%A8%E5%8D%8A%E9%80%8F%E6%98%8E%E6%9F%A0%E6%AA%AC%E8%8D%A7%E5%85%89%E9%BB%84%EF%BC%88%23FFF200%EF%BC%89%E3%80%81%E6%8A%80%E6%9C%AF%E7%BD%91%E6%A0%BC%E4%B8%8E%E7%BB%86%E7%BA%BF%E6%A0%87%E6%B3%A8%E9%87%87%E7%94%A8%E6%9E%81%E7%BB%86%E7%82%AD%E6%A3%95%E8%89%B2%EF%BC%88%232D2926%EF%BC%89%E3%80%82%E9%A1%B5%E9%9D%A2%E6%8C%89%E5%9D%90%E6%A0%87%E7%BC%96%E5%8F%B7%EF%BC%88%E5%A6%82+R-20%E3%80%81G-02%E3%80%81SEC-08%EF%BC%89%E6%8E%92%E5%B8%83+6%E2%80%937+%E4%B8%AA%E9%AB%98%E5%AF%86%E5%BA%A6%E6%A8%A1%E5%9D%97%EF%BC%8C%E7%BB%93%E5%90%88%E5%AE%8F%E8%A7%82%E5%A4%A7%E5%AD%97%E6%A0%87%E9%A2%98%E3%80%818pt+%E7%BA%A7%E7%B2%BE%E5%AF%86%E6%A0%87%E6%B3%A8%E3%80%81%E7%88%86%E7%82%B8%E5%89%96%E9%9D%A2%E7%BA%BF%E5%9B%BE%E3%80%81%E5%88%BB%E5%BA%A6%E6%A0%87%E5%B0%BA%E4%B8%8E%E9%94%99%E4%BD%8D%E8%8D%A7%E5%85%89%E7%AC%94%E9%AB%98%E4%BA%AE%E5%9D%97%EF%BC%8C%E8%A7%92%E8%90%BD%E7%82%B9%E7%BC%80%E5%BE%AE%E5%9E%8B%E6%9D%A1%E7%A0%81%E4%B8%8E%E6%8A%80%E6%9C%AF%E5%8F%82%E6%95%B0%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/color-palette-blueprint-pop-logic) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-033)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/color-palette-blueprint-pop-logic) · 2026-12-05*
 
-#### NB3-034 · [IBM Carbon 设计系统极简企业级演示页](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=ibm-carbon-minimalist-corporate-slide)
+#### NB3-034 · [IBM Carbon 设计系统极简企业级演示页](https://banana3.live/zh/prompts?prompt=nb3-034)
 
 `16:9` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=ibm-carbon-minimalist-corporate-slide" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-034.jpg" alt="IBM Carbon 设计系统极简企业级演示页" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-034" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-034.jpg" alt="IBM Carbon 设计系统极简企业级演示页" width="380" /></a>
 
 以 Plex 无衬线字体系、黑白灰阶与电光蓝点缀构建冷峻克制的科技企业幻灯片与精密数据可视化布局。
 
@@ -996,13 +1001,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合 B2B SaaS 融资路演、开发者大会技术分享以及企业级产品参数对比页。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=ibm-carbon-minimalist-corporate-slide) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-034&capability=hex-font-control&scene=explainer-ppt&prompt=%E5%8F%97+IBM+Carbon+Design+System+%E5%90%AF%E5%8F%91%E7%9A%84%E7%8E%B0%E4%BB%A3%E7%A7%91%E6%8A%80%E4%BC%81%E4%B8%9A%E6%BC%94%E7%A4%BA%E5%B9%BB%E7%81%AF%E7%89%87%EF%BC%9A%E6%9E%81%E7%AE%80%E5%85%8B%E5%88%B6%E7%BE%8E%E5%AD%A6%EF%BC%8C%E4%BB%A5%E6%B8%85%E6%99%B0%E7%9A%84+%22Plex%22+%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%AD%97%E4%BD%93%E5%BB%BA%E7%AB%8B%E4%B8%A5%E8%B0%A8%E5%B1%82%E7%BA%A7%EF%BC%9B%E8%89%B2%E5%BD%A9%E9%99%90%E5%AE%9A%E4%B8%BA%E5%8D%95%E8%89%B2%E4%B8%AD%E6%80%A7%E7%81%B0%E9%98%B6%E3%80%81%E7%BA%AF%E5%87%80%E7%99%BD%E5%BA%95%E4%B8%8E%E9%AB%98%E9%A5%B1%E5%92%8C%E7%94%B5%E5%85%89%E8%93%9D%EF%BC%88Electric+Blue%EF%BC%89%E7%82%B9%E7%BC%80%E3%80%82%E9%87%87%E7%94%A8%E9%94%90%E5%88%A9%E5%87%A0%E4%BD%95%E7%BD%91%E6%A0%BC%E5%B8%83%E5%B1%80%E3%80%81%E6%9E%81%E7%BB%86%E6%8A%80%E6%9C%AF%E5%88%86%E9%9A%94%E7%BA%BF%E4%B8%8E%E7%B2%BE%E5%87%86%E7%9A%84%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96%E5%9B%BE%E8%A1%A8%EF%BC%8C%E7%BA%AF%E6%89%81%E5%B9%B3%E7%8E%B0%E4%BB%A3%E9%A3%8E%E6%A0%BC%EF%BC%8C%E6%9E%81%E5%85%B7%E9%AB%98%E5%8F%AF%E4%BF%A1%E5%BA%A6%E4%BC%81%E4%B8%9A%E7%A7%91%E6%8A%80%E8%B4%A8%E6%84%9F%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/ibm-style-with-the-modern-ibm-carbon-style) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-034)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/ibm-style-with-the-modern-ibm-carbon-style) · 2026-12-05*
 
-#### NB3-035 · [保罗·兰德 1960s 瑞士网格现代主义海报与封页](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=paul-rand-swiss-heritage-corporate-grid)
+#### NB3-035 · [保罗·兰德 1960s 瑞士网格现代主义海报与封页](https://banana3.live/zh/prompts?prompt=nb3-035)
 
 `16:9` · `4K` · `品牌海报与可编辑物料` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=paul-rand-swiss-heritage-corporate-grid" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-035.jpg" alt="保罗·兰德 1960s 瑞士网格现代主义海报与封页" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-035" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-035.jpg" alt="保罗·兰德 1960s 瑞士网格现代主义海报与封页" width="380" /></a>
 
 致敬中世纪现代主义企业设计：严谨瑞士网格、蓝黑白高对比条纹母题、扁平几何图形与大面积高级留白。
 
@@ -1012,13 +1017,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 用作设计大会章节幕封、品牌宣言海报或年度战略会封面页，极简却自带博物馆级设计感。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=paul-rand-swiss-heritage-corporate-grid) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-035&capability=hex-font-control&scene=brand-poster&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0+1960+%E5%B9%B4%E4%BB%A3%E4%BF%9D%E7%BD%97%C2%B7%E5%85%B0%E5%BE%B7%EF%BC%88Paul+Rand%EF%BC%89%E7%BB%8F%E5%85%B8%E4%BC%81%E4%B8%9A%E5%B9%B3%E9%9D%A2%E8%AE%BE%E8%AE%A1%E9%A3%8E%E6%A0%BC%E7%9A%84%E6%BC%94%E7%A4%BA%E5%B0%81%E9%A1%B5%EF%BC%9A%E9%87%87%E7%94%A8%E4%B8%A5%E8%B0%A8%E7%9A%84%E7%91%9E%E5%A3%AB%E7%BD%91%E6%A0%BC%E6%8E%92%E7%89%88%E3%80%81%E5%A4%A7%E8%83%86%E7%9A%84%E8%93%9D%2F%E9%BB%91%2F%E7%99%BD%E4%B8%89%E5%8E%9F%E8%89%B2%E4%BD%93%E7%B3%BB%E4%B8%8E%E6%A0%87%E5%BF%97%E6%80%A7%E5%B9%B3%E8%A1%8C%E6%9D%A1%E7%BA%B9%E5%9B%BE%E5%BD%A2%E6%AF%8D%E9%A2%98%E3%80%82%E6%9E%81%E7%AE%80%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E6%8F%92%E7%94%BB%E6%90%AD%E9%85%8D%E5%85%85%E8%A3%95%E8%B4%9F%E7%A9%BA%E9%97%B4%EF%BC%8C%E5%91%88%E7%8E%B0%E7%B2%BE%E8%87%B4%E5%85%B8%E9%9B%85%E7%9A%84%E4%B8%AD%E4%B8%96%E7%BA%AA%E7%8E%B0%E4%BB%A3%E4%B8%BB%E4%B9%89%E4%B8%8E%E5%93%91%E5%85%89%E7%BE%8E%E6%9C%AF%E7%BA%B8%E5%8D%B0%E5%88%B7%E8%B4%A8%E6%84%9F%EF%BC%8C%E7%94%BB%E9%9D%A2%E4%B8%AD%E4%B8%8D%E5%87%BA%E7%8E%B0%E4%BB%BB%E4%BD%95%E7%8E%B0%E6%88%90%E5%93%81%E7%89%8C%E5%95%86%E6%A0%87%E6%96%87%E5%AD%97%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/ibm-style-with-the-paul-rand-heritage-look) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-035)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/ibm-style-with-the-paul-rand-heritage-look) · 2026-12-05*
 
-#### NB3-036 · [麦肯锡咨询风高管战略与结论先行 PPT 版式](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=mckinsey-executive-consulting-slide-layout)
+#### NB3-036 · [麦肯锡咨询风高管战略与结论先行 PPT 版式](https://banana3.live/zh/prompts?prompt=nb3-036)
 
 `16:9` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=mckinsey-executive-consulting-slide-layout" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-036.jpg" alt="麦肯锡咨询风高管战略与结论先行 PPT 版式" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-036" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-036.jpg" alt="麦肯锡咨询风高管战略与结论先行 PPT 版式" width="380" /></a>
 
 以清晰的结论型主标题、结构化逻辑框架与克制深蓝灰配色呈现高管级战略汇报页，杜绝冗余装饰与虚构数据。
 
@@ -1028,13 +1033,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 在做季度复盘、商业计划书（BP）或董事会战略汇报时，能一键把零散要点拉齐成咨询级版式。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=mckinsey-executive-consulting-slide-layout) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-036&capability=hex-font-control&scene=explainer-ppt&prompt=%E6%8C%89%E9%BA%A6%E8%82%AF%E9%94%A1%EF%BC%88McKinsey+%26+Company%EF%BC%89%E9%A1%B6%E7%BA%A7%E7%AE%A1%E7%90%86%E5%92%A8%E8%AF%A2%E6%BC%94%E7%A4%BA%E8%A7%84%E8%8C%83%E8%AE%BE%E8%AE%A1%E4%B8%80%E9%A1%B5%E6%88%98%E7%95%A5%E6%B1%87%E6%8A%A5%E5%B9%BB%E7%81%AF%E7%89%87%EF%BC%9A%E9%A1%B6%E9%83%A8%E9%87%87%E7%94%A8%E6%98%8E%E7%A1%AE%E7%BB%93%E8%AE%BA%E5%AF%BC%E5%90%91%E7%9A%84+Action+Title+%E4%B8%BB%E6%A0%87%E9%A2%98%EF%BC%8C%E4%B8%BB%E4%BD%93%E4%BB%A5%E6%B8%85%E6%99%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E6%A1%86%E6%9E%B6%EF%BC%88%E5%A6%82+2x2+%E7%9F%A9%E9%98%B5%E3%80%81%E4%BB%B7%E5%80%BC%E9%93%BE%E6%8B%86%E8%A7%A3%E6%88%96%E7%80%91%E5%B8%83%E5%9B%BE%EF%BC%89%E5%8F%AF%E8%A7%86%E5%8C%96%E5%91%88%E7%8E%B0%E6%A0%B8%E5%BF%83%E6%B4%9E%E5%AF%9F%EF%BC%8C%E9%85%8D%E4%BB%A5%E5%85%8B%E5%88%B6%E7%9A%84%E6%B7%B1%E6%B5%B7%E5%86%9B%E8%93%9D%E3%80%81%E7%9F%B3%E6%9D%BF%E7%81%B0%E4%B8%8E%E6%B5%85%E5%BA%95%E8%89%B2%E7%B3%BB%E7%BB%9F%E4%BB%A5%E5%8F%8A%E6%9E%81%E7%AE%80%E6%97%A0%E8%A1%AC%E7%BA%BF%E6%8E%92%E7%89%88%E3%80%82%E4%B8%A5%E6%A0%BC%E9%81%BF%E5%85%8D%E8%99%9A%E6%9E%84%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%8A%B1%E5%93%A8%E8%A3%85%E9%A5%B0%EF%BC%8C%E4%B8%80%E5%88%87%E6%9C%8D%E5%8A%A1%E4%BA%8E%E6%88%98%E7%95%A5%E9%80%BB%E8%BE%91%E6%B8%85%E6%99%B0%E5%BA%A6%E4%B8%8E%E9%AB%98%E7%AE%A1%E5%86%B3%E7%AD%96%E6%95%88%E7%8E%87%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/mckinsey-company-presentation-style) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-036)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/mckinsey-company-presentation-style) · 2026-12-05*
 
-#### NB3-037 · [创意语义融合极简字体 Logo 设计（字形即图形）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=word-as-object-editorial-typography-logo)
+#### NB3-037 · [创意语义融合极简字体 Logo 设计（字形即图形）](https://banana3.live/zh/prompts?prompt=nb3-037)
 
 `1:1` · `4K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=word-as-object-editorial-typography-logo" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-037.jpg" alt="创意语义融合极简字体 Logo 设计（字形即图形）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-037" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-037.jpg" alt="创意语义融合极简字体 Logo 设计（字形即图形）" width="380" /></a>
 
 让单词字母本身的笔画结构直接化身为语义图形，在纯净单色背景上输出高辨识度的现代平面字标。
 
@@ -1058,13 +1063,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 品牌起名、活动主标或播客头像前期头脑风暴利器，快速测试 10 种巧妙的文字图形结合创意。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=word-as-object-editorial-typography-logo) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-037&capability=hex-font-control&scene=brand-poster&prompt=%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA+%5BOBJECT%5D+%E5%BD%A2%E7%8A%B6%E7%9A%84%E6%96%87%E5%AD%97%E6%8F%92%E7%94%BB%EF%BC%8C%E6%96%87%E5%AD%97%E6%9C%AC%E8%BA%AB%E6%9E%84%E6%88%90%E8%AF%A5%E5%BD%A2%E7%8A%B6%E2%80%94%E2%80%94%0A%0A%E5%AD%97%E4%BD%93%E9%A3%8E%E6%A0%BC%EF%BC%9A%E7%B2%97%E4%BD%93%E4%B8%94%E6%B4%BB%E6%B3%BC%EF%BC%8C%E5%A1%AB%E6%BB%A1%E6%95%B4%E4%B8%AA%E8%BD%AE%E5%BB%93%0A%0A%E6%96%87%E5%AD%97%E6%B2%BF%E5%AF%B9%E8%B1%A1%E7%9A%84%E6%9B%B2%E7%BA%BF%E5%92%8C%E8%BD%AE%E5%BB%93%E8%87%AA%E7%84%B6%E6%8E%92%E5%88%97%0A%0A%E8%89%B2%E5%BD%A9%EF%BC%9A%E9%B2%9C%E6%98%8E%E5%AF%B9%E6%AF%94%E4%B8%94%E5%A5%91%E5%90%88%E4%B8%BB%E9%A2%98%0A%0A%E8%83%8C%E6%99%AF%EF%BC%9A%E7%BA%AF%E8%89%B2%EF%BC%8C%E4%BB%A5%E7%AA%81%E5%87%BA%E4%B8%BB%E4%BD%93%E5%BD%A2%E7%8A%B6%0A%0A%E9%A3%8E%E6%A0%BC%EF%BC%9A%E7%9F%A2%E9%87%8F%E9%A3%8E%E6%A0%BC%EF%BC%8C%E5%B9%B2%E5%87%80%E6%95%B4%E6%B4%81%0A%0A%E5%88%86%E8%BE%A8%E7%8E%87%E9%AB%98%EF%BC%8C%E9%80%82%E5%90%88%E6%B5%B7%E6%8A%A5%E6%A0%BC%E5%BC%8F%0A%0A%E9%95%BF%E5%AE%BD%E6%AF%94%EF%BC%9A1%3A1) · *作者: [aziz4ai (@aziz4ai)](https://x.com/aziz4ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/IqraSaifiii/status/1969868863522423034) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-037)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [aziz4ai (@aziz4ai)](https://x.com/aziz4ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/IqraSaifiii/status/1969868863522423034) · 2026-12-05*
 
-#### NB3-038 · [巨型城市名地标融合扁平矢量旅行海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=city-name-landmark-typographic-poster)
+#### NB3-038 · [巨型城市名地标融合扁平矢量旅行海报](https://banana3.live/zh/prompts?prompt=nb3-038)
 
 `3:4` · `4K` · `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=city-name-landmark-typographic-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-038.jpg" alt="巨型城市名地标融合扁平矢量旅行海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-038" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-038.jpg" alt="巨型城市名地标融合扁平矢量旅行海报" width="380" /></a>
 
 让大号粗体无衬线城市名本身成为构图骨架，将当地地标建筑、桥梁、街车与文化符号自然穿插于字母内外。
 
@@ -1074,13 +1079,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合文旅文创、城市峰会主视觉或出海产品不同国家落地页的本地化头图系列。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=city-name-landmark-typographic-poster) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-038&capability=hex-font-control&scene=brand-poster&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0%E7%8E%B0%E4%BB%A3%E6%9E%81%E7%AE%80%E5%AD%97%E4%BD%93%E6%97%85%E8%A1%8C%E6%B5%B7%E6%8A%A5%EF%BC%8C%E8%AE%A9%E5%9F%8E%E5%B8%82%E5%90%8D%E7%A7%B0%E6%9C%AC%E8%BA%AB%E6%88%90%E4%B8%BA%E6%95%B4%E5%B9%85%E7%94%BB%E9%9D%A2%E7%9A%84%E6%A0%B8%E5%BF%83%E6%9E%84%E5%9B%BE%EF%BC%9A%E4%BB%A5%E6%A8%AA%E8%B7%A8%E7%94%BB%E9%9D%A2%E7%9A%84%E5%A4%A7%E5%8F%B7%E7%B2%97%E4%BD%93%E5%A4%A7%E5%86%99%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%AD%97%E6%AF%8D%E6%8E%92%E7%89%88%E5%9F%8E%E5%B8%82%E5%90%8D%EF%BC%8C%E5%B0%86%E5%BD%93%E5%9C%B0%E6%9C%80%E5%85%B7%E4%BB%A3%E8%A1%A8%E6%80%A7%E7%9A%84%E5%9C%B0%E6%A0%87%E5%BB%BA%E7%AD%91%E3%80%81%E6%A1%A5%E6%A2%81%E3%80%81%E5%A4%A9%E9%99%85%E7%BA%BF%E3%80%81%E8%A1%97%E9%81%93%E3%80%81%E4%BA%A4%E9%80%9A%E5%B7%A5%E5%85%B7%E3%80%81%E5%92%96%E5%95%A1%E9%A6%86%E4%B8%8E%E4%BA%BA%E6%96%87%E7%AC%A6%E5%8F%B7%E6%97%A0%E7%BC%9D%E8%9E%8D%E5%85%A5%E5%AD%97%E6%AF%8D%E5%86%85%E9%83%A8%E4%B8%8E%E5%9B%9B%E5%91%A8%EF%BC%8C%E4%BD%BF%E5%9C%B0%E6%A0%87%E4%B8%8E%E5%AD%97%E5%BD%A2%E4%BA%A7%E7%94%9F%E5%B7%A7%E5%A6%99%E4%BA%92%E5%8A%A8%E5%90%8C%E6%97%B6%E4%BF%9D%E6%8C%81%E6%96%87%E5%AD%97%E6%B8%85%E6%99%B0%E6%98%93%E8%AF%BB%E3%80%82%E9%87%87%E7%94%A8%E7%B2%BE%E8%87%B4%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E6%8F%92%E7%94%BB%E9%A3%8E%E6%A0%BC%EF%BC%8C%E5%88%A9%E8%90%BD%E5%87%A0%E4%BD%95%E8%BD%AE%E5%BB%93%E4%B8%8E%E5%85%8B%E5%88%B6%E9%98%B4%E5%BD%B1%EF%BC%8C%E9%99%90%E5%AE%9A%E6%B7%B1%E6%B5%B7%E5%86%9B%E8%93%9D%E3%80%81%E6%9A%96%E7%B1%B3%E7%99%BD%E3%80%81%E5%A4%8D%E5%8F%A4%E7%A0%96%E7%BA%A2%E4%B8%8E%E8%8A%A5%E6%9C%AB%E9%BB%84%E5%9B%9B%E8%89%B2%E9%AB%98%E7%BA%A7%E7%BC%96%E8%BE%91%E8%89%B2%E6%9D%BF%E3%80%82) · *作者: [Goodmanprotocol (@Goodmanprotocol)](https://x.com/Goodmanprotocol) · [freestylefly/awesome-gpt-image-2](https://x.com/Goodmanprotocol/status/2071819124708438092) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-038)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Goodmanprotocol (@Goodmanprotocol)](https://x.com/Goodmanprotocol) · [freestylefly/awesome-gpt-image-2](https://x.com/Goodmanprotocol/status/2071819124708438092) · 2026-12-05*
 
-#### NB3-087 · [指定 HEX 色号影棚背景商务头像生成（自拍直出 85mm 棚拍）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=exact-hex-studio-backdrop-executive-headshot-from-selfie)
+#### NB3-087 · [指定 HEX 色号影棚背景商务头像生成（自拍直出 85mm 棚拍）](https://banana3.live/zh/prompts?prompt=nb3-087)
 
 `1:1` · `4K` · `UI 与落地页设计画布` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=exact-hex-studio-backdrop-executive-headshot-from-selfie" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-087.jpg" alt="指定 HEX 色号影棚背景商务头像生成（自拍直出 85mm 棚拍）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-087" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-087.jpg" alt="指定 HEX 色号影棚背景商务头像生成（自拍直出 85mm 棚拍）" width="380" /></a>
 
 上传日常自拍即可锁定真实五官，并精准指定品牌 HEX 影棚底色，一键生成统一风格的团队官网与社交头像。
 
@@ -1090,13 +1095,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 填入公司品牌规范的精确 HEX 色号，就能让分布在全球的远程团队成员用各自自拍一键统一官网「关于我们」团队头像。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=exact-hex-studio-backdrop-executive-headshot-from-selfie) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-087&capability=hex-font-control&scene=ui-design-canvas&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84%E8%87%AA%E6%8B%8D%E7%85%A7%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0%E4%B8%93%E4%B8%9A%E9%AB%98%E6%B8%85%E5%BD%B1%E6%A3%9A%E5%95%86%E5%8A%A1%E5%A4%B4%E5%83%8F%EF%BC%8C%E4%B8%A5%E6%A0%BC%E4%BF%9D%E7%95%99%E8%BE%93%E5%85%A5%E4%BA%BA%E7%89%A9%E7%9A%84%E7%9C%9F%E5%AE%9E%E9%9D%A2%E9%83%A8%E9%AA%A8%E9%AA%BC%E3%80%81%E4%BA%94%E5%AE%98%E7%89%B9%E5%BE%81%E3%80%81%E7%9C%BC%E9%95%9C%E4%B8%8E%E7%A5%9E%E6%80%81%E3%80%82%E8%83%B8%E4%BB%A5%E4%B8%8A%E6%9E%84%E5%9B%BE%E5%B9%B6%E7%95%99%E5%87%BA%E6%81%B0%E5%BD%93%E5%A4%B4%E9%83%A8%E7%A9%BA%E9%97%B4%EF%BC%8C%E4%BA%BA%E7%89%A9%E7%9B%B4%E8%A7%86%E9%95%9C%E5%A4%B4%EF%BC%8C%E5%B1%95%E7%8E%B0%E8%87%AA%E4%BF%A1%E4%BA%B2%E5%92%8C%E7%9A%84%E8%A1%A8%E6%83%85%EF%BC%8C%E8%BA%AB%E7%A9%BFa+tailored+smart-casual+charcoal+gray+wool+blazer+over+a+dark+collared+shirt%E3%80%82%E8%83%8C%E6%99%AF%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E4%B8%BA%E7%BA%AF%E8%89%B2%E3%80%8C%23562226%E3%80%8D%E6%97%A0%E7%BC%9D%E5%BD%B1%E6%A3%9A%E7%BA%B8%E3%80%82%E6%9F%94%E5%92%8C%E9%80%9A%E9%80%8F%E7%9A%84%E5%BD%B1%E6%A3%9A%E6%BC%AB%E5%B0%84%E5%B8%83%E5%85%89%E5%9C%A8%E7%9C%BC%E4%B8%AD%E5%BD%A2%E6%88%90%E8%87%AA%E7%84%B6%E7%9C%BC%E7%A5%9E%E5%85%89%EF%BC%8C85mm+f%2F1.8+%E9%95%9C%E5%A4%B4%E6%8B%8D%E6%91%84%EF%BC%8C%E6%B5%85%E6%99%AF%E6%B7%B1%E8%87%AA%E7%84%B6%E8%99%9A%E5%8C%96%EF%BC%8C%E7%9C%BC%E9%83%A8%E7%84%A6%E7%82%B9%E6%9E%81%E5%BA%A6%E9%94%90%E5%88%A9%EF%BC%8C%E6%B8%85%E6%99%B0%E5%91%88%E7%8E%B0%E7%BE%8A%E6%AF%9B%E8%A5%BF%E8%A3%85%E7%BB%87%E7%BA%B9%E3%80%81%E6%A0%B9%E6%A0%B9%E5%8F%91%E4%B8%9D%E4%B8%8E%E7%9C%9F%E5%AE%9E%E7%9A%AE%E8%82%A4%E8%B4%A8%E6%84%9F%E3%80%82) · *作者: [Pavol Rusnak (@PavolRusnak)](https://x.com/PavolRusnak) · [X / Twitter](https://x.com/PavolRusnak/status/1994097306526994558) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-087)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Pavol Rusnak (@PavolRusnak)](https://x.com/PavolRusnak) · [X / Twitter](https://x.com/PavolRusnak/status/1994097306526994558) · 2026-12-05*
 
-#### NB3-088 · [单 Logo 延展全套品牌视觉识别规范总览板（含 HEX 色板与字体）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=logo-driven-complete-brand-identity-guideline-board)
+#### NB3-088 · [单 Logo 延展全套品牌视觉识别规范总览板（含 HEX 色板与字体）](https://banana3.live/zh/prompts?prompt=nb3-088)
 
 `3:4` · `4K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=logo-driven-complete-brand-identity-guideline-board" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-088.jpg" alt="单 Logo 延展全套品牌视觉识别规范总览板（含 HEX 色板与字体）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-088" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-088.jpg" alt="单 Logo 延展全套品牌视觉识别规范总览板（含 HEX 色板与字体）" width="380" /></a>
 
 仅上传一枚品牌 Logo，一键推导生成 4A 级高密度品牌规范展示板，完整涵盖 HEX 色票、字体层级、UI 组件、图标库与全场景落地样机。
 
@@ -1106,13 +1111,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传 1 张高清透明底或纯色底 Logo，1 分钟产出可直接放进客户提案或 Behance 作品集的全套品牌规范大板。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=logo-driven-complete-brand-identity-guideline-board) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-088&capability=hex-font-control&scene=brand-poster&prompt=%E4%BB%A5%E5%8D%95%E5%BC%A0%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%93%81%E7%89%8C+Logo+%E4%BD%9C%E4%B8%BA%E5%94%AF%E4%B8%80%E8%A7%86%E8%A7%89%E5%9F%BA%E5%9B%A0%EF%BC%8C%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0+4%3A5+%E7%AB%96%E7%89%88%E9%AB%98%E5%AF%86%E5%BA%A6+4A+%E8%AE%BE%E8%AE%A1%E6%9C%BA%E6%9E%84%E7%BA%A7%E3%80%8C%E5%93%81%E7%89%8C%E8%A7%86%E8%A7%89%E8%AF%86%E5%88%AB%E7%B3%BB%E7%BB%9F%E6%80%BB%E8%A7%88%E6%9D%BF%E3%80%8D%EF%BC%8C%E6%95%B4%E4%BD%93%E8%B0%83%E6%80%A7%E5%9B%B4%E7%BB%95%E3%80%8CBold+%2F+Energetic+%2F+Iconic%E3%80%8D%E5%B1%95%E5%BC%80%E3%80%82%E9%87%87%E7%94%A8%E7%BC%96%E5%8F%B7%E6%A8%A1%E5%9D%97%E5%8C%96%E7%BD%91%E6%A0%BC%E4%B8%A5%E5%AF%86%E6%8E%92%E5%B8%83%EF%BC%9A%E9%A1%B6%E9%83%A8%E4%B8%BB%E8%A7%86%E8%A7%89%E5%8C%BA%EF%BC%88%E5%93%81%E7%89%8C%E5%AD%97%E6%A0%87+%2B+%E7%AE%80%E7%9F%AD%E5%AE%A3%E8%A8%80+%2B+%E4%B8%89%E8%AF%8D%E5%AE%9A%E4%BD%8D%EF%BC%89%EF%BC%9B01+%E8%89%B2%E5%BD%A9%E7%B3%BB%E7%BB%9F%EF%BC%88%E4%B8%BB%E8%89%B2%2F%E8%BE%85%E5%8A%A9%E8%89%B2%2F%E7%82%B9%E7%BC%80%E8%89%B2%E5%9D%97%E5%B9%B6%E6%B8%85%E6%99%B0%E6%A0%87%E6%B3%A8+HEX+%E8%89%B2%E5%8F%B7%E3%80%81%E6%B8%90%E5%8F%98%E7%B3%BB%E7%BB%9F%E4%B8%8E%E9%85%8D%E8%89%B2%E7%BB%84%E5%90%88%EF%BC%89%EF%BC%9B02+%E5%AD%97%E4%BD%93%E7%B3%BB%E7%BB%9F%EF%BC%88%E6%A0%87%E9%A2%98%2F%E5%89%AF%E6%A0%87%E9%A2%98%2F%E6%AD%A3%E6%96%87%E5%B1%82%E7%BA%A7%E4%B8%8E%E5%AE%9E%E6%8E%92%E6%A0%B7%E4%BE%8B%EF%BC%89%EF%BC%9B03+%E8%A7%86%E8%A7%89%E8%AF%AD%E8%A8%80%EF%BC%885+%E5%BC%A0%E9%A3%8E%E6%A0%BC%E7%BB%9F%E4%B8%80%E7%9A%84%E6%91%84%E5%BD%B1%E8%B4%A8%E6%84%9F%E5%88%87%E7%89%87%EF%BC%89%EF%BC%9B04+%E5%93%81%E7%89%8C%E8%90%BD%E5%9C%B0%E5%BA%94%E7%94%A8%EF%BC%88%E4%BA%A7%E5%93%81%E5%8C%85%E8%A3%85%E3%80%81%E5%AE%98%E7%BD%91%E9%A6%96%E5%B1%8F%E3%80%81%E7%A7%BB%E5%8A%A8+UI%E3%80%813+%E5%BC%A0%E7%A4%BE%E5%AA%92%E6%B5%B7%E6%8A%A5%E3%80%81%E5%90%8D%E7%89%87%E4%B8%8E%E6%88%B7%E5%A4%96%E5%A4%A7%E7%89%8C%EF%BC%89%EF%BC%9B05+%E6%A0%85%E6%A0%BC%E4%B8%8E%E6%8C%89%E9%92%AE%E7%BB%84%E4%BB%B6%E8%A7%84%E8%8C%83%EF%BC%9B06+%E5%93%81%E7%89%8C%E5%9B%BE%E6%A0%87%E5%BA%93%EF%BC%9B07+%E5%BB%B6%E5%B1%95%E8%BE%85%E5%8A%A9%E5%9B%BE%E5%BD%A2%E4%B8%8E%E6%9D%90%E8%B4%A8%E7%BA%B9%E7%90%86%EF%BC%9B08+%E5%B7%A5%E8%89%BA%E5%BE%AE%E8%B7%9D%E7%BB%86%E8%8A%82%E3%80%82) · *作者: [simeon-sanai (@Naiknelofar788)](https://x.com/Naiknelofar788) · [X / Twitter](https://x.com/Naiknelofar788/status/2050229191841620373) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-088)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [simeon-sanai (@Naiknelofar788)](https://x.com/Naiknelofar788) · [X / Twitter](https://x.com/Naiknelofar788/status/2050229191841620373) · 2026-12-05*
 
-#### NB3-104 · [高对比活动海报：精准锁定粗黑字体与前景霓虹线条色号](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-hex-font-campaign-poster)
+#### NB3-104 · [高对比活动海报：精准锁定粗黑字体与前景霓虹线条色号](https://banana3.live/zh/prompts?prompt=tile-hex-font)
 
 `16:9` · `2K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-hex-font-campaign-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-104.jpg" alt="高对比活动海报：精准锁定粗黑字体与前景霓虹线条色号" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-hex-font" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-104.jpg" alt="高对比活动海报：精准锁定粗黑字体与前景霓虹线条色号" width="380" /></a>
 
 深墨黑高对比活动主海报，指定粗黑几何标题字体与前景霓虹粉手写装饰线条色号。
 
@@ -1122,7 +1127,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 替换标题文案与霓虹线条色号即可在 1 分钟内复用至黑五、双十二及年终大促海报。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-hex-font-campaign-poster) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-104&capability=hex-font-control&scene=brand-poster&prompt=%E7%94%9F%E6%88%90%E6%B7%B1%E5%A2%A8%E9%BB%91%EF%BC%88%23111111%EF%BC%89%E9%AB%98%E5%AF%B9%E6%AF%94%E4%BF%83%E9%94%80%E6%B4%BB%E5%8A%A8%E4%B8%BB%E6%B5%B7%E6%8A%A5%EF%BC%8C%E6%8C%87%E5%AE%9A%E7%B2%97%E9%BB%91%E5%87%A0%E4%BD%95%E5%B1%95%E7%A4%BA%E5%AD%97%E4%BD%93%E7%BA%AF%E7%99%BD%EF%BC%88%23FFFFFF%EF%BC%89%E6%8E%92%E7%89%88%E5%A4%A7%E6%A0%87%E9%A2%98%EF%BC%8C%E5%B9%B6%E5%8F%A0%E5%8A%A0%E7%B2%BE%E5%87%86%E9%9C%93%E8%99%B9%E7%B2%89%EF%BC%88%23EC4899%EF%BC%89%E7%AB%8B%E4%BD%93%E6%89%8B%E5%86%99%E8%A3%85%E9%A5%B0%E7%BA%BF%E6%9D%A1%E7%BC%A0%E7%BB%95%E5%9C%A8%E5%AD%97%E9%9D%A2%E4%B8%8A%E6%96%B9%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-hex-font)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
 
 </details>
 
@@ -1131,13 +1136,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 直接生成边缘抗锯齿、无白边残留的原生 RGBA 透明底 PNG 素材，涵盖等距视角游戏道具、玻璃拟态 UI 徽章与播客贴纸，拖入画布或引擎即可使用。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=transparent-cutout)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=transparent-background)** · [能力详解页](https://banana3.live/zh/features/transparent-background)
 
-#### NB3-005 · [原生透明底等距视角 RPG 道具图标（零白边直进引擎）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-cutout-isometric-rpg-relic-icon)
+#### NB3-005 · [原生透明底等距视角 RPG 道具图标（零白边直进引擎）](https://banana3.live/zh/prompts?prompt=nb3-005)
 
 `1:1` · `4K` · `透明底游戏资产与角色设定` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-cutout-isometric-rpg-relic-icon" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="原生透明底等距视角 RPG 道具图标（零白边直进引擎）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-005" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-transparent-cutout.png" alt="原生透明底等距视角 RPG 道具图标（零白边直进引擎）" width="380" /></a>
 
 直接输出带真实 Alpha 透明通道的等距游戏背包道具，玻璃半透明过渡自然，64px 小图依然轮廓清晰。
 
@@ -1147,13 +1152,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 出图后无需抠图去底，直接拖入 Unity、Godot 或游戏 UI 原型就能作为正式背包图标测试。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-cutout-isometric-rpg-relic-icon) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-005&capability=transparent-cutout&scene=game-assets&prompt=%E7%94%9F%E6%88%90%E4%B8%80%E4%B8%AA%E5%B1%85%E4%B8%AD%E7%9A%84%E7%AD%89%E8%B7%9D%E8%A7%86%E8%A7%92%EF%BC%88Isometric%EF%BC%89RPG+%E8%83%8C%E5%8C%85%E9%81%93%E5%85%B7%E5%9B%BE%E6%A0%87%EF%BC%9A%E4%B8%BB%E4%BD%93%E4%B8%BA+crystal+mana+elixir+flask+wrapped+in+filigree+gold%EF%BC%8C%E9%87%87%E7%94%A8+hand-painted+stylized+PBR+with+crisp+rim+highlight+%E8%B4%A8%E6%84%9F%E8%A1%A8%E7%8E%B0%E3%80%82%E7%9B%B4%E6%8E%A5%E4%BB%A5%E5%8E%9F%E7%94%9F+100%25+%E9%80%8F%E6%98%8E+Alpha+%E9%80%9A%E9%81%93+PNG+%E8%BE%93%E5%87%BA%EF%BC%88%E4%B8%A5%E7%A6%81%E5%87%BA%E7%8E%B0%E6%A3%8B%E7%9B%98%E6%A0%BC%E4%BC%AA%E9%80%8F%E6%98%8E%E5%BA%95%E3%80%81%E4%B8%A5%E7%A6%81%E5%9C%B0%E9%9D%A2%E6%8A%95%E5%BD%B1%E3%80%81%E4%B8%A5%E7%A6%81%E7%99%BD%E8%BE%B9%E6%AE%8B%E7%95%99%EF%BC%89%EF%BC%8C%E4%BF%9D%E7%95%99%E7%93%B6%E8%BA%AB%E7%8E%BB%E7%92%83%E7%9C%9F%E5%AE%9E%E5%8D%8A%E9%80%8F%E6%98%8E%E8%BE%B9%E7%BC%98%EF%BC%8C%E7%A1%AE%E4%BF%9D%E7%BC%A9%E5%B0%8F%E8%87%B3+64x64+%E6%A0%BC%E5%AD%90%E5%9B%BE%E6%A0%87%E6%97%B6%E8%BE%A8%E8%AF%86%E5%BA%A6%E6%8B%89%E6%BB%A1%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-005)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-039 · [角色专属白边模切贴纸套组（适配表情包与周边）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=custom-die-cut-character-sticker-pack)
+#### NB3-039 · [角色专属白边模切贴纸套组（适配表情包与周边）](https://banana3.live/zh/prompts?prompt=nb3-039)
 
 `1:1` · `4K` · `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=custom-die-cut-character-sticker-pack" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-039.jpg" alt="角色专属白边模切贴纸套组（适配表情包与周边）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-039" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-039.jpg" alt="角色专属白边模切贴纸套组（适配表情包与周边）" width="380" /></a>
 
 基于上传人像或 IP 角色一键生成多表情、带干净白色描边的模切贴纸合集，可直接用于社群表情包或实体贴纸印制。
 
@@ -1163,13 +1168,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 上传 1 张品牌吉祥物或博主头像，即可快速产出微信/Telegram 表情包与线下活动贴纸周边。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=custom-die-cut-character-sticker-pack) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-039&capability=transparent-cutout&scene=game-assets&prompt=%E5%B8%AE%E6%88%91%E5%B0%86%E8%A7%92%E8%89%B2%E5%8F%98%E6%88%90%E7%B1%BB%E4%BC%BC%E5%9B%BE2%E7%9A%84%E7%99%BD%E8%89%B2%E8%BD%AE%E5%BB%93%E8%B4%B4%E7%BA%B8%E3%80%82%E8%A7%92%E8%89%B2%E9%9C%80%E8%A6%81%E8%BD%AC%E6%8D%A2%E6%88%90%E7%BD%91%E9%A1%B5%E6%8F%92%E7%94%BB%E9%A3%8E%E6%A0%BC%EF%BC%8C%E5%B9%B6%E6%B7%BB%E5%8A%A0%E4%B8%80%E4%B8%AA%E6%8F%8F%E8%BF%B0%E5%9B%BE1%E7%9A%84%E4%BF%8F%E7%9A%AE%E7%99%BD%E8%89%B2%E8%BD%AE%E5%BB%93%E7%9F%AD%E8%AF%AD) · *作者: [op7418 (@op7418)](https://x.com/op7418) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/op7418/status/1960385812132192509) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-039)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [op7418 (@op7418)](https://x.com/op7418) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/op7418/status/1960385812132192509) · 2026-12-05*
 
-#### NB3-040 · [高折射透明水晶玻璃 3D 图标与拍立得质感资产](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=translucent-crystal-glass-3d-object-icon)
+#### NB3-040 · [高折射透明水晶玻璃 3D 图标与拍立得质感资产](https://banana3.live/zh/prompts?prompt=nb3-040)
 
 `1:1` · `4K` · `UI 与落地页设计画布` `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=translucent-crystal-glass-3d-object-icon" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-040.jpg" alt="高折射透明水晶玻璃 3D 图标与拍立得质感资产" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-040" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-040.jpg" alt="高折射透明水晶玻璃 3D 图标与拍立得质感资产" width="380" /></a>
 
 将经典物件或 Emoji 以高抛光透明水晶玻璃材质重构，圆润倒角折射锐利棚拍高光，干净悬浮易于透明底抠用。
 
@@ -1183,13 +1188,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 将提示词中的 [3D 拍立得相机] 替换为任意产品隐喻，轻松产出整套统一质感的玻璃拟态 UI 图标。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=translucent-crystal-glass-3d-object-icon) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-040&capability=transparent-cutout&scene=ui-design-canvas&prompt=%E4%B8%80%E5%B9%85%E7%85%A7%E7%89%87%E7%BA%A7%E7%9C%9F%E5%AE%9E%E3%80%81%E7%BB%86%E8%8A%82%E9%AB%98%E5%BA%A6%E4%B8%B0%E5%AF%8C%E7%9A%84%E5%9B%BE%E5%83%8F%EF%BC%8C%E4%B8%BB%E4%BD%93%E6%98%AF+%5B%E4%B8%80%E5%8F%B0+3D+%E6%8B%8D%E7%AB%8B%E5%BE%97%E7%9B%B8%E6%9C%BA%5D%EF%BC%8C%E4%BB%A5%E6%B8%85%E6%BE%88%E3%80%81%E6%8A%9B%E5%85%89%E5%BA%A6%E6%9E%81%E9%AB%98%E7%9A%84%E9%80%8F%E6%98%8E%E7%8E%BB%E7%92%83%E6%88%96%E6%B0%B4%E6%99%B6%E6%9D%90%E8%B4%A8%E6%B8%B2%E6%9F%93%E8%80%8C%E6%88%90%E3%80%82%5B%E6%9C%BA%E8%BA%AB%E5%85%B7%E6%9C%89%E6%98%8E%E6%98%BE%E7%9A%84%E5%8E%9A%E5%BA%A6%E4%B8%8E%E7%AB%8B%E4%BD%93%E6%B7%B1%E5%BA%A6%EF%BC%8C%E7%BB%8F%E5%85%B8%E6%8B%8D%E7%AB%8B%E5%BE%97%E7%9B%B8%E6%9C%BA%E7%9A%84%E6%A0%87%E5%BF%97%E6%80%A7%E9%80%A0%E5%9E%8B%E2%80%94%E2%80%94%E6%96%B9%E6%AD%A3%E6%9C%BA%E8%BA%AB%E3%80%81%E5%89%8D%E7%BD%AE%E9%95%9C%E5%A4%B4%E3%80%81%E9%A1%B6%E9%83%A8%E5%8F%96%E6%99%AF%E5%99%A8%E3%80%81%E6%AD%A3%E9%9D%A2%E6%8B%8D%E7%85%A7%E6%8C%89%E9%92%AE%E4%BB%A5%E5%8F%8A%E5%BA%95%E9%83%A8%E5%90%90%E7%89%87%E6%A7%BD%E2%80%94%E2%80%94%E5%85%A8%E9%83%A8%E4%BB%A5%E7%AE%80%E5%8C%96%E5%8D%B4%E6%9E%81%E4%B8%BA%E7%B2%BE%E7%A1%AE%E7%9A%84%E5%87%A0%E4%BD%95%E7%BB%93%E6%9E%84%E5%91%88%E7%8E%B0%EF%BC%8C%E4%BD%BF%E5%85%B6%E6%97%A0%E9%9C%80%E4%BB%BB%E4%BD%95%E5%9B%BE%E6%A1%88%E5%B0%B1%E8%83%BD%E4%B8%80%E7%9C%BC%E8%BE%A8%E8%AE%A4%5D%E3%80%82%E6%89%80%E6%9C%89%E8%BE%B9%E7%BC%98%E9%87%87%E7%94%A8%E5%9C%86%E6%B6%A6%E5%80%92%E8%A7%92%E4%B8%8E%E5%85%89%E6%BB%91%E6%9B%B2%E9%9D%A2%E5%A4%84%E7%90%86%EF%BC%8C%E5%9C%A8%E5%85%89%E7%BA%BF%E4%B8%8B%E4%BA%A7%E7%94%9F%E4%BC%98%E9%9B%85%E7%9A%84%E6%8A%98%E5%B0%84%E6%95%88%E6%9E%9C%E3%80%82%E7%9B%B8%E6%9C%BA%E7%95%A5%E5%BE%AE%E5%80%BE%E6%96%9C%E6%91%86%E6%94%BE%EF%BC%8C%E4%BB%BF%E4%BD%9B%E6%BC%82%E6%B5%AE%E5%9C%A8%E6%B4%81%E5%87%80%E6%97%A0%E6%9A%87%E3%80%81%E6%97%A0%E7%BC%9D%E8%A1%94%E6%8E%A5%E7%9A%84%E6%B7%A1%E7%B1%B3%E7%99%BD%E6%88%96%E6%9E%81%E6%B5%85%E7%81%B0%E8%89%B2%E6%A3%9A%E6%8B%8D%E8%83%8C%E6%99%AF%E4%B8%8A%E6%96%B9%E3%80%82%0A%0A%E7%85%A7%E6%98%8E%E4%B8%BA%E6%98%8E%E4%BA%AE%E3%80%81%E5%B9%B2%E5%87%80%E7%9A%84%E4%B8%93%E4%B8%9A%E6%A3%9A%E6%8B%8D%E5%85%89%EF%BC%8C%E9%87%8D%E7%82%B9%E7%AA%81%E5%87%BA%E7%8E%BB%E7%92%83%E6%9D%90%E8%B4%A8%E7%9A%84%E9%80%8F%E6%98%8E%E6%80%A7%E3%80%81%E9%95%9C%E9%9D%A2%E5%8F%8D%E5%B0%84%E4%B8%8E%E6%8A%98%E5%B0%84%E7%89%B9%E6%80%A7%E3%80%82%E6%9C%BA%E8%BA%AB%E5%80%92%E8%A7%92%E3%80%81%E5%90%90%E7%89%87%E6%A7%BD%E8%BE%B9%E7%BC%98%E4%B8%8E%E9%95%9C%E5%A4%B4%E5%9C%86%E7%8E%AF%E5%A4%84%E5%91%88%E7%8E%B0%E9%94%90%E5%88%A9%E8%80%8C%E7%BB%86%E8%85%BB%E7%9A%84%E9%AB%98%E5%85%89%EF%BC%8C%E5%87%B8%E6%98%BE%E6%99%B6%E8%8E%B9%E8%B4%A8%E6%84%9F%E4%B8%8E%E5%A5%A2%E5%8D%8E%E8%A7%86%E8%A7%89%E3%80%82%E5%85%89%E7%BA%BF%E7%A9%BF%E9%80%8F%E7%8E%BB%E7%92%83%E6%9C%BA%E8%BA%AB%E5%86%85%E9%83%A8%E6%97%B6...) · *作者: [ZHO_ZHO_ZHO (@ZHO_ZHO_ZHO)](https://x.com/ZHO_ZHO_ZHO) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZHO_ZHO_ZHO/status/1992891830208508130?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-040)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [ZHO_ZHO_ZHO (@ZHO_ZHO_ZHO)](https://x.com/ZHO_ZHO_ZHO) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZHO_ZHO_ZHO/status/1992891830208508130?s=20) · 2026-12-05*
 
-#### NB3-041 · [扁平 Logo 转超逼真悬浮蓬松毛绒 3D 材质](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=fluffy-plush-fur-3d-logo-cutout)
+#### NB3-041 · [扁平 Logo 转超逼真悬浮蓬松毛绒 3D 材质](https://banana3.live/zh/prompts?prompt=nb3-041)
 
 `1:1` · `4K` · `透明底游戏资产与角色设定` `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=fluffy-plush-fur-3d-logo-cutout" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-041.jpg" alt="扁平 Logo 转超逼真悬浮蓬松毛绒 3D 材质" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-041" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-041.jpg" alt="扁平 Logo 转超逼真悬浮蓬松毛绒 3D 材质" width="380" /></a>
 
 保留品牌原有配色，将扁平矢量标志转化为柔软蓬松的毛绒立体公仔质感，悬浮于纯净浅灰棚拍空间中。
 
@@ -1199,13 +1204,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 特别适合秋冬季品牌换肤、社交媒体节日头像以及更具亲和力的官网装饰元素。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=fluffy-plush-fur-3d-logo-cutout) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-041&capability=transparent-cutout&scene=game-assets&prompt=%E5%B0%86%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E6%A0%87%E5%BF%97%E8%BD%AC%E6%8D%A2%E6%88%90%E4%B8%80%E4%B8%AA%E6%9F%94%E8%BD%AF%E8%93%AC%E6%9D%BE%E7%9A%843D%E7%AB%8B%E4%BD%93%E7%89%A9%E4%BD%93%E3%80%82%E4%BD%BF%E7%94%A8%E5%8E%9F%E6%9C%89%E9%A2%9C%E8%89%B2%E3%80%82%E8%AF%A5%E7%89%A9%E4%BD%93%E5%AE%8C%E5%85%A8%E8%A2%AB%E6%AF%9B%E5%8F%91%E8%A6%86%E7%9B%96%EF%BC%8C%E6%8B%A5%E6%9C%89%E8%B6%85%E9%80%BC%E7%9C%9F%E7%9A%84%E6%AF%9B%E5%8F%91%E7%BA%B9%E7%90%86%E5%92%8C%E6%9F%94%E5%92%8C%E7%9A%84%E9%98%B4%E5%BD%B1%E3%80%82%E5%AE%83%E4%BD%8D%E4%BA%8E%E5%B9%B2%E5%87%80%E7%9A%84%E6%B5%85%E7%81%B0%E8%89%B2%E8%83%8C%E6%99%AF%E4%B8%AD%E5%A4%AE%EF%BC%8C%E8%BD%BB%E6%9F%94%E5%9C%B0%E6%BC%82%E6%B5%AE%E5%9C%A8%E7%A9%BA%E4%B8%AD%E3%80%82%E9%A3%8E%E6%A0%BC%E8%B6%85%E7%8E%B0%E5%AE%9E%E3%80%81%E8%A7%A6%E6%84%9F%E4%B8%B0%E5%AF%8C%E4%B8%94%E7%8E%B0%E4%BB%A3%EF%BC%8C%E8%90%A5%E9%80%A0%E5%87%BA%E8%88%92%E9%80%82%E5%92%8C%E8%B6%A3%E5%91%B3%E7%9B%8E%E7%84%B6%E7%9A%84%E6%84%9F%E8%A7%89%E3%80%82%E9%87%87%E7%94%A8%E6%91%84%E5%BD%B1%E6%A3%9A%E7%81%AF%E5%85%89%E5%92%8C%E9%AB%98%E5%88%86%E8%BE%A8%E7%8E%87%E6%B8%B2%E6%9F%93%E3%80%82) · *作者: [toolfolio (@toolfolio)](https://x.com/toolfolio) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/toolfolio/status/1992847853212012705?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-041)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [toolfolio (@toolfolio)](https://x.com/toolfolio) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/toolfolio/status/1992847853212012705?s=20) · 2026-12-05*
 
-#### NB3-042 · [扁平标志转哑光充气气球 3D 膨胀质感图标](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-inflatable-balloon-3d-logo-render)
+#### NB3-042 · [扁平标志转哑光充气气球 3D 膨胀质感图标](https://banana3.live/zh/prompts?prompt=nb3-042)
 
 `1:1` · `4K` · `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-inflatable-balloon-3d-logo-render" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-042.jpg" alt="扁平标志转哑光充气气球 3D 膨胀质感图标" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-042" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-042.jpg" alt="扁平标志转哑光充气气球 3D 膨胀质感图标" width="380" /></a>
 
 将上传 Logo 转化为饱满有弹性的哑光充气抱枕质感，细腻还原面料缝线褶皱与柔和体积光影。
 
@@ -1215,13 +1220,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合新品趣味发布、社区活动徽章以及官网首屏悬浮装饰资产，干净浅底方便去背使用。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-inflatable-balloon-3d-logo-render) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-042&capability=transparent-cutout&scene=ui-design-canvas&prompt=%E5%B0%86%E9%99%84%E4%BB%B6%E4%B8%AD%E7%9A%84%E6%A0%87%E5%BF%97%E5%88%B6%E4%BD%9C%E6%88%90%E4%B8%80%E4%B8%AA%E9%AB%98%E5%88%86%E8%BE%A8%E7%8E%87%E7%9A%843D%E6%B8%B2%E6%9F%93%E5%9B%BE%EF%BC%8C%E5%BD%A2%E7%8A%B6%E5%BA%94%E4%B8%BA%E5%85%85%E6%B0%94%E8%93%AC%E6%9D%BE%E7%9A%84%E7%89%A9%E4%BD%93%E3%80%82%E5%BD%A2%E7%8A%B6%E5%BA%94%E5%91%88%E7%8E%B0%E6%9F%94%E8%BD%AF%E9%A5%B1%E6%BB%A1%E7%9A%84%E6%95%88%E6%9E%9C%EF%BC%8C%E5%A6%82%E5%90%8C%E6%AF%9B%E7%BB%92%E6%B0%94%E7%90%83%E6%88%96%E5%85%85%E6%B0%94%E7%8E%A9%E5%85%B7%E3%80%82%E4%BD%BF%E7%94%A8%E5%85%89%E6%BB%91%E7%9A%84%E5%93%91%E5%85%89%E7%BA%B9%E7%90%86%EF%BC%8C%E5%B9%B6%E6%B7%BB%E5%8A%A0%E7%BB%86%E5%BE%AE%E7%9A%84%E7%BB%87%E7%89%A9%E8%A4%B6%E7%9A%B1%E5%92%8C%E7%BC%9D%E7%BA%BF%EF%BC%8C%E4%BB%A5%E7%AA%81%E5%87%BA%E5%85%85%E6%B0%94%E6%95%88%E6%9E%9C%E3%80%82%E7%89%A9%E4%BD%93%E5%BA%94%E7%95%A5%E5%B8%A6%E5%BC%B9%E6%80%A7%EF%BC%8C%E5%B9%B6%E8%BE%85%E4%BB%A5%E6%9F%94%E5%92%8C%E7%9A%84%E9%98%B4%E5%BD%B1%E5%92%8C%E5%85%89%E7%BA%BF%EF%BC%8C%E4%BB%A5%E5%A2%9E%E5%BC%BA%E4%BD%93%E7%A7%AF%E6%84%9F%E5%92%8C%E7%9C%9F%E5%AE%9E%E6%84%9F%E3%80%82%E5%B0%86%E5%85%B6%E6%94%BE%E7%BD%AE%E5%9C%A8%E7%AE%80%E6%B4%81%E7%9A%84%E8%83%8C%E6%99%AF%EF%BC%88%E6%B5%85%E7%81%B0%E8%89%B2%EF%BC%89%E4%B8%8A%E3%80%82) · *作者: [gizakdag (@gizakdag)](https://x.com/gizakdag) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/gizakdag/status/1992847853212012705?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-042)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [gizakdag (@gizakdag)](https://x.com/gizakdag) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/gizakdag/status/1992847853212012705?s=20) · 2026-12-05*
 
-#### NB3-043 · [童趣 3D 等距黏土风节庆悬浮资产边框页](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=whimsical-3d-isometric-clay-diorama-frame)
+#### NB3-043 · [童趣 3D 等距黏土风节庆悬浮资产边框页](https://banana3.live/zh/prompts?prompt=nb3-043)
 
 `16:9` · `4K` · `透明底游戏资产与角色设定` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=whimsical-3d-isometric-clay-diorama-frame" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-043.jpg" alt="童趣 3D 等距黏土风节庆悬浮资产边框页" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-043" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-043.jpg" alt="童趣 3D 等距黏土风节庆悬浮资产边框页" width="380" /></a>
 
 画面底部铺陈低多边形雪景，四周环绕樱桃红与冰蓝 3D 黏土质感礼盒、拐杖糖与星星，中央留出大面积纯色圆形文案区。
 
@@ -1231,13 +1236,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 中央大圆形纯色留白极其适合直接叠加标题、活动倒计时或游戏弹窗 UI。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=whimsical-3d-isometric-clay-diorama-frame) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-043&capability=transparent-cutout&scene=game-assets&prompt=%E5%85%85%E6%BB%A1%E7%AB%A5%E8%B6%A3%E7%9A%84+3D+%E7%AD%89%E8%B7%9D%E8%A7%86%E8%A7%92%E5%9C%A3%E8%AF%9E%E4%B8%BB%E9%A2%98%E6%BC%94%E7%A4%BA%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1%EF%BC%9A%E7%94%BB%E9%9D%A2%E5%BA%95%E9%83%A8%E4%B8%BA%E4%BD%8E%E5%A4%9A%E8%BE%B9%E5%BD%A2%E5%BE%AE%E7%BC%A9%E9%9B%AA%E5%9C%B0%E6%99%AF%E8%A7%82%EF%BC%8C%E5%9B%9B%E5%91%A8%E7%8E%AF%E7%BB%95%E6%82%AC%E6%B5%AE%E7%9A%84%E9%A3%8E%E6%A0%BC%E5%8C%96+3D+%E7%A4%BC%E7%89%A9%E7%9B%92%E3%80%81%E6%8B%90%E6%9D%96%E7%B3%96%E4%B8%8E%E5%8F%91%E5%85%89%E6%98%9F%E6%98%9F%EF%BC%8C%E5%9C%A8%E7%94%BB%E9%9D%A2%E6%AD%A3%E4%B8%AD%E9%A2%84%E7%95%99%E5%A4%A7%E9%9D%A2%E7%A7%AF%E7%BA%AF%E8%89%B2%E5%9C%86%E5%BD%A2%E7%95%99%E7%99%BD%E5%8C%BA%E5%9F%9F%E7%94%A8%E4%BA%8E%E6%8E%92%E7%89%88%E6%A0%87%E9%A2%98%E6%96%87%E6%A1%88%E3%80%82%E9%85%8D%E8%89%B2%E9%87%87%E7%94%A8%E6%98%8E%E5%BF%AB%E7%9A%84%E6%A8%B1%E6%A1%83%E7%BA%A2%E3%80%81%E4%BA%AE%E9%9D%92%E8%93%9D%E4%B8%8E%E9%9B%AA%E7%99%BD%E8%89%B2%EF%BC%8C%E8%B6%A3%E5%91%B3%E9%BB%8F%E5%9C%9F%E6%8B%9F%E6%80%81%EF%BC%88Claymorphism%EF%BC%89%E6%9D%90%E8%B4%A8%EF%BC%8C%E6%9F%94%E5%92%8C%E9%98%B4%E5%BD%B1%EF%BC%8C%E9%AB%98%E5%93%81%E8%B4%A8+3D+%E6%B8%B2%E6%9F%93%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/whimsical-3d-isometric-christmas) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-043)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/whimsical-3d-isometric-christmas) · 2026-12-05*
 
-#### NB3-044 · [macOS 轻拟物圆角矩形（Squircle）应用图标设计](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=macos-light-skeuomorphic-squircle-app-icon)
+#### NB3-044 · [macOS 轻拟物圆角矩形（Squircle）应用图标设计](https://banana3.live/zh/prompts?prompt=nb3-044)
 
 `1:1` · `4K` · `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=macos-light-skeuomorphic-squircle-app-icon" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-044.jpg" alt="macOS 轻拟物圆角矩形（Squircle）应用图标设计" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-044" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-044.jpg" alt="macOS 轻拟物圆角矩形（Squircle）应用图标设计" width="380" /></a>
 
 居中生成单枚符合 macOS App Store 规范的超椭圆图标，连续曲率圆角平滑细腻，四周留白规范便于一键导出透明底。
 
@@ -1247,13 +1252,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 替换应用名称与主体元素，几分钟即可为独立开发产品产出媲美 Apple Design Award 的桌面端图标。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=macos-light-skeuomorphic-squircle-app-icon) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-044&capability=transparent-cutout&scene=ui-design-canvas&prompt=%E4%B8%BA%E5%90%8D%E4%B8%BA+%27Bichon+Shop%27+%E7%9A%84%E5%BA%94%E7%94%A8%E8%AE%BE%E8%AE%A1%E4%B8%80%E6%9E%9A+macOS+%E6%A1%8C%E9%9D%A2%E5%BA%94%E7%94%A8%E5%9B%BE%E6%A0%87%EF%BC%9A%E5%8D%95%E4%B8%AA%E5%B1%85%E4%B8%AD%E6%91%86%E6%94%BE%E7%9A%84%E8%B6%85%E6%A4%AD%E5%9C%86%EF%BC%88Squircle%EF%BC%89%E5%9B%BE%E6%A0%87%EF%BC%8C%E6%8B%A5%E6%9C%89%E5%B9%B3%E6%BB%91%E8%BF%9E%E7%BB%AD%E5%9C%86%E8%A7%92%E6%9B%B2%E7%8E%87%EF%BC%8C%E5%8D%A0%E7%BA%AF%E7%99%BD%E7%94%BB%E5%B8%83%E7%BA%A6+80%25+%E9%9D%A2%E7%A7%AF%E5%B9%B6%E4%BF%9D%E7%95%99%E8%A7%84%E8%8C%83%E5%9B%9B%E5%91%A8%E5%AE%89%E5%85%A8%E8%BE%B9%E8%B7%9D%E3%80%82%E9%87%87%E7%94%A8%E7%8E%B0%E4%BB%A3%E8%BD%BB%E6%8B%9F%E7%89%A9+macOS+App+Store+%E7%BE%8E%E5%AD%A6%E9%A3%8E%E6%A0%BC%EF%BC%8C%E7%BB%86%E8%8A%82%E7%B2%BE%E8%87%B4%E7%AB%8B%E4%BD%93%EF%BC%8C%E7%94%BB%E9%9D%A2%E4%BB%85%E5%8C%85%E5%90%AB%E8%BF%99%E4%B8%80%E6%9E%9A%E7%8B%AC%E7%AB%8B%E5%9B%BE%E6%A0%87%E3%80%82) · *作者: [iamaiistudio (@iamaiistudio)](https://x.com/iamaiistudio) · [freestylefly/awesome-gpt-image-2](https://x.com/iamaiistudio/status/2071923809788285125) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-044)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [iamaiistudio (@iamaiistudio)](https://x.com/iamaiistudio) · [freestylefly/awesome-gpt-image-2](https://x.com/iamaiistudio/status/2071923809788285125) · 2026-12-05*
 
-#### NB3-045 · [旅行照片转金属烤漆纪念珐琅徽章（景为主、人为点缀）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=travel-souvenir-enamel-pin-badge-cutout)
+#### NB3-045 · [旅行照片转金属烤漆纪念珐琅徽章（景为主、人为点缀）](https://banana3.live/zh/prompts?prompt=nb3-045)
 
 `3:4` · `4K` · `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=travel-souvenir-enamel-pin-badge-cutout" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-045.jpg" alt="旅行照片转金属烤漆纪念珐琅徽章（景为主、人为点缀）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-045" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-045.jpg" alt="旅行照片转金属烤漆纪念珐琅徽章（景为主、人为点缀）" width="380" /></a>
 
 将参考风景或打卡照转化为精致金属掐丝珐琅胸针，以标志性地貌地标为主体骨架、人物按真实比例化为小巧点缀。
 
@@ -1263,13 +1268,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合游戏成就徽章、SaaS 社区荣誉勋章以及文旅品牌文创胸针打样。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=travel-souvenir-enamel-pin-badge-cutout) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-045&capability=transparent-cutout&scene=game-assets&prompt=%E5%B0%86%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%8F%82%E8%80%83%E7%85%A7%E7%89%87%E8%BD%AC%E5%8C%96%E4%B8%BA%E4%B8%80%E6%9E%9A%E7%B2%BE%E8%87%B4%E7%9A%84%E6%97%85%E8%A1%8C%E7%BA%AA%E5%BF%B5%E9%87%91%E5%B1%9E%E7%8F%90%E7%90%85%E5%BE%BD%E7%AB%A0%EF%BC%8C%E6%95%B4%E4%BD%93%E6%9E%84%E5%9B%BE%E4%B8%BA%E5%AE%8C%E6%95%B4%E5%BE%AE%E7%BC%A9%E5%9C%BA%E6%99%AF%E8%80%8C%E9%9D%9E%E5%AD%A4%E7%AB%8B%E5%8D%95%E7%89%A9%E3%80%82%E4%B8%BB%E4%BD%93%E5%B1%82%E7%BA%A7%EF%BC%9A%E7%85%A7%E7%89%87%E4%B8%AD%E5%85%B7%E4%BB%A3%E8%A1%A8%E6%80%A7%E7%9A%84%E5%9C%B0%E8%B2%8C%E3%80%81%E5%9C%B0%E5%BD%A2%E6%88%96%E5%9C%B0%E6%A0%87%E5%BB%BA%E7%AD%91%E6%9E%84%E6%88%90%E5%BE%BD%E7%AB%A0%E4%B8%BB%E4%BD%93%E5%B9%B6%E5%8D%A0%E6%8D%AE%E4%B8%BB%E8%A6%81%E8%A7%86%E8%A7%89%E9%9D%A2%E7%A7%AF%EF%BC%9B%E8%8B%A5%E5%8E%9F%E5%9B%BE%E5%90%AB%E6%9C%89%E4%BA%BA%E7%89%A9%EF%BC%8C%E5%88%99%E4%BF%9D%E7%95%99%E5%85%B6%E5%9C%A8%E6%99%AF%E8%A7%82%E4%B8%AD%E7%9C%9F%E5%AE%9E%E7%9B%B8%E5%AF%B9%E6%AF%94%E4%BE%8B%E7%9A%84%E5%B0%8F%E5%B7%A7%E7%AE%80%E5%8C%96%E8%BA%AB%E5%BD%B1%E4%BD%9C%E4%B8%BA%E7%82%B9%E7%BC%80%E3%80%82%E9%87%87%E7%94%A8%E6%B8%85%E6%99%B0%E5%87%B8%E8%B5%B7%E7%9A%84%E9%87%91%E5%B1%9E%E6%8E%90%E4%B8%9D%E8%BE%B9%E6%A1%86%E3%80%81%E9%A5%B1%E6%BB%A1%E5%85%89%E6%BB%91%E7%9A%84%E5%BD%A9%E8%89%B2%E7%83%A4%E6%BC%86%E5%A1%AB%E8%89%B2%E4%B8%8E%E7%9C%9F%E5%AE%9E%E9%87%91%E5%B1%9E%E5%BE%AE%E5%85%89%EF%BC%8C%E5%B9%B2%E5%87%80%E7%BA%AF%E5%BA%95%E8%BE%93%E5%87%BA%E4%BE%BF%E4%BA%8E%E7%9B%B4%E6%8E%A5%E6%8A%A0%E5%8F%96%E7%94%A8%E4%BA%8E%E5%95%86%E5%93%81%E5%91%A8%E8%BE%B9%E6%88%96%E6%B8%B8%E6%88%8F%E6%88%90%E5%B0%B1%E5%BE%BD%E7%AB%A0%E3%80%82) · *作者: [Emmma__0 (@Emmma__0)](https://x.com/Emmma__0) · [freestylefly/awesome-gpt-image-2](https://x.com/Emmma__0/status/2093194689222705645) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-045)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Emmma__0 (@Emmma__0)](https://x.com/Emmma__0) · [freestylefly/awesome-gpt-image-2](https://x.com/Emmma__0/status/2093194689222705645) · 2026-12-05*
 
-#### NB3-089 · [透明底 4×4 十六帧 16-Bit 像素风战斗精灵动画图集](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-4x4-16-bit-pixel-art-combat-sprite-sheet)
+#### NB3-089 · [透明底 4×4 十六帧 16-Bit 像素风战斗精灵动画图集](https://banana3.live/zh/prompts?prompt=nb3-089)
 
 `1:1` · `4K` · `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-4x4-16-bit-pixel-art-combat-sprite-sheet" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-089.jpg" alt="透明底 4×4 十六帧 16-Bit 像素风战斗精灵动画图集" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-089" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-089.jpg" alt="透明底 4×4 十六帧 16-Bit 像素风战斗精灵动画图集" width="380" /></a>
 
 将任意上传角色转化为可直接导入游戏引擎的 4×4 透明底像素战斗序列帧，严格锁定角色比例、地面基线与循环衔接。
 
@@ -1279,13 +1284,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 导出后在 Unity、Godot 或 Aseprite 中按 4×4 等分切图，即可直接运行 1.5 秒无缝循环的 2D 战斗动画。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=transparent-4x4-16-bit-pixel-art-combat-sprite-sheet) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-089&capability=transparent-cutout&scene=game-assets&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84%E8%A7%92%E8%89%B2%E5%8F%82%E8%80%83%E5%9B%BE%EF%BC%8C%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0%E7%9C%9F%E9%80%8F%E6%98%8E%E5%BA%95%EF%BC%88%E7%BA%AF+Alpha+%E9%80%8F%E6%98%8E%E9%80%9A%E9%81%93%EF%BC%8C%E4%B8%A5%E7%A6%81%E6%A3%8B%E7%9B%98%E6%A0%BC%E3%80%81%E7%BD%91%E6%A0%BC%E7%BA%BF%E3%80%81%E6%95%B0%E5%AD%97%E7%BC%96%E5%8F%B7%E6%88%96%E4%BB%BB%E4%BD%95%E8%83%8C%E6%99%AF%E6%9D%82%E7%89%A9%EF%BC%89%E7%9A%84+16-Bit+%E5%83%8F%E7%B4%A0%E6%B8%B8%E6%88%8F%E6%88%98%E6%96%97%E7%B2%BE%E7%81%B5%E5%9B%BE%E9%9B%86%E3%80%82%E4%B8%A5%E6%A0%BC%E6%8C%89+4+%E5%88%97+%C3%97+4+%E8%A1%8C%E5%85%B1+16+%E4%B8%AA%E7%AD%89%E5%A4%A7%E5%8D%95%E5%85%83%E6%A0%BC%E6%8E%92%E5%B8%83%EF%BC%88%E4%BB%8E%E5%B7%A6%E5%88%B0%E5%8F%B3%E3%80%81%E4%BB%8E%E4%B8%8A%E5%88%B0%E4%B8%8B%E6%92%AD%E6%94%BE%EF%BC%89%EF%BC%8C%E5%AE%8C%E6%95%B4%E5%91%88%E7%8E%B0%E4%B8%80%E6%AE%B5%E4%B8%9D%E6%BB%91%E5%BE%AA%E7%8E%AF%E7%9A%84%E6%88%98%E6%96%97%E5%8A%A8%E4%BD%9C%EF%BC%9A%E8%B5%B7%E6%89%8B%E6%88%92%E5%A4%87+%E2%86%92+%E8%93%84%E5%8A%9B%E5%89%8D%E6%91%87+%E2%86%92+%E4%BC%B4%E9%9A%8Fflowing+water-slash+energy+arcs%E7%9A%84%E6%8C%A5%E7%A0%8D%E6%94%BB%E5%87%BB+%E2%86%92+%E6%89%93%E5%87%BB%E5%B3%B0%E5%80%BC+%E2%86%92+%E7%89%B9%E6%95%88%E6%B6%88%E6%95%A3+%E2%86%92+%E9%A1%BA%E6%BB%91%E6%94%B6%E6%8B%9B%E8%A1%94%E6%8E%A5%E7%AC%AC+1+%E5%B8%A7%E3%80%82%E7%B2%BE%E5%87%86%E8%BF%98%E5%8E%9F%E8%A7%92%E8%89%B2%E7%9A%84%E5%8F%91%E5%9E%8B%E3%80%81%E6%9C%8D%E9%A5%B0%E8%8A%B1%E7%BA%B9%E3%80%81%E9%85%8D%E8%89%B2%E4%B8%8E%E6%AD%A6%E5%99%A8%E4%B8%BA+Q+%E7%89%88%E5%83%8F%E7%B4%A0%E6%AF%94%E4%BE%8B%EF%BC%8C%E5%83%8F%E7%B4%A0%E8%BE%B9%E7%BC%98%E9%94%90%E5%88%A9%EF%BC%8C%E5%9B%BA%E5%AE%9A%E6%9C%BA%E4%BD%8D%E4%B8%8E%E7%BB%9F%E4%B8%80%E5%9C%B0%E9%9D%A2%E5%9F%BA%E7%BA%BF%EF%BC%8C%E5%9B%9B%E5%91%A8%E4%BF%9D%E7%95%99%E5%85%85%E8%B6%B3%E9%80%8F%E6%98%8E%E7%95%99%E7%99%BD%E9%81%BF%E5%85%8D%E8%B7%A8%E6%A0%BC%E8%A3%81%E5%88%87%E3%80%82) · *作者: [Kiki (@Mayz1169)](https://x.com/Mayz1169) · [X / Twitter](https://x.com/Mayz1169/status/2097539942985728162) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-089)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Kiki (@Mayz1169)](https://x.com/Mayz1169) · [X / Twitter](https://x.com/Mayz1169/status/2097539942985728162) · 2026-12-05*
 
-#### NB3-090 · [哑光黏土质感 3D 潮玩角色图标（极简纯底可直接抠图）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-kneaded-clay-3d-character-icon-cutout)
+#### NB3-090 · [哑光黏土质感 3D 潮玩角色图标（极简纯底可直接抠图）](https://banana3.live/zh/prompts?prompt=nb3-090)
 
 `3:2` · `4K` · `透明底游戏资产与角色设定` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-kneaded-clay-3d-character-icon-cutout" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-090.jpg" alt="哑光黏土质感 3D 潮玩角色图标（极简纯底可直接抠图）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-090" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-090.jpg" alt="哑光黏土质感 3D 潮玩角色图标（极简纯底可直接抠图）" width="380" /></a>
 
 生成圆润软萌的哑光黏土潮玩风 3D 角色资产，纯色极简影棚背景便于一键透明抠图，适配 App 引导页与游戏吉祥物。
 
@@ -1295,13 +1300,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 只需替换主体与动作描述，即可批量生成风格统一的 App 空状态插画、品牌 IP 吉祥物或社群贴纸资产。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-kneaded-clay-3d-character-icon-cutout) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-090&capability=transparent-cutout&scene=game-assets&prompt=%E5%8F%AF%E7%88%B1%E7%9A%84+3D+%E5%93%91%E5%85%89%E6%89%8B%E6%8D%8F%E9%BB%8F%E5%9C%9F%E5%9B%BE%E6%A0%87%E9%A3%8E%E6%B8%B2%E6%9F%93%EF%BC%9Aa+streetwear+vinyl-toy+character+wearing+a+ribbed+purple+beanie%2C+teal+puffer+vest%2C+baggy+denim%2C+and+pink+sneakers%EF%BC%8C%E6%AD%A3%E5%9C%A8throwing+playful+rock-on+hand+signs+with+rosy+cheeks+and+cheerful+energy%E3%80%82%E5%9C%86%E6%B6%A6+Q+%E7%89%88%E6%BD%AE%E7%8E%A9%E6%AF%94%E4%BE%8B%EF%BC%8C%E6%9F%94%E5%92%8C%E9%9B%95%E5%A1%91%E8%A4%B6%E7%9A%B1%E7%BB%86%E8%8A%82%EF%BC%8C%E7%B2%BE%E7%BB%86%E5%91%88%E7%8E%B0%E6%AF%9B%E7%BA%BF%E5%B8%BD%E7%BB%87%E7%BA%B9%E4%B8%8E%E5%93%91%E5%85%89%E6%90%AA%E8%83%B6%E8%B4%A8%E6%84%9F%E5%AF%B9%E6%AF%94%EF%BC%8C%E7%82%B9%E7%BC%80%E8%96%B0%E8%A1%A3%E8%8D%89%E7%B4%AB%E3%80%81%E8%96%84%E8%8D%B7%E9%9D%92%E4%B8%8E%E6%B3%A1%E6%B3%A1%E7%B3%96%E7%B2%89%E9%AB%98%E9%A5%B1%E5%92%8C%E6%92%9E%E8%89%B2%E3%80%82%E4%B8%BB%E4%BD%93%E5%B1%85%E4%B8%AD%E5%AD%A4%E7%AB%8B%E4%BA%8E%E6%9E%81%E7%AE%80%E5%B9%B2%E5%87%80%E7%9A%84%E6%97%A0%E7%BC%9D%E7%BA%AF%E8%89%B2%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%EF%BC%8C%E6%9F%94%E5%92%8C%E6%BC%AB%E5%B0%84%E7%8E%AF%E5%A2%83%E5%85%89%E4%B8%8E%E7%BB%86%E8%85%BB%E8%84%9A%E5%BA%95%E6%8E%A5%E8%A7%A6%E9%98%B4%E5%BD%B1%EF%BC%8C%E7%9B%B2%E7%9B%92%E6%94%B6%E8%97%8F%E7%BA%A7%E7%8E%A9%E5%85%B7%E8%B4%A8%E6%84%9F%EF%BC%8C4...) · *作者: [Amira Zairi (@azed_ai)](https://x.com/azed_ai) · [X / Twitter](https://x.com/azed_ai/status/2128806280588669044) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-090)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Amira Zairi (@azed_ai)](https://x.com/azed_ai) · [X / Twitter](https://x.com/azed_ai/status/2128806280588669044) · 2026-12-05*
 
-#### NB3-105 · [米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-transparent-boucle-cutout)
+#### NB3-105 · [米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出](https://banana3.live/zh/prompts?prompt=tile-transparent-cutout)
 
 `4:3` · `2K` · `电商主图与商品精修` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-transparent-boucle-cutout" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-105.jpg" alt="米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-transparent-cutout" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-105.jpg" alt="米色羊羔绒单人沙发零白边透明背景 PNG 主体抠出" width="380" /></a>
 
 高精度提取米色羊羔绒单人沙发，输出纯正透明 Alpha 通道 PNG 主体素材，边缘细腻零白边。
 
@@ -1311,7 +1316,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 导出的透明 PNG 可直接拖进 OpenDesign 画布、PPT 或电商详情页模板复用。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-transparent-boucle-cutout) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-105&capability=transparent-cutout&scene=ecommerce-product&prompt=%E9%AB%98%E7%B2%BE%E5%BA%A6%E6%8F%90%E5%8F%96%E7%B1%B3%E8%89%B2%E7%BA%B9%E7%90%86%E7%BE%8A%E7%BE%94%E7%BB%92%E5%8D%95%E4%BA%BA%E6%B2%99%E5%8F%91%EF%BC%8C%E8%BE%93%E5%87%BA%E7%BA%AF%E6%AD%A3%E9%80%8F%E6%98%8E+Alpha+%E9%80%9A%E9%81%93+PNG+%E4%B8%BB%E4%BD%93%E7%B4%A0%E6%9D%90%EF%BC%8C%E5%AE%8C%E6%95%B4%E4%BF%9D%E7%95%99%E7%BB%87%E7%89%A9%E6%AF%9B%E7%BB%92%E8%BE%B9%E7%BC%98%E4%B8%94%E9%9B%B6%E7%99%BD%E8%BE%B9%E3%80%81%E9%9B%B6%E8%83%8C%E6%99%AF%E6%BA%A2%E8%89%B2%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-transparent-cutout)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
 
 </details>
 
@@ -1320,13 +1325,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 支持分层矢量 SVG 与原地文字编辑，可将平面包装精准贴合至弧形瓶身并同步生成物理光折射；移动画面物体时，地面投影与水面波纹倒影自动跟随更新。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=editable-svg-scene)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=svg-text-editor)** · [能力详解页](https://banana3.live/zh/features/svg-text-editor)
 
-#### NB3-006 · [弧形瓶身包装精准曲面贴合 + 物理联动焦散投影](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=editable-svg-curved-bottle-label-wrap)
+#### NB3-006 · [弧形瓶身包装精准曲面贴合 + 物理联动焦散投影](https://banana3.live/zh/prompts?prompt=nb3-006)
 
 `4:5` · `4K` · `电商主图与商品精修` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=editable-svg-curved-bottle-label-wrap" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="弧形瓶身包装精准曲面贴合 + 物理联动焦散投影" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-006" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-editable-svg-scene.png" alt="弧形瓶身包装精准曲面贴合 + 物理联动焦散投影" width="380" /></a>
 
 将平面标签按圆柱透视无缝包裹到磨砂玻璃瓶身，保留水珠折射与烫金压纹，且投影与光斑随瓶位动态跟随。
 
@@ -1336,13 +1341,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 设计师导出平面刀版 PNG 即可直接看立体包装实拍效果，免去 C4D 展 UV 和漫长渲染等待。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=editable-svg-curved-bottle-label-wrap) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-006&capability=editable-svg-scene&scene=ecommerce-product&prompt=%E5%B0%86%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%B9%B3%E9%9D%A2%E5%8C%85%E8%A3%85%E6%A0%87%E7%AD%BE%E6%97%A0%E7%95%B8%E5%8F%98%E6%9B%B2%E9%9D%A2%E8%B4%B4%E5%90%88%E8%87%B3+frosted+amber+apothecary+glass+bottle+with+condensation+beads+%E7%9A%84%E5%9C%86%E6%9F%B1%E7%93%B6%E8%BA%AB%EF%BC%8C%E6%A0%87%E7%AD%BE%E8%B4%A8%E6%84%9F%E8%A1%A8%E7%8E%B0%E4%B8%BA+textured+cotton+paper+stock+with+embossed+gold+foil+border%EF%BC%8C%E7%A1%AE%E4%BF%9D%E6%89%80%E6%9C%89%E5%B0%8F%E5%AD%97%E3%80%81%E6%9D%A1%E5%BD%A2%E7%A0%81%E4%B8%8E%E7%BB%86%E7%BA%BF%E6%9D%A1%E4%B8%A5%E6%A0%BC%E9%81%B5%E5%BE%AA%E5%9C%86%E6%9F%B1%E9%80%8F%E8%A7%86%E5%BC%A7%E5%BA%A6%E4%B8%8E%E8%BE%B9%E7%BC%98%E6%98%8E%E6%9A%97%E8%A1%B0%E5%87%8F%E3%80%82%E5%B0%86%E7%93%B6%E4%BD%93%E7%BD%AE%E4%BA%8E%E6%9A%96%E8%89%B2%E6%B4%9E%E7%9F%B3%E5%8F%B0%E9%9D%A2%EF%BC%8C%E5%90%AF%E7%94%A8+low+25-degree+morning+sun+casting+long+amber+caustic+shadow+to+the+right%EF%BC%8C%E4%BD%BF%E5%9C%B0%E9%9D%A2%E9%95%BF%E6%8A%95%E5%BD%B1%E4%B8%8E%E7%90%A5%E7%8F%80%E8%89%B2%E7%8E%BB%E7%92%83%E7%84%A6%E6%95%A3%E5%85%89%E6%96%91%E4%B8%8E%E7%93%B6%E8%BA%AB%E4%BD%8D%E7%BD%AE%E5%AE%9E%E6%97%B6%E7%89%A9%E7%90%86%E8%81%94%E5%8A%A8%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-006)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-046 · [四步原理科普扁平矢量信息图（热泵工作机制范例）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=four-step-heat-pump-vector-infographic)
+#### NB3-046 · [四步原理科普扁平矢量信息图（热泵工作机制范例）](https://banana3.live/zh/prompts?prompt=nb3-046)
 
 `1:1` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=four-step-heat-pump-vector-infographic" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-046.jpg" alt="四步原理科普扁平矢量信息图（热泵工作机制范例）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-046" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-046.jpg" alt="四步原理科普扁平矢量信息图（热泵工作机制范例）" width="380" /></a>
 
 采用深海蓝标题横幅、1–4 编号圆标、蓝橙双色极简机械矢量图与底部暖米色核心结论框，一图讲清复杂原理。
 
@@ -1352,13 +1357,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 直接替换 4 步标题与简图主题，就能批量产出高转发的公众号科普配图、产品官网机制图和课件插图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=four-step-heat-pump-vector-infographic) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-046&capability=editable-svg-scene&scene=explainer-ppt&prompt=%E8%AE%BE%E8%AE%A1%E4%B8%80%E5%BC%A0%E6%B8%85%E7%88%BD%E5%87%BA%E7%89%88%E7%BA%A7+1%3A1+%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E7%A7%91%E6%99%AE%E4%BF%A1%E6%81%AF%E5%9B%BE%EF%BC%9A%E9%A1%B6%E9%83%A8%E4%B8%BA%E5%9C%86%E8%A7%92%E6%B7%B1%E6%B5%B7%E8%93%9D%E6%A8%AA%E5%B9%85%EF%BC%88%230C4A7A%EF%BC%89%EF%BC%8C%E5%B1%85%E4%B8%AD%E5%A4%A7%E5%AD%97%E6%A0%87%E9%A2%98+%22HOW+A+HEAT+PUMP+WORKS%22%EF%BC%88%E5%85%B6%E4%B8%AD+%22HEAT+PUMP%22+%E4%BB%A5%E6%9A%96%E7%90%A5%E7%8F%80%E6%A9%99+%23F59E0B+%E9%AB%98%E4%BA%AE%EF%BC%89%E3%80%82%E7%BA%AF%E7%99%BD%E7%94%BB%E5%B8%83%E6%A8%AA%E5%90%91%E7%AD%89%E8%B7%9D%E6%8E%92%E5%B8%83+4+%E4%B8%AA%E7%BC%96%E5%8F%B7%E6%AD%A5%E9%AA%A4%EF%BC%881+%E5%90%B8%E6%94%B6%E7%83%AD%E9%87%8F%E3%80%812+%E5%8E%8B%E7%BC%A9%E5%8D%87%E6%B8%A9%E3%80%813+%E9%87%8A%E6%94%BE%E7%83%AD%E9%87%8F%E3%80%814+%E5%BE%AA%E7%8E%AF%E5%BE%80%E5%A4%8D%EF%BC%89%EF%BC%8C%E6%AF%8F%E6%AD%A5%E7%94%B1%E6%B7%B1%E8%93%9D%E5%9C%86%E6%A0%87%E3%80%81%E8%93%9D%E6%A9%99%E5%8F%8C%E8%89%B2%E6%89%81%E5%B9%B3%E6%9C%BA%E6%A2%B0%E7%9F%A2%E9%87%8F%E7%AE%80%E5%9B%BE%E3%80%81%E6%A9%99%E8%89%B2%E6%B5%81%E7%A8%8B%E7%AE%AD%E5%A4%B4%E4%B8%8E%E4%B8%89%E8%A1%8C%E6%B8%85%E6%99%B0%E6%97%A0%E8%A1%AC%E7%BA%BF%E8%AF%B4%E6%98%8E%E7%BB%84%E6%88%90%E3%80%82%E5%BA%95%E9%83%A8%E8%AE%BE%E7%BD%AE%E6%9A%96%E7%B1%B3%E8%89%B2%E5%9C%86%E8%A7%92%E7%BB%93%E8%AE%BA%E6%9D%A1%EF%BC%8C%E5%B7%A6%E4%BE%A7%E9%85%8D%E6%88%BF%E5%B1%8B%E6%95%A3%E7%83%AD%E5%9B%BE%E6%A0%87%EF%BC%8C%E5%8F%B3%E4%BE%A7%E5%8A%A0%E7%B2%97%E7%82%B9%E9%A2%98%E6%A0%B8%E5%BF%83%E5%8E%9F%E7%90%86%E4%B8%80%E5%8F%A5%E8%AF%9D%E3%80%82) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-046)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
 
-#### NB3-047 · [正交工程蓝图三视图（平面图 + 立面图 + 剖面图）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=orthographic-blueprint-plan-elevation-section)
+#### NB3-047 · [正交工程蓝图三视图（平面图 + 立面图 + 剖面图）](https://banana3.live/zh/prompts?prompt=nb3-047)
 
 `16:9` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=orthographic-blueprint-plan-elevation-section" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-047.jpg" alt="正交工程蓝图三视图（平面图 + 立面图 + 剖面图）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-047" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-047.jpg" alt="正交工程蓝图三视图（平面图 + 立面图 + 剖面图）" width="380" /></a>
 
 将上传物体或建筑精准转为无透视畸变的专业蓝图，同步呈现俯视平面、正立面与内部剖面精细白线制图。
 
@@ -1368,13 +1373,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 工业设计评审、建筑科普视频或科幻 UI 设定图均可直接调用，线条干净利于二次转矢量。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=orthographic-blueprint-plan-elevation-section) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-047&capability=editable-svg-scene&scene=explainer-ppt&prompt=%E4%B8%BA%E4%B8%8A%E4%BC%A0%E7%9A%84%E7%89%A9%E4%BD%93%E6%88%96%E5%BB%BA%E7%AD%91%E7%BB%98%E5%88%B6%E4%B8%80%E5%BC%A0%E4%B8%A5%E6%A0%BC%E5%AF%B9%E9%BD%90%E7%9A%84%E6%AD%A3%E4%BA%A4%E5%B7%A5%E7%A8%8B%E8%93%9D%E5%9B%BE%EF%BC%8C%E5%AE%8C%E6%95%B4%E5%91%88%E7%8E%B0%E9%A1%B6%E8%A7%86%E5%B9%B3%E9%9D%A2%E5%9B%BE%EF%BC%88Plan%EF%BC%89%E3%80%81%E6%AD%A3%E7%AB%8B%E9%9D%A2%E5%9B%BE%EF%BC%88Elevation%EF%BC%89%E4%B8%8E%E5%86%85%E9%83%A8%E5%89%96%E9%9D%A2%E5%9B%BE%EF%BC%88Section%EF%BC%89%E4%B8%89%E7%BB%84%E6%8A%95%E5%BD%B1%E3%80%82%E5%9C%A8%E6%B7%B1%E9%9D%92%E8%93%9D%E5%B7%A5%E7%A8%8B%E6%99%92%E5%9B%BE%E7%BA%B8%E5%BA%95%E8%89%B2%E4%B8%8A%E4%BB%A5%E9%94%90%E5%88%A9%E7%B2%BE%E5%87%86%E7%9A%84%E7%99%BD%E8%89%B2%E7%9F%A2%E9%87%8F%E7%BA%BF%E7%A8%BF%E5%8B%BE%E5%8B%92%E7%BB%93%E6%9E%84%E8%BD%AE%E5%BB%93%E3%80%81%E5%B0%BA%E5%AF%B8%E5%88%BB%E5%BA%A6%E3%80%81%E4%B8%AD%E5%BF%83%E8%BD%B4%E7%BA%BF%E4%B8%8E%E6%AF%94%E4%BE%8B%E5%B0%BA%EF%BC%8C%E6%97%A0%E4%BB%BB%E4%BD%95%E9%80%8F%E8%A7%86%E5%8F%98%E5%BD%A2%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/orthographic-blueprint-with-plan-elevation-and-section) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-047)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/orthographic-blueprint-with-plan-elevation-and-section) · 2026-12-05*
 
-#### NB3-048 · [苹果发布会极简主义产品发布 Keynote 幻灯片](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=apple-keynote-minimalist-product-launch-deck)
+#### NB3-048 · [苹果发布会极简主义产品发布 Keynote 幻灯片](https://banana3.live/zh/prompts?prompt=nb3-048)
 
 `16:9` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=apple-keynote-minimalist-product-launch-deck" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-048.jpg" alt="苹果发布会极简主义产品发布 Keynote 幻灯片" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-048" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-048.jpg" alt="苹果发布会极简主义产品发布 Keynote 幻灯片" width="380" /></a>
 
 纯黑与极简白双主题切换、超大 San Francisco 无衬线标题、一页一核心卖点与克制霓虹渐变，还原顶级发布会质感。
 
@@ -1384,13 +1389,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 新品发布、Product Hunt 宣发轮播图与官网首屏卖点卡片都能直接套用这套视觉语言。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=apple-keynote-minimalist-product-launch-deck) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-048&capability=editable-svg-scene&scene=explainer-ppt&prompt=%E6%89%93%E9%80%A0%E8%8B%B9%E6%9E%9C%E5%8F%91%E5%B8%83%E4%BC%9A%E6%9E%81%E7%AE%80%E4%B8%BB%E4%B9%89%E9%A3%8E%E6%A0%BC%E7%9A%84%E4%BA%A7%E5%93%81%E5%8F%91%E5%B8%83%E6%BC%94%E7%A4%BA%E5%B9%BB%E7%81%AF%E7%89%87%E4%BD%93%E7%B3%BB%EF%BC%9A%E5%8C%85%E5%90%AB%E7%BA%AF%E9%BB%91%E8%83%8C%E6%99%AF%E4%BB%85%E8%81%9A%E7%84%A6%E4%BA%A7%E5%93%81%E4%B8%BB%E8%A7%86%E8%A7%89%E7%9A%84%E5%BC%80%E5%9C%BA%E9%A1%B5%E3%80%81%E5%B7%A8%E5%9E%8B%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%A4%A7%E5%AD%97+%22Introducing+%5BProduct+Name%5D%22+%E4%BA%AE%E7%9B%B8%E9%A1%B5%E3%80%81%E6%AF%8F%E9%A1%B5%E4%BB%85%E8%81%9A%E7%84%A6%E4%B8%80%E4%B8%AA%E6%9D%80%E6%89%8B%E7%BA%A7%E5%8D%96%E7%82%B9%E5%B9%B6%E9%85%8D%E9%9C%87%E6%92%BC%E8%A7%86%E8%A7%89%E7%89%B9%E5%86%99%E7%9A%84%E5%8A%9F%E8%83%BD%E9%A1%B5%E3%80%81%E6%B8%85%E6%99%B0%E7%9A%84%E7%AB%9E%E5%93%81%E5%AF%B9%E6%AF%94%E8%A1%A8%E4%BB%A5%E5%8F%8A%E5%88%A9%E8%90%BD%E8%A1%8C%E5%8A%A8%E5%8F%B7%E5%8F%AC%E9%A1%B5%E3%80%82%E5%A4%A7%E9%87%8F%E7%95%99%E7%99%BD%EF%BC%8C%E9%87%87%E7%94%A8%E7%B1%BB+San+Francisco+%E7%8E%B0%E4%BB%A3%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%AD%97%E4%BD%93%EF%BC%8C%E9%BB%91%E7%99%BD%E4%B8%BB%E8%B0%83%E6%90%AD%E9%85%8D%E6%81%B0%E5%88%B0%E5%A5%BD%E5%A4%84%E7%9A%84%E8%8B%B9%E6%9E%9C%E5%85%89%E6%84%9F%E6%B8%90%E5%8F%98%E8%89%B2%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/product-launch-deck-in-apple-style-minimalism) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-048)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/product-launch-deck-in-apple-style-minimalism) · 2026-12-05*
 
-#### NB3-049 · [索尔·巴斯现代主义几何企业网络矢量版式](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=saul-bass-geometric-corporate-network-slide)
+#### NB3-049 · [索尔·巴斯现代主义几何企业网络矢量版式](https://banana3.live/zh/prompts?prompt=nb3-049)
 
 `16:9` · `4K` · `品牌海报与可编辑物料` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=saul-bass-geometric-corporate-network-slide" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-049.jpg" alt="索尔·巴斯现代主义几何企业网络矢量版式" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-049" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-049.jpg" alt="索尔·巴斯现代主义几何企业网络矢量版式" width="380" /></a>
 
 以海军蓝、芥末黄与纯白三色勾勒粗朗几何线条与抽象圆形网络符号，留出充裕留白适配演示标题叠加。
 
@@ -1400,13 +1405,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 几何元素纯粹、色块分明，非常适合导出后直接作为可编辑矢量底板用于企业级 PPT 或品牌手册。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=saul-bass-geometric-corporate-network-slide) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-049&capability=editable-svg-scene&scene=brand-poster&prompt=%E5%8F%97%E5%B9%B3%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%A4%A7%E5%B8%88%E7%B4%A2%E5%B0%94%C2%B7%E5%B7%B4%E6%96%AF%EF%BC%88Saul+Bass%EF%BC%89%E4%B8%AD%E4%B8%96%E7%BA%AA%E7%8E%B0%E4%BB%A3%E4%BC%81%E4%B8%9A%E8%AF%86%E5%88%AB%E4%BD%9C%E5%93%81%E5%90%AF%E5%8F%91%E7%9A%84%E6%9E%81%E7%AE%80%E5%AE%BD%E5%B1%8F%E6%BC%94%E7%A4%BA%E7%89%88%E5%BC%8F%EF%BC%9A%E5%88%A9%E8%90%BD%E7%9A%84%E5%87%A0%E4%BD%95%E5%9B%BE%E5%BD%A2%E3%80%81%E7%B2%97%E5%A3%AE%E6%9C%89%E5%8A%9B%E7%9A%84%E7%BA%BF%E6%9D%A1%E4%B8%8E%E6%8A%BD%E8%B1%A1%E5%90%8C%E5%BF%83%E5%9C%86%2F%E7%BD%91%E7%BB%9C%E8%BF%9E%E7%BB%93%E6%AF%8D%E9%A2%98%E3%80%82%E9%85%8D%E8%89%B2%E4%B8%A5%E6%A0%BC%E9%99%90%E5%AE%9A%E6%B5%B7%E5%86%9B%E8%93%9D%E3%80%81%E8%8A%A5%E6%9C%AB%E9%BB%84%E4%B8%8E%E7%BA%AF%E7%99%BD%EF%BC%8C%E6%9E%84%E5%9B%BE%E6%9E%81%E7%AE%80%E5%B9%B6%E9%A2%84%E7%95%99%E5%85%85%E8%B6%B3%E8%B4%9F%E7%A9%BA%E9%97%B4%E7%94%A8%E4%BA%8E%E6%8E%92%E7%89%88%E6%96%87%E5%AD%97%EF%BC%8C1960+%E5%B9%B4%E4%BB%A3%E7%8E%B0%E4%BB%A3%E4%B8%BB%E4%B9%89%E7%BA%AF%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E7%BE%8E%E5%AD%A6%EF%BC%8C%E9%80%82%E5%90%88%E4%B8%93%E4%B8%9A%E4%BC%81%E4%B8%9A%E5%B9%BB%E7%81%AF%E7%89%87%E3%80%81%E7%BB%93%E6%9E%84%E5%9B%BE%E8%A1%A8%E4%B8%8E%E8%A7%86%E8%A7%89%E5%B0%81%E9%A1%B5%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/saul-bass-style-with-the-corporate-network-geometric-look) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-049)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/saul-bass-style-with-the-corporate-network-geometric-look) · 2026-12-05*
 
-#### NB3-050 · [索尔·巴斯经典红黑剪纸风现代主义电影海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=saul-bass-cut-paper-graphic-poster)
+#### NB3-050 · [索尔·巴斯经典红黑剪纸风现代主义电影海报](https://banana3.live/zh/prompts?prompt=nb3-050)
 
 `16:9` · `4K` · `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=saul-bass-cut-paper-graphic-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-050.jpg" alt="索尔·巴斯经典红黑剪纸风现代主义电影海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-050" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-050.jpg" alt="索尔·巴斯经典红黑剪纸风现代主义电影海报" width="380" /></a>
 
 以深绯红、炭黑与米白高对比三色塑造锯齿手工剪纸剪影与不规则现代无衬线字形，极具戏剧张力与矢量扁平质感。
 
@@ -1416,13 +1421,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合悬疑/商业深度播客封面、演讲金句大字报与强辨识度专栏头图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=saul-bass-cut-paper-graphic-poster) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-050&capability=editable-svg-scene&scene=brand-poster&prompt=%E9%87%87%E7%94%A8%E7%B4%A2%E5%B0%94%C2%B7%E5%B7%B4%E6%96%AF%E3%80%8A%E6%A1%83%E8%89%B2%E8%A1%80%E6%A1%88%E3%80%8B%E6%A0%87%E5%BF%97%E6%80%A7%E5%B9%B3%E9%9D%A2%E8%AE%BE%E8%AE%A1%E9%A3%8E%E6%A0%BC%E7%9A%84%E4%B8%93%E4%B8%9A%E6%BC%94%E7%A4%BA%E4%B8%8E%E6%B5%B7%E6%8A%A5%E5%BA%95%E5%9B%BE%EF%BC%9A%E6%9E%81%E7%AE%80%E8%80%8C%E9%94%8B%E5%88%A9%E7%9A%84%E9%94%AF%E9%BD%BF%E7%8A%B6%E6%89%8B%E5%B7%A5%E5%89%AA%E7%BA%B8%E5%89%AA%E5%BD%B1%EF%BC%8C%E9%AB%98%E5%AF%B9%E6%AF%94%E5%BA%A6%E7%9A%84%E6%B7%B1%E7%BB%AF%E7%BA%A2%E3%80%81%E7%82%AD%E9%BB%91%E4%B8%8E%E7%B1%B3%E7%99%BD%E4%B8%89%E8%89%B2%E4%BD%93%E7%B3%BB%EF%BC%8C%E6%90%AD%E9%85%8D%E5%A4%A7%E8%83%86%E4%B8%8D%E8%A7%84%E5%88%99%E7%9A%84%E6%89%8B%E7%BB%98%E6%97%A0%E8%A1%AC%E7%BA%BF%E5%AD%97%E4%BD%93%E3%80%82%E7%BA%AF+2D+%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E7%BE%8E%E5%AD%A6%EF%BC%8C%E4%BF%9D%E7%95%99%E5%BE%AE%E5%A6%99%E7%9A%84%E6%89%8B%E5%B7%A5%E4%B8%8D%E5%AE%8C%E7%BE%8E%E8%BE%B9%E7%BC%98%E4%B8%8E%E7%BB%86%E8%85%BB%E7%BA%B8%E5%BC%A0%E8%82%8C%E7%90%86%EF%BC%8C%E8%B1%A1%E5%BE%81%E6%84%9F%E5%BC%BA%E4%B8%94%E9%AB%98%E5%BA%A6%E7%8E%B0%E4%BB%A3%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/saul-bass-style-with-the-classic-anatomy-of-a-murder-look) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-050)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/saul-bass-style-with-the-classic-anatomy-of-a-murder-look) · 2026-12-05*
 
-#### NB3-051 · [学术论文/长文档一键转结构化系统流程图](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=academic-paper-to-structured-flowchart)
+#### NB3-051 · [学术论文/长文档一键转结构化系统流程图](https://banana3.live/zh/prompts?prompt=nb3-051)
 
 `16:9` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=academic-paper-to-structured-flowchart" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-051.jpg" alt="学术论文/长文档一键转结构化系统流程图" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-051" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-051.jpg" alt="学术论文/长文档一键转结构化系统流程图" width="380" /></a>
 
 将硬核科研论文（如戴森群构建论文）或复杂系统文档提炼为节点清晰、流向明确的可视化逻辑流程图。
 
@@ -1432,13 +1437,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 将论文出处替换为任意技术白皮书、产品架构或研报摘要，快速生成论文解读视频与博客核心图解。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=academic-paper-to-structured-flowchart) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-051&capability=editable-svg-scene&scene=explainer-ppt&prompt=%E5%9B%BE%E7%A4%BA%E4%B8%BA%E6%A0%B9%E6%8D%AE%E8%AE%BA%E6%96%87+Armstrong%2C+S.%2C+%26+Sandberg%2C+A.+%282013%29.+Eternity+in+six+hours%3A+Intergalactic+spreading+of+intelligent+life+and+sharpening+the+Fermi+paradox.+Acta+Astronautica%2C+89%2C+1-13+%E6%9E%84%E5%BB%BA%E6%88%B4%E6%A3%AE%E7%BE%A4%E7%9A%84%E8%BF%87%E7%A8%8B%E3%80%82) · *作者: [anderssandberg (@anderssandberg)](https://x.com/anderssandberg) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/anderssandberg/status/1992259420118724677?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-051)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [anderssandberg (@anderssandberg)](https://x.com/anderssandberg) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/anderssandberg/status/1992259420118724677?s=20) · 2026-12-05*
 
-#### NB3-052 · [Neuro-AI 混合认知系统科技手册信息图](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=neuro-ai-hybrid-cognitive-system-infographic)
+#### NB3-052 · [Neuro-AI 混合认知系统科技手册信息图](https://banana3.live/zh/prompts?prompt=nb3-052)
 
 `1:1` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=neuro-ai-hybrid-cognitive-system-infographic" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-052.jpg" alt="Neuro-AI 混合认知系统科技手册信息图" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-052" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-052.jpg" alt="Neuro-AI 混合认知系统科技手册信息图" width="380" /></a>
 
 深色科技底板上呈现人脑与 AI 神经电路融合主视觉，四周环绕模块化数据面板与电光蓝/紫罗兰精细科学标注。
 
@@ -1448,13 +1453,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合 AI Agent 产品官网技术架构展示、大模型科普封面与科技媒体长文配图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=neuro-ai-hybrid-cognitive-system-infographic) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-052&capability=editable-svg-scene&scene=explainer-ppt&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0+1%3A1+%E6%96%B9%E5%BD%A2%E3%80%8CNeuro-AI+%E6%B7%B7%E5%90%88%E8%AE%A4%E7%9F%A5%E7%B3%BB%E7%BB%9F%E3%80%8D%E7%A7%91%E7%A0%94%E5%B7%A5%E7%A8%8B%E6%89%8B%E5%86%8C%E7%BA%A7%E4%BF%A1%E6%81%AF%E5%9B%BE%E3%80%82%E8%A7%86%E8%A7%89%E8%A7%84%E8%8C%83%EF%BC%9A%E6%B7%B1%E4%B8%AD%E6%80%A7%E6%9A%97%E8%B0%83%E8%83%8C%E6%99%AF%E5%8F%A0%E5%8A%A0%E5%8F%91%E5%85%89%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%E6%8B%93%E6%89%91%E7%BA%BF%EF%BC%8C%E9%85%8D%E8%89%B2%E9%87%87%E7%94%A8%E7%94%B5%E5%85%89%E8%93%9D%E3%80%81%E7%B4%AB%E7%BD%97%E5%85%B0%E3%80%81%E6%9F%94%E7%99%BD%E4%B8%8E%E9%87%91%E5%B1%9E%E9%93%B6%EF%BC%8C%E4%BC%98%E9%9B%85%E4%B8%A5%E8%B0%A8%E7%9A%84%E7%A7%91%E5%AD%A6%E6%8E%92%E7%89%88%E4%B8%8E%E6%A8%A1%E5%9D%97%E5%8C%96%E4%BF%A1%E6%81%AF%E9%9D%A2%E6%9D%BF%E3%80%82%E7%94%BB%E9%9D%A2%E4%B8%AD%E5%A4%AE%E4%B8%BA%E8%B6%85%E9%AB%98%E7%B2%BE%E5%BA%A6%E5%86%99%E5%AE%9E%E4%BA%BA%E8%84%91%E4%B8%8E+AI+%E8%8A%AF%E7%89%87%E7%94%B5%E8%B7%AF%E6%97%A0%E7%BC%9D%E8%9E%8D%E5%90%88%E6%B8%B2%E6%9F%93%E4%BD%93%EF%BC%8C%E5%9B%9B%E5%91%A8%E4%BB%A5%E7%BB%86%E7%BA%BF%E6%A0%87%E6%B3%A8%E6%84%9F%E7%9F%A5%E8%BE%93%E5%85%A5%E3%80%81%E6%8E%A8%E7%90%86%E5%BC%95%E6%93%8E%E3%80%81%E8%AE%B0%E5%BF%86%E5%AD%98%E5%82%A8%E4%B8%8E%E5%8F%8D%E9%A6%88%E9%97%AD%E7%8E%AF%E5%9B%9B%E5%A4%A7%E5%8A%9F%E8%83%BD%E6%A8%A1%E5%9D%97%EF%BC%8C%E7%A7%91%E6%8A%80%E6%84%9F%E4%B8%8E%E4%B8%93%E4%B8%9A%E5%8F%AF%E8%AF%BB%E6%80%A7%E5%85%BC%E5%A4%87%E3%80%82) · *作者: [YaZoraiz (@YaZoraiz)](https://x.com/YaZoraiz) · [freestylefly/awesome-gpt-image-2](https://x.com/YaZoraiz/status/2052968427514708371) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-052)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [YaZoraiz (@YaZoraiz)](https://x.com/YaZoraiz) · [freestylefly/awesome-gpt-image-2](https://x.com/YaZoraiz/status/2052968427514708371) · 2026-12-05*
 
-#### NB3-091 · [日式文创风极简扁平矢量城市建筑旅行海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=minimalist-flat-vector-architectural-city-travel-poster)
+#### NB3-091 · [日式文创风极简扁平矢量城市建筑旅行海报](https://banana3.live/zh/prompts?prompt=nb3-091)
 
 `3:4` · `4K` · `品牌海报与可编辑物料` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=minimalist-flat-vector-architectural-city-travel-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-091.jpg" alt="日式文创风极简扁平矢量城市建筑旅行海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-091" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-091.jpg" alt="日式文创风极简扁平矢量城市建筑旅行海报" width="380" /></a>
 
 以干净克制的扁平矢量线条、空气感淡蓝与奶油米色块，结合五大城市在地元素与杂志级留白衬线排版，直出可矢量化旅行海报。
 
@@ -1464,13 +1469,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 纯平色块与均匀描边非常适合后续转 SVG 编辑或分层改字，常用于文旅海报、PPT 章节封面与城市联名明信片。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=minimalist-flat-vector-architectural-city-travel-poster) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-091&capability=editable-svg-scene&scene=brand-poster&prompt=%E4%B8%BA%E3%80%8CIstanbul%2C+T%C3%BCrkiye%E3%80%8D%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0%E9%AB%98%E7%BA%A7%E6%9E%81%E7%AE%80%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E6%97%85%E8%A1%8C%E6%B5%B7%E6%8A%A5%EF%BC%8C3%3A4+%E7%AB%96%E7%89%88%E6%9E%84%E5%9B%BE%E3%80%82%E5%9B%B4%E7%BB%95%E4%BA%94%E5%A4%A7%E7%9C%9F%E5%AE%9E%E5%9C%A8%E5%9C%B0%E5%85%83%E7%B4%A0%E6%9E%84%E5%BB%BA%E4%B8%93%E5%B1%9E%E7%94%BB%E9%9D%A2%EF%BC%9A1%EF%BC%89%E4%B8%80%E5%BA%A7%E6%9E%81%E5%85%B7%E8%BE%A8%E8%AF%86%E5%BA%A6%E7%9A%84%E5%9F%8E%E5%B8%82%E6%A0%B8%E5%BF%83%E5%9C%B0%E6%A0%87%E5%A4%A9%E9%99%85%E7%BA%BF%EF%BC%9B2%EF%BC%89%E5%BD%93%E5%9C%B0%E7%89%B9%E8%89%B2%E4%BA%A4%E9%80%9A%E5%B7%A5%E5%85%B7%EF%BC%88%E5%A6%82%E6%B8%A1%E8%BD%AE%E6%88%96%E7%94%B5%E8%BD%A6%EF%BC%89%EF%BC%9B3%EF%BC%893%E2%80%935+%E4%B8%AA%E6%B2%BF%E6%BB%A8%E6%B0%B4%E6%AD%A5%E9%81%93%E6%82%A0%E9%97%B2%E9%A9%BB%E8%B6%B3%E7%9A%84%E5%B0%8F%E6%AF%94%E4%BE%8B%E4%BA%BA%E7%89%A9%EF%BC%9B4%EF%BC%89%E5%8E%9F%E7%94%9F%E8%8A%B1%E5%8D%89%E7%BB%BF%E6%A4%8D%EF%BC%9B5%EF%BC%89%E8%87%AA%E7%84%B6%E5%BC%80%E9%98%94%E7%9A%84%E5%9F%8E%E5%B8%82%E8%A7%86%E8%A7%92%E3%80%82%E5%9C%A8%E5%B7%A6%E4%B8%8A%E8%A7%92%E5%A4%A7%E7%89%87%E5%B9%B2%E5%87%80%E7%95%99%E7%99%BD%E7%9A%84%E5%A4%A9%E7%A9%BA%E5%8C%BA%E5%9F%9F%EF%BC%8C%E4%BD%BF%E7%94%A8%E4%BC%98%E9%9B%85%E5%85%8B%E5%88%B6%E7%9A%84%E6%9D%82%E5%BF%97%E8%A1%AC%E7%BA%BF%E5%AD%97%E4%BD%93%E6%8E%92%E7%89%88%E3%80%8CIstanbul%2C+T%C3%BCrkiye%E3%80%8D%E5%8F%8A%E5%89%AF%E6%A0%87%E9%A2%98%E3%80%8CWhere+Two+Worlds+Meet%E3%80%8D%E3%80%82%E6%97%A5%E5%BC%8F%E9%AB%98%E7%BA%A7%E6%96%87%E5%88%9B%E4%B8%8E%E5%95%86%E4%B8%9A%E6%8F%92%E7%94%BB%E7%9F%A2%E9%87%8F%E7%BE%8E%E5%AD%A6%EF%BC%8C%E7%BA%BF%E6%9D%A1%E7%B2%97%E7%BB%86%E5%9D%87%E5%8C%80%EF%BC%8C%E7%BA%AF%E5%B9%B3%E8%89%B2%E5%9D%97%E6%97%A0%E5%86%99%E5%AE%9E%E6%B8%90%E5%8F%98%EF%BC%8C%E9%85%8D%E8%89%B2%E7%BB%9F%E4%B8%80%E4%B8%BA%E6%B7%A1%E7%B2%89%E8%93%9D%E3%80%81%E6%9A%96%E8%B1%A1%E7%89%99%E7%B1%B3%E3%80%81%E4%BD%8E%E9%A5%B1%E5%92%8C%E8%B5%A4%E9%99%B6%E4%B8%8E%E7%81%B0%E7%BB%BF%E8%89%B2%E3%80%82) · *作者: [Yasmina Ai (@aiwithyasmina)](https://x.com/aiwithyasmina) · [X / Twitter](https://x.com/aiwithyasmina/status/2091349007922778211) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-091)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Yasmina Ai (@aiwithyasmina)](https://x.com/aiwithyasmina) · [X / Twitter](https://x.com/aiwithyasmina/status/2091349007922778211) · 2026-12-05*
 
-#### NB3-092 · [赛博霓虹透明亚克力精雕立体名片（表面精准蚀刻排版）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=engraved-crystal-clear-holographic-acrylic-business-card)
+#### NB3-092 · [赛博霓虹透明亚克力精雕立体名片（表面精准蚀刻排版）](https://banana3.live/zh/prompts?prompt=nb3-092)
 
 `3:2` · `4K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=engraved-crystal-clear-holographic-acrylic-business-card" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-092.jpg" alt="赛博霓虹透明亚克力精雕立体名片（表面精准蚀刻排版）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-092" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-092.jpg" alt="赛博霓虹透明亚克力精雕立体名片（表面精准蚀刻排版）" width="380" /></a>
 
 在手指捏持的无边框透明亚克力卡片表面精准蚀刻品牌 Logo、矢量联系图标与文字层级，边缘泛起蓝粉紫全息霓虹辉光。
 
@@ -1480,13 +1485,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 可额外上传一张企业 Logo 参考图，模型会将真实品牌图形以激光蚀刻质感精准贴合在透明亚克力表面。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=engraved-crystal-clear-holographic-acrylic-business-card) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-092&capability=editable-svg-scene&scene=brand-poster&prompt=%E8%B5%9B%E5%8D%9A%E6%9C%AA%E6%9D%A5%E7%BE%8E%E5%AD%A6%E8%B6%85%E5%86%99%E5%AE%9E%E5%BE%AE%E8%B7%9D%E6%91%84%E5%BD%B1%EF%BC%9A%E4%B8%80%E5%8F%AA%E5%B7%A6%E6%89%8B%E6%8D%8F%E6%8C%81%E7%9D%80%E4%B8%80%E5%BC%A0%E6%A8%AA%E5%90%91%E6%97%A0%E8%BE%B9%E6%A1%86%E6%B0%B4%E6%99%B6%E9%80%8F%E6%98%8E%E4%BA%9A%E5%85%8B%E5%8A%9B%E5%90%8D%E7%89%87%EF%BC%88%E6%A0%87%E5%87%86+3.5%C3%972+%E8%8B%B1%E5%AF%B8%E6%AF%94%E4%BE%8B%EF%BC%89%EF%BC%8C%E5%8D%A0%E6%8D%AE%E7%94%BB%E9%9D%A2%E4%B8%BB%E4%BD%93%E3%80%82%E5%90%8D%E7%89%87%E5%9C%86%E8%A7%92%E8%BE%B9%E7%BC%98%E9%80%8F%E5%87%BA%E6%9F%94%E5%92%8C%E7%9A%84%E7%94%B5%E5%85%89%E8%93%9D%E3%80%81%E5%93%81%E7%BA%A2%E4%B8%8E%E7%B4%AB%E7%BD%97%E5%85%B0%E6%B8%90%E5%8F%98%E9%9C%93%E8%99%B9%E5%85%89%E6%99%95%EF%BC%8C%E5%B9%B6%E5%9C%A8%E6%B7%B1%E8%89%B2%E8%99%9A%E5%8C%96%E7%A7%91%E6%8A%80%E8%83%8C%E6%99%AF%E8%A1%AC%E6%89%98%E4%B8%8B%E4%BA%8E%E6%8C%87%E5%B0%96%E6%8A%95%E5%B0%84%E5%87%BA%E7%9C%9F%E5%AE%9E%E5%BD%A9%E8%89%B2%E5%8F%8D%E5%85%89%E3%80%82%E5%90%8D%E7%89%87%E9%80%8F%E6%98%8E%E8%A1%A8%E9%9D%A2%E7%B2%BE%E5%AF%86%E6%BF%80%E5%85%89%E8%9A%80%E5%88%BB%E6%B8%85%E6%99%B0%E6%98%93%E8%AF%BB%E7%9A%84%E5%95%86%E4%B8%9A%E6%8E%92%E7%89%88%EF%BC%9A%E5%B7%A6%E4%B8%8A%E8%A7%92%E4%B8%BA%E5%93%81%E7%89%8C%E5%9B%BE%E6%A0%87%E4%B8%8E%E3%80%8COpenAI%E3%80%8D%EF%BC%8C%E4%B8%AD%E5%B7%A6%E4%B8%BA%E3%80%8CSam+Altman%E3%80%8D%E4%B8%8E%E8%81%8C%E4%BD%8D%E3%80%8CCEO%E3%80%8D%EF%BC%8C%E5%8F%B3%E4%BE%A7%E6%95%B4%E9%BD%90%E6%8E%92%E5%B8%83%E7%94%B5%E8%AF%9D%E3%80%81%E9%82%AE%E7%AE%B1%E3%80%81%E5%AE%98%E7%BD%91%E4%B8%8E+X+%E8%B4%A6%E5%8F%B7%E7%9F%A2%E9%87%8F%E5%9B%BE%E6%A0%87%E4%BF%A1%E6%81%AF%EF%BC%8C%E5%BA%95%E9%83%A8%E5%B1%85%E4%B8%AD%E5%88%BB%E6%9C%89%E6%A0%87%E8%AF%AD%E3%80%8CAdvancing+safe+AGI+for+humanity%E3%80%8D%E3%80%82) · *作者: [宝玉 (@dotey)](https://x.com/dotey) · [X / Twitter](https://x.com/dotey/status/1996091290509832533) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-092)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [宝玉 (@dotey)](https://x.com/dotey) · [X / Twitter](https://x.com/dotey/status/1996091290509832533) · 2026-12-05*
 
-#### NB3-106 · [影棚创作者手持精华铝瓶：支持曲面贴标与可编辑 SVG 卖点层](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-svg-creator-serum-bottle)
+#### NB3-106 · [影棚创作者手持精华铝瓶：支持曲面贴标与可编辑 SVG 卖点层](https://banana3.live/zh/prompts?prompt=tile-svg-poster)
 
 `16:9` · `2K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-svg-creator-serum-bottle" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-106.jpg" alt="影棚创作者手持精华铝瓶：支持曲面贴标与可编辑 SVG 卖点层" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-svg-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-106.jpg" alt="影棚创作者手持精华铝瓶：支持曲面贴标与可编辑 SVG 卖点层" width="380" /></a>
 
 专业影棚测评创作者手持银色精华铝瓶，支持瓶身曲面文字贴合与可编辑 SVG 卖点叠加层。
 
@@ -1496,13 +1501,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 极适合作为 YouTube 封面与信息流首图，文字层导出 SVG 后可随时做 A/B 卖点测试。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-svg-creator-serum-bottle) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-106&capability=editable-svg-scene&scene=ecommerce-product&prompt=%E4%B8%93%E4%B8%9A%E6%9A%97%E8%B0%83%E5%BD%B1%E6%A3%9A%E6%B5%8B%E8%AF%84%E5%88%9B%E4%BD%9C%E8%80%85%E5%BE%AE%E7%AC%91%E6%89%8B%E6%8C%81%E9%93%B6%E8%89%B2%E6%8B%89%E4%B8%9D%E9%93%9D%E7%93%B6%E7%B2%BE%E5%8D%8E%EF%BC%8C%E6%9F%94%E5%85%89%E7%AE%B1%E8%BD%AE%E5%BB%93%E5%85%89%E6%89%93%E4%BA%AE%E9%87%91%E5%B1%9E%E8%B4%A8%E6%84%9F%EF%BC%8C%E7%93%B6%E8%BA%AB%E6%94%AF%E6%8C%81%E6%9B%B2%E9%9D%A2%E6%A0%87%E7%AD%BE%E8%87%AA%E7%84%B6%E5%BC%AF%E6%8A%98%E8%B4%B4%E5%90%88%EF%BC%8C%E7%94%BB%E9%9D%A2%E5%B7%A6%E4%BE%A7%E9%A2%84%E7%95%99%E5%B9%B2%E5%87%80%E8%B4%9F%E7%A9%BA%E9%97%B4%E7%94%A8%E4%BA%8E%E5%8F%A0%E5%8A%A0%E5%8F%AF%E7%BC%96%E8%BE%91+SVG+%E5%8D%96%E7%82%B9%E6%A0%87%E9%A2%98%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-svg-poster)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
 
-#### NB3-111 · [琉璃质感高端香氛一句话整套电商上架图与 SVG 卖点卡](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-glass-fragrance-kit)
+#### NB3-111 · [琉璃质感高端香氛一句话整套电商上架图与 SVG 卖点卡](https://banana3.live/zh/prompts?prompt=tile-agent-ecom)
 
 `16:9` · `2K` · `电商主图与商品精修` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-glass-fragrance-kit" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-111.jpg" alt="琉璃质感高端香氛一句话整套电商上架图与 SVG 卖点卡" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-agent-ecom" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-111.jpg" alt="琉璃质感高端香氛一句话整套电商上架图与 SVG 卖点卡" width="380" /></a>
 
 为琉璃质感高端香氛生成电商上架套图：透明底主图、桌面物理折射光影与可编辑 SVG 卖点卡。
 
@@ -1512,7 +1517,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 搭配 Agent 套图模式一次出齐主图、卖点信息图与投放广告图，大幅压缩新品上架周期。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-glass-fragrance-kit) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-111&capability=editable-svg-scene&scene=ecommerce-product&prompt=%E4%B8%BA%E7%90%89%E7%92%83%E8%B4%A8%E6%84%9F%E6%89%8B%E5%B7%A5%E5%90%B9%E5%88%B6%E9%AB%98%E7%AB%AF%E9%A6%99%E6%B0%9B%E7%94%9F%E6%88%90%E6%95%B4%E5%A5%97%E7%94%B5%E5%95%86%E4%B8%8A%E6%9E%B6%E8%A7%86%E8%A7%89%EF%BC%9A%E6%A1%8C%E9%9D%A2%E7%9C%9F%E5%AE%9E%E7%84%A6%E6%95%A3%E6%8A%98%E5%B0%84%E5%85%89%E5%BD%B1%E3%80%81%E9%80%8F%E6%98%8E%E5%BA%95%E4%B8%BB%E5%9B%BE%E4%BB%A5%E5%8F%8A%E9%85%8D%E5%A5%97%E6%9E%81%E7%AE%80%E6%8E%92%E7%89%88%E7%9A%84%E5%8F%AF%E7%BC%96%E8%BE%91+SVG+%E5%95%86%E5%93%81%E5%8D%96%E7%82%B9%E8%A7%84%E6%A0%BC%E5%8D%A1%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-agent-ecom)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
 
 </details>
 
@@ -1521,13 +1526,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 借助模型内置深度图与表面法线理解，将棚拍图无缝重打为黄金时刻逆光、赛博霓虹或火把点光源，并让新植入商品自带接触阴影与环境反射。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=depth-relighting)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=depth-relight)** · [能力详解页](https://banana3.live/zh/features/depth-relight)
 
-#### NB3-007 · [深度图感知黄金时刻重打光 + 大理石台面物理植入](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=depth-relighting-golden-hour-skincare-insertion)
+#### NB3-007 · [深度图感知黄金时刻重打光 + 大理石台面物理植入](https://banana3.live/zh/prompts?prompt=nb3-007)
 
 `4:5` · `4K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=depth-relighting-golden-hour-skincare-insertion" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="深度图感知黄金时刻重打光 + 大理石台面物理植入" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-007" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-depth-relighting.png" alt="深度图感知黄金时刻重打光 + 大理石台面物理植入" width="380" /></a>
 
 剥离原白底棚拍平光，依据深度图与表面法线给精华瓶重打百叶窗暖阳逆光，自动生成接触阴影与瓶液透光。
 
@@ -1537,13 +1542,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 只需 1 张普通白底 SKU 图 + 1 张环境图，即可替代高价外景实拍，细节真实到看不出合成痕迹。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=depth-relighting-golden-hour-skincare-insertion) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-007&capability=depth-relighting&scene=ecommerce-product&prompt=%E5%90%AF%E7%94%A8%E6%B7%B1%E5%BA%A6%E6%98%A0%E5%B0%84%E4%B8%8E%E8%A1%A8%E9%9D%A2%E6%B3%95%E7%BA%BF%E9%87%8D%E6%89%93%E5%85%89%EF%BC%9A%E5%B0%86%E4%B8%8A%E4%BC%A0%E7%9A%84%E7%99%BD%E5%BA%95%E6%A3%9A%E6%8B%8D%E7%B2%BE%E5%8D%8E%E7%93%B6%E7%89%A9%E7%90%86%E6%A4%8D%E5%85%A5%E5%88%B0+wet+honed+travertine+bathroom+vanity+beside+a+linen+towel%E3%80%82%E5%BD%BB%E5%BA%95%E5%89%A5%E7%A6%BB%E5%8E%9F%E5%9B%BE%E5%B9%B3%E6%B7%A1%E6%9F%94%E5%85%89%E7%AE%B1%E7%85%A7%E6%98%8E%EF%BC%8C%E6%94%B9%E7%94%A8+3200K+golden+hour+rim+light+streaming+through+Venetian+blinds+%E6%B2%BF%E7%93%B6%E8%BA%AB%E6%9B%B2%E9%9D%A2%E4%B8%8E%E6%BB%B4%E7%AE%A1%E9%87%91%E5%B1%9E%E5%9C%88%E9%87%8D%E5%A1%91%E9%AB%98%E5%85%89%E8%BD%AE%E5%BB%93%EF%BC%9B%E5%9C%A8%E7%93%B6%E5%BA%95%E7%B2%BE%E7%A1%AE%E7%94%9F%E6%88%90%E6%8E%A5%E8%A7%A6%E7%8E%AF%E5%A2%83%E5%85%89%E9%81%AE%E8%94%BD%EF%BC%88Contact+AO%EF%BC%89%E3%80%81%E8%B4%B4%E5%90%88%E7%93%B6%E8%BA%AB%E5%BC%A7%E5%BA%A6%E7%9A%84%E7%99%BE%E5%8F%B6%E7%AA%97%E6%9D%A1%E7%BA%B9%E9%98%B4%E5%BD%B1%EF%BC%8C%E4%BB%A5%E5%8F%8A%E7%90%A5%E7%8F%80%E8%89%B2%E6%B6%B2%E4%BD%93%E5%86%85%E9%83%A8%E7%9A%84%E6%9A%96%E8%B0%83%E6%AC%A1%E8%A1%A8%E9%9D%A2%E9%80%8F%E5%B0%84%E5%85%89%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-007)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-053 · [哑光黑骑行水壶湿润玄武岩雾气轮廓重打光](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-black-cycling-bottle-volcanic-rim-light)
+#### NB3-053 · [哑光黑骑行水壶湿润玄武岩雾气轮廓重打光](https://banana3.live/zh/prompts?prompt=nb3-053)
 
 `4:3` · `4K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-black-cycling-bottle-volcanic-rim-light" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-053.jpg" alt="哑光黑骑行水壶湿润玄武岩雾气轮廓重打光" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-053" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-053.jpg" alt="哑光黑骑行水壶湿润玄武岩雾气轮廓重打光" width="380" /></a>
 
 以冷调逆光穿透薄雾勾勒滚花防滑瓶身与冷凝水珠高光，倒映在湿滑火山石台面上，后景虚化公路车与骑行头盔。
 
@@ -1553,13 +1558,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 户外、3C 硬件与运动消费品的主图标杆布光，可直接作为商品详情页首图或视频带货起始帧。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matte-black-cycling-bottle-volcanic-rim-light) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-053&capability=depth-relighting&scene=ecommerce-product&prompt=%E9%AB%98%E7%AB%AF%E6%88%B7%E5%A4%96%E5%95%86%E4%B8%9A%E4%BA%A7%E5%93%81%E4%B8%BB%E5%9B%BE%E6%91%84%E5%BD%B1%EF%BC%9A%E4%B8%80%E5%8F%AA%E6%B5%81%E7%BA%BF%E5%9E%8B%E5%93%91%E5%85%89%E9%BB%91%E4%BF%9D%E6%B8%A9%E9%AA%91%E8%A1%8C%E6%B0%B4%E5%A3%B6%EF%BC%88%E4%B8%AD%E6%AE%B5%E5%B8%A6%E7%B2%BE%E5%AF%86%E8%8F%B1%E5%BD%A2%E6%BB%9A%E8%8A%B1%E9%98%B2%E6%BB%91%E7%BA%B9%E3%80%81%E7%93%B6%E5%8F%A3%E9%85%8D%E6%8B%89%E4%B8%9D%E6%9E%AA%E7%81%B0%E9%87%91%E5%B1%9E%E7%8E%AF%EF%BC%89%EF%BC%8C%E7%A8%B3%E7%AB%8B%E4%BA%8E%E6%B9%BF%E6%B6%A6%E7%9A%84%E6%B7%B1%E8%89%B2%E7%81%AB%E5%B1%B1%E7%8E%84%E6%AD%A6%E5%B2%A9%E5%8F%B0%E9%9D%A2%E4%B8%8A%E3%80%82%E9%87%87%E7%94%A8%E6%9E%81%E5%85%B7%E6%88%8F%E5%89%A7%E5%BC%A0%E5%8A%9B%E7%9A%84%E5%86%B7%E8%B0%83%E9%80%86%E5%85%89%E7%A9%BF%E9%80%8F%E6%BC%82%E6%B5%AE%E6%99%A8%E9%9B%BE%EF%BC%8C%E6%B2%BF%E7%93%B6%E8%BA%AB%E5%9C%86%E6%9F%B1%E8%BE%B9%E7%BC%98%E4%B8%8E%E7%BB%86%E8%85%BB%E5%86%B7%E5%87%9D%E6%B0%B4%E7%8F%A0%E5%8B%BE%E5%8B%92%E9%94%90%E5%88%A9%E8%BD%AE%E5%BB%93%E9%AB%98%E5%85%89%EF%BC%8C%E5%B9%B6%E5%9C%A8%E6%B9%BF%E6%BB%91%E7%9F%B3%E9%9D%A2%E4%B8%8A%E5%BD%A2%E6%88%90%E7%9C%9F%E5%AE%9E%E5%80%92%E5%BD%B1%E3%80%82%E8%83%8C%E6%99%AF%E5%8F%B3%E4%BE%A7%E6%B5%85%E6%99%AF%E6%B7%B1%E8%99%9A%E5%8C%96%E5%93%91%E5%85%89%E9%BB%91%E5%85%AC%E8%B7%AF%E8%BD%A6%E5%BC%AF%E6%8A%8A%E3%80%81%E9%80%8F%E6%B0%94%E9%AA%91%E8%A1%8C%E5%A4%B4%E7%9B%94%E4%B8%8E%E8%A3%85%E5%A4%87%E5%8C%85%EF%BC%8C%E8%B4%A8%E6%84%9F%E5%86%B7%E5%B3%BB%E7%A1%AC%E6%A0%B8%E3%80%82) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-053)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
 
-#### NB3-054 · [晨雾梯田日出电影感全景首帧（多层次 Z 轴空气透视）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=misty-dawn-rice-terraces-cinematic-keyframe)
+#### NB3-054 · [晨雾梯田日出电影感全景首帧（多层次 Z 轴空气透视）](https://banana3.live/zh/prompts?prompt=nb3-054)
 
 `16:9` · `4K` · `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=misty-dawn-rice-terraces-cinematic-keyframe" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-054.jpg" alt="晨雾梯田日出电影感全景首帧（多层次 Z 轴空气透视）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-054" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-054.jpg" alt="晨雾梯田日出电影感全景首帧（多层次 Z 轴空气透视）" width="380" /></a>
 
 左上角初升朝阳穿透远山鞍部，前景露珠草叶、中景镜面水田与戴斗笠农人剪影沿 Z 轴雾气层层递进。
 
@@ -1569,13 +1574,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 极其适合作为图生视频（I2V）纪录片开场空镜、文旅品牌宣传片首帧或冥想氛围视觉。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=misty-dawn-rice-terraces-cinematic-keyframe) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-054&capability=depth-relighting&scene=video-keyframe&prompt=%E7%94%B5%E5%BD%B1%E7%BA%A7%E5%B9%BF%E8%A7%92%E7%A9%BA%E9%95%9C%E5%AE%9A%E6%A0%BC%E7%94%BB%E9%9D%A2%EF%BC%9A%E7%A0%B4%E6%99%93%E6%97%B6%E5%88%86%E8%A2%AB%E6%B5%81%E5%8A%A8%E5%B1%B1%E8%B0%B7%E6%99%A8%E9%9B%BE%E8%BD%BB%E7%BA%B1%E7%AC%BC%E7%BD%A9%E7%9A%84%E5%B1%82%E5%8F%A0%E9%AB%98%E5%B1%B1%E6%A2%AF%E7%94%B0%E3%80%82%E5%B7%A6%E4%B8%8A%E8%A7%92%E4%BD%8E%E8%A7%92%E5%BA%A6%E6%9A%96%E9%87%91%E6%9C%9D%E9%98%B3%E5%88%9A%E5%88%9A%E8%B6%8A%E8%BF%87%E8%BF%9C%E5%B1%B1%E5%9E%AD%E5%8F%A3%EF%BC%8C%E5%85%89%E7%BA%BF%E8%BD%BB%E6%8B%82%E5%89%8D%E6%99%AF%E5%B8%A6%E6%99%B6%E8%8E%B9%E9%9C%B2%E7%8F%A0%E7%9A%84%E8%8D%89%E5%8F%B6%EF%BC%8C%E5%B0%86%E6%B3%A8%E6%BB%A1%E5%B1%B1%E6%B3%89%E7%9A%84%E6%A2%AF%E7%94%B0%E6%B0%B4%E9%9D%A2%E6%98%A0%E7%85%A7%E6%88%90%E5%86%B7%E9%93%B6%E8%93%9D%E8%89%B2%E9%95%9C%E9%9D%A2%E3%80%82%E4%B8%AD%E6%99%AF%E7%94%B0%E5%9F%82%E4%B8%8A%E8%B5%B0%E8%BF%87%E4%B8%80%E4%BD%8D%E5%A4%B4%E6%88%B4%E6%96%97%E7%AC%A0%E7%9A%84%E5%AD%A4%E8%BA%AB%E5%86%9C%E4%BA%BA%E5%89%AA%E5%BD%B1%EF%BC%8C%E8%BF%9C%E5%A4%84%E9%9D%92%E7%81%B0%E7%BE%A4%E5%B1%B1%E5%9C%A8%E8%87%AA%E7%84%B6%E7%A9%BA%E6%B0%94%E9%80%8F%E8%A7%86%E4%B8%8E%E6%99%A8%E9%9B%BE%E4%B8%AD%E5%B1%82%E5%B1%82%E6%B7%A1%E5%87%BA%EF%BC%8C%E6%9E%81%E5%85%B7%E7%BA%AA%E5%BD%95%E7%89%87%E7%BA%A7%E7%A9%BA%E9%97%B4%E6%B7%B1%E5%BA%A6%E4%B8%8E%E7%94%B5%E5%BD%B1%E8%B4%A8%E6%84%9F%E3%80%82) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-054)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
 
-#### NB3-055 · [自然侧窗光陶艺师工作室杂志感人像](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=window-lit-ceramic-artist-natural-portrait)
+#### NB3-055 · [自然侧窗光陶艺师工作室杂志感人像](https://banana3.live/zh/prompts?prompt=nb3-055)
 
 `3:4` · `4K` · `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=window-lit-ceramic-artist-natural-portrait" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-055.jpg" alt="自然侧窗光陶艺师工作室杂志感人像" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-055" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-055.jpg" alt="自然侧窗光陶艺师工作室杂志感人像" width="380" /></a>
 
 左侧高窗柔和自然光精准塑形人物五官、亚麻围裙织纹与沾泥双手，暖赭石墙面营造真实匠人纪录片质感。
 
@@ -1585,13 +1590,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合独立品牌创始人故事页、手作电商品牌大片以及极具亲和力的口播视频首帧底图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=window-lit-ceramic-artist-natural-portrait) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-055&capability=depth-relighting&scene=video-keyframe&prompt=%E8%87%AA%E7%84%B6%E7%BA%AA%E5%AE%9E%E6%9D%82%E5%BF%97%E9%A3%8E%E4%BA%BA%E5%83%8F%E6%91%84%E5%BD%B1%EF%BC%9A%E4%B8%80%E4%BD%8D%E7%95%99%E7%9D%80%E5%BE%AE%E5%8D%B7%E6%B7%B1%E8%89%B2%E7%9F%AD%E5%8F%91%E7%9A%84%E5%A5%B3%E6%80%A7%E9%99%B6%E8%89%BA%E5%B8%88%E8%BA%AB%E5%A4%84%E6%B4%92%E6%BB%A1%E8%87%AA%E7%84%B6%E5%85%89%E7%9A%84%E9%99%B6%E8%89%BA%E5%B7%A5%E4%BD%9C%E5%AE%A4%EF%BC%8C%E8%BA%AB%E7%A9%BF%E7%B2%97%E9%92%88%E7%BB%87%E7%82%AD%E7%81%B0%E7%BE%8A%E6%AF%9B%E8%A1%AB%E4%B8%8E%E5%81%9A%E6%97%A7%E5%8E%9F%E8%89%B2%E4%BA%9A%E9%BA%BB%E5%9B%B4%E8%A3%99%EF%BC%8C%E6%B2%BE%E6%BB%A1%E9%99%B6%E6%B3%A5%E7%9A%84%E5%8F%8C%E6%89%8B%E6%AD%A3%E8%BD%BB%E6%9F%94%E6%8F%89%E6%8D%8F%E4%B8%80%E5%B0%8F%E5%9D%97%E6%B9%BF%E6%B6%A6%E9%99%B6%E5%9C%9F%E3%80%82%E5%B7%A6%E4%BE%A7%E9%AB%98%E5%A4%A7%E6%A0%BC%E7%AA%97%E5%B0%84%E5%85%A5%E6%9F%94%E5%92%8C%E6%96%B9%E5%90%91%E6%80%A7%E8%87%AA%E7%84%B6%E5%85%89%EF%BC%8C%E7%B2%BE%E5%87%86%E5%8B%BE%E5%8B%92%E9%9D%A2%E9%83%A8%E8%BD%AE%E5%BB%93%E3%80%81%E7%9C%9F%E5%AE%9E%E6%AF%9B%E5%AD%94%E8%B4%A8%E6%84%9F%E4%B8%8E%E7%B2%97%E4%BA%9A%E9%BA%BB%E7%BA%B9%E7%90%86%EF%BC%9B%E8%83%8C%E6%99%AF%E4%B8%BA%E6%B8%A9%E6%9A%96%E4%BD%8E%E9%A5%B1%E5%92%8C%E8%B5%AD%E7%9F%B3%E8%89%B2%E6%8A%B9%E7%81%B0%E5%A2%99%E4%B8%8E%E8%99%9A%E5%8C%96%E7%9A%84%E5%8E%9F%E6%9C%A8%E6%90%81%E6%9D%BF%E9%99%B6%E5%99%A8%EF%BC%8C%E6%AF%AB%E6%97%A0+AI+%E7%A3%A8%E7%9A%AE%E6%84%9F%E3%80%82) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-055)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
 
-#### NB3-056 · [冷调浓雾幽暗森林徒步者氛围感大片](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=moody-misty-forest-hiker-atmospheric-lighting)
+#### NB3-056 · [冷调浓雾幽暗森林徒步者氛围感大片](https://banana3.live/zh/prompts?prompt=nb3-056)
 
 `16:9` · `4K` · `视频首帧修复与商品替换` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=moody-misty-forest-hiker-atmospheric-lighting" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-056.jpg" alt="冷调浓雾幽暗森林徒步者氛围感大片" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-056" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-056.jpg" alt="冷调浓雾幽暗森林徒步者氛围感大片" width="380" /></a>
 
 厚重层次感森林浓雾叠加低饱和灰蓝电影调色，孤身户外徒步者身着机能冲锋衣隐现于林间，氛围神秘深邃。
 
@@ -1601,13 +1606,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 宽屏构图自带大面积暗调雾气负空间，用作户外冲锋衣品牌首屏、发布会章节封面或短片开场帧极佳。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=moody-misty-forest-hiker-atmospheric-lighting) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-056&capability=depth-relighting&scene=video-keyframe&prompt=%E5%86%B7%E5%B3%BB%E6%B0%9B%E5%9B%B4%E6%84%9F%E6%88%B7%E5%A4%96%E7%BA%AA%E5%AE%9E%E6%91%84%E5%BD%B1%EF%BC%9A%E5%8E%9A%E9%87%8D%E4%B8%94%E5%85%B7%E7%A9%BA%E9%97%B4%E5%B1%82%E6%AC%A1%E7%9A%84%E6%B5%93%E9%9B%BE%E7%AC%BC%E7%BD%A9%E5%B9%BD%E6%9A%97%E5%86%B7%E6%9D%89%E6%A3%AE%E6%9E%97%EF%BC%8C%E4%BD%8E%E9%A5%B1%E5%92%8C%E8%93%9D%E7%81%B0%E8%89%B2%E5%BD%B1%E8%B0%83%EF%BC%8C%E7%94%BB%E9%9D%A2%E4%B8%AD%E7%9F%97%E7%AB%8B%E7%9D%80%E4%B8%80%E4%BD%8D%E8%BA%AB%E7%9D%80%E9%AB%98%E7%AB%AF%E6%9C%BA%E8%83%BD%E6%88%B7%E5%A4%96%E8%A3%85%E5%A4%87%E7%9A%84%E5%BE%92%E6%AD%A5%E8%80%85%E5%89%AA%E5%BD%B1%EF%BC%8C%E7%94%B5%E5%BD%B1%E7%BA%A7%E5%86%B7%E8%B0%83%E6%95%A3%E5%B0%84%E5%85%89%E5%BD%B1%E7%A9%BF%E9%80%8F%E6%A0%91%E5%86%A0%EF%BC%8C%E8%90%A5%E9%80%A0%E5%AD%A4%E7%8B%AC%E3%80%81%E6%8E%A2%E7%B4%A2%E4%B8%8E%E7%A5%9E%E7%A7%98%E6%83%85%E7%BB%AA%E5%BC%A0%E5%8A%9B%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/moody-outdoor-photography) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-056)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/moody-outdoor-photography) · 2026-12-05*
 
-#### NB3-057 · [35mm 柯达 Portra 胶片感暖调漏光户外生活摄影](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=analog-35mm-kodak-portra-film-lighting)
+#### NB3-057 · [35mm 柯达 Portra 胶片感暖调漏光户外生活摄影](https://banana3.live/zh/prompts?prompt=nb3-057)
 
 `16:9` · `4K` · `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=analog-35mm-kodak-portra-film-lighting" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-057.jpg" alt="35mm 柯达 Portra 胶片感暖调漏光户外生活摄影" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-057" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-057.jpg" alt="35mm 柯达 Portra 胶片感暖调漏光户外生活摄影" width="380" /></a>
 
 细腻 35mm 胶片颗粒、柔和柯达 Portra 暖色调、边缘轻度漏光与角落复古日期戳，还原真实抓拍的温度与松弛感。
 
@@ -1617,13 +1622,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 用于生活方式品牌社媒种草、独立音乐封面或温情向广告片首帧，立刻消除数码僵硬感。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=analog-35mm-kodak-portra-film-lighting) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-057&capability=depth-relighting&scene=video-keyframe&prompt=%E5%A4%8D%E5%8F%A4+35mm+%E6%A8%A1%E6%8B%9F%E8%83%B6%E7%89%87%E6%91%84%E5%BD%B1%E7%BE%8E%E5%AD%A6%EF%BC%9A%E6%88%B7%E5%A4%96%E8%87%AA%E7%84%B6%E6%8A%93%E6%8B%8D%E7%9A%84%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F%E5%BE%92%E6%AD%A5%E7%9E%AC%E9%97%B4%EF%BC%8C%E7%BB%86%E8%85%BB%E8%83%B6%E7%89%87%E9%A2%97%E7%B2%92%E3%80%81%E7%94%BB%E8%BE%B9%E8%BD%BB%E5%BE%AE%E6%9A%96%E8%89%B2%E6%BC%8F%E5%85%89%E3%80%81%E8%A7%92%E8%90%BD%E5%8D%B0%E6%9C%89%E5%A4%8D%E5%8F%A4%E6%A9%99%E7%BA%A2%E8%89%B2%E6%97%A5%E6%9C%9F%E6%88%B3%EF%BC%8C%E9%87%87%E7%94%A8%E6%9F%94%E5%92%8C%E4%BD%8E%E9%A5%B1%E5%92%8C%E6%9F%AF%E8%BE%BE+Portra+%E8%83%B6%E7%89%87%E8%89%B2%E7%9B%98%EF%BC%8C%E5%BE%AE%E5%BE%AE%E6%9F%94%E7%84%A6%EF%BC%8C%E5%85%85%E6%BB%A1%E6%80%80%E6%97%A7%E7%9C%9F%E5%AE%9E%E7%9A%84%E7%94%B5%E5%BD%B1%E7%94%9F%E6%B4%BB%E6%B0%94%E6%81%AF%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/analog-film-photography-aesthetic) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-057)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/analog-film-photography-aesthetic) · 2026-12-05*
 
-#### NB3-058 · [深夜手机屏幕冷光照明沙发肖像（单实用光源重打光）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=late-night-phone-glow-sofa-portrait-relight)
+#### NB3-058 · [深夜手机屏幕冷光照明沙发肖像（单实用光源重打光）](https://banana3.live/zh/prompts?prompt=nb3-058)
 
 `3:4` · `4K` · `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=late-night-phone-glow-sofa-portrait-relight" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-058.jpg" alt="深夜手机屏幕冷光照明沙发肖像（单实用光源重打光）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-058" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-058.jpg" alt="深夜手机屏幕冷光照明沙发肖像（单实用光源重打光）" width="380" /></a>
 
 在昏暗深夜客厅中仅以手持手机屏幕作为主实用光源，精准呈现冷白屏光在镜框、面部与家居织物上的柔和衰减。
 
@@ -1633,13 +1638,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 极佳的「实用光源（Practical Light）」范本，适合深夜陪伴类 App 广告、情绪短片首帧与微电影分镜。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=late-night-phone-glow-sofa-portrait-relight) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-058&capability=depth-relighting&scene=video-keyframe&prompt=%E6%B7%B1%E5%A4%9C%E5%AE%A4%E5%86%85%E7%94%B5%E5%BD%B1%E6%84%9F%E4%BA%BA%E5%83%8F%EF%BC%9A%E4%B8%80%E4%BD%8D%E4%BA%94%E5%AE%98%E6%9F%94%E5%92%8C%E7%B2%BE%E8%87%B4%E3%80%81%E4%BD%A9%E6%88%B4%E7%BB%86%E9%87%91%E5%B1%9E%E6%A1%86%E7%9C%BC%E9%95%9C%E3%80%81%E7%95%99%E7%9D%80%E9%BD%90%E8%82%A9%E6%B7%B1%E6%A3%95%E5%BE%AE%E5%8D%B7%E5%8F%91%E7%9A%84%E5%B9%B4%E8%BD%BB%E5%A5%B3%E6%80%A7%E8%88%92%E9%80%82%E5%9C%B0%E7%AA%9D%E5%9C%A8%E6%9A%97%E8%B0%83%E5%AE%A2%E5%8E%85%E6%B2%99%E5%8F%91%E4%B8%8A%EF%BC%8C%E7%A9%BF%E7%9D%80%E6%9D%BE%E8%BD%AF%E5%AE%B6%E5%B1%85%E6%9C%8D%E3%80%82%E4%B8%80%E5%8F%AA%E6%89%8B%E5%9C%A8%E5%89%8D%E6%99%AF%E4%B8%BE%E7%9D%80%E4%BA%AE%E5%B1%8F%E6%99%BA%E8%83%BD%E6%89%8B%E6%9C%BA%EF%BC%8C%E6%89%8B%E6%9C%BA%E5%B1%8F%E5%B9%95%E5%8F%91%E5%87%BA%E7%9A%84%E5%86%B7%E8%B0%83%E5%BE%AE%E5%85%89%E6%88%90%E4%B8%BA%E7%94%BB%E9%9D%A2%E6%A0%B8%E5%BF%83%E5%AE%9E%E7%94%A8%E4%B8%BB%E5%85%89%E6%BA%90%EF%BC%8C%E7%9C%9F%E5%AE%9E%E7%85%A7%E4%BA%AE%E5%A5%B9%E7%9A%84%E8%84%B8%E5%BA%9E%E3%80%81%E9%95%9C%E7%89%87%E5%8F%8D%E5%85%89%E4%B8%8E%E6%8C%87%E5%B0%96%EF%BC%8C%E5%91%A8%E5%9B%B4%E6%88%BF%E9%97%B4%E8%87%AA%E7%84%B6%E6%B2%89%E5%85%A5%E6%9F%94%E5%92%8C%E6%B7%B1%E8%93%9D%E6%9A%97%E9%83%A8%E9%98%B4%E5%BD%B1%EF%BC%8C%E6%B5%85%E6%99%AF%E6%B7%B1%E8%87%AA%E7%84%B6%E8%83%B6%E7%89%87%E9%A2%97%E7%B2%92%E3%80%82) · *作者: [iamaiistudio (@iamaiistudio)](https://x.com/iamaiistudio) · [freestylefly/awesome-gpt-image-2](https://x.com/iamaiistudio/status/2063231612478017579) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-058)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [iamaiistudio (@iamaiistudio)](https://x.com/iamaiistudio) · [freestylefly/awesome-gpt-image-2](https://x.com/iamaiistudio/status/2063231612478017579) · 2026-12-05*
 
-#### NB3-059 · [宏伟哥特大殿烛火与石柱微光体积重打光（含 5 项变量）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=gothic-hall-volumetric-altar-relighting)
+#### NB3-059 · [宏伟哥特大殿烛火与石柱微光体积重打光（含 5 项变量）](https://banana3.live/zh/prompts?prompt=nb3-059)
 
 `16:9` · `4K` · `视频首帧修复与商品替换` `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=gothic-hall-volumetric-altar-relighting" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-059.jpg" alt="宏伟哥特大殿烛火与石柱微光体积重打光（含 5 项变量）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-059" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-059.jpg" alt="宏伟哥特大殿烛火与石柱微光体积重打光（含 5 项变量）" width="380" /></a>
 
 融合祭坛暖金烛火、暗黑石柱发光裂纹与镜面石板倒影，内置 5 个可调变量一键切换奇幻过场与大片分镜。
 
@@ -1649,13 +1654,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 在线微调 5 个参数变量，即可快速衍生暗黑奇幻游戏 Boss 场景、MV 舞台概念图或预告片首帧。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=gothic-hall-volumetric-altar-relighting) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-059&capability=depth-relighting&scene=video-keyframe&prompt=%E6%9E%81%E5%85%B7%E7%BB%86%E8%8A%82%E7%9A%84+16%3A9+%E7%94%B5%E5%BD%B1%E6%84%9F%E5%B9%BF%E8%A7%92%E9%95%9C%E5%A4%B4%EF%BC%9A%E4%B8%80%E5%BA%A7%E5%AE%8F%E4%BC%9F%E5%B9%BD%E6%9A%97%E7%9A%84%E5%93%A5%E7%89%B9%E5%BC%8F%E5%A4%A7%E6%AE%BF%EF%BC%8C%E5%91%88%E7%8E%B0+dark+fantasy+%E7%BE%8E%E5%AD%A6%E5%9F%BA%E8%B0%83%E3%80%82%E7%94%BB%E9%9D%A2%E6%AD%A3%E4%B8%AD%E4%B8%80%E4%BD%8D%E8%BA%AB%E7%A9%BF+long+white+robe+%E7%9A%84%E8%BA%AB%E5%BD%B1%E8%B7%AA%E5%9C%A8%E5%A6%82%E9%95%9C%E9%9D%A2%E8%88%AC%E5%8F%8D%E5%85%89%E7%9A%84%E7%9F%B3%E6%9D%BF%E5%9C%B0%E9%9D%A2%E4%B8%8A%EF%BC%8C%E9%9D%A2%E6%9C%9D%E4%B8%80%E6%8E%92%E6%91%87%E6%9B%B3%E7%83%9B%E5%85%89%E7%85%A7%E4%BA%AE%E7%9A%84%E5%8D%8E%E4%B8%BD%E9%87%91%E8%89%B2%E7%A5%AD%E5%9D%9B%EF%BC%9B%E4%BA%BA%E7%89%A9%E5%8F%B3%E4%BE%A7%E5%9C%B0%E9%9D%A2%E9%9D%99%E9%9D%99%E6%94%BE%E7%9D%80%E4%B8%80%E4%BB%B6+wooden+violin%E3%80%82%E5%AE%8F%E9%98%94%E6%AE%BF%E5%A0%82%E5%9B%9B%E5%91%A8%E8%80%B8%E7%AB%8B%E7%9D%80%E5%B7%A8%E5%9E%8B%E9%BB%91%E7%9F%B3%E6%9F%B1%EF%BC%8C%E6%9F%B1%E8%BA%AB%E5%B8%83%E6%BB%A1+glowing+blue+%E7%9A%84%E5%B9%BD%E5%86%A5%E8%A3%82%E7%BA%B9%E8%84%89%E7%BB%9C%EF%BC%9B%E9%AB%98%E8%80%B8%E7%A9%B9%E9%A1%B6%E5%9E%82%E4%B8%8B%E6%95%B0%E5%8D%81%E4%BB%B6%E7%BB%86%E7%BA%BF%E6%82%AC%E5%90%8A%E7%9A%84+white+porcelain+theatrical+masks%EF%BC%8C%E5%A1%AB%E6%BB%A1%E4%B8%8A%E5%8D%8A%E7%A9%BA%E9%97%B4%E8%90%A5%E9%80%A0%E8%AF%A1%E8%B0%B2%E8%B6%85%E7%8E%B0%E5%AE%9E%E6%B0%9B%E5%9B%B4%E3%80%82%E5%85%89%E5%BD%B1%E6%88%8F%E5%89%A7%E6%84%9F%E6%9E%81%E5%BC%BA%EF%BC%8C%E6%B7%B1%E9%BB%91%E3%80%81%E5%81%9A%E6%97%A7%E5%8F%A4%E9%87%91%E4%B8%8E%E5%86%B7%E8%93%9D%E5%BE%AE%E5%85%89%E4%BA%A4%E7%BB%87%E3%80%82) · *作者: [nomen_machine (@nomen_machine)](https://x.com/nomen_machine) · [freestylefly/awesome-gpt-image-2](https://x.com/nomen_machine) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-059)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [nomen_machine (@nomen_machine)](https://x.com/nomen_machine) · [freestylefly/awesome-gpt-image-2](https://x.com/nomen_machine) · 2026-12-05*
 
-#### NB3-093 · [暗黑影棚 35mm 柔光箱汽车时尚大片多点布光](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=moody-black-studio-35mm-softbox-automotive-fashion-relighting)
+#### NB3-093 · [暗黑影棚 35mm 柔光箱汽车时尚大片多点布光](https://banana3.live/zh/prompts?prompt=nb3-093)
 
 `3:4` · `8K` · `视频首帧修复与商品替换` `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=moody-black-studio-35mm-softbox-automotive-fashion-relighting" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-093.jpg" alt="暗黑影棚 35mm 柔光箱汽车时尚大片多点布光" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-093" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-093.jpg" alt="暗黑影棚 35mm 柔光箱汽车时尚大片多点布光" width="380" /></a>
 
 通过 45° 巨型柔光箱主光、车顶轮廓背光与金属侧板补光精确控制暗黑影棚景深与反光层次，呈现柯达 Portra 400 胶片级大片质感。
 
@@ -1665,13 +1670,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 在提示词中拆分主光、辅光、轮廓光与车身扫光四个灯位，可精准驾驭汽车、数码硬件与暗调时尚视频首帧的金属反光。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=moody-black-studio-35mm-softbox-automotive-fashion-relighting) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-093&capability=depth-relighting&scene=video-keyframe&prompt=%E7%9C%9F%E5%AE%9E+35mm+%E8%83%B6%E7%89%87%E6%91%84%E5%BD%B1%EF%BC%9A%E4%B8%80%E4%BD%8D%E5%B9%B4%E8%BD%BB%E5%A5%B3%E6%80%A7%E8%87%AA%E4%BF%A1%E5%9C%B0%E7%AB%99%E5%9C%A8a+brushed-steel+Tesla+Cybertruck%E6%97%81%EF%BC%8C%E8%BA%AB%E5%A4%84%E5%AE%BD%E9%98%94%E7%9A%84%E5%93%91%E5%85%89%E6%9A%97%E9%BB%91%E6%91%84%E5%BD%B1%E6%A3%9A%E5%86%85%EF%BC%8C%E5%9C%B0%E9%9D%A2%E4%B8%BA%E5%B8%A6%E5%BE%AE%E5%BC%B1%E5%80%92%E5%BD%B1%E7%9A%84%E6%B7%B1%E8%89%B2%E7%A3%A8%E7%A0%82%E6%B0%B4%E6%B3%A5%E5%9C%B0%E3%80%82%E5%85%A8%E8%BA%AB%E6%9E%84%E5%9B%BE%EF%BC%8C%E5%8D%95%E6%89%8B%E8%87%AA%E7%84%B6%E6%8F%92%E5%85%9C%EF%BC%8C%E8%BA%AB%E7%A9%BFa+matte+black+puffer+jacket%2C+black+cargo+pants%2C+and+chunky+black+boots%E3%80%82%E7%B2%BE%E5%AF%86%E5%BD%B1%E6%A3%9A%E5%A4%9A%E7%82%B9%E5%B8%83%E5%85%89%EF%BC%9A%E5%B7%A6%E5%89%8D+45%C2%B0+%E5%A4%A7%E5%9E%8B+5500K+%E6%9F%94%E5%85%89%E7%AE%B1%E4%BD%9C%E4%B8%BA%E4%B8%BB%E5%85%89%E5%85%A5%E7%94%BB%E5%B9%B6%E5%BD%A2%E6%88%90%E8%87%AA%E7%84%B6%E5%85%89%E6%AF%94%E8%A1%B0%E5%87%8F%EF%BC%8C%E5%8F%B3%E4%BE%A7%E4%BD%8E%E8%B0%83%E5%8F%8D%E5%85%89%E6%9D%BF%E8%A1%A5%E5%85%89%EF%BC%8C%E8%BD%A6%E9%A1%B6%E5%90%8E%E6%96%B9%E6%9A%96%E8%89%B2%E8%BD%AE%E5%BB%93%E7%81%AF%E5%8B%BE%E5%8B%92%E5%87%BA%E4%BA%BA%E7%89%A9%E8%BE%B9%E7%BC%98%E5%85%89%E4%B8%8E%E6%8B%89%E4%B8%9D%E9%87%91%E5%B1%9E%E8%BD%A6%E8%BA%AB%E5%8F%8A%E6%B0%B4%E6%B3%A5%E5%9C%B0%E9%9D%A2%E7%9A%84%E9%AB%98%E7%BA%A7%E5%8F%8D%E5%B0%84%E5%B1%82%E6%AC%A1%E3%80%8235mm+f%2F1.8+%E9%95%9C%E5%A4%B4%E6%8B%8D%E6%91%84%EF%BC%8CKodak+Portra+400+%E8%83%B6%E7%89%87%E8%89%B2%E5%BD%A9%E4%B8%8E%E7%BB%86%E8%85%BB%E9%A2%97%E7%B2%92%EF%BC%8C8K+%E7%94%B5%E5%BD%B1%E7%BA%A7%E6%97%B6%E5%B0%9A%E7%BC%96...) · *作者: [Heisenberg (@rovvmut_)](https://x.com/rovvmut_) · [X / Twitter](https://x.com/rovvmut_/status/1986755697758048593) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-093)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Heisenberg (@rovvmut_)](https://x.com/rovvmut_) · [X / Twitter](https://x.com/rovvmut_/status/1986755697758048593) · 2026-12-05*
 
-#### NB3-094 · [暗灰影棚伦勃朗低调光 + 轮廓光高定男装广告大片](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=low-key-charcoal-studio-rembrandt-rim-light-menswear)
+#### NB3-094 · [暗灰影棚伦勃朗低调光 + 轮廓光高定男装广告大片](https://banana3.live/zh/prompts?prompt=nb3-094)
 
 `2:3` · `8K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=low-key-charcoal-studio-rembrandt-rim-light-menswear" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-094.jpg" alt="暗灰影棚伦勃朗低调光 + 轮廓光高定男装广告大片" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-094" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-094.jpg" alt="暗灰影棚伦勃朗低调光 + 轮廓光高定男装广告大片" width="380" /></a>
 
 以单盏定向柔光主灯结合克制的肩部轮廓光，在无缝深炭灰背景下雕塑出高反差奢侈品男装光影层次与毛料细节。
 
@@ -1681,13 +1686,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 配合上传一件商品服装图或模特图，可直接把平平无奇的电商白底棚拍重打光为暗黑系奢侈品主视觉。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=low-key-charcoal-studio-rembrandt-rim-light-menswear) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-094&capability=depth-relighting&scene=ecommerce-product&prompt=%E9%AB%98%E7%AB%AF%E5%A5%A2%E4%BE%88%E5%93%81%E7%94%B7%E8%A3%85%E5%BD%B1%E6%A3%9A%E5%B9%BF%E5%91%8A%E5%A4%A7%E7%89%87%EF%BC%9A%E4%B8%80%E4%BD%8D%E5%B9%B4%E8%BD%BB%E6%AC%A7%E6%B4%B2%E7%94%B7%E6%A8%A1%E6%B2%89%E7%A8%B3%E6%8C%BA%E6%8B%94%E5%9C%B0%E7%AB%8B%E4%BA%8E%E6%97%A0%E7%BC%9D%E6%B7%B1%E7%82%AD%E7%81%B0%E5%93%91%E5%85%89%E8%83%8C%E6%99%AF%E5%89%8D%EF%BC%8C%E8%BA%AB%E7%A9%BFa+razor-sharp+bespoke+deep+black+wool+suit%2C+crisp+white+dress+shirt%2C+black+silk+tie+with+silver+tie+bar%2C+and+white+pocket+square%E3%80%82%E7%94%B5%E5%BD%B1%E7%BA%A7%E4%BD%8E%E8%B0%83%E5%B8%83%E5%85%89%EF%BC%9A%E5%8D%95%E7%9B%8F%E5%AE%9A%E5%90%91%E6%9F%94%E5%85%89%E7%AE%B1%E5%9C%A8%E9%A2%A7%E9%AA%A8%E4%B8%8E%E7%99%BD%E8%A1%AC%E8%A1%AB%E9%A2%86%E5%8F%A3%E5%A1%91%E5%87%BA%E7%B2%BE%E8%87%B4%E4%BC%A6%E5%8B%83%E6%9C%97%E9%AB%98%E5%85%89%EF%BC%8C%E8%BE%85%E4%BB%A5%E5%85%8B%E5%88%B6%E7%9A%84%E5%90%8E%E4%BE%A7%E8%BD%AE%E5%BB%93%E5%85%89%E5%B0%86%E7%BA%AF%E9%BB%91%E7%BE%8A%E6%AF%9B%E9%A9%B3%E9%A2%86%E4%B8%8E%E6%B7%B1%E6%9A%97%E8%83%8C%E6%99%AF%E6%B8%85%E6%99%B0%E5%88%86%E7%A6%BB%E3%80%8285mm+f%2F1.8+%E5%8D%95%E5%8F%8D%E6%8B%8D%E6%91%84%EF%BC%8C%E7%84%A6%E7%82%B9%E7%B2%BE%E5%87%86%E9%94%81%E5%AE%9A%E8%87%AA%E7%84%B6%E7%9A%AE%E8%82%A4%E6%AF%9B%E5%AD%94%E4%B8%8E%E8%A5%BF%E8%A3%85%E7%B2%BE%E7%BA%BA%E7%BB%87%E7%BA%B9%EF%BC%8C%E6%9A%97%E9%83%A8%E6%B2%89%E7%A8%B3%E5%AF%8C%E6%9C%89%E5%B1%82%E6%AC%A1%EF%BC%8C%E9%AB%98%E7%AB%AF%E6%9D%82%E5%BF%97%E5%B0%81%E9%9D%A2%E7%BA%A7%E8%B0%83%E8%89%B2%EF%BC%8CRAW+8K+%E8%B6%85%E5%86%99%E5%AE%9E%E7%94%BB%E8%B4%A8%E3%80%82) · *作者: [Johnn (@john_my07)](https://x.com/john_my07) · [X / Twitter](https://x.com/john_my07/status/2075071069073862733) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-094)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Johnn (@john_my07)](https://x.com/john_my07) · [X / Twitter](https://x.com/john_my07/status/2075071069073862733) · 2026-12-05*
 
-#### NB3-107 · [基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-depth-relight-golden-hour-sofa)
+#### NB3-107 · [基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影](https://banana3.live/zh/prompts?prompt=tile-depth-relight)
 
 `16:9` · `2K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-depth-relight-golden-hour-sofa" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-107.jpg" alt="基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-depth-relight" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-107.jpg" alt="基于深度与表面朝向重打光：冷灰漫反射一键切日落长投影" width="380" /></a>
 
 基于深度图与表面朝向重新打光：把冷灰漫反射光改为右侧低角度金黄日落长投影。
 
@@ -1697,13 +1702,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 无需重新布光重拍，一张商品实拍图即可快速生成清晨、午后与日落多套氛围图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-depth-relight-golden-hour-sofa) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-107&capability=depth-relighting&scene=ecommerce-product&prompt=%E5%9F%BA%E4%BA%8E%E6%B7%B1%E5%BA%A6%E5%9B%BE%E4%B8%8E%E8%A1%A8%E9%9D%A2%E6%9C%9D%E5%90%91%E5%AF%B9%E7%BE%8A%E7%BE%94%E7%BB%92%E6%B2%99%E5%8F%91%E5%AE%A4%E5%86%85%E5%9C%BA%E6%99%AF%E9%87%8D%E6%96%B0%E6%89%93%E5%85%89%EF%BC%9A%E5%B0%86%E5%8E%9F%E6%9C%AC%E5%86%B7%E7%81%B0%E6%BC%AB%E5%8F%8D%E5%B0%84%E5%85%89%E7%BA%BF%E5%88%87%E6%8D%A2%E4%B8%BA%E5%8F%B3%E4%BE%A7%E4%BD%8E%E8%A7%92%E5%BA%A6%E9%87%91%E9%BB%84%E6%97%A5%E8%90%BD%E6%96%9C%E5%B0%84%E5%85%89%EF%BC%8C%E5%91%88%E7%8E%B0%E7%89%A9%E7%90%86%E7%9C%9F%E5%AE%9E%E7%9A%84%E6%9A%96%E8%89%B2%E9%AB%98%E5%85%89%E4%B8%8E%E6%8B%89%E9%95%BF%E6%9F%94%E5%92%8C%E6%8A%95%E5%BD%B1%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-depth-relight)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
 
-#### NB3-113 · [科幻硬核实景大片多比例广告套组（1:1 / 9:16 / 16:9 一次出）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-scifi-editorial-campaign)
+#### NB3-113 · [科幻硬核实景大片多比例广告套组（1:1 / 9:16 / 16:9 一次出）](https://banana3.live/zh/prompts?prompt=tile-agent-cinema)
 
 `16:9` · `2K` · `品牌海报与可编辑物料` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-scifi-editorial-campaign" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-113.jpg" alt="科幻硬核实景大片多比例广告套组（1:1 / 9:16 / 16:9 一次出）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-agent-cinema" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-113.jpg" alt="科幻硬核实景大片多比例广告套组（1:1 / 9:16 / 16:9 一次出）" width="380" /></a>
 
 科幻硬核实景质感品牌大片套组：多比例自适应排版、金属头盔反光与严格品牌 HEX 色板锁定。
 
@@ -1713,7 +1718,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 一次生成三大主流投放比例，省去投流素材反复裁切补边的返工成本。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-scifi-editorial-campaign) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-113&capability=depth-relighting&scene=brand-poster&prompt=%E6%89%93%E9%80%A0%E7%A1%AC%E6%A0%B8%E7%A7%91%E5%B9%BB%E7%94%B5%E5%BD%B1%E5%AE%9E%E6%99%AF%E8%B4%A8%E6%84%9F%E5%93%81%E7%89%8C%E5%B9%BF%E5%91%8A%E5%A4%A7%E7%89%87%E5%A5%97%E7%BB%84%EF%BC%8C%E5%91%88%E7%8E%B0%E5%BC%BA%E7%83%88%E6%96%B9%E5%90%91%E6%80%A7%E8%BD%AE%E5%BB%93%E5%85%89%E3%80%81%E9%87%91%E5%B1%9E%E9%9D%A2%E7%BD%A9%E7%9C%9F%E5%AE%9E%E5%8F%8D%E5%B0%84%E4%B8%8E%E4%B8%A5%E6%A0%BC%E5%93%81%E7%89%8C+HEX+%E8%89%B2%E6%9D%BF%E9%94%81%E5%AE%9A%EF%BC%8C%E4%B8%80%E6%AC%A1%E9%80%82%E9%85%8D+1%3A1+%E7%A4%BE%E5%AA%92%E6%96%B9%E5%9B%BE%E3%80%819%3A16+%E7%AB%96%E5%B1%8F%E7%9F%AD%E8%A7%86%E9%A2%91%E5%B0%81%E9%9D%A2%E4%B8%8E+16%3A9+%E5%AE%BD%E5%B1%8F%E5%A4%B4%E5%9B%BE%E3%80%82) · *作者: [NASA / OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://images.nasa.gov/details/as11-40-5903) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-agent-cinema)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [NASA / OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://images.nasa.gov/details/as11-40-5903) · 2026-12-06*
 
 </details>
 
@@ -1722,13 +1727,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 直出户外大牌印刷级 8K 原图，或将 2K/4K 稿件无损上采样至 8K，严格锁定微小文字、皮革毛孔、拉丝金属与角色五官，拒绝多余纹理幻觉。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=native-8k-upscale)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=8k-upscaler)** · [能力详解页](https://banana3.live/zh/features/8k-upscaler)
 
-#### NB3-008 · [2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=native-8k-billboard-hero-lossless-upscale)
+#### NB3-008 · [2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）](https://banana3.live/zh/prompts?prompt=nb3-008)
 
 `16:9` · `8K` · `品牌海报与可编辑物料` `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=native-8k-billboard-hero-lossless-upscale" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-008" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-native-8k-upscale.png" alt="2K→8K 印刷级户外大牌无损上采样（死锁微小文字不幻觉）" width="380" /></a>
 
 将定稿 2K 战役图无损放大至 8K 印刷精度，拉丝金属与极小免责声明文字纤毫毕现，零额外幻觉涂改。
 
@@ -1738,13 +1743,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 前期用 2K 快速出方案确认创意，过稿后临送印前跑一遍无损 8K 放大，兼顾算力成本与印刷清晰度。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=native-8k-billboard-hero-lossless-upscale) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-008&capability=native-8k-upscale&scene=brand-poster&prompt=%E5%AF%B9%E4%B8%8A%E4%BC%A0%E7%9A%84+2K+approved+campaign+draft+%E6%89%A7%E8%A1%8C%E6%97%A0%E6%8D%9F+2K%E2%86%928K+%E8%B6%85%E5%88%86%E4%B8%8A%E9%87%87%E6%A0%B7%EF%BC%8C%E7%9B%B4%E6%8E%A5%E6%BB%A1%E8%B6%B3%E5%A4%A7%E5%9E%8B%E6%88%B7%E5%A4%96%E5%B9%BF%E5%91%8A%E7%89%8C+300+DPI+%E5%8D%B0%E5%88%B7%E6%A0%87%E5%87%86%E3%80%82%E4%BB%A5%E5%8E%9F%E7%94%9F+8K+%E9%94%90%E5%BA%A6%EF%BC%887680x4320%EF%BC%89%E6%B8%85%E6%99%B0%E8%BF%98%E5%8E%9F+fine+legal+disclaimer+micro-text%2C+brushed+aluminum+grain%2C+and+subtle+film+grain%E3%80%82%E4%B8%A5%E6%A0%BC%E9%81%B5%E5%AE%88%E9%9B%B6%E5%B9%BB%E8%A7%89%E7%BA%A6%E6%9D%9F%EF%BC%9A%E4%B8%A5%E7%A6%81%E6%94%B9%E5%8A%A8%E4%BA%BA%E7%89%A9%E9%95%BF%E7%9B%B8%E3%80%81%E4%B8%A5%E7%A6%81%E5%87%AD%E7%A9%BA%E6%96%B0%E5%A2%9E%E8%83%8C%E6%99%AF%E6%9D%82%E7%89%A9%E3%80%81%E4%B8%A5%E7%A6%81%E6%89%AD%E6%9B%B2%E4%BB%BB%E4%BD%95%E5%93%81%E7%89%8C+Logo+%E6%88%96%E7%BB%86%E5%B0%8F%E5%AD%97%E6%AF%8D%E7%AC%94%E7%94%BB%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-008)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-060 · [《清明上河图》散点透视现代都市超高密度绢本长卷](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=qingming-scroll-modern-city-ultra-panorama)
+#### NB3-060 · [《清明上河图》散点透视现代都市超高密度绢本长卷](https://banana3.live/zh/prompts?prompt=nb3-060)
 
 `21:9` · `8K` · `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=qingming-scroll-modern-city-ultra-panorama" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-060.jpg" alt="《清明上河图》散点透视现代都市超高密度绢本长卷" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-060" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-060.jpg" alt="《清明上河图》散点透视现代都市超高密度绢本长卷" width="380" /></a>
 
 以张择端宋代工笔设色长卷笔法与散点透视描绘当代繁华河滨街景，人物船只与建筑细节经得起 8K 局部放大细看。
 
@@ -1757,13 +1762,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 将提示词中的现代地标替换为上海外滩、东京涩谷或品牌园区，极适合做大屏展墙或互动可缩放长图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=qingming-scroll-modern-city-ultra-panorama) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-060&capability=native-8k-upscale&scene=explainer-ppt&prompt=%E4%B8%80%E5%B9%85%E6%B0%94%E5%8A%BF%E6%81%A2%E5%AE%8F%E3%80%81%E7%BB%86%E8%8A%82%E4%B8%B0%E5%AF%8C%E7%9A%84%E4%BC%A0%E7%BB%9F%E4%B8%AD%E5%9B%BD%E6%B0%B4%E5%A2%A8%E5%BD%A9%E7%BB%98%E6%89%8B%E5%8D%B7%EF%BC%8C%E7%BB%98%E4%BA%8E%E5%8F%A4%E6%97%A7%E7%BB%A2%E6%9C%AC%E4%B9%8B%E4%B8%8A%EF%BC%8C%E5%AE%8C%E7%BE%8E%E5%9C%B0%E6%A8%A1%E4%BB%BF%E4%BA%86%E5%BC%A0%E6%8B%A9%E7%AB%AF%E5%90%8D%E4%BD%9C%E3%80%8A%E6%B8%85%E6%98%8E%E4%B8%8A%E6%B2%B3%E5%9B%BE%E3%80%8B%E7%9A%84%E8%89%BA%E6%9C%AF%E9%A3%8E%E6%A0%BC%E3%80%81%E7%AC%94%E6%B3%95%E5%92%8C%E6%95%A3%E7%82%B9%E9%80%8F%E8%A7%86%E3%80%82%0A%E4%B8%AD%E5%BF%83%E5%9C%BA%E6%99%AF%EF%BC%9A%E4%BF%AF%E7%9E%B0%E7%86%99%E7%86%99%E6%94%98%E6%94%98%E7%9A%84%E7%8E%B0%E4%BB%A3%E8%8A%9D%E5%8A%A0%E5%93%A5%E6%B2%B3%E6%BB%A8%E3%80%82%E7%94%BB%E9%9D%A2%E7%84%A6%E7%82%B9%E6%98%AF%E5%B7%A8%E5%A4%A7%E7%9A%84%E9%92%A2%E5%88%B6%E5%BC%80%E5%90%AF%E6%A1%A5%EF%BC%88%E6%9D%9C%E8%90%A8%E5%B8%83%E5%B0%94%E6%A1%A5%2F%E5%AF%86%E6%AD%87%E6%A0%B9%E5%A4%A7%E9%81%93%E6%A1%A5%EF%BC%89%EF%BC%8C%E6%A1%A5%E4%B8%8A%E8%BD%A6%E6%B0%B4%E9%A9%AC%E9%BE%99%EF%BC%8C%E6%97%A0%E6%95%B0%E6%B1%BD%E8%BD%A6%E3%80%81%E9%BB%84%E8%89%B2%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%92%8C%E8%8A%9D%E5%8A%A0%E5%93%A5%E4%BA%A4%E9%80%9A%E7%AE%A1%E7%90%86%E5%B1%80%EF%BC%88CTA%EF%BC%89%E5%85%AC%E4%BA%A4%E8%BD%A6%E7%A9%BF%E6%A2%AD%E5%85%B6%E9%97%B4%EF%BC%8C%E6%89%80%E6%9C%89%E6%99%AF%E8%B1%A1%E5%9D%87%E4%BB%A5%E7%B2%BE%E5%87%86%E7%9A%84%E4%BC%A0%E7%BB%9F%E7%AC%94%E8%A7%A6%E6%8F%8F%E7%BB%98%E3%80%82%0A%E7%8E%AF%E5%A2%83%E7%BB%86%E8%8A%82%EF%BC%9A%E4%B8%8B%E6%96%B9%E7%9A%84%E8%8A%9D%E5%8A%A0%E5%93%A5%E6%B2%B3%E4%B8%8A%EF%BC%8C%E7%8E%B0%E4%BB%A3%E5%BB%BA%E7%AD%91%E9%A3%8E%E6%A0%BC%E7%9A%84%E6%B8%B8%E8%88%B9%E3%80%81%E6%B0%B4%E4%B8%8A%E5%87%BA%E7%A7%9F%E8%BD%A6%E5%92%8C%E7%9A%AE%E5%88%92%E8%89%87%E7%A9%BF%E6%A2%AD%E5%85%B6%E9%97%B4%E3%80%82%E6%B2%B3%E5%B2%B8%E4%B8%A4%E4%BE%A7%E6%9E%97%E7%AB%8B%E7%9D%80%E9%A3%8E%E6%A0%BC%E5%90%84%E5%BC%82%E7%9A%84%E8%8A%9D%E5%8A%A0%E5%93%A5%E6%91%A9%E5%A4%A9%E5%A4%A7%E6%A5%BC%EF%BC%88%E5%BD%A2%E4%BC%BC%E7%AE%AD%E7%89%8C%E5%A4%A7%E5%8E%A6%E5%92%8C%E8%AE%BA%E5%9D%9B%E6%8A%A5%E5%A4%A7%E5%8E%A6%EF%BC%89%EF%BC%8C%E4%BB%A5%E4%BC%A0%E7%BB%9F%E7%9A%84%E2%80%9C%E7%95%8C%E7%94%BB%E2%80%9D%E5%BB%BA%E7%AD%91%E7%BB%98%E7%94%BB%E6%8A%80%E6%B3%95%E7%BB%98%E5%88%B6%E8%80%8C%E6%88%90%E3%80%82%E8%83%8C%E6%99%AF%E4%B8%AD%E5%8F%AF%E8%A7%81%E9%AB%98%E6%9E%B6%E9%93%81%E8%B7%AF%E5%92%8C%E6%AD%A3%E5%9C%A8%E8%A1%8C%E9%A9%B6%E7%9A%84%E2%80%9CL%E2%80%9D%E5%9E%8B%E5%88%97%E8%BD%A6%E3%80%82%0A%E4%BA%BA%E7%B1%BB%E6%B4%BB%E5%8A%A8%EF%BC%9A%E6%B2%B3%E6%BB%A8%E6%AD%A5%E9%81%93%E5%92%8C%E6%A1%A5%E8%BE%B9%E7%9A%84%E4%BA%BA%E8%A1%8C%E9%81%93%E4%B8%8A%E6%8C%A4%E6%BB%A1%E4%BA%86%E6%95%B0%E7%99%BE%E4%B8%AA%E8%BA%AB%E7%9D%80%E7%8E%B0%E4%BB%A3%E4%BC%91%E9%97%B2%E6%9C%8D%E9%A5%B0%E7%9A%84%E5%B0%8F%E4%BA%BA...) · *作者: [dotey (@dotey)](https://x.com/dotey) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/dotey/status/1992469131438719122?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-060)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [dotey (@dotey)](https://x.com/dotey) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/dotey/status/1992469131438719122?s=20) · 2026-12-05*
 
-#### NB3-061 · [博物馆级高抛光大理石雕像微距质感重塑](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=carved-polished-marble-sculpture-macro)
+#### NB3-061 · [博物馆级高抛光大理石雕像微距质感重塑](https://banana3.live/zh/prompts?prompt=nb3-061)
 
 `1:1` · `8K` · `品牌海报与可编辑物料` `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=carved-polished-marble-sculpture-macro" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-061.jpg" alt="博物馆级高抛光大理石雕像微距质感重塑" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-061" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-061.jpg" alt="博物馆级高抛光大理石雕像微距质感重塑" width="380" /></a>
 
 将上传人物或主体雕琢为温润光洁的汉白玉大理石雕塑，清晰呈现天然石材脉络、抛光折射与美术馆柔和塑形光。
 
@@ -1773,13 +1778,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 适合奢品品牌周年视觉、古典艺术感海报或游戏神殿雕像资产的高精直出。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=carved-polished-marble-sculpture-macro) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-061&capability=native-8k-upscale&scene=brand-poster&prompt=%E4%B8%80%E5%BC%A0%E8%B6%85%E8%AF%A6%E7%BB%86%E7%9A%84%E5%9B%BE%E5%83%8F%E4%B8%AD%E4%B8%BB%E4%BD%93%E9%9B%95%E5%A1%91%E7%9A%84%E5%86%99%E5%AE%9E%E5%9B%BE%E5%83%8F%EF%BC%8C%E7%94%B1%E9%97%AA%E4%BA%AE%E7%9A%84%E5%A4%A7%E7%90%86%E7%9F%B3%E5%88%B6%E6%88%90%E3%80%82%E9%9B%95%E5%A1%91%E5%BA%94%E5%B1%95%E7%A4%BA%E5%85%89%E6%BB%91%E5%8F%8D%E5%85%89%E7%9A%84%E5%A4%A7%E7%90%86%E7%9F%B3%E8%A1%A8%E9%9D%A2%EF%BC%8C%E5%BC%BA%E8%B0%83%E5%85%B6%E5%85%89%E6%B3%BD%E5%92%8C%E8%89%BA%E6%9C%AF%E5%B7%A5%E8%89%BA%E3%80%82%E8%AE%BE%E8%AE%A1%E4%BC%98%E9%9B%85%EF%BC%8C%E7%AA%81%E5%87%BA%E5%A4%A7%E7%90%86%E7%9F%B3%E7%9A%84%E7%BE%8E%E4%B8%BD%E5%92%8C%E6%B7%B1%E5%BA%A6%E3%80%82%E5%9B%BE%E5%83%8F%E4%B8%AD%E7%9A%84%E5%85%89%E7%BA%BF%E5%BA%94%E5%A2%9E%E5%BC%BA%E9%9B%95%E5%A1%91%E7%9A%84%E8%BD%AE%E5%BB%93%E5%92%8C%E7%BA%B9%E7%90%86%EF%BC%8C%E5%88%9B%E9%80%A0%E5%87%BA%E8%A7%86%E8%A7%89%E4%B8%8A%E4%BB%A4%E4%BA%BA%E6%83%8A%E5%8F%B9%E5%92%8C%E8%BF%B7%E4%BA%BA%E7%9A%84%E6%95%88%E6%9E%9C) · *作者: [umesh_ai (@umesh_ai)](https://x.com/umesh_ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/umesh_ai/status/1960370946562564353) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-061)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [umesh_ai (@umesh_ai)](https://x.com/umesh_ai) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/umesh_ai/status/1960370946562564353) · 2026-12-05*
 
-#### NB3-062 · [WPA 复古美国国家公园丝网印刷风景海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=wpa-national-park-vintage-screenprint-poster)
+#### NB3-062 · [WPA 复古美国国家公园丝网印刷风景海报](https://banana3.live/zh/prompts?prompt=nb3-062)
 
 `16:9` · `8K` · `品牌海报与可编辑物料` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=wpa-national-park-vintage-screenprint-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-062.jpg" alt="WPA 复古美国国家公园丝网印刷风景海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-062" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-062.jpg" alt="WPA 复古美国国家公园丝网印刷风景海报" width="380" /></a>
 
 以焦橙、鼠尾草绿与海军蓝限定三色呈现壮阔山峦、空气透视层次、细腻丝网印墨肌理与复古粗体标题。
 
@@ -1789,13 +1794,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合户外峰会海报、品牌团建纪念印刷品以及高质感演讲开篇背景。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=wpa-national-park-vintage-screenprint-poster) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-062&capability=native-8k-upscale&scene=brand-poster&prompt=%E7%BB%8F%E5%85%B8+WPA+%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD%E5%A4%8D%E5%8F%A4%E6%B5%B7%E6%8A%A5%E9%A3%8E%E6%A0%BC%EF%BC%9A%E6%89%81%E5%B9%B3%E7%9F%A2%E9%87%8F%E9%A3%8E%E6%99%AF%E6%8F%92%E7%94%BB%E6%8F%8F%E7%BB%98%E9%9B%84%E4%BC%9F%E5%A3%AE%E4%B8%BD%E7%9A%84%E5%B1%82%E5%8F%A0%E5%B1%B1%E8%84%89%EF%BC%8C%E9%99%90%E5%AE%9A%E7%84%A6%E6%A9%99%E8%89%B2%E3%80%81%E9%BC%A0%E5%B0%BE%E8%8D%89%E7%BB%BF%E4%B8%8E%E6%B7%B1%E6%B5%B7%E5%86%9B%E8%93%9D%E9%AB%98%E7%BA%A7%E5%A4%8D%E5%8F%A4%E8%89%B2%E7%9B%98%EF%BC%8C%E5%8F%A0%E5%8A%A0%E7%BB%86%E8%85%BB%E7%9C%9F%E5%AE%9E%E7%9A%84%E4%B8%9D%E7%BD%91%E5%8D%B0%E5%88%B7%E7%BA%B8%E5%BC%A0%E4%B8%8E%E6%B2%B9%E5%A2%A8%E8%82%8C%E7%90%86%EF%BC%8C%E9%85%8D%E4%BB%A5%E5%8E%9A%E9%87%8D%E7%BB%8F%E5%85%B8%E7%9A%84%E5%A4%8D%E5%8F%A4%E6%B5%B7%E6%8A%A5%E6%97%A0%E8%A1%AC%E7%BA%BF%E6%8E%92%E7%89%88%EF%BC%8C%E5%B1%82%E6%AC%A1%E5%88%86%E6%98%8E%E7%9A%84%E8%96%84%E9%9B%BE%E7%A9%BA%E6%B0%94%E9%80%8F%E8%A7%86%EF%BC%8C%E8%90%A5%E9%80%A0%E5%AE%8F%E5%A4%A7%E6%B0%B8%E6%81%92%E7%9A%84%E8%8B%B1%E9%9B%84%E4%B8%BB%E4%B9%89%E6%88%B7%E5%A4%96%E7%BE%8E%E5%AD%A6%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/wpa-national-park-poster-style) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-062)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/wpa-national-park-poster-style) · 2026-12-05*
 
-#### NB3-063 · [新中式极简水墨皴法与金箔留白意境插画](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=new-chinese-ink-wash-minimalist-courtyard)
+#### NB3-063 · [新中式极简水墨皴法与金箔留白意境插画](https://banana3.live/zh/prompts?prompt=nb3-063)
 
 `16:9` · `8K` · `品牌海报与可编辑物料` `知识解说视频与 PPT 配图`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=new-chinese-ink-wash-minimalist-courtyard" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-063.jpg" alt="新中式极简水墨皴法与金箔留白意境插画" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-063" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-063.jpg" alt="新中式极简水墨皴法与金箔留白意境插画" width="380" /></a>
 
 黛瓦白径层次构图，融入传统水墨山石皴法、古松隐院与极微人物比例，在黑白大留白中点缀克制鎏金。
 
@@ -1805,13 +1810,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合东方茶饮/香氛包装、文化类发布会主视觉以及高雅留白型 PPT 封面。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=new-chinese-ink-wash-minimalist-courtyard) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-063&capability=native-8k-upscale&scene=brand-poster&prompt=%E6%96%B0%E4%B8%AD%E5%BC%8F%E6%9E%81%E7%AE%80%E4%B8%9C%E6%96%B9%E7%BE%8E%E5%AD%A6%E6%8F%92%E7%94%BB%EF%BC%9A%E6%B7%B1%E9%BB%9B%E9%AB%98%E5%A2%99%E4%B8%8E%E8%9C%BF%E8%9C%92%E7%99%BD%E5%BE%84%E5%BD%A2%E6%88%90%E5%B1%82%E6%AC%A1%E5%88%86%E6%98%8E%E7%9A%84%E7%A9%BA%E9%97%B4%E6%9E%84%E5%9B%BE%EF%BC%8C%E9%85%8D%E8%89%B2%E5%85%8B%E5%88%B6%E7%BB%9F%E4%B8%80%E4%BA%8E%E6%B0%B4%E5%A2%A8%E9%BB%91%E3%80%81%E5%AE%A3%E7%BA%B8%E7%99%BD%E4%B8%8E%E7%B2%BE%E8%87%B4%E9%8E%8F%E9%87%91%E7%82%B9%E7%BC%80%E3%80%82%E7%94%BB%E9%9D%A2%E5%91%88%E7%8E%B0%E6%9F%94%E5%92%8C%E5%85%89%E5%BD%B1%E8%BF%87%E6%B8%A1%E4%B8%8E%E4%BC%A0%E7%BB%9F%E5%9B%BD%E7%94%BB%E6%B0%B4%E5%A2%A8%E5%B1%B1%E7%9F%B3%E7%9A%B4%E6%B3%95%EF%BC%88Cunfa%EF%BC%89%E8%82%8C%E7%90%86%EF%BC%8C%E7%82%B9%E7%BC%80%E8%8B%8D%E5%8A%B2%E5%8F%A4%E6%9D%BE%E3%80%81%E9%9A%90%E7%A7%98%E5%BA%AD%E9%99%A2%E4%B8%8E%E6%9E%81%E5%B0%8F%E6%AF%94%E4%BE%8B%E7%82%B9%E6%99%AF%E4%BA%BA%E7%89%A9%EF%BC%8C%E5%A4%A7%E9%87%8F%E4%B8%9C%E6%96%B9%E7%95%99%E7%99%BD%EF%BC%88Liubai%EF%BC%89%E8%90%A5%E9%80%A0%E7%A9%BA%E7%81%B5%E3%80%81%E9%9D%99%E8%B0%A7%E3%80%81%E9%9B%85%E8%87%B4%E7%9A%84%E7%A6%85%E6%84%8F%E6%B0%9B%E5%9B%B4%E3%80%82) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/new-chinese-style-minimalist-illustration) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-063)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [2slides Community (@2slides)](https://github.com/2slides/awesome-nano-banana-ppt-prompts) · [2slides/awesome-nano-banana-ppt-prompts](https://github.com/2slides/awesome-nano-banana-ppt-prompts/tree/main/prompts/new-chinese-style-minimalist-illustration) · 2026-12-05*
 
-#### NB3-064 · [巨型未来感洞洞鞋商业广告大片（苹果极简 × 时尚海报）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=giant-futuristic-comfort-clog-campaign)
+#### NB3-064 · [巨型未来感洞洞鞋商业广告大片（苹果极简 × 时尚海报）](https://banana3.live/zh/prompts?prompt=nb3-064)
 
 `3:4` · `8K` · `电商主图与商品精修` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=giant-futuristic-comfort-clog-campaign" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-064.jpg" alt="巨型未来感洞洞鞋商业广告大片（苹果极简 × 时尚海报）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-064" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-064.jpg" alt="巨型未来感洞洞鞋商业广告大片（苹果极简 × 时尚海报）" width="380" /></a>
 
 身着米白运动休闲装的模特惬意斜倚巨型洞洞鞋，天蓝至淡紫渐变背景后嵌超大竖排标语，8K 棚拍地面镜面反射。
 
@@ -1821,13 +1826,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 把洞洞鞋替换成跑鞋、行李箱、咖啡机或数码配件，瞬间做出地铁灯箱与户外大牌级巨物创意广告。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=giant-futuristic-comfort-clog-campaign) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-064&capability=native-8k-upscale&scene=ecommerce-product&prompt=%E8%B6%85%E5%86%99%E5%AE%9E%E9%AB%98%E7%AB%AF%E6%B6%88%E8%B4%B9%E5%93%81%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A%E5%A4%A7%E7%89%87%EF%BC%9A%E4%B8%80%E5%8F%AA%E5%B7%A8%E5%9E%8B%E6%9C%AA%E6%9D%A5%E6%84%9F%E6%9E%81%E7%AE%80%E6%B4%9E%E6%B4%9E%E9%9E%8B%E7%9F%97%E7%AB%8B%E5%9C%A8%E5%85%89%E6%BB%91%E9%95%9C%E9%9D%A2%E5%8F%8D%E5%85%89%E7%9A%84%E5%BD%B1%E6%A3%9A%E5%9C%B0%E9%9D%A2%E4%B8%8A%EF%BC%8C%E4%B8%80%E4%BD%8D%E8%BA%AB%E7%9D%80%E6%9F%94%E5%92%8C%E7%B1%B3%E7%99%BD%2F%E7%87%95%E9%BA%A6%E8%89%B2%E4%B8%AD%E6%80%A7%E8%BF%90%E5%8A%A8%E4%BC%91%E9%97%B2%E8%A3%85%E7%9A%84%E7%8E%B0%E4%BB%A3%E6%A8%A1%E7%89%B9%E7%A5%9E%E6%80%81%E6%9D%BE%E5%BC%9B%E8%87%AA%E4%BF%A1%E5%9C%B0%E6%96%9C%E5%80%9A%E5%9C%A8%E5%B7%A8%E9%9E%8B%E4%B8%80%E4%BE%A7%E3%80%82%E8%83%8C%E6%99%AF%E4%B8%BA%E6%9F%94%E5%92%8C%E5%A4%A9%E8%93%9D%E5%90%91%E6%B7%A1%E8%96%B0%E8%A1%A3%E8%8D%89%E7%B4%AB%E8%BF%87%E6%B8%A1%E7%9A%84%E7%BA%AF%E5%87%80%E6%B8%90%E5%8F%98%EF%BC%8C%E5%90%8E%E6%96%B9%E7%BA%B5%E5%90%91%E6%8B%89%E4%BC%B8%E6%8E%92%E5%B8%83%E5%B7%A8%E5%9E%8B%E7%B2%97%E4%BD%93%E6%97%A0%E8%A1%AC%E7%BA%BF%E8%8B%B1%E6%96%87+%22STEP+INTO+EASE%22+%E5%B9%B6%E4%B8%8E%E4%B8%BB%E4%BD%93%E5%BD%A2%E6%88%90%E5%89%8D%E5%90%8E%E9%81%AE%E6%8C%A1%E5%B1%82%E6%AC%A1%EF%BC%9B%E5%BA%95%E9%83%A8%E5%B1%85%E4%B8%AD%E7%82%B9%E7%BC%80%E6%9E%81%E7%AE%80%E5%B0%8F%E5%8F%B7%E6%96%87%E6%A1%88+%22Designed+for+all-day+comfort.+Made+to+move+with+you.%22%E3%80%82%E9%AB%98%E7%BA%A7%E5%BD%B1%E6%A3%9A%E6%9F%94%E5%85%89%E3%80%81%E5%9C%B0%E9%9D%A2%E5%80%92%E5%BD%B1%E4%B8%8E%E7%BB%86%E8%85%BB%E8%BD%AE%E5%BB%93%E5%85%89%E5%85%BC%E5%A4%87%EF%BC%8C8K+%E9%94%90%E5%88%A9%E7%BB%86%E8%8A%82%E3%80%82) · *作者: [iamaiistudio (@iamaiistudio)](https://x.com/iamaiistudio) · [freestylefly/awesome-gpt-image-2](https://x.com/iamaiistudio/status/2057281549851377866) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-064)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [iamaiistudio (@iamaiistudio)](https://x.com/iamaiistudio) · [freestylefly/awesome-gpt-image-2](https://x.com/iamaiistudio/status/2057281549851377866) · 2026-12-05*
 
-#### NB3-065 · [复古地图长出立体高架路：微缩移轴城市旅行海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=miniature-tilt-shift-city-map-diorama-poster)
+#### NB3-065 · [复古地图长出立体高架路：微缩移轴城市旅行海报](https://banana3.live/zh/prompts?prompt=nb3-065)
 
 `1:1` · `8K` · `视频首帧修复与商品替换` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=miniature-tilt-shift-city-map-diorama-poster" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-065.jpg" alt="复古地图长出立体高架路：微缩移轴城市旅行海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-065" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-065.jpg" alt="复古地图长出立体高架路：微缩移轴城市旅行海报" width="380" /></a>
 
 让真实车辆驶上从纸质复古地图自然隆起的蜿蜒高架桥，一路延伸向黄金时刻下的城市天际线与地标微缩景观。
 
@@ -1837,13 +1842,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 替换 [CITY NAME] 与 [VEHICLE NAME]，非常适合出行品牌开城海报、文旅推广与社媒爆款视觉。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=miniature-tilt-shift-city-map-diorama-poster) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-065&capability=native-8k-upscale&scene=video-keyframe&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0+1%3A1+%E9%AB%98%E7%B2%BE%E5%BA%A6%E7%94%B5%E5%BD%B1%E6%84%9F%E5%BE%AE%E7%BC%A9%E7%A7%BB%E8%BD%B4%E5%9F%8E%E5%B8%82%E6%97%85%E8%A1%8C%E5%9C%BA%E6%99%AF%EF%BC%9A%E4%BB%A5+%5BCITY+NAME%5D+%E4%B8%BA%E4%B8%BB%E9%A2%98%EF%BC%8C%E4%B8%80%E8%BE%86%E5%86%99%E5%AE%9E%E7%9A%84+%5BVEHICLE+NAME%5D+%E6%AD%A3%E6%B2%BF%E7%9D%80%E8%9C%BF%E8%9C%92%E9%AB%98%E6%9E%B6%E5%85%AC%E8%B7%AF%E8%A1%8C%E9%A9%B6%EF%BC%8C%E8%BF%99%E6%9D%A1%E5%85%AC%E8%B7%AF%E4%BB%BF%E4%BD%9B%E4%BB%8E%E4%B8%80%E5%BC%A0%E5%8D%B0%E5%88%B6%E7%B2%BE%E7%BE%8E%E7%9A%84%E5%A4%8D%E5%8F%A4%E5%9F%8E%E5%B8%82%E7%BA%B8%E8%B4%A8%E5%9C%B0%E5%9B%BE%E8%A1%A8%E9%9D%A2%E8%87%AA%E7%84%B6%E9%9A%86%E8%B5%B7%EF%BC%8C%E4%BC%98%E9%9B%85%E6%9B%B2%E6%8A%98%E5%9C%B0%E9%80%9A%E5%90%91%E8%BF%9C%E5%A4%84%E7%9A%84+%5BCITY+NAME%5D+%E7%9C%9F%E5%AE%9E%E5%A4%A9%E9%99%85%E7%BA%BF%E4%B8%8E%E5%9C%B0%E6%A0%87%E7%BE%A4%EF%BC%8C%E5%89%8D%E6%99%AF%E8%BD%A6%E8%BE%86%E6%B8%85%E6%99%B0%E7%AA%81%E5%87%BA%E3%80%82%E5%B0%86%E5%86%99%E5%AE%9E%E5%BE%AE%E7%BC%A9%E5%9F%8E%E5%B8%82%E4%B8%8E%E5%B9%B3%E9%9D%A2%E5%9C%B0%E5%9B%BE%E5%AE%8C%E7%BE%8E%E8%A1%94%E6%8E%A5%EF%BC%8C%E5%89%8D%E6%99%AF%E5%9C%B0%E5%9B%BE%E8%A1%A8%E9%9D%A2%E7%9B%B4%E6%8E%A5%E5%8D%B0%E6%9C%89%E7%B2%97%E4%BD%93%E5%9F%8E%E5%B8%82%E5%90%8D+%22%5BCITY+NAME%5D%22%EF%BC%8C%E6%B8%A9%E6%9A%96%E9%BB%84%E9%87%91%E6%97%B6%E5%88%BB%E5%85%89%E5%BD%B1%E3%80%81%E6%B5%85%E6%99%AF%E6%B7%B1%E7%A7%BB%E8%BD%B4%E8%99%9A%E5%8C%96%E4%B8%8E%E8%B6%85%E5%86%99%E5%AE%9E%E5%BE%AE%E8%B7%9D%E6%9D%90%E8%B4%A8%E7%BB%86%E8%8A%82%E3%80%82) · *作者: [SimplyAnnisa (@SimplyAnnisa)](https://x.com/SimplyAnnisa) · [freestylefly/awesome-gpt-image-2](https://x.com/SimplyAnnisa/status/2062358269172101240) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-065)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [SimplyAnnisa (@SimplyAnnisa)](https://x.com/SimplyAnnisa) · [freestylefly/awesome-gpt-image-2](https://x.com/SimplyAnnisa/status/2062358269172101240) · 2026-12-05*
 
-#### NB3-066 · [85mm 超微距实拍质感：藏在真实发丝间的微型城市](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hyper-macro-miniature-city-in-human-hair)
+#### NB3-066 · [85mm 超微距实拍质感：藏在真实发丝间的微型城市](https://banana3.live/zh/prompts?prompt=nb3-066)
 
 `3:4` · `8K` · `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hyper-macro-miniature-city-in-human-hair" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-066.jpg" alt="85mm 超微距实拍质感：藏在真实发丝间的微型城市" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-066" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-066.jpg" alt="85mm 超微距实拍质感：藏在真实发丝间的微型城市" width="380" /></a>
 
 无任何 CGI 塑料光泽，真实还原额头毛孔、发根肌理、略显斑驳的微型建筑与穿梭在发丝街道间的微小行人。
 
@@ -1853,13 +1858,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 测试 8K 超微距纹理与去 AI 塑料感的标杆提示词，也适合脑洞创意广告与艺术电影海报。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hyper-macro-miniature-city-in-human-hair) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-066&capability=native-8k-upscale&scene=video-keyframe&prompt=%E8%B6%85%E5%86%99%E5%AE%9E+85mm+%E5%BE%AE%E8%B7%9D%E5%AE%9E%E6%8B%8D%E6%91%84%E5%BD%B1%EF%BC%9A%E4%B8%80%E5%BA%A7%E9%9A%90%E8%97%8F%E5%9C%A8%E7%9C%9F%E5%AE%9E%E4%BA%BA%E7%B1%BB%E5%A4%B4%E5%8F%91%E9%97%B4%E7%9A%84%E5%BE%AE%E5%9E%8B%E5%9F%8E%E5%B8%82%EF%BC%8C%E7%94%BB%E9%9D%A2%E5%8F%AF%E8%A7%81%E9%83%A8%E5%88%86%E9%A2%9D%E5%A4%B4%E7%9A%AE%E8%82%A4%E4%B8%8E%E5%8F%91%E9%99%85%E7%BA%BF%EF%BC%8C%E7%9A%AE%E8%82%A4%E6%AF%9B%E5%AD%94%E7%BB%86%E8%8A%82%E7%9C%9F%E5%AE%9E%E8%87%AA%E7%84%B6%EF%BC%8C%E6%9E%81%E5%B0%8F%E5%8D%B4%E6%AF%94%E4%BE%8B%E7%B2%BE%E5%87%86%E7%9A%84%E8%A1%8C%E4%BA%BA%E7%A9%BF%E6%A2%AD%E4%BA%8E%E5%8F%91%E4%B8%9D%E4%B9%8B%E9%97%B4%E7%9A%84%E5%BE%AE%E7%BC%A9%E8%A1%97%E9%81%93%E3%80%82%E8%87%AA%E7%84%B6%E4%B8%AD%E6%80%A7%E6%97%A5%E5%B8%B8%E5%85%89%EF%BC%8C%E6%97%A0%E5%88%BB%E6%84%8F%E6%9A%96%E6%BB%A4%E9%95%9C%EF%BC%8C%E5%8F%91%E4%B8%9D%E6%A0%B9%E9%83%A8%E4%B8%8E%E8%BD%BB%E5%BE%AE%E5%87%8C%E4%B9%B1%E7%A2%8E%E5%8F%91%E6%B8%85%E6%99%B0%E5%8F%AF%E8%A7%81%EF%BC%8C%E5%BE%AE%E7%BC%A9%E5%BB%BA%E7%AD%91%E5%B8%A6%E6%9C%89%E7%9C%9F%E5%AE%9E%E4%BD%BF%E7%94%A8%E7%97%95%E8%BF%B9%E4%B8%8E%E4%BA%9B%E8%AE%B8%E6%97%A7%E5%8C%96%E8%B4%A8%E6%84%9F%EF%BC%8C%E6%B5%85%E6%99%AF%E6%B7%B1%E5%85%89%E5%AD%A6%E8%99%9A%E5%8C%96%EF%BC%8C%E5%AE%9B%E5%A6%82%E7%9C%9F%E5%AE%9E%E5%BE%AE%E8%B7%9D%E8%83%B6%E7%89%87%E5%AE%9E%E6%8B%8D%EF%BC%8C%E4%B8%A5%E7%A6%81%E6%8F%92%E7%94%BB%E6%84%9F%E3%80%81CGI+%E6%84%9F%E6%88%96%E7%89%B9%E6%95%88%E5%8F%91%E5%85%89%E3%80%82) · *作者: [krafterlab (@krafterlab)](https://x.com/krafterlab) · [freestylefly/awesome-gpt-image-2](https://x.com/krafterlab/status/2051399740986740986) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-066)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [krafterlab (@krafterlab)](https://x.com/krafterlab) · [freestylefly/awesome-gpt-image-2](https://x.com/krafterlab/status/2051399740986740986) · 2026-12-05*
 
-#### NB3-095 · [破损历史老照片高保真修复与原生 4K/8K 全彩超分](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=archival-damaged-photo-restoration-and-4k-color-upscale)
+#### NB3-095 · [破损历史老照片高保真修复与原生 4K/8K 全彩超分](https://banana3.live/zh/prompts?prompt=nb3-095)
 
 `1:1` · `8K` · `视频首帧修复与商品替换` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=archival-damaged-photo-restoration-and-4k-color-upscale" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-095.jpg" alt="破损历史老照片高保真修复与原生 4K/8K 全彩超分" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-095" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-095.jpg" alt="破损历史老照片高保真修复与原生 4K/8K 全彩超分" width="380" /></a>
 
 一键消除百年老照片的折痕、撕裂、水渍与泛黄褪色，严格保留原始五官神态与织物纹理，高保真还原为现代棚拍级全彩高清肖像。
 
@@ -1869,13 +1874,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 源自 @NanoBanana 官方高赞演示（6,400+ 赞），适合纪录片史料修复、品牌百年档案活化与家庭老照片打印级重制。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=archival-damaged-photo-restoration-and-4k-color-upscale) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-095&capability=native-8k-upscale&scene=video-keyframe&prompt=%E4%BB%A5%E6%9C%80%E9%AB%98%E4%BF%9D%E7%9C%9F%E5%BA%A6%E5%BF%A0%E5%AE%9E%E4%BF%AE%E5%A4%8D%E8%BF%99%E5%BC%A0%E7%A0%B4%E6%8D%9F%E7%9A%84%E5%8E%86%E5%8F%B2%E8%80%81%E7%85%A7%E7%89%87%EF%BC%8C%E8%BF%98%E5%8E%9F%E4%B8%BA%E7%8E%B0%E4%BB%A3%E4%B8%93%E4%B8%9A%E5%BD%B1%E6%A3%9A%E6%91%84%E5%BD%B1%E7%BA%A7%E7%94%BB%E8%B4%A8%EF%BC%8C%E5%91%88%E7%8E%B0authentic+full+natural+color+with+museum-grade+portrait+lighting%EF%BC%8C%E5%B9%B6%E5%8E%9F%E7%94%9F%E4%B8%8A%E9%87%87%E6%A0%B7%E8%87%B3+4K%2F8K+%E8%B6%85%E6%B8%85%E5%88%86%E8%BE%A8%E7%8E%87%E3%80%82%E5%BD%BB%E5%BA%95%E5%8E%BB%E9%99%A4%E6%89%80%E6%9C%89%E7%BA%B8%E9%9D%A2%E6%8A%98%E7%97%95%E3%80%81%E8%A3%82%E7%BA%B9%E3%80%81%E5%88%92%E7%97%95%E3%80%81%E6%B0%B4%E6%B8%8D%E6%B1%A1%E6%96%91%E4%B8%8E%E8%A4%AA%E8%89%B2%E9%A2%97%E7%B2%92%EF%BC%8C%E5%90%8C%E6%97%B6%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E4%BA%BA%E7%89%A9%E5%8E%9F%E6%9C%AC%E7%9A%84%E4%BA%94%E5%AE%98%E9%AA%A8%E9%AA%BC%E3%80%81%E7%9A%B1%E7%BA%B9%E5%B9%B4%E9%BE%84%E6%84%9F%E3%80%81%E7%9C%BC%E7%A5%9E%E7%A5%9E%E6%80%81%E3%80%81%E5%8F%91%E7%BC%9D%E8%B5%B0%E5%90%91%E3%80%81%E8%95%BE%E4%B8%9D%E9%AB%98%E9%A2%86%E4%B8%8E%E7%B2%97%E7%BA%BA%E6%AF%9B%E5%91%A2%E5%A4%96%E5%A5%97%E7%BB%86%E8%8A%82%EF%BC%8C%E7%BB%9D%E4%B8%8D%E8%BF%87%E5%BA%A6%E7%A3%A8%E7%9A%AE%E6%88%96%E7%8E%B0%E4%BB%A3%E7%BD%91%E7%BA%A2%E5%8C%96%E6%94%B9%E8%84%B8%E3%80%82) · *作者: [Nano Banana 2.1 (@NanoBanana)](https://x.com/NanoBanana) · [X / Twitter](https://x.com/NanoBanana/status/1993980476902527425) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-095)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Nano Banana 2.1 (@NanoBanana)](https://x.com/NanoBanana) · [X / Twitter](https://x.com/NanoBanana/status/1993980476902527425) · 2026-12-05*
 
-#### NB3-096 · [纸质地理地图破面升起 3D 城市微缩景观微距大片](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=geographic-map-to-3d-miniature-city-relief-macro-diorama)
+#### NB3-096 · [纸质地理地图破面升起 3D 城市微缩景观微距大片](https://banana3.live/zh/prompts?prompt=nb3-096)
 
 `1:1` · `8K` · `知识解说视频与 PPT 配图` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=geographic-map-to-3d-miniature-city-relief-macro-diorama" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-096.jpg" alt="纸质地理地图破面升起 3D 城市微缩景观微距大片" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-096" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-096.jpg" alt="纸质地理地图破面升起 3D 城市微缩景观微距大片" width="380" /></a>
 
 在真实比例的复古印刷地图上，让目标城市的地标建筑、桥梁与街车在准确经纬位置立体升起，呈现 8K 移轴微距物理模型质感。
 
@@ -1885,13 +1890,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 替换任意国家与城市即可批量生成区域市场拓展 PPT 封面、文旅杂志专题配图与地产区位展示视觉。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=geographic-map-to-3d-miniature-city-relief-macro-diorama) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-096&capability=native-8k-upscale&scene=explainer-ppt&prompt=%E4%B8%80%E5%BC%A0%E6%9E%81%E5%85%B7%E7%BB%86%E8%8A%82%E7%9A%84%E8%B6%85%E5%86%99%E5%AE%9E%E4%BF%AF%E6%8B%8D%E5%BE%AE%E8%B7%9D%E6%91%84%E5%BD%B1%EF%BC%9A%E7%94%BB%E9%9D%A2%E9%93%BA%E5%B1%95%E7%9D%80%E4%B8%80%E5%BC%A0%E7%9C%9F%E5%AE%9E%E7%B2%BE%E5%87%86%E7%9A%84%E5%A4%8D%E5%8F%A4%E7%BA%B8%E8%B4%A8%E5%9C%B0%E7%90%86%E5%9C%B0%E5%9B%BE%EF%BC%8C%E6%B8%85%E6%99%B0%E7%BB%98%E5%88%B6%E7%9D%80California%2C+United+States%E7%9A%84%E6%B5%B7%E5%B2%B8%E7%BA%BF%E4%B8%8E%E5%9F%8E%E5%B8%82%E8%B7%AF%E7%BD%91%E3%80%82%E5%9C%A8%E5%9C%B0%E5%9B%BE%E4%B8%AD%E5%AF%B9%E5%BA%94%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%9C%B0%E7%90%86%E5%9D%90%E6%A0%87%E5%A4%84%EF%BC%8C%E4%B8%80%E5%BA%A7%E7%B2%BE%E9%9B%95%E7%BB%86%E7%90%A2%E7%9A%84San+Francisco+3D+%E5%BE%AE%E7%BC%A9%E5%BB%BA%E7%AD%91%E6%99%AF%E8%A7%82%E4%BB%8E%E7%BA%B8%E9%9D%A2%E8%87%AA%E7%84%B6%E7%AB%8B%E4%BD%93%E5%8D%87%E8%B5%B7%EF%BC%8C%E7%B2%BE%E7%BB%86%E5%91%88%E7%8E%B0%E6%A0%87%E5%BF%97%E6%80%A7%E5%A4%A7%E6%A1%A5%E3%80%81%E6%91%A9%E5%A4%A9%E5%A1%94%E6%A5%BC%E3%80%81%E5%8E%86%E5%8F%B2%E8%81%94%E6%8E%92%E4%BD%8F%E5%AE%85%E3%80%81%E8%BF%B7%E4%BD%A0%E8%A1%97%E8%BD%A6%E3%80%81%E9%80%9A%E9%80%8F%E6%A0%91%E8%84%82%E6%B5%B7%E6%B9%BE%E4%B8%8E%E5%BE%AE%E7%BC%A9%E7%BB%BF%E6%A4%8D%E3%80%82%E9%80%BC%E7%9C%9F%E7%9A%84%E5%BB%BA%E7%AD%91%E6%A8%A1%E5%9E%8B%E6%89%8B%E5%B7%A5%E6%9D%90%E8%B4%A8%E3%80%81%E6%9E%81%E6%B8%85%E5%BE%AE%E7%BC%A9%E5%BB%BA%E7%AD%91%E7%BA%B9%E7%90%86%E3%80%81%E6%B5%85%E6%99%AF%E6%B7%B1%E5%BE%AE%E8%B7%9D%E8%99%9A%E5%8C%96%E3%80%81%E6%B8%A9%E6%9A%96%E5%AE%9A%E5%90%91%E5%BD%B1%E6%A3%9A%E6%97%A5%E5%85%89%E4%B8%8E%E6%9F%94%E5%92%8C%E6%8A%95%E5%BD%B1%EF%BC%8C1%3A1+%E6%96%B9%E5%BD%A2%E6%9E%84%E5%9B%BE%EF%BC%8C8K+%E9%94%90%E5%88%A9%E7%94%BB%E8%B4%A8%E3%80%82) · *作者: [Mo (@Kerroudjm)](https://x.com/Kerroudjm) · [X / Twitter](https://x.com/Kerroudjm/status/2008937653694013753) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-096)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Mo (@Kerroudjm)](https://x.com/Kerroudjm) · [X / Twitter](https://x.com/Kerroudjm/status/2008937653694013753) · 2026-12-05*
 
-#### NB3-108 · [黑白大三角钢琴琴弦与音锤原生 8K 微距无损上采样](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-8k-grand-piano-macro)
+#### NB3-108 · [黑白大三角钢琴琴弦与音锤原生 8K 微距无损上采样](https://banana3.live/zh/prompts?prompt=tile-8k-piano)
 
 `4:3` · `8K` · `品牌海报与可编辑物料` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-8k-grand-piano-macro" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-108.jpg" alt="黑白大三角钢琴琴弦与音锤原生 8K 微距无损上采样" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-8k-piano" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-108.jpg" alt="黑白大三角钢琴琴弦与音锤原生 8K 微距无损上采样" width="380" /></a>
 
 黑白大三角钢琴金属琴弦、弦枕与阻尼音锤微距摄影，原生 8K 直接上采样呈现极高锐度且无伪影。
 
@@ -1901,7 +1906,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 用高密度平行金属琴弦测试 8K 上采样，最能检验是否出现摩尔纹与纹理糊化。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-8k-grand-piano-macro) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-108&capability=native-8k-upscale&scene=brand-poster&prompt=%E9%BB%91%E7%99%BD%E5%A4%A7%E4%B8%89%E8%A7%92%E9%92%A2%E7%90%B4%E9%87%91%E5%B1%9E%E7%BC%A0%E7%BB%95%E7%90%B4%E5%BC%A6%E3%80%81%E9%93%B8%E9%93%81%E5%BC%A6%E8%BD%B4%E4%B8%8E%E6%AF%9B%E6%AF%A1%E9%98%BB%E5%B0%BC%E9%9F%B3%E9%94%A4%E5%BE%AE%E8%B7%9D%E6%91%84%E5%BD%B1%EF%BC%8C%E6%89%A7%E8%A1%8C%E5%8E%9F%E7%94%9F+8K+%E6%97%A0%E6%8D%9F%E7%9B%B4%E6%8E%A5%E4%B8%8A%E9%87%87%E6%A0%B7%EF%BC%8C%E6%B8%85%E6%99%B0%E5%91%88%E7%8E%B0%E9%87%91%E5%B1%9E%E6%8B%89%E4%B8%9D%E7%BA%B9%E8%B7%AF%E4%B8%8E%E5%BE%AE%E7%B1%B3%E7%BA%A7%E6%AF%9B%E6%AF%A1%E8%B4%A8%E6%84%9F%EF%BC%8C%E9%9B%B6%E7%95%B8%E5%8F%98%E4%BC%AA%E5%BD%B1%E3%80%82) · *作者: [Robert Cavlovic (Unsplash) (@robertcavlovic)](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · [banana3.live Studio](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-8k-piano)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Robert Cavlovic (Unsplash) (@robertcavlovic)](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · [banana3.live Studio](https://unsplash.com/photos/close-up-of-piano-strings-and-hammers-in-black-and-white-T1LoaYvgq5Y) · 2026-12-06*
 
 </details>
 
@@ -1910,13 +1915,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 一次喂入 6 至 14 张品牌规范、产品多角度或角色设定图，稳定产出视觉高度统一的全渠道战役主图、游戏角色四视图与系列解说课件。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=multi-ref-consistency)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=brand-consistency)** · [能力详解页](https://banana3.live/zh/features/brand-consistency)
 
-#### NB3-009 · [12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-ref-12img-brand-campaign-suite)
+#### NB3-009 · [12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）](https://banana3.live/zh/prompts?prompt=nb3-009)
 
 `16:9` · `4K` · `品牌海报与可编辑物料` `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-ref-12img-brand-campaign-suite" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-009" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-multi-ref-consistency.png" alt="12 图全渠道品牌战役主视觉锁死（包装 + 色板 + 调性）" width="380" /></a>
 
 一次绑定 12 张产品多角度、品牌色板与美术参考图，确保整套新品发布海报与陈列图零 Logo 漂移。
 
@@ -1926,13 +1931,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 把 12 张参考槽分成 3 组（4 张产品多角度 + 4 张色板材质 + 4 张光影构图），是团队批量控品牌的最佳实践。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-ref-12img-brand-campaign-suite) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-009&capability=multi-ref-consistency&scene=brand-poster&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84%E5%85%A8%E9%83%A8+12+%E5%BC%A0%E5%93%81%E7%89%8C%E5%8F%82%E8%80%83%E5%9B%BE%EF%BC%8C%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0%E4%BD%8D%E4%BA%8E+sunlit+architectural+pop-up+flagship+display+table+%E7%9A%84%E5%95%86%E4%B8%9A%E6%88%98%E5%BD%B9%E4%B8%BB%E8%A7%86%E8%A7%89%EF%BC%9A%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A+Ref+1-4+packaging+geometry%2C+Ref+5-8+terracotta+%26+sage+color+board%2C+Ref+9-12+Swiss+typography+%26+prop+styling%E3%80%82%E7%A1%AE%E4%BF%9D%E9%99%88%E5%88%97%E6%A1%8C%E4%B8%8A%E6%AF%8F%E4%B8%80%E4%BB%B6+SKU+%E7%9A%84%E7%93%B6%E8%BA%AB%E6%AF%94%E4%BE%8B%E3%80%81%E6%B5%AE%E9%9B%95%E6%A0%87%E8%AF%AD%E3%80%81%E7%93%B6%E7%9B%96%E6%9D%90%E8%B4%A8%E4%B8%8E%E6%95%B4%E4%BD%93%E5%85%89%E5%BD%B1%E8%89%B2%E6%B8%A9+100%25+%E5%BF%A0%E4%BA%8E%E5%8F%82%E8%80%83%E8%A7%84%E8%8C%83%EF%BC%8C%E4%B8%8E%E5%90%8C%E5%AD%A3%E5%BA%A6%E5%85%B6%E4%BB%96%E6%B8%A0%E9%81%93%E6%B5%B7%E6%8A%A5%E6%97%A0%E7%BC%9D%E6%88%90%E5%A5%97%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-009)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-067 · [深海打捞员角色全套正交三视图 + 特写与三表情设定表](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=deep-sea-salvage-diver-character-turnaround)
+#### NB3-067 · [深海打捞员角色全套正交三视图 + 特写与三表情设定表](https://banana3.live/zh/prompts?prompt=nb3-067)
 
 `4:3` · `4K` · `透明底游戏资产与角色设定` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=deep-sea-salvage-diver-character-turnaround" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-067.jpg" alt="深海打捞员角色全套正交三视图 + 特写与三表情设定表" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-067" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-067.jpg" alt="深海打捞员角色全套正交三视图 + 特写与三表情设定表" width="380" /></a>
 
 中性灰棚拍底板上严格对齐呈现正/侧/背全身三视图、面部高清特写与平静/浅笑/愤怒三表情，装备与五官跨视角 100% 锁定。
 
@@ -1942,13 +1947,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 先用本提示词生成完整角色设定表，再将其裁切为多张参考图喂给多图一致性任务，可贯穿整部短片或游戏项目不跑脸。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=deep-sea-salvage-diver-character-turnaround) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-067&capability=multi-ref-consistency&scene=game-assets&prompt=%E7%94%B5%E5%BD%B1%E5%8F%8A+AAA+%E6%B8%B8%E6%88%8F%E5%88%B6%E4%BD%9C%E7%BA%A7%E5%86%99%E5%AE%9E%E8%A7%92%E8%89%B2%E6%A6%82%E5%BF%B5%E8%AE%BE%E5%AE%9A%E8%A1%A8%EF%BC%88%E8%A7%92%E8%89%B2%E5%90%8D%EF%BC%9AWREN+%E2%80%94+DEEP-SEA+SALVAGE+DIVER%EF%BC%89%EF%BC%8C%E8%83%8C%E6%99%AF%E4%B8%BA%E7%BA%AF%E5%87%80%E4%B8%AD%E6%80%A7%E7%81%B0+%23D8DADC%E3%80%82%E7%94%BB%E9%9D%A2%E5%B7%A6%E5%8D%8A%E9%83%A8%E4%B8%A5%E6%A0%BC%E7%AD%89%E9%AB%98%E5%AF%B9%E9%BD%90%E5%B1%95%E7%A4%BA%E4%B8%89%E7%BB%84%E5%85%A8%E8%BA%AB%E6%AD%A3%E4%BA%A4%E8%A7%86%E5%9B%BE%EF%BC%88Front+View+%2F+Side+View+%2F+Back+View%EF%BC%89%EF%BC%8C%E8%BA%AB%E7%9D%80%E5%81%9A%E6%97%A7%E9%BB%91%E6%A9%84%E6%A6%84%E8%89%B2%E6%BD%9C%E6%B0%B4%E6%9C%8D%E3%80%81%E9%87%91%E5%B1%9E%E9%A2%88%E7%8E%AF%E3%80%81%E6%96%9C%E6%8C%8E%E7%9A%AE%E9%9D%A9%E8%83%8C%E5%B8%A6%E4%B8%8E%E5%A4%8D%E5%8F%A4%E5%8E%8B%E5%8A%9B%E8%A1%A8%E3%80%81%E5%B7%A5%E5%85%B7%E8%85%B0%E5%8C%85%E3%80%81%E7%99%BB%E5%B1%B1%E6%89%A3%E5%8F%8A%E6%B3%A5%E6%B8%8D%E9%87%8D%E5%9E%8B%E6%88%98%E9%9D%B4%EF%BC%9B%E5%8F%B3%E4%B8%8A%E8%A7%92%E4%B8%BA%E9%AB%98%E7%B2%BE%E9%9D%A2%E9%83%A8%E7%89%B9%E5%86%99%EF%BC%88Face+Close-Up%EF%BC%89%EF%BC%8C%E5%91%88%E7%8E%B0%E8%87%AA%E7%84%B6%E9%9B%80%E6%96%91%E4%B8%8E%E5%BE%AE%E4%B9%B1%E6%B7%B1%E8%89%B2%E7%9B%98%E5%8F%91%EF%BC%9B%E5%8F%B3%E4%B8%8B%E8%A7%92%E5%B9%B6%E6%8E%92%E5%B1%95%E7%A4%BA%E4%B8%89%E6%A0%BC%E8%A1%A8%E6%83%85%E8%AE%BE%E5%AE%9A%EF%BC%88Neutral+%2F+Smirk+%2F+Angry%EF%BC%89%EF%BC%8C%E6%89%80%E6%9C%89%E8%A7%86%E8%A7%92%E9%97%B4%E4%BA%94%E5%AE%98%E8%BA%AB%E4%BB%BD%E4%B8%8E%E8%A3%85%E5%A4%87%E6%89%A3%E5%85%B7+100%25+%E4%B8%80%E8%87%B4%E3%80%82) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-067)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
 
-#### NB3-068 · [凌晨三点面包房 6 格电影分镜表（严格锁定角色与冷暖光影连贯性）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=six-panel-3am-bakery-cinematic-storyboard)
+#### NB3-068 · [凌晨三点面包房 6 格电影分镜表（严格锁定角色与冷暖光影连贯性）](https://banana3.live/zh/prompts?prompt=nb3-068)
 
 `16:9` · `4K` · `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=six-panel-3am-bakery-cinematic-storyboard" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-068.jpg" alt="凌晨三点面包房 6 格电影分镜表（严格锁定角色与冷暖光影连贯性）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-068" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-068.jpg" alt="凌晨三点面包房 6 格电影分镜表（严格锁定角色与冷暖光影连贯性）" width="380" /></a>
 
 3×2 宽屏分镜排布附带镜头景别与构图批注，从冷蓝月光空景递进至暖橙出炉面包，全程锁死面包师形象与厨房动线。
 
@@ -1958,13 +1963,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 拍广告短片或做 AI 视频连载前，先用 6 格分镜表一次锁死角色与色调，再逐格裁切驱动图生视频。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=six-panel-3am-bakery-cinematic-storyboard) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-068&capability=multi-ref-consistency&scene=video-keyframe&prompt=%E5%9C%A8%E6%9A%96%E7%B1%B3%E7%99%BD%E7%BA%B8%E9%9D%A2%E4%B8%8A%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0%E4%B8%93%E4%B8%9A+3%C3%972+%E5%85%AD%E6%A0%BC%E7%94%B5%E5%BD%B1%E5%88%86%E9%95%9C%E8%A1%A8%EF%BC%8C%E6%AF%8F%E6%A0%BC+16%3A9+%E7%94%BB%E9%9D%A2%E4%B8%8B%E6%96%B9%E9%85%8D%E7%BC%96%E5%8F%B7%E6%A0%87%E9%A2%98%E4%B8%8E%E7%AE%80%E6%98%8E%E9%95%9C%E5%A4%B4%E6%9E%84%E5%9B%BE%E8%AF%B4%E6%98%8E%EF%BC%8C%E8%AE%B2%E8%BF%B0%E5%A5%B3%E9%9D%A2%E5%8C%85%E5%B8%88%E5%87%8C%E6%99%A8+3+%E7%82%B9%E5%AE%89%E9%9D%99%E5%A4%87%E7%83%A4%E7%9A%84%E5%BE%AE%E7%94%B5%E5%BD%B1%E6%95%85%E4%BA%8B%EF%BC%9A1.+%E7%A9%BA%E8%8D%A1%E9%9D%A2%E5%8C%85%E6%88%BF%E5%8E%A8%E6%88%BF%EF%BC%883%3A00+AM%EF%BC%8C%E5%86%B7%E8%93%9D%E6%9C%88%E5%85%89%E9%9D%99%E5%9B%BA%E5%AE%9A%E5%B9%BF%E8%A7%92%EF%BC%89%EF%BC%9B2.+%E6%8F%89%E9%9D%A2%E6%95%B4%E5%BD%A2%EF%BC%88%E4%B8%AD%E6%99%AF%E4%BE%A7%E9%9D%A2%EF%BC%8C%E5%A4%B4%E9%A1%B6%E6%9A%96%E7%81%AF%E7%85%A7%E4%BA%AE%E9%9D%A2%E5%9B%A2%E4%B8%8E%E5%8F%8C%E6%89%8B%EF%BC%89%EF%BC%9B3.+%E6%8E%A8%E7%83%A4%E7%9B%98%E5%85%A5%E7%82%89%EF%BC%88%E8%BF%87%E8%82%A9%E4%B8%AD%E6%99%AF%EF%BC%8C%E7%82%89%E8%86%9B%E9%87%91%E6%A9%99%E6%9A%96%E5%85%89%E6%98%A0%E4%BA%AE%E4%BE%A7%E8%84%B8%EF%BC%89%EF%BC%9B4.+%E7%AA%97%E8%BE%B9%E7%AD%89%E5%BE%85%EF%BC%88%E5%B9%B3%E9%9D%99%E4%BE%A7%E5%BD%B1%E7%AB%AF%E6%9D%AF%E6%9C%9B%E5%90%91%E5%A4%9C%E9%9B%A8%E8%A1%97%E7%81%AF%EF%BC%89%EF%BC%9B5.+%E7%AC%AC%E4%B8%80%E4%BD%8D%E9%A1%BE%E5%AE%A2%E6%8A%B5%E9%97%A8%EF%BC%88%E5%AE%A4%E5%86%85%E8%BF%87%E8%82%A9%E7%9C%8B%E7%8E%BB%E7%92%83%E9%97%A8%E5%A4%96%E9%80%86%E5%85%89%E5%89%AA%E5%BD%B1%EF%BC%89%EF%BC%9B6.+%E7%83%AD%E6%B0%94%E8%85%BE%E8%85%BE%E7%9A%84%E9%9D%A2%E5%8C%85%E4%B8%8E%E5%8D%B7%E5%B8%98%E9%97%A8%E5%8D%87%E8%B5%B7%EF%BC%88%E4%BD%8E%E8%A7%92%E5%BA%A6%E7%89%B9%E5%86%99%E9%87%91%E9%BB%84%E6%AC%A7%E5%8C%85%E4%B8%8E+%22Fresh+Bread+3AM%22+%E9%BB%91%E6%9D%BF%EF%BC%89%E3%80%82%E5%85%AD%E6%A0%BC%E4%B8%A5%E6%A0%BC%E4%BF%9D%E6%8C%81%E5%90%8C%E4%B8%80%E8%A7%92%E8%89%B2%E3%80%81%E5%9B%B4%E8%A3%99%E3%80%81%E5%8E%A8%E6%88%BF%E5%B8%83%E5%B1%80%E4%B8%8E%E5%86%B7%E8%93%9D%2F%E6%9A%96%E7%90%A5%E7%8F%80%E5%85%89%E5%BD%B1%E8%BF%9E%E8%B4%AF%E6%80%A7%E3%80%82) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-068)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [YouArt Open Source (@youart_open_source)](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · [youart-open-source/awesome-gpt-image-2-5-prompts](https://github.com/youart-open-source/awesome-gpt-image-2-5-prompts) · 2026-12-05*
 
-#### NB3-069 · [单图扩全套角色设定集（头身比 + 三视图 + 表情 + 姿势 + 服装）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=complete-character-concept-design-bible)
+#### NB3-069 · [单图扩全套角色设定集（头身比 + 三视图 + 表情 + 姿势 + 服装）](https://banana3.live/zh/prompts?prompt=nb3-069)
 
 `4:3` · `4K` · `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=complete-character-concept-design-bible" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-069.jpg" alt="单图扩全套角色设定集（头身比 + 三视图 + 表情 + 姿势 + 服装）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-069" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-069.jpg" alt="单图扩全套角色设定集（头身比 + 三视图 + 表情 + 姿势 + 服装）" width="380" /></a>
 
 基于 1 张参考图自动拓展出完整的比例设定、正侧背三视图、常用表情库、动态姿势表与服装细节拆解。
 
@@ -1984,13 +1989,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 游戏与动漫团队前期立项利器，上传一张灵感草图即可交付给建模师或外包画师当统一参考。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=complete-character-concept-design-bible) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-069&capability=multi-ref-consistency&scene=game-assets&prompt=%E4%B8%BA%E6%88%91%E7%94%9F%E6%88%90%E4%BA%BA%E7%89%A9%E7%9A%84%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A%EF%BC%88Character+Design%EF%BC%89%0A%0A%E6%AF%94%E4%BE%8B%E8%AE%BE%E5%AE%9A%EF%BC%88%E4%B8%8D%E5%90%8C%E8%BA%AB%E9%AB%98%E5%AF%B9%E6%AF%94%E3%80%81%E5%A4%B4%E8%BA%AB%E6%AF%94%E7%AD%89%EF%BC%89%0A%0A%E4%B8%89%E8%A7%86%E5%9B%BE%EF%BC%88%E6%AD%A3%E9%9D%A2%E3%80%81%E4%BE%A7%E9%9D%A2%E3%80%81%E8%83%8C%E9%9D%A2%EF%BC%89%0A%0A%E8%A1%A8%E6%83%85%E8%AE%BE%E5%AE%9A%EF%BC%88Expression+Sheet%EF%BC%89+%E2%86%92+%E5%B0%B1%E6%98%AF%E4%BD%A0%E5%8F%91%E7%9A%84%E9%82%A3%E7%A7%8D%E5%9B%BE%0A%0A%E5%8A%A8%E4%BD%9C%E8%AE%BE%E5%AE%9A%EF%BC%88Pose+Sheet%EF%BC%89+%E2%86%92+%E5%90%84%E7%A7%8D%E5%B8%B8%E8%A7%81%E5%A7%BF%E5%8A%BF%0A%0A%E6%9C%8D%E8%A3%85%E8%AE%BE%E5%AE%9A%EF%BC%88Costume+Design%EF%BC%89) · *作者: [ZHO_ZHO_ZHO (@ZHO_ZHO_ZHO)](https://x.com/ZHO_ZHO_ZHO) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZHO_ZHO_ZHO/status/1960669234276753542) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-069)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [ZHO_ZHO_ZHO (@ZHO_ZHO_ZHO)](https://x.com/ZHO_ZHO_ZHO) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/ZHO_ZHO_ZHO/status/1960669234276753542) · 2026-12-05*
 
-#### NB3-070 · [多图参考大融合（模特 + 汽车 + 穿搭 + 挂件 + 宠物同框锁死）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-reference-fashion-props-scene-fusion)
+#### NB3-070 · [多图参考大融合（模特 + 汽车 + 穿搭 + 挂件 + 宠物同框锁死）](https://banana3.live/zh/prompts?prompt=nb3-070)
 
 `16:9` · `4K` · `视频首帧修复与商品替换` `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-reference-fashion-props-scene-fusion" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-070.jpg" alt="多图参考大融合（模特 + 汽车 + 穿搭 + 挂件 + 宠物同框锁死）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-070" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-070.jpg" alt="多图参考大融合（模特 + 汽车 + 穿搭 + 挂件 + 宠物同框锁死）" width="380" /></a>
 
 一次性将模特、粉色跑车、全套服饰、手提包外星人挂件、肩头鹦鹉与戴耳机哈巴狗 5+ 独立元素精准融合在同一棚拍画面中。
 
@@ -2000,13 +2005,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 验证多图引用（Multi-Ref）能力的经典案例：电商大促或潮牌大片可同时喂入人物、商品、配饰与道具参考图一次合成。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=multi-reference-fashion-props-scene-fusion) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-070&capability=multi-ref-consistency&scene=video-keyframe&prompt=%E4%B8%80%E4%B8%AA%E6%A8%A1%E7%89%B9%E6%91%86%E5%A7%BF%E5%8A%BF%E9%9D%A0%E5%9C%A8%E7%B2%89%E8%89%B2%E5%AE%9D%E9%A9%AC%E8%BD%A6%E4%B8%8A%E3%80%82%E5%A5%B9%E7%A9%BF%E7%9D%80%E4%BB%A5%E4%B8%8B%E7%89%A9%E5%93%81%EF%BC%8C%E5%9C%BA%E6%99%AF%E8%83%8C%E6%99%AF%E6%98%AF%E6%B5%85%E7%81%B0%E8%89%B2%E3%80%82%E7%BB%BF%E8%89%B2%E5%A4%96%E6%98%9F%E4%BA%BA%E6%98%AF%E4%B8%80%E4%B8%AA%E9%92%A5%E5%8C%99%E6%89%A3%EF%BC%8C%E6%8C%82%E5%9C%A8%E7%B2%89%E8%89%B2%E6%89%8B%E6%8F%90%E5%8C%85%E4%B8%8A%E3%80%82%E6%A8%A1%E7%89%B9%E8%82%A9%E4%B8%8A%E8%BF%98%E6%9C%89%E4%B8%80%E5%8F%AA%E7%B2%89%E8%89%B2%E9%B9%A6%E9%B9%89%E3%80%82%E6%97%81%E8%BE%B9%E5%9D%90%E7%9D%80%E4%B8%80%E5%8F%AA%E6%88%B4%E7%9D%80%E7%B2%89%E8%89%B2%E9%A1%B9%E5%9C%88%E5%92%8C%E9%87%91%E8%89%B2%E8%80%B3%E6%9C%BA%E7%9A%84%E5%93%88%E5%B7%B4%E7%8B%97) · *作者: [MrDavids1 (@MrDavids1)](https://x.com/MrDavids1) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/MrDavids1/status/1960783672665128970) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-070)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [MrDavids1 (@MrDavids1)](https://x.com/MrDavids1) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/MrDavids1/status/1960783672665128970) · 2026-12-05*
 
-#### NB3-071 · [手绘时尚角色分层拆解设定图（服饰 + 表情 + 包内好物）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hand-drawn-fashion-character-deconstruction-sheet)
+#### NB3-071 · [手绘时尚角色分层拆解设定图（服饰 + 表情 + 包内好物）](https://banana3.live/zh/prompts?prompt=nb3-071)
 
 `16:9` · `4K` · `透明底游戏资产与角色设定` `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hand-drawn-fashion-character-deconstruction-sheet" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-071.jpg" alt="手绘时尚角色分层拆解设定图（服饰 + 表情 + 包内好物）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-071" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-071.jpg" alt="手绘时尚角色分层拆解设定图（服饰 + 表情 + 包内好物）" width="380" /></a>
 
 以人物全身像为核心，环绕排布外衣内搭层级、面料纹理放大、多款微表情与敞开手提包内的美妆随身好物手写标注。
 
@@ -2038,13 +2043,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 二次元角色出道设定图、穿搭博主 OOTD 拆解以及品牌联名人物周边展示的高人气版式。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=hand-drawn-fashion-character-deconstruction-sheet) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-071&capability=multi-ref-consistency&scene=game-assets&prompt=%E6%89%8B%E7%BB%98%E9%A3%8E%E6%A0%BC%E7%9A%84%E6%97%B6%E5%B0%9A%E6%A6%82%E5%BF%B5%E5%88%86%E8%A7%A3%E5%9B%BE%E3%80%82%0A%0A%E4%B8%AD%E5%BF%83%EF%BC%9A%E4%B8%80%E4%BD%8D%E6%97%B6%E5%B0%9A%E8%87%AA%E4%BF%A1%E3%80%81%E7%95%A5%E5%B8%A6%E6%80%A7%E6%84%9F%EF%BC%88%E4%BD%86%E5%B9%B6%E4%B8%8D%E9%9C%B2%E9%AA%A8%EF%BC%89%E7%9A%84%E5%A5%B3%E6%80%A7%E8%A7%92%E8%89%B2%E7%9A%84%E5%85%A8%E8%BA%AB%E5%83%8F%EF%BC%8C%E5%A7%BF%E6%80%81%E8%87%AA%E7%84%B6%E8%80%8C%E5%85%85%E6%BB%A1%E6%B4%BB%E5%8A%9B%E3%80%82%0A%0A%E5%91%A8%E5%9B%B4%EF%BC%9A%E5%A5%B9%E7%9A%84%E5%85%B3%E9%94%AE%E5%85%83%E7%B4%A0%E7%BB%93%E6%9E%84%E5%8C%96%E5%B8%83%E5%B1%80%EF%BC%9A%0A%0A%E2%80%A2+%E6%9C%8D%E8%A3%85%E5%B1%82%E6%AC%A1%E2%80%94%E2%80%94%E5%B1%95%E7%A4%BA%E5%A4%96%E5%A5%97%E3%80%81%E5%86%85%E8%A1%A3%E3%80%81%E7%B4%A7%E8%BA%AB%E8%A3%A4%EF%BC%88%E8%95%BE%E4%B8%9D%E3%80%81%E8%96%84%E7%BA%B1%E6%9D%90%E8%B4%A8%EF%BC%89%E3%80%81%E5%A1%91%E8%BA%AB%E8%A1%A3%EF%BC%8C%E5%B9%B6%E6%94%BE%E5%A4%A7%E7%BB%86%E8%8A%82%E5%9B%BE%E6%A1%88%E3%80%82%0A%0A%E2%80%A2+%E8%A1%A8%E6%83%85%E5%9B%BE%E2%80%94%E2%80%943-4%E7%A7%8D%E9%9D%A2%E9%83%A8%E8%A1%A8%E6%83%85%EF%BC%88%E4%B8%AD%E6%80%A7%E3%80%81%E5%AE%B3%E7%BE%9E%E3%80%81%E6%83%8A%E8%AE%B6%E3%80%81%E4%B8%93%E6%B3%A8%EF%BC%89%E3%80%82%0A%0A%E2%80%A2+%E7%89%B9%E5%86%99%E9%95%9C%E5%A4%B4%E2%80%94%E2%80%94%E9%9D%A2%E6%96%99%E8%A4%B6%E7%9A%B1%E7%BA%B9%E7%90%86%E3%80%81%E8%82%8C%E8%82%A4%E7%BB%86%E8%8A%82%E3%80%81%E6%89%8B%E5%8A%BF%E3%80%82%0A%0A%E2%80%A2+%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F%E5%8F%8A%E9%85%8D%E9%A5%B0%E2%80%94%E2%80%94%E6%89%93%E5%BC%80%E7%9A%84%E6%89%8B%E6%8F%90%E5%8C%85%EF%BC%8C%E5%86%85%E5%90%AB%E6%97%A5%E5%B8%B8%E7%94%A8%E5%93%81%EF%BC%9A%E5%8F%A3%E7%BA%A2%E3%80%81%E9%A6%99%E6%B0%B4%E3%80%81%E7%B2%89%E9%A5%BC%E7%9B%92%E3%80%81%E6%8A%A4%E6%89%8B%E9%9C%9C%E3%80%81%E6%97%A5%E8%AE%B0%E6%9C%AC%E3%80%81%E4%BF%9D%E5%81%A5%E5%93%81%E3%80%82%0A%0A%E2%80%A2+%E6%9D%90%E8%B4%A8%E6%A0%87%E6%B3%A8%E2%80%94%E2%80%94%E6%AF%8F%E4%BB%B6%E7%89%A9%E5%93%81%E6%97%81%E7%9A%84%E6%89%8B%E5%86%99%E9%A3%8E%E6%A0%BC%E6%B3%A8%E9%87%8A%EF%BC%88%E4%BE%8B%E5%A6%82%EF%BC%8C%E2%80%9C%E6%9F%94%E8%BD%AF%E8%95%BE%E4%B8%9D%E2%80%9D%E3%80%81%E2%80%9C%E5%93%91%E5%85%89%E7%9A%AE%E9%9D%A9%E2%80%9D%E3%80%81%E2%80%9C%E8%89%B2%E5%8F%B7%23520%E2%80%9D%EF%BC%89%E3%80%82%0A%0A%E8%83%8C%E6%99%AF%EF%BC%9A%E6%9F%94%E5%92%8C%E7%9A%84%E7%B1%B3%E8%89%B2%E6%88%96%E7%BE%8A%E7%9A%AE%E7%BA%B8%E7%BA%B9%E7%90%86%EF%BC%8C%E8%90%A5%E9%80%A0%E8%AE%BE%E8%AE%A1%E8%8D%89%E5%9B%BE%E7%9A%84%E6%B0%9B%E5%9B%B4%E3%80%82%0A%0A%E5%85%89%E7%BA%BF%EF%BC%9A%E5%B9%B2%E5%87%80%E6%9F%94%E5%92%8C%E7%9A%84%E9%98%B4%E5%BD%B1%EF%BC%8C%E4%BD%BF%E7%94%BB%E9%9D%A2%E6%B5%91%E7%84%B6%E4%B8%80...) · *作者: [cheerselflin (@cheerselflin)](https://x.com/cheerselflin) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/cheerselflin/status/1992877077570453712?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-071)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [cheerselflin (@cheerselflin)](https://x.com/cheerselflin) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/cheerselflin/status/1992877077570453712?s=20) · 2026-12-05*
 
-#### NB3-072 · [RPG 角色四阶成长进化立绘（初级 → 中级 → 高级 → 精英）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=rpg-character-four-tier-level-evolution)
+#### NB3-072 · [RPG 角色四阶成长进化立绘（初级 → 中级 → 高级 → 精英）](https://banana3.live/zh/prompts?prompt=nb3-072)
 
 `4:3` · `4K` · `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=rpg-character-four-tier-level-evolution" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-072.jpg" alt="RPG 角色四阶成长进化立绘（初级 → 中级 → 高级 → 精英）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-072" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-072.jpg" alt="RPG 角色四阶成长进化立绘（初级 → 中级 → 高级 → 精英）" width="380" /></a>
 
 基于参考角色同屏横向排列四阶成长外观，在死锁核心脸型与人设的基础上逐级升级装备华丽度与气场。
 
@@ -2054,13 +2059,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 手游买量素材、角色升星预览以及独立 RPG 美术设定提案的效率神器。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=rpg-character-four-tier-level-evolution) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-072&capability=multi-ref-consistency&scene=game-assets&prompt=%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1%E6%8F%92%E7%94%BB%E3%80%82%E6%A0%B9%E6%8D%AE%E5%8F%82%E8%80%83%E5%9B%BE%EF%BC%8C%E5%88%9B%E4%BD%9C%E8%A7%92%E8%89%B2%E5%88%9D%E7%BA%A7%E3%80%81%E4%B8%AD%E7%BA%A7%E3%80%81%E9%AB%98%E7%BA%A7%E5%92%8C%E7%B2%BE%E8%8B%B1%E5%9B%9B%E4%B8%AA%E7%89%88%E6%9C%AC%EF%BC%8C%E6%AF%8F%E4%B8%AA%E7%89%88%E6%9C%AC%E9%83%BD%E5%BA%94%E5%85%B7%E6%9C%89%E7%8B%AC%E7%89%B9%E7%9A%84%E5%A4%96%E8%A7%82%EF%BC%8C%E5%B9%B6%E6%8C%89%E9%A1%BA%E5%BA%8F%E6%8E%92%E5%88%97%E3%80%82%E8%A7%92%E8%89%B2%E5%90%8D%E7%A7%B0%E5%A6%82%E4%B8%8B%EF%BC%9A%5B+A+%5D) · *作者: [KanaWorks_AI (@KanaWorks_AI)](https://x.com/KanaWorks_AI) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/KanaWorks_AI/status/1993191807157768597?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-072)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [KanaWorks_AI (@KanaWorks_AI)](https://x.com/KanaWorks_AI) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/KanaWorks_AI/status/1993191807157768597?s=20) · 2026-12-05*
 
-#### NB3-073 · [赛博朋克机能风动漫黑客少女全套角色设定表](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=cyberpunk-anime-hacker-character-design-sheet)
+#### NB3-073 · [赛博朋克机能风动漫黑客少女全套角色设定表](https://banana3.live/zh/prompts?prompt=nb3-073)
 
 `4:3` · `4K` · `透明底游戏资产与角色设定` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=cyberpunk-anime-hacker-character-design-sheet" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-073.jpg" alt="赛博朋克机能风动漫黑客少女全套角色设定表" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-073" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-073.jpg" alt="赛博朋克机能风动漫黑客少女全套角色设定表" width="380" /></a>
 
 日系赛璐璐概念原画风，纯白底板涵盖正侧背三视图、半透明赛博护目镜、机能装备特写、贴纸标识与霓虹青粉专属色卡。
 
@@ -2070,13 +2075,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 自带官方色卡与配件局部特写，极适合作为赛博朋克题材游戏、虚拟偶像或动画短片的总设定母版。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=cyberpunk-anime-hacker-character-design-sheet) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-073&capability=multi-ref-consistency&scene=game-assets&prompt=%E8%B6%85%E9%AB%98%E7%B2%BE%E5%BA%A6%E8%B5%9B%E5%8D%9A%E6%9C%8B%E5%85%8B%E6%97%A5%E7%B3%BB%E5%8A%A8%E6%BC%AB%E8%A7%92%E8%89%B2%E8%AE%BE%E5%AE%9A%E8%A1%A8%EF%BC%8C%E4%B8%BB%E8%A7%92%E4%B8%BA%E5%A4%A9%E6%89%8D%E9%BB%91%E5%AE%A2%E5%B0%91%E5%A5%B3+%E2%80%9CNEO+%2F%2F+RIN%E2%80%9D%EF%BC%8C%E7%BA%AF%E7%99%BD%E5%BA%95%E6%9D%BF%E5%AE%8C%E6%95%B4%E6%8E%92%E5%B8%83%E5%85%A8%E8%BA%AB%E4%B8%89%E8%A7%86%E5%9B%BE%EF%BC%88%E6%AD%A3%E3%80%81%E4%BE%A7%E3%80%81%E8%83%8C%EF%BC%89%E3%80%81%E9%9D%A2%E9%83%A8%E7%89%B9%E5%86%99%E4%B8%8E%E9%9A%8F%E8%BA%AB%E8%A3%85%E5%A4%87%E6%A0%87%E6%B3%A8%E3%80%82%E9%93%B6%E7%99%BD%E7%9F%AD%E6%B3%A2%E6%B3%A2%E5%A4%B4%E6%8C%91%E6%9F%93%E9%9C%93%E8%99%B9%E9%9D%92%E4%B8%8E%E5%93%81%E7%BA%A2%E6%B8%90%E5%8F%98%EF%BC%8C%E5%8D%95%E7%9C%BC%E4%BD%A9%E6%88%B4%E5%8D%8A%E9%80%8F%E6%98%8E%E5%8F%91%E5%85%89%E8%B5%9B%E5%8D%9A%E6%8A%A4%E7%9B%AE%E9%95%9C%EF%BC%8C%E7%B4%AB%E7%9C%B8%E7%A5%9E%E6%80%81%E5%86%B7%E9%9D%99%E8%87%AA%E4%BF%A1%E3%80%82%E8%BA%AB%E7%A9%BF%E5%AE%BD%E5%A4%A7%E6%9C%BA%E8%83%BD%E5%A4%B9%E5%85%8B%E3%80%81%E9%BB%91%E8%89%B2%E6%88%98%E6%9C%AF%E5%B7%A5%E8%A3%85%E8%A3%A4%E3%80%81%E9%A3%98%E5%B8%A6%E6%8C%82%E7%AD%BE%E3%80%81%E6%9C%AA%E6%9D%A5%E6%84%9F%E7%90%83%E9%9E%8B%E4%B8%8E%E5%85%A8%E6%81%AF%E9%85%8D%E9%A5%B0%EF%BC%8C%E7%82%B9%E7%BC%80%E6%9D%A1%E5%BD%A2%E7%A0%81%E8%B4%B4%E7%BA%B8%E3%80%81%E8%AD%A6%E7%A4%BA%E6%A0%87%E8%AF%86%E4%B8%8E+%E2%80%9CBYTE%2F%2FNULL%E2%80%9D+%E5%AD%97%E6%A0%B7%E3%80%82%E8%89%B2%E6%9D%BF%E9%94%81%E5%AE%9A%E5%93%91%E5%85%89%E9%BB%91%E3%80%81%E6%B7%B1%E7%81%B0%E3%80%81%E7%BA%AF%E7%99%BD%E3%80%81%E9%9C%93%E8%99%B9%E9%9D%92%E4%B8%8E%E9%9C%93%E8%99%B9%E7%B2%89%EF%BC%8C%E7%B2%BE%E8%87%B4%E8%B5%9B%E7%92%90%E7%92%90%E4%B8%8A%E8%89%B2%E4%B8%8E%E9%94%90%E5%88%A9%E7%BA%BF%E7%A8%BF%EF%BC%8C%E9%99%84%E7%8B%AC%E7%AB%8B%E8%89%B2%E5%8D%A1%E3%80%81Logo+%E6%A0%87%E8%AF%86%E4%B8%8E%E8%A3%85%E5%A4%87%E7%89%B9%E5%86%99%EF%BC%8C4K+%E6%B8%B8%E6%88%8F%E6%A6%82%E5%BF%B5%E7%BE%8E%E6%9C%AF%E6%B0%B4%E5%87%86%E3%80%82) · *作者: [Kashberg_0 (@Kashberg_0)](https://x.com/Kashberg_0) · [freestylefly/awesome-gpt-image-2](https://x.com/Kashberg_0/status/2055865126335762902) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-073)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Kashberg_0 (@Kashberg_0)](https://x.com/Kashberg_0) · [freestylefly/awesome-gpt-image-2](https://x.com/Kashberg_0/status/2055865126335762902) · 2026-12-05*
 
-#### NB3-097 · [影视制作级 24 格超写实人物一致性总设定表（Character Bible）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=24-panel-photorealistic-film-character-consistency-bible)
+#### NB3-097 · [影视制作级 24 格超写实人物一致性总设定表（Character Bible）](https://banana3.live/zh/prompts?prompt=nb3-097)
 
 `1:1` · `4K` · `视频首帧修复与商品替换` `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=24-panel-photorealistic-film-character-consistency-bible" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-097.jpg" alt="影视制作级 24 格超写实人物一致性总设定表（Character Bible）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-097" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-097.jpg" alt="影视制作级 24 格超写实人物一致性总设定表（Character Bible）" width="380" /></a>
 
 从单张人像照片一键扩展出全套影视级人物锁定参考板，涵盖多角度头肩/全身三视图、五官与材质微距、服饰平铺、表情条与肤色色卡。
 
@@ -2086,13 +2091,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 前期先用单图生成这张全维度人物设定总表，再将其作为后续短剧分镜、广告多机位或 AI 视频生成的核心锚定参考图，大幅降低角色漂移。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=24-panel-photorealistic-film-character-consistency-bible) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-097&capability=multi-ref-consistency&scene=video-keyframe&prompt=%E4%BB%85%E4%BB%A5%E4%B8%8A%E4%BC%A0%E7%9A%84%E4%BA%BA%E7%89%A9%E5%8F%82%E8%80%83%E5%9B%BE%E4%BD%9C%E4%B8%BA%E5%94%AF%E4%B8%80%E8%BA%AB%E4%BB%BD%E6%BA%90%EF%BC%8C%E5%88%B6%E4%BD%9C%E4%B8%80%E5%BC%A0%E4%B8%93%E4%B8%9A%E5%BD%B1%E8%A7%86%E5%88%B6%E4%BD%9C%E7%BA%A7%E8%B6%85%E5%86%99%E5%AE%9E%E3%80%8C%E4%BA%BA%E7%89%A9%E4%B8%80%E8%87%B4%E6%80%A7%E5%8F%82%E8%80%83%E8%AE%BE%E5%AE%9A%E8%A1%A8%EF%BC%88CHARACTER+CONSISTENCY+SHEET%EF%BC%89%E3%80%8D%E3%80%82%E4%B8%A5%E7%A6%81%E6%94%B9%E8%84%B8%E3%80%81%E7%BD%91%E7%BA%A2%E7%A3%A8%E7%9A%AE%E6%88%96%E6%94%B9%E5%8F%98%E9%AA%A8%E9%AA%BC%E7%BB%93%E6%9E%84%E3%80%81%E7%9C%BC%E5%9E%8B%E3%80%81%E9%BC%BB%E5%9E%8B%E3%80%81%E5%94%87%E5%BD%A2%E3%80%81%E8%82%A4%E8%89%B2%E3%80%81%E5%8F%91%E9%99%85%E7%BA%BF%E4%B8%8E%E8%BA%AB%E6%9D%90%E6%AF%94%E4%BE%8B%E3%80%82%E5%9C%A8%E4%B8%AD%E6%80%A7%E6%B5%85%E7%81%B0%E5%BD%B1%E6%A3%9A%E8%AE%BE%E5%AE%9A%E6%9D%BF%E4%B8%8A%E4%BB%A5%E6%9E%81%E7%BB%86%E5%88%86%E9%9A%94%E7%BA%BF%E4%B8%8E%E6%9E%81%E7%AE%80%E5%A4%A7%E5%86%99%E8%8B%B1%E6%96%87%E6%A0%87%E7%AD%BE%E6%B8%85%E6%99%B0%E6%8E%92%E5%B8%83%EF%BC%9A1%EF%BC%89%E5%A4%A7%E5%B9%85%E6%AD%A3%E9%9D%A2%E7%89%B9%E5%86%99%EF%BC%9B2%EF%BC%89%E5%A4%B4%E9%83%A8%E5%A4%9A%E8%A7%92%E5%BA%A6%E8%A7%86%E5%9B%BE%EF%BC%88%E6%AD%A3%E9%9D%A2%E3%80%81%E5%B7%A6%2F%E5%8F%B3+3%2F4%E3%80%81%E5%B7%A6%2F%E5%8F%B3%E6%AD%A3%E4%BE%A7%E3%80%81%E8%83%8C%E9%9D%A2%EF%BC%89%EF%BC%9B3%EF%BC%89%E5%85%A8%E8%BA%AB%E4%BA%94%E8%A7%86%E8%A7%92%E8%BD%AC%E9%9D%A2%E5%9B%BE%EF%BC%9B4%EF%BC%89%E7%BB%86%E8%8A%82%E5%BE%AE%E8%B7%9D%E5%88%87%E7%89%87%EF%BC%88%E7%9C%BC%E7%9D%9B%E3%80%81%E7%9C%89%E6%AF%9B%E3%80%81%E9%BC%BB%E5%AD%90%E3%80%81%E5%98%B4%E5%94%87%E3%80%81%E9%A5%B0%E5%93%81%E4%B8%8E%E6%9C%8D%E8%A3%85%E5%8D%B0%E8%8A%B1%EF%BC%89%EF%BC%9B5%EF%BC%89%E7%8B%AC%E7%AB%8B%E6%9C%8D%E8%A3%85%E4%B8%8E%E9%9E%8B%E5%B1%A5%E5%B9%B3%E9%93%BA%E5%8F%82%E8%80%83%EF%BC%9B6%EF%BC%89%E5%8F%91%E7%BC%9D%E4%B8%8E%E5%8F%91%E8%B4%A8%E7%BB%86%E8%8A%82%EF%BC%9B7%EF%BC%89%E4%BA%94%E7%A7%8D%E8%BF%9E%E8%B4%AF%E8%A1%A8%E6%83%85%E6%9D%A1%EF%BC%88%E5%B9%B3%E9%9D%99%E3%80%81%E5%BE%AE%E7%AC%91%E3%80%81%E6%B5%85%E7%AC%91%E3%80%81%E5%B7%A6%E7%9C%8B%E3%80%81%E5%8F%B3%E7%9C%8B%EF%BC%89%EF%BC%9B8%EF%BC%89%E4%B8%BB%E8%89%B2%E8%B0%83%E8%89%B2%E5%8D%A1%E4%B8%8E%E7%9C%9F%E5%AE%9E%E7%9A%AE%E8%82%A4%E7%BA%B9%E7%90%86%E9%87%87%E6%A0%B7%E3%80%82%E6%9F%94%E5%92%8C%E8%87%AA%E7%84%B6%E5%BD%B1%E6%A3%9A%E5%85%89%EF%BC%8C%E4%BF%9D%E7%95%99%E7%9C%9F%E5%AE%9E%E6%AF%9B%E5%AD%94%E4%B8%8E%E7%BB%87%E7%89%A9%E7%BB%86%E8%8A%82%EF%BC%8C%E6%9D%9C%E7%BB%9D%E5%A1%91%E6%96%99%E6%84%9F%E4%B8%8E...) · *作者: [M. Asif (@meAsifAi)](https://x.com/meAsifAi) · [X / Twitter](https://x.com/meAsifAi/status/2098345090573873640) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-097)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [M. Asif (@meAsifAi)](https://x.com/meAsifAi) · [X / Twitter](https://x.com/meAsifAi/status/2098345090573873640) · 2026-12-05*
 
-#### NB3-098 · [商品 360° 八视角旋转参考表（每格精准顺时针旋转 45°）](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=8-angle-360-degree-product-turnaround-sheet-2x4-grid)
+#### NB3-098 · [商品 360° 八视角旋转参考表（每格精准顺时针旋转 45°）](https://banana3.live/zh/prompts?prompt=nb3-098)
 
 `4:3` · `4K` · `电商主图与商品精修` `视频首帧修复与商品替换`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=8-angle-360-degree-product-turnaround-sheet-2x4-grid" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-098.jpg" alt="商品 360° 八视角旋转参考表（每格精准顺时针旋转 45°）" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-098" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-098.jpg" alt="商品 360° 八视角旋转参考表（每格精准顺时针旋转 45°）" width="380" /></a>
 
 将上传的实物商品按 2×4 网格精准顺时针旋转 8 个 45° 视角，严密锁定曲面商标、营养成分表、条形码与金属漆面反光。
 
@@ -2102,13 +2107,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 如有商品正背面两张实拍图可一并上传；产出这张 360° 参考表后再喂给视频模型或广告场景图生成，可彻底避免包装文字变形。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=8-angle-360-degree-product-turnaround-sheet-2x4-grid) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-098&capability=multi-ref-consistency&scene=ecommerce-product&prompt=%E4%B8%BA%E4%B8%8A%E4%BC%A0%E5%8F%82%E8%80%83%E5%9B%BE%E4%B8%AD%E7%9A%84%E7%9C%9F%E5%AE%9E%E5%95%86%E5%93%81%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0+360%C2%B0+%E5%85%A8%E8%A7%92%E5%BA%A6%E5%B7%A5%E4%B8%9A%E7%BA%A7%E4%BA%A7%E5%93%81%E6%97%8B%E8%BD%AC%E8%AE%BE%E5%AE%9A%E8%A1%A8%E3%80%82%E9%87%87%E7%94%A8%E5%B9%B2%E5%87%80%E7%9A%84+2%C3%974+%E7%BD%91%E6%A0%BC%E5%B1%95%E7%A4%BA+8+%E4%B8%AA%E5%AE%8C%E6%95%B4%E4%BA%A7%E5%93%81%E6%A3%9A%E6%8B%8D%E8%A7%86%E8%A7%92%EF%BC%8C%E6%8C%89%E9%A1%BA%E6%97%B6%E9%92%88%E6%AF%8F%E6%A0%BC%E7%B2%BE%E5%87%86%E6%97%8B%E8%BD%AC+45%C2%B0%EF%BC%9A%E6%AD%A3%E9%9D%A2%EF%BC%880%C2%B0%EF%BC%89%E3%80%81%E5%8F%B3%E5%89%8D%EF%BC%8845%C2%B0%EF%BC%89%E3%80%81%E5%8F%B3%E4%BE%A7%EF%BC%8890%C2%B0%EF%BC%89%E3%80%81%E5%8F%B3%E5%90%8E%EF%BC%88135%C2%B0%EF%BC%89%E3%80%81%E8%83%8C%E9%9D%A2%EF%BC%88180%C2%B0%EF%BC%89%E3%80%81%E5%B7%A6%E5%90%8E%EF%BC%88225%C2%B0%EF%BC%89%E3%80%81%E5%B7%A6%E4%BE%A7%EF%BC%88270%C2%B0%EF%BC%89%E3%80%81%E5%B7%A6%E5%89%8D%EF%BC%88315%C2%B0%EF%BC%89%E3%80%82%E5%9C%A8%E5%85%A8%E9%83%A8+8+%E4%B8%AA%E8%A7%86%E8%A7%92%E4%B8%AD%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E7%89%A9%E4%BD%93%E7%9A%84%E8%BD%AE%E5%BB%93%E6%AF%94%E4%BE%8B%E3%80%81%E5%93%81%E7%89%8C%E9%85%8D%E8%89%B2%E3%80%81%E9%87%91%E5%B1%9E%2F%E5%93%91%E5%85%89%E6%9D%90%E8%B4%A8%E3%80%81%E6%9B%B2%E9%9D%A2%E7%8E%AF%E7%BB%95+Logo%E3%80%81%E8%90%A5%E5%85%BB%E6%88%90%E5%88%86%E8%A1%A8%E3%80%81%E6%9D%A1%E5%BD%A2%E7%A0%81%E4%B8%8E%E5%BE%AE%E5%B0%8F%E5%8D%B0%E5%88%B7%E5%AD%97%E6%A0%B7%E3%80%82%E6%89%80%E6%9C%89%E7%94%BB%E9%9D%A2%E4%BF%9D%E6%8C%81%E5%AE%8C%E5%85%A8%E4%B8%80%E8%87%B4%E7%9A%84%E7%BC%A9%E6%94%BE%E6%AF%94%E4%BE%8B%E3%80%81%E6%9C%BA%E4%BD%8D%E9%AB%98%E5%BA%A6%E4%B8%8E%E5%B1%85%E4%B8%AD%E6%9E%84%E5%9B%BE%EF%BC%8C%E6%B5%85%E7%81%B0%E6%97%A0%E7%BC%9D%E5%BD%B1%E6%A3%9A%E8%83%8C%E6%99%AF%EF%BC%8C%E6%9F%94%E5%92%8C%E4%B8%80%E8%87%B4%E7%9A%84%E8%87%AA%E7%84%B6%E6%A3%9A%E6%8B%8D%E5%B8%83%E5%85%89%E4%B8%8E%E7%BB%86%E5%BE%AE%E5%BA%95%E5%BD%B1%EF%BC%8C%E4%B8%8D%E6%B7%BB%E5%8A%A0%E4%BB%BB%E4%BD%95%E9%A2%9D%E5%A4%96%E6%A0%87%E6%B3%A8%E6%96%87%E5%AD%97%E3%80%82) · *作者: [Simone Canc (@simonecanciello)](https://x.com/simonecanciello) · [X / Twitter](https://x.com/simonecanciello/status/2124527658172088468) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-098)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Simone Canc (@simonecanciello)](https://x.com/simonecanciello) · [X / Twitter](https://x.com/simonecanciello/status/2124527658172088468) · 2026-12-05*
 
-#### NB3-109 · [多图参考杂志大片：人像、暖黄雕塑与青灰建筑三联视觉统一](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-14ref-editorial-trio-campaign)
+#### NB3-109 · [多图参考杂志大片：人像、暖黄雕塑与青灰建筑三联视觉统一](https://banana3.live/zh/prompts?prompt=tile-14ref-brand)
 
 `16:9` · `2K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-14ref-editorial-trio-campaign" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-109.jpg" alt="多图参考杂志大片：人像、暖黄雕塑与青灰建筑三联视觉统一" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-14ref-brand" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-109.jpg" alt="多图参考杂志大片：人像、暖黄雕塑与青灰建筑三联视觉统一" width="380" /></a>
 
 传入人物实拍、暖黄石雕质感与青灰混凝土台阶多张参考图，产出同体系杂志级三联大片。
 
@@ -2118,13 +2123,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 一次传入品牌手册参考图，即可成套生成风格完全一致的官网头图与社媒轮播图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-14ref-editorial-trio-campaign) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-109&capability=multi-ref-consistency&scene=brand-poster&prompt=%E7%BB%91%E5%AE%9A%E5%A4%9A%E5%BC%A0%E5%93%81%E7%89%8C%E8%A7%86%E8%A7%89%E5%8F%82%E8%80%83%E5%9B%BE%EF%BC%88%E6%9A%96%E8%B0%83%E4%BA%BA%E5%83%8F%E6%A3%9A%E6%8B%8D%E5%85%89%E5%BD%B1%E3%80%81%E5%93%91%E5%85%89%E6%9A%96%E9%BB%84%E7%9F%B3%E9%9B%95%E8%B4%A8%E6%84%9F%E4%B8%8E%E9%9D%92%E7%81%B0%E6%9E%81%E7%AE%80%E6%B7%B7%E5%87%9D%E5%9C%9F%E5%BB%BA%E7%AD%91%E5%8F%B0%E9%98%B6%EF%BC%89%EF%BC%8C%E7%94%9F%E6%88%90%E8%89%B2%E5%BD%A9%E5%88%86%E7%BA%A7%E3%80%81%E8%83%B6%E7%89%87%E9%A2%97%E7%B2%92%E4%B8%8E%E5%BD%B1%E8%B0%83%E9%AB%98%E5%BA%A6%E7%BB%9F%E4%B8%80%E7%9A%84%E4%B8%89%E8%81%94%E6%9D%82%E5%BF%97%E7%BA%A7%E5%93%81%E7%89%8C%E5%A4%A7%E7%89%87%E3%80%82) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-14ref-brand)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Studio (@opendesign_ai)](https://open-design.ai) · [banana3.live Studio](https://github.com/nexu-io/awesome-nano-banana-3-prompts) · 2026-12-06*
 
-#### NB3-112 · [日落浮空岛奇幻世界观连续分镜与中英日三语可编辑海报](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-floating-island-multilang)
+#### NB3-112 · [日落浮空岛奇幻世界观连续分镜与中英日三语可编辑海报](https://banana3.live/zh/prompts?prompt=tile-agent-world)
 
 `16:9` · `2K` · `透明底游戏资产与角色设定` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-floating-island-multilang" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-112.jpg" alt="日落浮空岛奇幻世界观连续分镜与中英日三语可编辑海报" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-agent-world" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-112.jpg" alt="日落浮空岛奇幻世界观连续分镜与中英日三语可编辑海报" width="380" /></a>
 
 日落浮空岛奇幻世界观连续分镜海报，导出中英日三语对齐的可编辑文字层套图。
 
@@ -2134,7 +2139,7 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 非常适合独立游戏出海首发，一套主视觉同步产出多语种商店封面与宣发海报。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-agent-floating-island-multilang) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-112&capability=multi-ref-consistency&scene=game-assets&prompt=%E5%88%9B%E4%BD%9C%E5%8F%B2%E8%AF%97%E7%BA%A7%E5%8E%9A%E6%B6%82%E6%97%A5%E8%90%BD%E6%B5%AE%E7%A9%BA%E5%B2%9B%E5%A5%87%E5%B9%BB%E4%B8%96%E7%95%8C%E8%A7%82%E4%B8%BB%E8%A7%86%E8%A7%89%E5%88%86%E9%95%9C%EF%BC%8C%E6%9A%96%E9%87%91%E5%A4%A7%E6%B0%94%E9%80%8F%E8%A7%86%E4%B8%8E%E9%A3%9E%E8%89%87%E5%89%AA%E5%BD%B1%EF%BC%8C%E4%BF%9D%E6%8C%81%E7%94%BB%E9%9D%A2%E6%9E%84%E5%9B%BE+100%25+%E9%94%81%E5%AE%9A%EF%BC%8C%E5%90%8C%E6%AD%A5%E5%AF%BC%E5%87%BA%E4%B8%AD%E3%80%81%E8%8B%B1%E3%80%81%E6%97%A5%E4%B8%89%E8%AF%AD%E5%AF%B9%E9%BD%90%E7%9A%84%E5%8F%AF%E7%BC%96%E8%BE%91%E6%96%87%E5%AD%97%E5%B1%82%E5%AE%A3%E5%8F%91%E6%B5%B7%E6%8A%A5%E3%80%82) · *作者: [David Revoy (CC BY 4.0) (@davidrevoy)](https://www.peppercarrot.com) · [banana3.live Studio](https://www.peppercarrot.com/en/wallpapers/index.html) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-agent-world)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [David Revoy (CC BY 4.0) (@davidrevoy)](https://www.peppercarrot.com) · [banana3.live Studio](https://www.peppercarrot.com/en/wallpapers/index.html) · 2026-12-06*
 
 </details>
 
@@ -2143,13 +2148,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 以结构化参数矩阵驱动批量生产，将多 SKU 商品图、多语言本地化广告或游戏武器稀有度变体按命名规范直接写入 Google Cloud Storage（gs://）目录。
 >
-> **[前往 OpenDesign Apps 查看该能力全部案例 →](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&capability=batch-gcs-pipeline)**
+> **[前往 banana3.live 查看该能力全部案例 →](https://banana3.live/zh/prompts?cap=gcs-batch-api)** · [能力详解页](https://banana3.live/zh/features/gcs-batch-api)
 
-#### NB3-010 · [GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=batch-gcs-ecommerce-sku-colorway-matrix)
+#### NB3-010 · [GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线](https://banana3.live/zh/prompts?prompt=nb3-010)
 
 `1:1` · `4K` · `电商主图与商品精修` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=batch-gcs-ecommerce-sku-colorway-matrix" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-010" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/cap-batch-gcs-pipeline.png" alt="GCS 批量电商 SKU 配色 × 多视角矩阵出图流水线" width="380" /></a>
 
 按配色表与机位矩阵自动展开批量生成，锁定统一棚拍光影并按规范命名直写 Google Cloud Storage（gs://）。
 
@@ -2159,13 +2164,13 @@ Nano Banana 3 从“抽卡式文生图”全面跨入像素级精准编辑、原
 
 > 💡 **实战工作流建议:** 将该 GCS 存储桶绑定 Shopify 或企业 DAM 回调，新品换季上新时全套 SKU 主图可自动入库上架。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=batch-gcs-ecommerce-sku-colorway-matrix) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-010&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84%E6%A0%87%E5%87%86%E6%A3%9A%E6%8B%8D%E5%BA%95%E5%9B%BE%E4%B8%8E%E5%85%89%E5%BD%B1%E5%8F%82%E8%80%83%EF%BC%8C%E5%90%AF%E5%8A%A8%E7%A1%AE%E5%AE%9A%E6%80%A7+Nano+Banana+3+%E6%89%B9%E9%87%8F%E7%94%9F%E6%88%90%E4%BB%BB%E5%8A%A1%EF%BC%9A%E6%8C%89%E7%AC%9B%E5%8D%A1%E5%B0%94%E7%A7%AF%E5%B1%95%E5%BC%80%E9%85%8D%E8%89%B2%E7%9F%A9%E9%98%B5+%5BSKU-01%3A%231D3557%2C+SKU-02%3A%232A9D8F%2C+SKU-03%3A%23E76F51%2C+SKU-04%3A%23264653%5D+%E4%B8%8E%E9%95%9C%E5%A4%B4%E8%A7%86%E8%A7%92+%5Bfront-hero%2C+45-degree-left%2C+top-flatlay%5D%EF%BC%8C%E5%85%A8%E7%A8%8B%E6%AD%BB%E9%94%81%E4%BA%A7%E5%93%81%E6%AF%94%E4%BE%8B%E3%80%81%E6%9F%94%E5%85%89%E7%AE%B1%E5%8F%8D%E5%85%89%E4%BD%8D%E4%B8%8E+%23F8F9FA+%E7%BA%AF%E5%87%80%E8%83%8C%E6%99%AF%E3%80%82%E6%89%80%E6%9C%89+4K+PNG+%E6%88%90%E5%93%81%E6%8C%89+%60%7Bsku%7D_%7Bangle%7D_4k.png%60+%E5%91%BD%E5%90%8D%E8%A7%84%E8%8C%83%E7%9B%B4%E5%86%99%E8%87%B3%E4%BA%91%E5%AD%98%E5%82%A8%E7%9B%AE%E5%BD%95+gs%3A%2F%2Fcommerce-assets-prod%2Fnb3%2Fsku-matrix%2F2026-q4%2F%EF%BC%8C%E5%B9%B6%E5%90%8C%E6%AD%A5%E8%BE%93%E5%87%BA+JSON+%E6%B8%85%E5%8D%95%E6%96%87%E4%BB%B6%E3%80%82) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-010)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [OpenDesign Lab (@opendesign_ai)](https://open-design.ai) · 2026-12-05*
 
-#### NB3-074 · [长文一键转「温暖学术人文风」系列 PPT 批处理模板](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=article-to-warm-editorial-ppt-deck-pipeline)
+#### NB3-074 · [长文一键转「温暖学术人文风」系列 PPT 批处理模板](https://banana3.live/zh/prompts?prompt=nb3-074)
 
 `4:5` · `4K` · `知识解说视频与 PPT 配图` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=article-to-warm-editorial-ppt-deck-pipeline" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-074.jpg" alt="长文一键转「温暖学术人文风」系列 PPT 批处理模板" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-074" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-074.jpg" alt="长文一键转「温暖学术人文风」系列 PPT 批处理模板" width="380" /></a>
 
 先拆大纲再按页批量生成统一视觉规范的幻灯片：暖米奶油纸底（#F3F0E9）、优雅衬线标题与现代无衬线正文。
 
@@ -2195,13 +2200,13 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 把文章大纲按页喂入批处理流水线，几分钟就能产出 10–20 页画风完全统一的播客/科普/汇报 PPT。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=article-to-warm-editorial-ppt-deck-pipeline) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-074&capability=batch-gcs-pipeline&scene=explainer-ppt&prompt=%E5%B8%AE%E6%88%91%E6%A0%B9%E6%8D%AE%E4%B8%8B%E9%9D%A2%E8%BF%99%E4%B8%AA%E6%96%87%E7%AB%A0%E5%81%9A%E4%B8%80%E5%A5%97%E4%B8%AD%E5%AD%A6%E7%94%9F%E9%83%BD%E8%83%BD%E7%90%86%E8%A7%A3%E7%9A%84%E4%B8%AD%E6%96%87PPT%E3%80%82%0A%0A%E5%85%88%E5%86%991%E4%B8%AAPPT%E5%A4%A7%E7%BA%B2%EF%BC%8C%E8%A7%84%E5%88%92%E5%87%BA%E6%AF%8F%E4%B8%80%E9%A1%B5%E7%9A%84PPT%E7%9A%84%E5%86%85%E5%AE%B9%E3%80%82%0A%0A%E7%84%B6%E5%90%8E%E5%B0%86%E6%AF%8F%E4%B8%80%E9%A1%B5%E7%9A%84PPT%E5%86%85%E5%AE%B9%E5%88%86%E5%88%AB%E6%89%94%E7%BB%99Nana+Banana+pro%E7%94%9F%E6%88%90%E5%AF%B9%E5%BA%94%E9%A1%B5%E9%9D%A2%E7%9A%84PPT%EF%BC%8C%E9%9C%80%E8%A6%81%E7%A1%AE%E4%BF%9D%E9%A3%8E%E6%A0%BC%E4%B8%80%E8%87%B4%E3%80%82%0A%0APPT%E7%9A%84%E5%85%B7%E4%BD%93%E9%A3%8E%E6%A0%BC%E5%BA%94%E8%AF%A5%E4%B8%BA%E8%AF%B7%E2%80%9CAnthropic%2FClaude+%E9%A3%8E%E6%A0%BC%E2%80%9D%E7%9A%84%E2%80%9C%E6%B8%A9%E6%9A%96%E5%AD%A6%E6%9C%AF%E4%BA%BA%E6%96%87%E4%B8%BB%E4%B9%89%E2%80%9D%E8%AE%BE%E8%AE%A1%E3%80%82%0A%0A%E8%83%8C%E6%99%AF%EF%BC%9A%E4%BD%BF%E7%94%A8%E6%9A%96%E7%B1%B3%E8%89%B2%2F%E5%A5%B6%E6%B2%B9%E8%89%B2+%28%23+F3F0E9%29+%E4%BD%9C%E4%B8%BA%E5%BA%95%E8%89%B2%EF%BC%8C%E6%A8%A1%E4%BB%BF%E9%AB%98%E7%BA%A7%E7%BA%B8%E5%BC%A0%E8%B4%A8%E6%84%9F%E3%80%82%0A%0A%E5%AD%97%E4%BD%93%EF%BC%9A%E6%A0%87%E9%A2%98%E4%BD%BF%E7%94%A8%E4%BC%98%E9%9B%85%E7%9A%84%E8%A1%AC%E7%BA%BF%E4%BD%93%EF%BC%88Serif%EF%BC%89%EF%BC%8C%E6%AD%A3%E6%96%87%E4%BD%BF%E7%94%A8%E7%8E%B0%E4%BB%A3%E6%97%A0%E8%A1%AC%E7%BA%BF%E4%BD%93%EF%BC%88Sans-serif%EF%BC%89%E3%80%82%0A%0A%E9%85%8D%E8%89%B2%EF%BC%9A%E4%B8%BB%E8%89%B2%E8%B0%83%E4%B8%BA%E8%B5%A4%E9%99%B6%E7%BA%A2+%28%23+D67052%29+%E5%92%8C%E8%8A%A5%E6%9C%AB%E9%BB%84+%28%23+F0B857%29%EF%BC%8C%E6%90%AD%E9%85%8D%E6%B7%B1%E6%B5%B7%E5%86%9B%E8%93%9D%E4%BD%9C%E4%B8%BA%E7%82%B9%E7%BC%80%E3%80%82%E9%81%BF%E5%85%8D%E4%BD%BF%E7%94%A8%E9%9C%93%E8%99%B9%E8%89%B2%E6%88%96%E7%BA%AF%E9%BB%91%E8%89%B2%E3%80%82%0A%0A%E8%A7%86%E8%A7%89%E5%85%83%E7%B4%A0%EF%BC%9A%E4%BD%BF%E7%94%A8%E6%B3%A8%E9%87%8D%E6%8E%92%E7%89%88...) · *作者: [op7418 (@op7418)](https://x.com/op7418) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/op7418/status/1993159387796718006?s=20) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-074)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [op7418 (@op7418)](https://x.com/op7418) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/op7418/status/1993159387796718006?s=20) · 2026-12-05*
 
-#### NB3-075 · [幻想 RPG 角色属性面板 UI 卡牌批处理模板](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=rpg-character-status-ui-card-template)
+#### NB3-075 · [幻想 RPG 角色属性面板 UI 卡牌批处理模板](https://banana3.live/zh/prompts?prompt=nb3-075)
 
 `9:16` · `4K` · `透明底游戏资产与角色设定` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=rpg-character-status-ui-card-template" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-075.jpg" alt="幻想 RPG 角色属性面板 UI 卡牌批处理模板" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-075" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-075.jpg" alt="幻想 RPG 角色属性面板 UI 卡牌批处理模板" width="380" /></a>
 
 保留原图角色特征并自动换装幻想 RPG 战袍，左右分栏呈现精美角色立绘与包含属性雷达、技能图标的现代游戏状态面板。
 
@@ -2221,13 +2226,13 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 把全团队头像或全英雄立绘批量跑一遍，即可自动生成一整套风格统一的 RPG 角色图鉴与成员介绍卡。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=rpg-character-status-ui-card-template) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-075&capability=batch-gcs-pipeline&scene=game-assets&prompt=%E4%BD%BF%E7%94%A8%E5%8E%9F%E5%9B%BE%E4%B8%AD%E7%9A%84%E8%A7%92%E8%89%B2%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AA+RPG+%E6%B8%B8%E6%88%8F%E8%A7%92%E8%89%B2%E7%8A%B6%E6%80%81%E7%95%8C%E9%9D%A2%EF%BC%9A%0A%0A%E4%BF%9D%E7%95%99%E5%8E%9F%E5%9B%BE%E8%A7%92%E8%89%B2%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%92%8C%E9%A3%8E%E6%A0%BC%EF%BC%8C%E4%BD%86%E5%B0%86%E6%9C%8D%E8%A3%85%E6%9B%B4%E6%8D%A2%E4%B8%BA%E5%B9%BB%E6%83%B3+RPG+%E9%A3%8E%E6%A0%BC%EF%BC%8C%E5%B9%B6%E8%B0%83%E6%95%B4%E5%A7%BF%E5%8A%BF%E4%BB%A5%E7%AC%A6%E5%90%88%E6%83%85%E5%A2%83%E3%80%82%0A%0A%E5%9C%A8%E7%94%BB%E9%9D%A2%E4%B8%AD%E5%90%8C%E6%97%B6%E5%B1%95%E7%A4%BA%E5%8E%9F%E5%9B%BE%E8%A7%92%E8%89%B2%E4%B8%8E%E7%8A%B6%E6%80%81%E7%95%8C%E9%9D%A2%E5%B9%B6%E6%8E%92%E6%98%BE%E7%A4%BA%E3%80%82%0A%0A%E7%8A%B6%E6%80%81%E7%95%8C%E9%9D%A2%E9%9C%80%E5%8C%85%E5%90%AB%E8%A7%92%E8%89%B2%E5%8F%82%E6%95%B0%E3%80%81%E6%8A%80%E8%83%BD%E3%80%81%E5%9B%BE%E6%A0%87%E7%AD%89%E4%BF%A1%E6%81%AF%EF%BC%8C%E5%91%88%E7%8E%B0%E4%B8%B0%E5%AF%8C%E8%80%8C%E7%9B%B4%E8%A7%82%E7%9A%84%E5%B8%83%E5%B1%80%E3%80%82%0A%0A%E8%83%8C%E6%99%AF%E4%BD%BF%E7%94%A8%E4%B8%8E%E5%8E%9F%E5%9B%BE%E9%A3%8E%E6%A0%BC%E5%8C%B9%E9%85%8D%E7%9A%84%E5%B9%BB%E6%83%B3%E9%A3%8E%E6%A0%BC%E5%9C%BA%E6%99%AF%E3%80%82%0A%0A%E6%95%B4%E4%BD%93%E7%95%8C%E9%9D%A2%E8%AE%BE%E8%AE%A1%E5%BA%94%E4%B8%B0%E5%AF%8C%E3%80%81%E6%97%B6%E5%B0%9A%EF%BC%8C%E9%A3%8E%E6%A0%BC%E7%B1%BB%E4%BC%BC+2025+%E5%B9%B4%E7%9A%84%E9%AB%98%E8%B4%A8%E9%87%8F%E6%B8%B8%E6%88%8F%E7%95%8C%E9%9D%A2%E3%80%82) · *作者: [AI_Kei75 (@AI_Kei75)](https://x.com/AI_Kei75) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AI_Kei75/status/1969358521356742756) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-075)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [AI_Kei75 (@AI_Kei75)](https://x.com/AI_Kei75) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/AI_Kei75/status/1969358521356742756) · 2026-12-05*
 
-#### NB3-076 · [日式浮世绘水墨镭射闪卡集换式卡牌系列模板](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=ukiyoe-holographic-trading-card-series)
+#### NB3-076 · [日式浮世绘水墨镭射闪卡集换式卡牌系列模板](https://banana3.live/zh/prompts?prompt=nb3-076)
 
 `3:4` · `4K` · `透明底游戏资产与角色设定` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=ukiyoe-holographic-trading-card-series" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-076.jpg" alt="日式浮世绘水墨镭射闪卡集换式卡牌系列模板" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-076" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-076.jpg" alt="日式浮世绘水墨镭射闪卡集换式卡牌系列模板" width="380" /></a>
 
 融合浮世绘木版画粗细墨线、水墨元素特效、传统和风纹样边框与底层镭射闪卡反光，支持按角色表批量产卡。
 
@@ -2243,13 +2248,13 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 按表格替换角色名、武器与招式特效字段，就能用同一套模板稳定量产几十张风格统一的集换卡牌。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=ukiyoe-holographic-trading-card-series) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-076&capability=batch-gcs-pipeline&scene=game-assets&prompt=%E6%A0%B8%E5%BF%83%E6%8C%87%E4%BB%A4%EF%BC%9A+%E4%B8%80%E5%BC%A0%E6%97%A5%E5%BC%8F%E6%B5%AE%E4%B8%96%E7%BB%98%E9%A3%8E%E6%A0%BC%E7%9A%84%E6%94%B6%E8%97%8F%E7%BA%A7%E9%9B%86%E6%8D%A2%E5%BC%8F%E5%8D%A1%E7%89%8C%E8%AE%BE%E8%AE%A1%EF%BC%8C%E7%AB%96%E6%9E%84%E5%9B%BE%E3%80%82%E6%8F%92%E7%94%BB%E9%A3%8E%E6%A0%BC%E9%9C%80%E8%A6%81%E7%B4%A7%E5%AF%86%E6%A8%A1%E4%BB%BF%E3%80%8A%E9%AC%BC%E7%81%AD%E4%B9%8B%E5%88%83%E3%80%8B%E7%9A%84%E8%A7%86%E8%A7%89%E7%BE%8E%E5%AD%A6%EF%BC%8C%E7%89%B9%E5%BE%81%E5%8C%85%E6%8B%AC%EF%BC%9A%E7%B2%97%E7%BB%86%E5%8F%98%E5%8C%96%E7%9A%84%E5%A2%A8%E7%AC%94%E8%BD%AE%E5%BB%93%E7%BA%BF%E3%80%81%E4%BC%A0%E7%BB%9F%E6%9C%A8%E7%89%88%E7%94%BB%E7%9A%84%E9%85%8D%E8%89%B2%E6%96%B9%E6%A1%88%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%88%8F%E5%89%A7%E6%80%A7%E7%9A%84%E5%8A%A8%E6%80%81%E6%9E%84%E5%9B%BE%E3%80%82%0A%0A%E4%B8%BB%E4%BD%93%E6%8F%8F%E8%BF%B0%EF%BC%9A+%E5%8D%A1%E7%89%8C%E4%B8%BB%E8%A7%92%E6%98%AF+%7B%E8%A7%92%E8%89%B2%E5%90%8D%E5%AD%97%7D%EF%BC%88%E7%A7%B0%E5%8F%B7%EF%BC%9A%7B%E6%9F%B1%E5%90%8D%2F%E7%A7%B0%E5%8F%B7%7D%EF%BC%89%EF%BC%8C%E5%A4%84%E4%BA%8E%E5%8A%A8%E6%80%81%E6%88%98%E6%96%97%E5%A7%BF%E5%8A%BF%EF%BC%8C%E6%89%8B%E6%8C%81+%7B%E6%AD%A6%E5%99%A8%E6%8F%8F%E8%BF%B0%7D%E3%80%82+%E8%A7%92%E8%89%B2%E6%AD%A3%E5%9C%A8%E6%96%BD%E5%B1%95+%7B%E5%91%BC%E5%90%B8%E6%B3%95%E6%8B%9B%E5%BC%8F%E5%90%8D%E7%A7%B0%7D%EF%BC%8C%E5%91%A8%E5%9B%B4%E7%8E%AF%E7%BB%95%E7%9D%80+%7B%E8%A7%86%E8%A7%89%E7%89%B9%E6%95%88%E6%8F%8F%E8%BF%B0%7D%EF%BC%88%E4%BE%8B%E5%A6%82%EF%BC%9A%E5%B7%A8%E5%A4%A7%E7%9A%84%E7%81%AB%E7%84%B0+%2F+%E6%B0%B4%E9%BE%99+%2F+%E6%97%8B%E9%A3%8E%EF%BC%89%EF%BC%8C%E8%BF%99%E4%BA%9B%E7%89%B9%E6%95%88%E9%9C%80%E8%A6%81%E4%BB%A5+%E4%BC%A0%E7%BB%9F%E6%97%A5%E5%BC%8F%E6%B0%B4%E5%A2%A8%E7%94%BB%EF%BC%88Sumi-e%EF%BC%89%E9%A3%8E%E6%A0%BC+%E5%91%88%E7%8E%B0%E3%80%82%0A%0A%E8%83%8C%E6%99%AF%E4%B8%8E%E6%9D%90%E8%B4%A8%EF%BC%9A+%E8%83%8C%E6%99%AF%E9%9C%80%E8%9E%8D%E5%90%88+%E7%BA%B9%E7%90%86%E5%8C%96%E7%9A%84%E9%95%AD%E5%B0%84%E9%97%AA%E5%8D%A1%EF%BC%88Holographic+Foil%EF%BC%89%E6%95%88%E6%9E%9C%EF%BC%8C%E5%9C%A8%E4%BC%A0%E7%BB%9F%E6%B0%B4%E5%A2%A8%E5%85%83%E7%B4%A0%E4%B8%8B%E6%96%B9%E9%97%AA%E7%83%81%E3%80%82%0A%0A%E8%BE%B9%E6%A1%86%EF%BC%9A+%E5%9B%BE%E7%89%87%E5%91%A8%E5%9B%B4%E8%A6%81%E6%9C%89+%E6%97%A5%E6%9C%AC%E4%BC%A0%E7%BB%9F%E7%BA%B9%E6%A0%B7%EF%BC%88%E5%A6%82%E9%9D%92%E6%B5%B7%E6%B3%A2%E6%88%96%E9%BA%BB%E5%8F%B6%E7%BA%B9%EF%BC%89%E7%BB%84%E6%88%90%E7%9A%84%E8%A3%85%E9%A5%B0%E6%80%A7%E8%BE%B9...) · *作者: [MANISH1027512 (@MANISH1027512)](https://x.com/MANISH1027512) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/MANISH1027512/status/1992529793519120763) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-076)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [MANISH1027512 (@MANISH1027512)](https://x.com/MANISH1027512) · [PicoTrex/Awesome-Nano-Banana-images](https://x.com/MANISH1027512/status/1992529793519120763) · 2026-12-05*
 
-#### NB3-077 · [锁死瓶型的 2×2 四季包装战役视觉矩阵](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=four-season-packaging-campaign-matrix)
+#### NB3-077 · [锁死瓶型的 2×2 四季包装战役视觉矩阵](https://banana3.live/zh/prompts?prompt=nb3-077)
 
 `1:1` · `4K` · `电商主图与商品精修` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=four-season-packaging-campaign-matrix" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-077.jpg" alt="锁死瓶型的 2×2 四季包装战役视觉矩阵" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-077" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-077.jpg" alt="锁死瓶型的 2×2 四季包装战役视觉矩阵" width="380" /></a>
 
 单张 2×2 宫格同步呈现春夏秋冬四套截然不同的色板与道具场景，同时在四个象限中严格锁定同一商品包装轮廓。
 
@@ -2264,13 +2269,13 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 消费品团队做年度营销排期时，一次生成即可定调全年四季大促视觉方向，并拆分四张单图直接投放。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=four-season-packaging-campaign-matrix) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-077&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=%E5%9B%9B%E9%98%B6%E6%AE%B5%E5%95%86%E4%B8%9A%E5%8C%85%E8%A3%85%E6%88%98%E5%BD%B9%E5%AE%AB%E6%A0%BC%E6%A8%A1%E6%9D%BF%EF%BC%9A%0A%E9%98%B6%E6%AE%B5+1+-+%E5%95%86%E5%93%81%E5%AE%9A%E4%B9%89%EF%BC%9A%E9%87%87%E7%94%A8%E6%9E%81%E7%AE%80%E6%A0%87%E7%AD%BE%E8%AE%BE%E8%AE%A1%E7%9A%84+%5BMATERIAL%5D+%E6%9D%90%E8%B4%A8+%5BITEM%5D+%E5%8C%85%E8%A3%85%E3%80%82%0A%E9%98%B6%E6%AE%B5+2+-+%E7%9F%A9%E9%98%B5%E6%8E%92%E5%B8%83%EF%BC%9A2%C3%972+%E5%9B%9B%E5%AD%A3%E4%B8%BB%E9%A2%98%E5%AE%AB%E6%A0%BC%EF%BC%8C%E6%9E%84%E5%BB%BA%E5%9B%9B%E4%B8%AA%E9%A3%8E%E6%A0%BC%E9%B2%9C%E6%98%8E%E7%9A%84%E5%AD%A3%E8%8A%82%E5%93%81%E7%89%8C%E4%B8%96%E7%95%8C%EF%BC%88%E6%98%A5%2F%E5%A4%8F%2F%E7%A7%8B%2F%E5%86%AC%EF%BC%89%E3%80%82%0A%E9%98%B6%E6%AE%B5+3+-+%E5%9C%BA%E6%99%AF%E6%9E%84%E5%9B%BE%EF%BC%9A%E6%AF%8F%E4%B8%AA%E8%B1%A1%E9%99%90%E5%9D%87%E4%B8%BA%E7%8B%AC%E7%AB%8B%E5%AE%8C%E6%95%B4%E7%9A%84%E5%95%86%E4%B8%9A%E5%B9%BF%E5%91%8A%E5%9C%BA%E6%99%AF%EF%BC%8C%E6%90%AD%E9%85%8D%E5%AF%B9%E5%BA%94%E5%AD%A3%E8%8A%82%E9%81%93%E5%85%B7%E3%80%81%E6%A4%8D%E7%89%A9%E4%B8%8E%E7%8E%AF%E5%A2%83%E5%85%89%E5%BD%B1%E3%80%82%0A%E9%98%B6%E6%AE%B5+4+-+%E5%BC%BA%E4%B8%80%E8%87%B4%E6%80%A7%EF%BC%9A%E5%9B%9B%E4%B8%AA%E8%B1%A1%E9%99%90%E4%B8%A5%E6%A0%BC%E9%94%81%E6%AD%BB%E5%AE%8C%E5%85%A8%E7%9B%B8%E5%90%8C%E7%9A%84%E5%95%86%E5%93%81%E8%BD%AE%E5%BB%93%E6%AF%94%E4%BE%8B%E4%B8%8E%E6%A0%87%E7%AD%BE%E4%BD%8D%E7%BD%AE%EF%BC%8C%E4%BB%85%E5%88%87%E6%8D%A2%E5%9B%9B%E5%A5%97%E5%AD%A3%E8%8A%82%E8%89%B2%E6%9D%BF%E4%B8%8E%E6%B0%9B%E5%9B%B4%E3%80%82%0A%E5%8F%AF%E6%9B%BF%E6%8D%A2%E5%8F%82%E6%95%B0%EF%BC%9A%5BITEM%5D+%2F+%5BMATERIAL%5D+%2F+%5BLABEL+STYLE%5D%E3%80%82) · *作者: [SRKDAN (@SRKDAN)](https://x.com/SRKDAN) · [freestylefly/awesome-gpt-image-2](https://x.com/SRKDAN/status/2048582939504431195) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-077)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [SRKDAN (@SRKDAN)](https://x.com/SRKDAN) · [freestylefly/awesome-gpt-image-2](https://x.com/SRKDAN/status/2048582939504431195) · 2026-12-05*
 
-#### NB3-078 · [「MATCHA MODE」全触点品牌视觉系统与包装陈列板](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matcha-brand-complete-touchpoint-system-board)
+#### NB3-078 · [「MATCHA MODE」全触点品牌视觉系统与包装陈列板](https://banana3.live/zh/prompts?prompt=nb3-078)
 
 `3:4` · `4K` · `品牌海报与可编辑物料` `电商主图与商品精修`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matcha-brand-complete-touchpoint-system-board" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-078.jpg" alt="「MATCHA MODE」全触点品牌视觉系统与包装陈列板" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-078" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-078.jpg" alt="「MATCHA MODE」全触点品牌视觉系统与包装陈列板" width="380" /></a>
 
 一张 4A 提案级视觉板统筹陶瓷碗主图、外带纸杯/玻璃瓶、礼盒、帆布袋、封口贴纸与带标价菜单，全套品牌资产一次对齐。
 
@@ -2280,13 +2285,13 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 新消费品牌冷启动或设计比稿时，直接替换品牌名与品类，一张图就能向老板/投资人展示完整落地触点。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=matcha-brand-complete-touchpoint-system-board) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-078&capability=batch-gcs-pipeline&scene=brand-poster&prompt=%E4%B8%BA%E7%8E%B0%E4%BB%A3%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F%E6%8A%B9%E8%8C%B6%E5%93%81%E7%89%8C+%E2%80%9CMATCHA+MODE%E2%80%9D+%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0%E9%A1%B6%E7%BA%A7%E8%AE%BE%E8%AE%A1%E6%9C%BA%E6%9E%84%E6%8F%90%E6%A1%88%E7%BA%A7%E7%9A%84%E5%85%A8%E8%A7%A6%E7%82%B9%E5%93%81%E7%89%8C%E8%AF%86%E5%88%AB%E7%B3%BB%E7%BB%9F%E8%A7%86%E8%A7%89%E6%9D%BF%EF%BC%88%E9%9D%9E%E5%8D%95%E5%93%81%E5%9B%BE%EF%BC%89%E3%80%82%E6%A0%B8%E5%BF%83%E4%B8%BB%E7%94%BB%E9%9D%A2%E4%B8%BA%E7%BD%AE%E6%94%BE%E4%BA%8E%E7%B4%A0%E9%9B%85%E5%A4%A9%E7%84%B6%E5%8F%B0%E9%9D%A2%E4%B8%8A%E7%9A%84%E8%B6%85%E5%86%99%E5%AE%9E%E9%99%B6%E7%93%B7%E7%A2%97%E6%8A%B9%E8%8C%B6%E9%A5%AE%E5%93%81%EF%BC%9A%E7%BF%A0%E7%BB%BF%E7%BB%86%E8%85%BB%E5%BE%AE%E6%B3%A1%E3%80%81%E8%BA%AB%E6%97%81%E6%91%86%E6%94%BE%E7%AB%B9%E5%88%B6%E8%8C%B6%E7%AD%85%E3%80%81%E5%8F%B0%E9%9D%A2%E8%BD%BB%E6%92%92%E6%8A%B9%E8%8C%B6%E7%B2%89%EF%BC%8C%E6%B2%90%E6%B5%B4%E6%B8%A9%E6%9A%96%E6%9F%94%E5%92%8C%E8%87%AA%E7%84%B6%E6%97%A5%E5%85%89%E4%B8%8E%E7%B1%B3%E7%99%BD%E7%BA%AF%E5%87%80%E5%BA%95%E8%89%B2%E3%80%82%E5%90%8C%E6%AD%A5%E6%9E%84%E5%BB%BA%E5%AE%8C%E6%95%B4%E5%93%81%E7%89%8C%E5%BB%B6%E5%B1%95%E4%BD%93%E7%B3%BB%EF%BC%9A%E6%9E%81%E7%AE%80%E5%A4%96%E5%B8%A6%E7%BA%B8%E6%9D%AF%E4%B8%8E%E7%8E%BB%E7%92%83%E7%93%B6%E3%80%81%E5%8C%85%E8%A3%85%E7%A4%BC%E7%9B%92%E3%80%81%E8%B4%A8%E6%84%9F%E5%B8%86%E5%B8%83%E6%89%98%E7%89%B9%E5%8C%85%E3%80%81%E5%93%81%E7%89%8C%E6%A0%87%E7%AD%BE%E8%B4%B4%E7%BA%B8%E4%B8%8E%E5%B0%81%E5%8F%A3%E8%B4%B4%E3%80%81%E6%B8%85%E6%99%B0%E6%8E%92%E7%89%88%E6%A0%87%E4%BB%B7%EF%BC%88%246.50%E3%80%81%248.90+%E7%AD%89%EF%BC%89%E7%9A%84%E7%B2%BE%E8%87%B4%E8%8F%9C%E5%8D%95%E5%8D%A1%EF%BC%8C%E4%BB%A5%E5%8F%8A%E6%8A%B9%E8%8C%B6%E6%8B%BF%E9%93%81%E3%80%81%E5%86%B0%E6%8A%B9%E8%8C%B6%E3%80%81%E7%94%9C%E7%82%B9%E7%BB%84%E5%90%88%E4%B8%8E%E7%94%9F%E6%B4%BB%E6%96%B9%E5%BC%8F%E5%AE%9E%E6%99%AF%EF%BC%8C%E6%97%A5%E5%BC%8F%E6%9E%81%E7%AE%80%E7%95%99%E7%99%BD%E4%B8%8E%E6%9F%94%E5%92%8C%E7%BB%BF%E8%B0%83%E7%BB%9F%E4%B8%80%E5%85%A8%E6%9D%BF%E3%80%82) · *作者: [Preda2005 (@Preda2005)](https://x.com/Preda2005) · [freestylefly/awesome-gpt-image-2](https://x.com/Preda2005/status/2049846981271699685) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-078)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Preda2005 (@Preda2005)](https://x.com/Preda2005) · [freestylefly/awesome-gpt-image-2](https://x.com/Preda2005/status/2049846981271699685) · 2026-12-05*
 
-#### NB3-079 · [2×2 顶级机械腕表结构化代码风技术图鉴矩阵](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=haute-horlogerie-2x2-watch-spec-grid)
+#### NB3-079 · [2×2 顶级机械腕表结构化代码风技术图鉴矩阵](https://banana3.live/zh/prompts?prompt=nb3-079)
 
 `16:9` · `4K` · `电商主图与商品精修` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=haute-horlogerie-2x2-watch-spec-grid" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-079.jpg" alt="2×2 顶级机械腕表结构化代码风技术图鉴矩阵" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-079" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-079.jpg" alt="2×2 顶级机械腕表结构化代码风技术图鉴矩阵" width="380" /></a>
 
 以类代码结构化参数驱动 16:9 四宫格生成：同时渲染四款瑞士复杂机械腕表的透视拆解、日内瓦纹微距与技术参数面板。
 
@@ -2296,13 +2301,13 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 用结构化属性字段（材质/构图/信息面板/氛围）控制批处理输出，极适合高客单价硬核产品的系列化目录制图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=haute-horlogerie-2x2-watch-spec-grid) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-079&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=%E6%8C%89+16%3A9+2%C3%972+%E5%9B%9B%E5%AE%AB%E6%A0%BC%E7%94%9F%E6%88%90%E5%9B%9B%E6%AC%BE%E6%9E%81%E5%85%B7%E5%A5%87%E6%80%9D%E5%A6%99%E6%83%B3%E7%9A%84%E9%A1%B6%E7%BA%A7%E9%AB%98%E7%BA%A7%E5%88%B6%E8%A1%A8%E6%9C%BA%E6%A2%B0%E8%85%95%E8%A1%A8%E6%8A%80%E6%9C%AF%E5%9B%BE%E9%89%B4%EF%BC%9A%E9%87%87%E7%94%A8%E7%BB%93%E6%9E%84%E5%8C%96%E8%A7%84%E8%8C%83%E7%BB%9F%E4%B8%80%E5%9B%9B%E6%A0%BC%E5%93%81%E8%B4%A8%E2%80%94%E2%80%94%E6%9E%84%E5%9B%BE%E9%87%87%E7%94%A8%E9%80%8F%E6%98%8E%E8%A1%A8%E5%A3%B3%E7%88%86%E7%82%B8%E6%9C%BA%E8%8A%AF%E6%8B%86%E8%A7%A3%E5%9B%BE%EF%BC%8C%E6%9D%90%E8%B4%A8%E9%94%81%E5%AE%9A%E6%8B%89%E4%B8%9D%E9%92%9B%E9%87%91%E5%B1%9E%E3%80%81%E8%93%9D%E5%AE%9D%E7%9F%B3%E6%B0%B4%E6%99%B6%E9%95%9C%E9%9D%A2%E3%80%81%E7%8E%AB%E7%91%B0%E9%87%91%E9%BD%BF%E8%BD%AE%E4%B8%8E%E9%B3%84%E9%B1%BC%E7%9A%AE%E8%A1%A8%E5%B8%A6%EF%BC%8C%E5%B9%B3%E9%9D%A2%E8%A7%86%E8%A7%89%E9%81%B5%E5%BE%AA%E7%91%9E%E5%A3%AB%E5%88%B6%E8%A1%A8%E5%8E%82%E9%AB%98%E7%AB%AF%E6%8A%80%E6%9C%AF%E6%89%8B%E5%86%8C%E9%A3%8E%E6%A0%BC%E5%B9%B6%E9%85%8D%E4%BC%98%E9%9B%85%E6%95%B0%E6%8D%AE%E5%8F%82%E6%95%B0%E9%9D%A2%E6%9D%BF%EF%BC%88%E5%8A%A8%E5%8A%9B%E5%82%A8%E5%AD%98%E3%80%81%E6%8C%AF%E9%A2%91%E3%80%81%E5%A4%8D%E6%9D%82%E5%8A%9F%E8%83%BD%E6%A0%87%E6%B3%A8%E3%80%81%E6%89%8B%E5%B7%A5%E6%89%93%E7%A3%A8%E7%AD%89%E7%BA%A7%E4%B8%8E%E8%A3%85%E9%85%8D%E5%B7%A5%E5%BA%8F%EF%BC%89%EF%BC%8C%E7%BD%AE%E4%BA%8E%E6%98%8E%E4%BA%AE%E7%BA%AF%E5%87%80%E7%BA%AF%E7%99%BD%E5%BD%B1%E6%A3%9A%E5%BE%AE%E5%8F%8D%E5%85%89%E8%83%8C%E6%99%AF%E4%B8%AD%EF%BC%8C%E6%91%86%E8%BD%AE%E5%86%85%E9%83%A8%E6%9A%97%E8%97%8F%E5%BE%AE%E7%BC%A9%E5%AE%87%E5%AE%99%E6%98%9F%E7%A9%BA%E7%BB%86%E8%8A%82%EF%BC%8C%E9%AB%98%E6%B8%85%E5%91%88%E7%8E%B0%E6%97%A5%E5%86%85%E7%93%A6%E7%BA%B9%E4%B8%8E%E5%AE%9D%E7%9F%B3%E8%BD%B4%E6%89%BF%E5%BE%AE%E8%B7%9D%E8%B4%A8%E6%84%9F%E3%80%82) · *作者: [Gdgtify (@Gdgtify)](https://x.com/Gdgtify) · [freestylefly/awesome-gpt-image-2](https://x.com/Gdgtify/status/2056928396991488312) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-079)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Gdgtify (@Gdgtify)](https://x.com/Gdgtify) · [freestylefly/awesome-gpt-image-2](https://x.com/Gdgtify/status/2056928396991488312) · 2026-12-05*
 
-#### NB3-080 · [3×2 动态海水雕塑品牌 Logo 材质探索六宫格](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=water-sculpted-brand-logos-3x2-campaign-grid)
+#### NB3-080 · [3×2 动态海水雕塑品牌 Logo 材质探索六宫格](https://banana3.live/zh/prompts?prompt=nb3-080)
 
 `3:4` · `4K` · `品牌海报与可编辑物料` `UI 与落地页设计画布`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=water-sculpted-brand-logos-3x2-campaign-grid" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-080.jpg" alt="3×2 动态海水雕塑品牌 Logo 材质探索六宫格" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-080" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-080.jpg" alt="3×2 动态海水雕塑品牌 Logo 材质探索六宫格" width="380" /></a>
 
 六格同屏呈现由透明飞溅海水精准塑形的标志性品牌 Logo，悬浮于碧海蓝天之上，水花折射与液滴物理质感极度逼真。
 
@@ -2312,13 +2317,13 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 品牌视觉升级做材质头脑风暴时，将海水替换为液态铬金、磨砂玻璃或毛毡，一张六宫格就能横向比选多套材质方案。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=water-sculpted-brand-logos-3x2-campaign-grid) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-080&capability=batch-gcs-pipeline&scene=brand-poster&prompt=%E5%88%9B%E4%BD%9C%E4%B8%80%E5%BC%A0+3%C3%972+%E9%AB%98%E7%AB%AF%E8%A7%86%E8%A7%89%E5%85%AD%E5%AE%AB%E6%A0%BC%E6%8B%BC%E5%9B%BE%EF%BC%9A%E5%B0%86%E5%85%AD%E6%9E%9A%E6%A0%87%E5%BF%97%E6%80%A7%E5%85%A8%E7%90%83%E5%93%81%E7%89%8C+Logo+%E5%AE%8C%E5%85%A8%E4%BB%A5%E5%8A%A8%E6%80%81%E6%B5%81%E5%8A%A8%E7%9A%84%E9%80%8F%E6%98%8E%E6%B5%B7%E6%B0%B4%E9%9B%95%E5%A1%91%E9%87%8D%E6%9E%84%EF%BC%8C%E6%82%AC%E6%B5%AE%E4%BA%8E%E6%B8%85%E6%BE%88%E7%A2%A7%E6%B5%B7%E4%B8%8E%E6%B9%9B%E8%93%9D%E6%99%B4%E7%A9%BA%E4%B9%8B%E4%B8%8A%E3%80%82%E6%AF%8F%E4%B8%AA%E5%AE%AB%E6%A0%BC%E5%B1%95%E7%A4%BA%E4%B8%80%E6%9E%9A%E7%8B%AC%E7%AB%8B%E6%B0%B4%E9%9B%95%E6%A0%87%E5%BF%97%EF%BC%8C%E7%BB%86%E8%85%BB%E8%BF%98%E5%8E%9F%E9%A3%9E%E6%BA%85%E6%B0%B4%E8%8A%B1%E3%80%81%E6%99%B6%E8%8E%B9%E6%B0%B4%E7%8F%A0%E3%80%81%E9%95%9C%E9%9D%A2%E5%8F%8D%E5%B0%84%E4%B8%8E%E5%85%89%E5%AD%A6%E6%8A%98%E5%B0%84%E8%B4%A8%E6%84%9F%EF%BC%8C%E6%B0%B4%E6%B5%81%E5%BD%A2%E6%80%81%E5%85%BC%E5%85%B7%E7%89%A9%E7%90%86%E7%9C%9F%E5%AE%9E%E6%84%9F%E3%80%81%E4%BC%98%E9%9B%85%E7%BE%8E%E6%84%9F%E4%B8%8E%E4%B8%80%E7%9C%BC%E5%8F%AF%E8%BE%A8%E7%9A%84%E6%A0%87%E5%BF%97%E8%AF%86%E5%88%AB%E5%BA%A6%E3%80%82) · *作者: [AIwithSynthia (@AIwithSynthia)](https://x.com/AIwithSynthia) · [freestylefly/awesome-gpt-image-2](https://x.com/AIwithSynthia/status/2062521441141088599) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-080)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [AIwithSynthia (@AIwithSynthia)](https://x.com/AIwithSynthia) · [freestylefly/awesome-gpt-image-2](https://x.com/AIwithSynthia/status/2062521441141088599) · 2026-12-05*
 
-#### NB3-099 · [3×3 触感 3D 主题图标/表情包套系纯白底批量网格](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=3x3-tactile-3d-themed-icon-pack-grid-on-white)
+#### NB3-099 · [3×3 触感 3D 主题图标/表情包套系纯白底批量网格](https://banana3.live/zh/prompts?prompt=nb3-099)
 
 `1:1` · `4K` · `UI 与落地页设计画布` `透明底游戏资产与角色设定`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=3x3-tactile-3d-themed-icon-pack-grid-on-white" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-099.jpg" alt="3×3 触感 3D 主题图标/表情包套系纯白底批量网格" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-099" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-099.jpg" alt="3×3 触感 3D 主题图标/表情包套系纯白底批量网格" width="380" /></a>
 
 单次生成 9 枚材质、光影与比例高度统一的彩色雕塑感 3D 图标，纯白无干扰底色便于程序自动九宫格切图与抠底。
 
@@ -2328,13 +2333,13 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 源自 @NanoBanana 官方高赞工作流（2,590+ 赞）；通过批处理脚本循环替换主题变量并自动九宫格切分去底，可快速铺满整套产品图标库与表情包。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=3x3-tactile-3d-themed-icon-pack-grid-on-white) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-099&capability=batch-gcs-pipeline&scene=ui-design-canvas&prompt=%E5%9B%B4%E7%BB%95%E3%80%8Cdogs+with+different+emotions%E3%80%8D%E4%B8%BB%E9%A2%98%E5%88%9B%E4%BD%9C%E4%B8%80%E5%A5%97+9+%E6%9E%9A%E9%A3%8E%E6%A0%BC%E9%AB%98%E5%BA%A6%E7%BB%9F%E4%B8%80%E7%9A%84%E8%A7%A6%E6%84%9F+3D+%E5%9B%BE%E6%A0%87%E5%90%88%E9%9B%86%EF%BC%8C%E7%A1%AE%E4%BF%9D%E5%85%A8%E9%83%A8%E5%9B%BE%E6%A0%87%E5%B1%9E%E4%BA%8E%E5%90%8C%E4%B8%80%E8%A7%86%E8%A7%89%E8%AE%BE%E8%AE%A1%E4%BD%93%E7%B3%BB%E3%80%82%E5%9C%A8%E7%BA%AF%E7%99%BD%E6%97%A0%E7%BC%9D%E8%83%8C%E6%99%AF%E4%B8%8A%E6%8C%89%E8%A7%84%E6%95%B4%E5%AE%BD%E6%9D%BE%E7%9A%84+3%C3%973+%E4%B9%9D%E5%AE%AB%E6%A0%BC%E5%9D%87%E5%8C%80%E6%8E%92%E5%B8%83%EF%BC%8C%E5%9B%BE%E6%A0%87%E4%B9%8B%E9%97%B4%E4%BF%9D%E7%95%99%E5%85%85%E8%B6%B3%E7%95%99%E7%99%BD%E3%80%82%E6%89%80%E6%9C%89%E5%9B%BE%E6%A0%87%E5%9D%87%E9%87%87%E7%94%A8%E9%B2%9C%E6%98%8E%E5%AF%8C%E6%9C%89%E8%A1%A8%E7%8E%B0%E5%8A%9B%E7%9A%84%E5%93%91%E5%85%89%E9%BB%8F%E5%9C%9F%E4%B8%8E%E8%BD%AF%E8%83%B6%E9%9B%95%E5%A1%91+3D+%E6%B8%B2%E6%9F%93%E9%A3%8E%E6%A0%BC%EF%BC%8C%E6%9F%94%E5%92%8C%E6%BC%AB%E5%B0%84%E6%A3%9A%E6%8B%8D%E5%85%89%E7%BA%BF%E3%80%81%E7%BB%86%E8%85%BB%E8%A1%A8%E9%9D%A2%E8%82%8C%E7%90%86%E3%80%81%E7%BB%9F%E4%B8%80%E6%AD%A3%E9%9D%A2%E8%A7%86%E8%A7%92%E4%B8%8E%E7%AD%89%E5%A4%A7%E6%AF%94%E4%BE%8B%E3%80%82%E4%B8%A5%E7%A6%81%E5%87%BA%E7%8E%B0%E4%BB%BB%E4%BD%95%E6%96%87%E5%AD%97%E3%80%81%E7%BD%91%E6%A0%BC%E5%88%86%E5%89%B2%E7%BA%BF%E6%88%96%E8%B7%A8%E6%A0%BC%E6%BA%A2%E5%87%BA%E7%9A%84%E6%8A%95%E5%BD%B1%E3%80%82) · *作者: [Nano Banana 2.1 (@NanoBanana)](https://x.com/NanoBanana) · [X / Twitter](https://x.com/NanoBanana/status/2009660363227152653) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-099)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Nano Banana 2.1 (@NanoBanana)](https://x.com/NanoBanana) · [X / Twitter](https://x.com/NanoBanana/status/2009660363227152653) · 2026-12-05*
 
-#### NB3-100 · [单张商品图裂变 3×3 九大商业广告与生活场景矩阵图](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid)
+#### NB3-100 · [单张商品图裂变 3×3 九大商业广告与生活场景矩阵图](https://banana3.live/zh/prompts?prompt=nb3-100)
 
 `1:1` · `4K` · `电商主图与商品精修` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-100.jpg" alt="单张商品图裂变 3×3 九大商业广告与生活场景矩阵图" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=nb3-100" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-100.jpg" alt="单张商品图裂变 3×3 九大商业广告与生活场景矩阵图" width="380" /></a>
 
 仅凭 1 张标准商品图，一次生成居家、户外、微距特写、真人手持、极简棚拍、创意俯拍与主视觉广告等 9 大电商转化场景。
 
@@ -2344,13 +2349,13 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 非常契合电商批量出图流水线：把店铺 SKU 逐一跑一遍此 3×3 模板，单次调用即可切出 9 张可直接投流与上详情页的商业套图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=single-sku-to-3x3-lifestyle-and-commercial-ad-campaign-grid) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-100&capability=batch-gcs-pipeline&scene=ecommerce-product&prompt=%E5%9F%BA%E4%BA%8E%E4%B8%8A%E4%BC%A0%E7%9A%84azure+glass+eau+de+parfum+bottle%E5%95%86%E5%93%81%E5%8F%82%E8%80%83%E5%9B%BE%EF%BC%8C%E7%94%9F%E6%88%90%E4%B8%80%E5%BC%A0%E9%AB%98%E6%B8%85+3%C3%973+%E4%B9%9D%E5%AE%AB%E6%A0%BC%E5%95%86%E4%B8%9A%E6%91%84%E5%BD%B1%E5%90%88%E9%9B%86%EF%BC%8C%E5%9C%A8%E5%85%A8%E9%83%A8+9+%E4%B8%AA%E7%94%BB%E9%9D%A2%E4%B8%AD%E4%B8%A5%E6%A0%BC%E9%94%81%E5%AE%9A%E5%95%86%E5%93%81%E7%9A%84%E7%9C%9F%E5%AE%9E%E7%93%B6%E8%BA%AB%E8%BD%AE%E5%BB%93%E3%80%81%E7%93%B6%E7%9B%96%E6%9D%90%E8%B4%A8%E3%80%81%E7%8E%BB%E7%92%83%E8%89%B2%E6%B3%BD%E4%B8%8E%E6%A0%87%E7%AD%BE%E6%96%87%E5%AD%97%E4%B8%8D%E5%8F%98%E3%80%829+%E4%B8%AA%E7%8B%AC%E7%AB%8B%E6%96%B9%E6%A0%BC%E4%BE%9D%E6%AC%A1%E6%B6%B5%E7%9B%96%EF%BC%9A1%EF%BC%89%E5%B1%85%E5%AE%B6%E6%B5%B4%E5%AE%A4%2F%E6%9C%A8%E6%9E%B6%E6%97%A5%E5%B8%B8%E6%91%86%E6%94%BE%EF%BC%9B2%EF%BC%89%E6%88%B7%E5%A4%96%E6%BA%AA%E6%B5%81%E8%87%AA%E7%84%B6%E5%AE%9E%E6%99%AF%EF%BC%9B3%EF%BC%89%E7%93%B6%E7%9B%96%E4%B8%8E%E6%A0%87%E7%AD%BE%E7%BA%B9%E7%90%86%E8%B6%85%E5%BE%AE%E8%B7%9D%E7%89%B9%E5%86%99%EF%BC%9B4%EF%BC%89%E7%9C%9F%E4%BA%BA%E6%89%8B%E6%8C%81%E5%96%B7%E6%B4%92%2F%E4%BD%BF%E7%94%A8%E7%9E%AC%E9%97%B4%EF%BC%9B5%EF%BC%89%E6%9E%81%E7%AE%80%E5%BB%BA%E7%AD%91%E6%84%9F%E7%BA%AF%E8%89%B2%E6%A3%9A%E6%8B%8D%E5%B1%95%E5%8F%B0%EF%BC%9B6%EF%BC%89%E7%83%AD%E5%B8%A6%E7%BB%BF%E6%A4%8D%E6%B0%B4%E6%B3%A2%E9%AB%98%E7%AB%AF%E5%B9%BF%E5%91%8A%E5%9C%BA%E6%99%AF%EF%BC%9B7%EF%BC%89%E6%97%A5%E5%B8%B8%E4%B9%A6%E6%A1%8C%E5%AE%9E%E7%94%A8%E6%90%AD%E9%85%8D%EF%BC%9B8%EF%BC%89%E5%88%9B%E6%84%8F%E4%BF%AF%E6%8B%8D%E5%87%A0%E4%BD%95%E6%9F%91%E6%A9%98%E5%B9%B3%E9%93%BA%E6%9E%84%E5%9B%BE%EF%BC%9B9%EF%BC%89%E5%BC%BA%E5%85%89%E5%BD%B1%E4%B8%BB%E8%A7%86%E8%A7%89+Hero+%E5%A4%A7%E7%89%87%E3%80%82%E6%B8%85%E6%99%B0%E6%96%B9%E6%A0%BC%E5%88%86%E9%9A%94%EF%BC%8C%E4%B8%93%E4%B8%9A%E5%95%86%E4%B8%9A%E5%8D%95%E5%8F%8D%E5%B8%83%E5%85%89%E4%B8%8E%E8%87%AA%E7%84%B6%E6%8A%95%E5%BD%B1%EF%BC%8C4K+%E5%B9%BF%E5%91%8A%E7%BA%A7%E8%B6%85%E5%86%99%E5%AE%9E%E7%94%BB%E8%B4%A8%E3%80%82) · *作者: [Ur Meer (@UrMeer289)](https://x.com/UrMeer289) · [X / Twitter](https://x.com/UrMeer289/status/2061456561034387618) · 2026-12-05*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=nb3-100)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [Ur Meer (@UrMeer289)](https://x.com/UrMeer289) · [X / Twitter](https://x.com/UrMeer289/status/2061456561034387618) · 2026-12-05*
 
-#### NB3-110 · [博物馆级科普与航天档案高精度视觉批量流水线直存 GCS](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-gcs-archival-apollo-batch)
+#### NB3-110 · [博物馆级科普与航天档案高精度视觉批量流水线直存 GCS](https://banana3.live/zh/prompts?prompt=tile-gcs-apollo)
 
 `1:1` · `4K` · `知识解说视频与 PPT 配图` `品牌海报与可编辑物料`
 
-<a href="https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-gcs-archival-apollo-batch" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-110.jpg" alt="博物馆级科普与航天档案高精度视觉批量流水线直存 GCS" width="380" /></a>
+<a href="https://banana3.live/zh/prompts?prompt=tile-gcs-apollo" target="_blank" rel="noopener noreferrer"><img src="public/images/prompts/nb3-110.jpg" alt="博物馆级科普与航天档案高精度视觉批量流水线直存 GCS" width="380" /></a>
 
 博物馆级高精度科普与太空档案可视化批量生成，结果直写 gs://brand-assets-bucket/nb3/ 便于长视频与课件流水线调用。
 
@@ -2360,9 +2365,30 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 
 > 💡 **实战工作流建议:** 适合科普长视频与批量知识 PPT 制作团队直接对接云存储流水线自动出图。
 
-[🎨 在 OpenDesign Apps 在线调参](https://apps.open-design.ai/?utm_source=github&utm_medium=readme&utm_campaign=nb3_launch&prompt_slug=studio-gcs-archival-apollo-batch) · [⚡ 在 Nano3 Studio 立即试用](https://apps.open-design.ai?utm_source=github&utm_medium=readme_prompt&utm_campaign=nb3_launch&prompt_id=nb3-110&capability=batch-gcs-pipeline&scene=explainer-ppt&prompt=%E7%94%9F%E6%88%90%E5%8D%9A%E7%89%A9%E9%A6%86%E7%BA%A7%E9%AB%98%E7%B2%BE%E5%BA%A6%E8%88%AA%E5%A4%A9%E4%B8%8E%E7%A7%91%E6%99%AE%E6%A1%A3%E6%A1%88%E8%A7%86%E8%A7%89%E5%9B%BE%E7%89%88%EF%BC%8C%E8%BF%98%E5%8E%9F%E5%93%88%E8%8B%8F%E4%B8%AD%E7%94%BB%E5%B9%85%E7%9C%9F%E5%AE%9E%E5%86%B7%E7%A1%AC%E6%9C%88%E9%9D%A2%E9%98%B4%E5%BD%B1%E4%B8%8E%E9%9D%A2%E7%BD%A9%E5%8F%8D%E5%85%89%E7%BB%86%E8%8A%82%EF%BC%8C%E4%BB%A5%E6%89%B9%E5%A4%84%E7%90%86%E6%B5%81%E6%B0%B4%E7%BA%BF%E7%9B%B4%E6%8E%A5%E5%86%99%E5%85%A5+gs%3A%2F%2Fbrand-assets-bucket%2Fnb3%2Farchival-series%2F+%E4%BE%9B%E7%BA%AA%E5%BD%95%E7%89%87%E4%B8%8E+PPT+%E6%89%B9%E9%87%8F%E8%B0%83%E7%94%A8%E3%80%82) · *作者: [NASA (Public Domain) (@NASA)](https://images.nasa.gov/details/as11-40-5903) · [banana3.live Studio](https://images.nasa.gov/details/as11-40-5903) · 2026-12-06*
+**[👉 前往 banana3.live 免费试玩 →](https://banana3.live/zh/prompts?prompt=tile-gcs-apollo)** · [⚡ 在线出图（送 100 张）](https://banana3.live/zh/create) · *作者: [NASA (Public Domain) (@NASA)](https://images.nasa.gov/details/as11-40-5903) · [banana3.live Studio](https://images.nasa.gov/details/as11-40-5903) · 2026-12-06*
 
 </details>
+
+---
+
+<div align="center">
+
+### 🎯 还有 34,000+ 条社区提示词与模板在 banana3.live 等你探索
+
+受限于 GitHub README 篇幅，这里仅精选展示 **113** 条 Nano Banana 3 核心模板。前往 **[banana3.live/zh/prompts](https://banana3.live/zh/prompts)** 体验完整词库：
+
+✨ **免费 100 张额度在线生图** &nbsp;·&nbsp; 🔍 **34,000+ 词库全文秒搜** &nbsp;·&nbsp; 🤖 **MCP/API 直连任意 Agent** &nbsp;·&nbsp; 🌍 **14 种语言支持**
+
+**[👉 浏览全部 34,000+ 提示词库 →](https://banana3.live/zh/prompts)** &nbsp;|&nbsp; **[⚡ 立即免费生图（送 100 张）](https://banana3.live/zh/create)**
+
+</div>
+
+## 🤖 接入你自己的 AI Agent（MCP & 统一 API）
+
+不同于只能网页手点的工具，**[banana3.live](https://banana3.live/zh)** 的全部 100 张免费额度与模板能力都可以通过 **MCP** 或 **OpenAI 兼容 API** 直接接入 **Claude Code、Codex、Cursor 或你自建的任意 Agent**，让 Agent 自动调 Nano Banana 3 生图、拆层、抠图和批量出图。
+
+- **[🔌 查看 API & MCP 接入文档 →](https://banana3.live/zh/api)**
+- **[⚡ 体验多资产 Agent 套图工作台 →](https://banana3.live/zh/agent)**
 
 ## ⚡ Raycast / 动态变量语法说明
 
@@ -2372,19 +2398,19 @@ PPT的具体风格应该为请“Anthropic/Claude 风格”的“温暖学术人
 Recolor only the woven knit upper of the running shoe to exact hex {argument name="hex_color" default="#E63946"} while keeping sole texture, laces, and studio shadows 100% pixel-locked.
 ```
 
-- **在 [apps.open-design.ai](https://apps.open-design.ai)**：系统自动解析 `{argument name="..." default="..."}` 为交互式输入框，修改后一键复制或直达 Nano3 Studio。
+- **在 [banana3.live](https://banana3.live)**：系统自动解析 `{argument name="..." default="..."}` 为交互式输入框，修改后一键复制或直达 Banana3.live Studio。
 - **在 Raycast Snippets**：直接粘贴为 Snippet，快捷键触发参数弹窗填空。
 - **在批量流水线**：变量名可直接映射 CSV / JSON 字段，接入 GCS 批量渲染管道。
 
-## 🤝 参与贡献
+## 🤝 参与贡献（审核通过自动同步 banana3.live）
 
-欢迎设计师、电商视觉团队、游戏美术与开发者提交经过实战验证的 Nano Banana 3 提示词！合入后将自动同步至 8 国语言 README 与 **apps.open-design.ai** 画廊，并保留完整作者署名。
+欢迎设计师、电商视觉团队、游戏美术与开发者投稿实战模板！每一条通过审核的模板都会**自动同步至 8 国语言 README 与 [banana3.live/zh/prompts](https://banana3.live/zh/prompts)**，并**永久保留你的署名与个人主页外链**。
 
-**[📝 通过 GitHub Issue 表单提交（零代码）](https://github.com/nexu-io/awesome-nano-banana-3-prompts/issues/new?template=submit-prompt.yml)** &nbsp;|&nbsp; **[📖 查看贡献指南（PR 提交流程）](docs/CONTRIBUTING.md)**
+**[📝 零代码 Issue 表单投稿（自动同步）](https://github.com/nexu-io/awesome-nano-banana-3-prompts/issues/new?template=submit-prompt.yml)** &nbsp;|&nbsp; **[🔀 提 PR 新增模板（开发者指南）](docs/CONTRIBUTING.md)**
 
-1. 按照 `SCHEMA.md` 规范在 `data/prompts.json` 中新增条目（含 `{argument}` 动态变量与中英文字段）。
-2. 本地运行 `npm run build`（自动校验数据并重新生成 8 份多语言 README）。
-3. 提交 Pull Request —— CI 将自动完成校验与文档构建。
+1. **创作者零代码投稿（推荐）：** 点击上方 Issue 表单填写提示词、拖入效果图并留下主页链接。维护者打上 `approved` 标签后，GitHub Actions 自动合入并回复你在 `banana3.live/zh/prompts?prompt=<id>` 的专属直达链接。
+2. **开发者直接提 PR：** 在 `data/prompts.json` 新增条目、上传独立预览图至 `public/images/prompts/`，本地运行 `npm run build`（自动校验 + 生成 8 语 README）后提交 PR。
+3. **永久署名与主页导流：** 所有入选模板均在 GitHub 与 `banana3.live` 双端永久展示你的名字、`@handle` 与个人主页/原帖链接。
 
 ## 📄 开源协议与版权说明
 
@@ -2398,4 +2424,4 @@ Recolor only the woven knit upper of the running shoe to exact hex {argument nam
 
 ---
 
-<div align="center"><sub>由 OpenDesign Lab 维护 · 驱动 [apps.open-design.ai](https://apps.open-design.ai) 与 [Nano3 Studio](https://apps.open-design.ai)。</sub></div>
+<div align="center"><strong><a href="https://banana3.live/zh/prompts">🌐 浏览 banana3.live 模板库</a></strong> • <strong><a href="https://github.com/nexu-io/awesome-nano-banana-3-prompts/issues/new?template=submit-prompt.yml">📝 投稿提示词</a></strong> • <strong><a href="https://github.com/nexu-io/awesome-nano-banana-3-prompts/blob/main/docs/CONTRIBUTING.md">🔀 提 PR 贡献模板</a></strong> • <strong><a href="https://github.com/nexu-io/awesome-nano-banana-3-prompts">⭐ Star</a></strong><br /><sub>由 OpenDesign Lab 维护 · 驱动 [banana3.live](https://banana3.live) 与 [Banana3.live Studio](https://banana3.live)。</sub></div>

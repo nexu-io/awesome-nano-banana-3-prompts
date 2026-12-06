@@ -1,5 +1,5 @@
 name: Submit a Nano Banana 3 Prompt
-description: Share a verified Nano Banana 3 prompt to be added to awesome-nano-banana-3-prompts and banana3.live.
+description: Share a verified Nano Banana 3 prompt — once approved, it auto-publishes to all 8 READMEs and banana3.live with permanent author credit.
 title: "[Prompt]: "
 labels:
   - "prompt-submission"
@@ -9,8 +9,11 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for contributing to **Awesome Nano Banana 3 Prompts**!
-        Submitted prompts that pass verification will be published in all 8 localized READMEs and featured on **[banana3.live](https://banana3.live)** with full author credit.
+        ### 🍌 Submit Your Nano Banana 3 Prompt (No Code Required)
+        Once a maintainer adds the `approved` label, our GitHub Action will **automatically**:
+        1. Add your prompt & preview image to `data/prompts.json` and all **8 localized READMEs**.
+        2. Sync it to **[banana3.live/prompts](https://banana3.live/prompts)** with **permanent author attribution & profile backlink**.
+        3. Reply here with your live share link (`https://banana3.live/prompts?prompt=<id>`).
 
   - type: input
     id: title_en
@@ -25,7 +28,7 @@ body:
     id: title_zh
     attributes:
       label: Prompt Title (Chinese / 中文标题，可选)
-      description: Optional Chinese title for README_zh.md and banana3.live/zh.
+      description: Optional Chinese title for README_zh.md and banana3.live/zh/prompts.
       placeholder: "例如：精准 HEX 运动鞋换色（锁定鞋底纹理与棚拍光影）"
     validations:
       required: false
@@ -76,6 +79,15 @@ body:
       required: true
 
   - type: textarea
+    id: preview_image
+    attributes:
+      label: Preview Image (Drag & Drop or Direct URL)
+      description: Drag and drop your generated result image here (PNG / JPG / WebP, recommended >= 1024px) or paste a direct image URL.
+      placeholder: "Drag & drop your generated image here, or paste https://..."
+    validations:
+      required: true
+
+  - type: textarea
     id: variables
     attributes:
       label: Dynamic Variables (Optional)
@@ -89,26 +101,36 @@ body:
     id: specs
     attributes:
       label: Generation Settings (Aspect Ratio / Resolution / Reference Images)
-      placeholder: "e.g., 16:9, 4K, requires 2 reference images"
+      placeholder: "e.g., 4:5, 4K, requires 1 reference image"
     validations:
       required: false
 
   - type: textarea
     id: workflow_tip
     attributes:
-      label: Workflow Tip & Preview Output
-      description: Share practical usage tips and drag-and-drop a sample generated image below.
-      placeholder: "Upload 1 clean product shot + 1 optional brand palette swatch. Paste output screenshot here."
+      label: Workflow Tip (Optional)
+      description: Share practical usage tips so others can reproduce your result on the first try.
+      placeholder: "Upload 1 clean product shot + 1 optional brand palette swatch."
     validations:
-      required: true
+      required: false
 
   - type: input
     id: author
     attributes:
       label: Author Attribution (Name, @handle, and Profile URL)
+      description: Displayed permanently in all 8 READMEs and on banana3.live/prompts.
       placeholder: "e.g., Alex Chen (@alexchen) - https://x.com/alexchen"
     validations:
       required: true
+
+  - type: input
+    id: source_link
+    attributes:
+      label: Source Link (Optional)
+      description: Link to your original X / Twitter post, portfolio, or blog post.
+      placeholder: "https://x.com/alexchen/status/..."
+    validations:
+      required: false
 
   - type: checkboxes
     id: license_confirm

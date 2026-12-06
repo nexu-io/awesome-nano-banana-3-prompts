@@ -1,0 +1,105 @@
+name: Sync Approved Issue to Prompts & READMEs
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  sync-approved:
+    name: Auto-Merge Approved Prompt Submission
+    if: |
+      github.event.label.name == 'approved' &&
+      contains(join(github.event.issue.labels.*.name, ' '), 'prompt-submission') &&
+      !contains(join(github.event.issue.labels.*.name, ' '), 'synced')
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Parse approved issue & add to data/prompts.json
+        id: sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PUBLIC_SITE_URL: https://banana3.live
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: npx tsx scripts/sync-approved-issue.ts
+
+      - name: Validate schema & duplicate guards
+        run: npm run validate
+
+      - name: Regenerate 8 localized READMEs
+        env:
+          PUBLIC_SITE_URL: https://banana3.live
+        run: npm run generate
+
+      - name: Commit & push new prompt + updated READMEs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/prompts.json public/images/prompts/ README.md README_zh.md README_zh-TW.md README_ja-JP.md README_ko-KR.md README_es-ES.md README_fr-FR.md README_de-DE.md
+          git commit -m "feat(prompts): add ${{ steps.sync.outputs.prompt_id }} from issue #${{ github.event.issue.number }}"
+          for i in 1 2 3 4 5; do
+            if git push; then
+              echo "Pushed on attempt $i"
+              exit 0
+            fi
+            echo "Push race on attempt $i; rebasing onto origin/main..."
+            git pull --rebase origin main
+            sleep $((i * 2))
+          done
+          echo "Push failed after 5 attempts" >&2
+          exit 1
+
+      - name: Comment live links & mark synced
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const promptId = `${{ steps.sync.outputs.prompt_id }}`;
+            const urlEn = `${{ steps.sync.outputs.prompt_url_en }}`;
+            const urlZh = `${{ steps.sync.outputs.prompt_url_zh }}`;
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: [
+                `🎉 **Congratulations! Your prompt has been approved and merged as \`${promptId}\`!**`,
+                "",
+                "- ✅ Published to all **8 localized READMEs** in this repository with your permanent creator attribution.",
+                `- 🌐 **Live on Banana3.live (EN):** [Open & Try Free](${urlEn})`,
+                `- 🇨🇳 **Banana3.live 中文站直达：** [打开并免费试玩](${urlZh})`,
+                "- 🤖 **Agent / MCP Ready:** Automatically synced into the unified prompt catalog on `banana3.live`.",
+                "",
+                "Thank you for contributing to the Nano Banana 3 community! 🍌",
+              ].join("\n"),
+            });
+            await github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              labels: ["synced"],
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: "closed",
+              state_reason: "completed",
+            });

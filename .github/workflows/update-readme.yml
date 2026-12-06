@@ -14,8 +14,8 @@ on:
       - "scripts/**"
       - "package.json"
   schedule:
-    # Run daily at 00:30 UTC to keep READMEs & badges fresh
-    - cron: "30 0 * * *"
+    # Run twice daily (00:00 & 12:00 UTC) to keep all 8 localized READMEs fresh
+    - cron: "0 0,12 * * *"
   workflow_dispatch:
 
 permissions:
@@ -47,6 +47,8 @@ jobs:
         run: npm run validate
 
       - name: Generate 8 localized README files
+        env:
+          PUBLIC_SITE_URL: https://banana3.live
         run: npm run generate
 
       - name: Commit updated READMEs (on push / schedule / manual dispatch)
@@ -57,7 +59,17 @@ jobs:
           git add README.md README_zh.md README_zh-TW.md README_ja-JP.md README_ko-KR.md README_es-ES.md README_fr-FR.md README_de-DE.md
           if git diff --cached --quiet; then
             echo "No README changes to commit."
-          else
-            git commit -m "docs: auto-update localized READMEs from data/"
-            git push
+            exit 0
           fi
+          git commit -m "docs: auto-update localized READMEs from data/ [skip ci]"
+          for i in 1 2 3 4 5; do
+            if git push; then
+              echo "Pushed on attempt $i"
+              exit 0
+            fi
+            echo "Push race on attempt $i; rebasing onto origin/main..."
+            git pull --rebase origin main
+            sleep $((i * 2))
+          done
+          echo "Push failed after 5 attempts" >&2
+          exit 1
